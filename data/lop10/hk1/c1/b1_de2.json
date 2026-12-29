@@ -3,7 +3,6 @@
   "title": "Bài 1 — Đề số 2 (Form 3–4–3)",
   "mode": "exam_343",
   "rewardXp": 60,
-  "rewardCoin": 45,
   "questions": [
     {
       "part": 1,
@@ -312,5 +311,7 @@
       ],
       "explanation": "$P(x) \\Leftrightarrow x > 2$. Để $(x > 2) \\Rightarrow (x > a)$ đúng với mọi $x$, cần $(2; +\\infty) \\subset (a; +\\infty) \\Leftrightarrow a \\le 2$. Vậy $a_{\\max} = 2$."
     }
-  ]
+  ],
+  "scope": "lesson",
+  "maxCoin": 100
 }

@@ -15,7 +15,8 @@
         "D. $\\exists x \\notin \\mathbb{R}, x^2 + 1 \\le 0$"
       ],
       "answer": 1,
-      "explanation": "Đổi $\\forall$ thành $\\exists$, giữ nguyên $x \\in \\mathbb{R}$, và phủ định dấu $>$ thành $\\le$."
+      "explanation": "Đổi $\\forall$ thành $\\exists$, giữ nguyên $x \\in \\mathbb{R}$, và phủ định dấu $>$ thành $\\le$.",
+      "coin": 5
     },
     {
       "difficulty": "easy",
@@ -28,7 +29,8 @@
         "D. $\\forall n \\in \\mathbb{N}, 2n + 1$ là số nguyên tố"
       ],
       "answer": 2,
-      "explanation": "C đúng (chọn $n = 0$ hoặc $n = 1$). A sai với $x=0$; B sai vì $\\pm\\sqrt{3} \\notin \\mathbb{Q}$; D sai với $n=4$ ($2\\cdot 4+1=9$ không là số nguyên tố)."
+      "explanation": "C đúng (chọn $n = 0$ hoặc $n = 1$). A sai với $x=0$; B sai vì $\\pm\\sqrt{3} \\notin \\mathbb{Q}$; D sai với $n=4$ ($2\\cdot 4+1=9$ không là số nguyên tố).",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -52,7 +54,8 @@
           "answer": false
         }
       ],
-      "explanation": "a) $(x-1)^2+1 \\ge 1 > 0$ (Đ). b) Chọn $x=0{,}5$ có $0{,}25 < 0{,}5$ (Đ). c) $n^2$ chia 4 dư 0 hoặc 1 nên $n^2+1$ chia 4 dư 1 hoặc 2, không bao giờ chia hết cho 4 (Đ). d) Vì tồn tại $x=2 \\in \\mathbb{Z}$ nên mệnh đề $\\exists$ là ĐÚNG, khẳng định nói SAI là Sai."
+      "explanation": "a) $(x-1)^2+1 \\ge 1 > 0$ (Đ). b) Chọn $x=0{,}5$ có $0{,}25 < 0{,}5$ (Đ). c) $n^2$ chia 4 dư 0 hoặc 1 nên $n^2+1$ chia 4 dư 1 hoặc 2, không bao giờ chia hết cho 4 (Đ). d) Vì tồn tại $x=2 \\in \\mathbb{Z}$ nên mệnh đề $\\exists$ là ĐÚNG, khẳng định nói SAI là Sai.",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -61,7 +64,8 @@
       "answer": [
         "10"
       ],
-      "explanation": "Thử $n=0\\dots 9$ đều cho số nguyên tố ($11,13,17,23,31,41,53,67,83,101$). Tại $n=10$: $10^2 + 10 + 11 = 121 = 11^2$ (hợp số). Vậy $n$ nhỏ nhất là $10$."
+      "explanation": "Thử $n=0\\dots 9$ đều cho số nguyên tố ($11,13,17,23,31,41,53,67,83,101$). Tại $n=10$: $10^2 + 10 + 11 = 121 = 11^2$ (hợp số). Vậy $n$ nhỏ nhất là $10$.",
+      "coin": 5
     }
   ]
 }

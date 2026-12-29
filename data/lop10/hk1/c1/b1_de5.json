@@ -2,8 +2,7 @@
   "id": "l10_c1_b1_de5",
   "title": "Bài 1 — Đề số 5 (Form 3–4–3)",
   "mode": "exam_343",
-  "rewardXp": 70,
-  "rewardCoin": 55,
+  "rewardXp": 60,
   "questions": [
     {
       "part": 1,
@@ -311,5 +310,7 @@
       ],
       "explanation": "$A = (x - \\frac{\\sqrt{5}}{2})^2 + 3 - \\frac{5}{4} = (x - \\frac{\\sqrt{5}}{2})^2 + 1{,}75 \\ge 1{,}75$. Làm tròn $1{,}75$ đến hàng phần mười (quy tắc quá bán $5$ làm tròn lên) được $1{,}8$!"
     }
-  ]
+  ],
+  "scope": "lesson",
+  "maxCoin": 100
 }

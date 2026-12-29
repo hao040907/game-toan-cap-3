@@ -15,7 +15,8 @@
         "D. $\\pi \\ne 3{,}15$"
       ],
       "answer": 2,
-      "explanation": "Phủ định của dấu $\\le$ (nhỏ hơn hoặc bằng) là dấu $>$ (lớn hơn hẳn)."
+      "explanation": "Phủ định của dấu $\\le$ (nhỏ hơn hoặc bằng) là dấu $>$ (lớn hơn hẳn).",
+      "coin": 5
     },
     {
       "difficulty": "easy",
@@ -28,7 +29,8 @@
         "D. $A$ và $\\overline{A}$ đều đúng."
       ],
       "answer": 1,
-      "explanation": "Vì $2024 = 4 \\times 506$ nên $A$ đúng, suy ra mệnh đề phủ định $\\overline{A}$ phải sai."
+      "explanation": "Vì $2024 = 4 \\times 506$ nên $A$ đúng, suy ra mệnh đề phủ định $\\overline{A}$ phải sai.",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -52,7 +54,8 @@
           "answer": false
         }
       ],
-      "explanation": "Ý b sai vì phủ định của $<$ phải là $\\ge$. Ý d sai vì phủ định của \"và\" phải đổi thành \"hoặc\": \"$a \\le 0$ hoặc $b \\le 0$\"."
+      "explanation": "Ý b sai vì phủ định của $<$ phải là $\\ge$. Ý d sai vì phủ định của \"và\" phải đổi thành \"hoặc\": \"$a \\le 0$ hoặc $b \\le 0$\".",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -61,7 +64,8 @@
       "answer": [
         "2"
       ],
-      "explanation": "$\\overline{P}$ đúng $\\Leftrightarrow P$ sai. Ở đây (1) đúng, (2) sai ($\\sqrt{5} \\approx 2{,}236 < 2{,}5$), (3) sai ($1$ không phải số nguyên tố), (4) đúng. Có 2 mệnh đề sai là (2) và (3)."
+      "explanation": "$\\overline{P}$ đúng $\\Leftrightarrow P$ sai. Ở đây (1) đúng, (2) sai ($\\sqrt{5} \\approx 2{,}236 < 2{,}5$), (3) sai ($1$ không phải số nguyên tố), (4) đúng. Có 2 mệnh đề sai là (2) và (3).",
+      "coin": 5
     }
   ]
 }

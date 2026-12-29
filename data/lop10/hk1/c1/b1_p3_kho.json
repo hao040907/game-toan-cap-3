@@ -2,7 +2,7 @@
   "title": "Bài khó Phần 3: Lập luận kéo theo & tương đương",
   "mode": "quiz",
   "rewardXp": 45,
-  "rewardCoin": 35,
+  "rewardCoin": 40,
   "questions": [
     {
       "difficulty": "hard",
@@ -15,7 +15,8 @@
         "D. \"$\\triangle ABC$ cân tại $A \\Leftrightarrow AB = AC$\"."
       ],
       "answer": 1,
-      "explanation": "Ở câu B, giả thiết $\\sqrt{4}=2$ ĐÚNG nhưng kết luận $1+1=3$ SAI nên $P \\Rightarrow Q$ SAI. Ở A và C giả thiết đã sai sẵn nên kéo theo đều đúng!"
+      "explanation": "Ở câu B, giả thiết $\\sqrt{4}=2$ ĐÚNG nhưng kết luận $1+1=3$ SAI nên $P \\Rightarrow Q$ SAI. Ở A và C giả thiết đã sai sẵn nên kéo theo đều đúng!",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -28,7 +29,8 @@
         "D. $P$ là điều kiện cần và đủ để có $Q$."
       ],
       "answer": 1,
-      "explanation": "Ta có $x = 3 \\Rightarrow x^2 = 9$, tức là $Q \\Rightarrow P$ đúng (còn $P \\Rightarrow Q$ sai khi $x=-3$). Vì $Q \\Rightarrow P$ đúng nên $P$ đứng sau mũi tên $\\Rightarrow P$ là <strong>điều kiện cần</strong> để có $Q$."
+      "explanation": "Ta có $x = 3 \\Rightarrow x^2 = 9$, tức là $Q \\Rightarrow P$ đúng (còn $P \\Rightarrow Q$ sai khi $x=-3$). Vì $Q \\Rightarrow P$ đúng nên $P$ đứng sau mũi tên $\\Rightarrow P$ là <strong>điều kiện cần</strong> để có $Q$.",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -37,7 +39,22 @@
       "answer": [
         "5"
       ],
-      "explanation": "Để $x > m \\Rightarrow x > 5$ đúng với mọi $x$, tập $(m; +\\infty)$ phải là tập con của $(5; +\\infty)$, tức là $m \\ge 5$. Giá trị nguyên nhỏ nhất là $m = 5$."
+      "explanation": "Để $x > m \\Rightarrow x > 5$ đúng với mọi $x$, tập $(m; +\\infty)$ phải là tập con của $(5; +\\infty)$, tức là $m \\ge 5$. Giá trị nguyên nhỏ nhất là $m = 5$.",
+      "coin": 10
+    },
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Cho hai mệnh đề $P$: \"$a + b > 4$\" và $Q$: \"$a > 2$ hoặc $b > 2$\" (với $a, b \\in \\mathbb{R}$). Phát biểu nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P \\Rightarrow Q$ đúng nhưng $Q \\Rightarrow P$ sai.",
+        "B. $Q \\Rightarrow P$ đúng nhưng $P \\Rightarrow Q$ sai.",
+        "C. $P \\Leftrightarrow Q$ đúng.",
+        "D. Cả $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều sai."
+      ],
+      "answer": 0,
+      "explanation": "Nếu cả $a \\le 2$ và $b \\le 2$ thì $a+b \\le 4$, nên $a+b > 4 \\Rightarrow (a>2 \\text{ hoặc } b>2)$ đúng. Chiều ngược sai với $a=3, b=0$.",
+      "coin": 10
     }
   ]
 }

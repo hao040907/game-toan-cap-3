@@ -2,7 +2,7 @@
   "title": "Bài khó Phần 2: Phủ định mệnh đề ghép & tham số",
   "mode": "quiz",
   "rewardXp": 45,
-  "rewardCoin": 35,
+  "rewardCoin": 40,
   "questions": [
     {
       "difficulty": "hard",
@@ -15,7 +15,8 @@
         "D. Cả $a$ và $b$ cùng không chia hết cho $3$."
       ],
       "answer": 2,
-      "explanation": "\"$a$ chia hết cho 3 VÀ $b$ chia hết cho 3\" phủ định thành \"$a$ không chia hết cho 3 HOẶC $b$ không chia hết cho 3\", tức là \"Ít nhất một trong hai số không chia hết cho 3\"."
+      "explanation": "\"$a$ chia hết cho 3 VÀ $b$ chia hết cho 3\" phủ định thành \"$a$ không chia hết cho 3 HOẶC $b$ không chia hết cho 3\", tức là \"Ít nhất một trong hai số không chia hết cho 3\".",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -24,7 +25,8 @@
       "answer": [
         "5"
       ],
-      "explanation": "$\\overline{P(m)}$ đúng $\\Leftrightarrow$ phương trình vô nghiệm hoặc có nghiệm kép $\\Leftrightarrow \\Delta' = 1 - m \\le 0 \\Leftrightarrow m \\ge 1$. Với $m \\in [-3; 5]$ có $m \\in \\{1; 2; 3; 4; 5\\}$, gồm 5 giá trị."
+      "explanation": "$\\overline{P(m)}$ đúng $\\Leftrightarrow$ phương trình vô nghiệm hoặc có nghiệm kép $\\Leftrightarrow \\Delta' = 1 - m \\le 0 \\Leftrightarrow m \\ge 1$. Với $m \\in [-3; 5]$ có $m \\in \\{1; 2; 3; 4; 5\\}$, gồm 5 giá trị.",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -37,7 +39,18 @@
         "D. Phương trình vô nghiệm hoặc có ít nhất hai nghiệm."
       ],
       "answer": 3,
-      "explanation": "Số nghiệm của phương trình là $k \\in \\{0, 1, 2, \\dots\\}$. Phủ định của $k = 1$ là $k \\ne 1$, tức là $k = 0$ (vô nghiệm) hoặc $k \\ge 2$ (ít nhất hai nghiệm)."
+      "explanation": "Số nghiệm của phương trình là $k \\in \\{0, 1, 2, \\dots\\}$. Phủ định của $k = 1$ là $k \\ne 1$, tức là $k = 0$ (vô nghiệm) hoặc $k \\ge 2$ (ít nhất hai nghiệm).",
+      "coin": 10
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề chứa biến $Q(m)$: \"$m^2 - 4m + 3 \\le 0$\". Có bao nhiêu số nguyên $m \\in [-2; 5]$ làm cho mệnh đề phủ định $\\overline{Q(m)}$ là mệnh đề <strong>ĐÚNG</strong>?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$Q(m)$ đúng khi $1 \\le m \\le 3$ ($m \\in \\{1;2;3\\}$). Suy ra $\\overline{Q(m)}$ đúng khi $m \\in \\{-2; -1; 0; 4; 5\\}$, gồm $5$ giá trị nguyên.",
+      "coin": 10
     }
   ]
 }

@@ -12,29 +12,53 @@ import {
   updateDoc
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { audio } from "./audio.js";
+import {
+  SKINS,
+  STANDARD_SKIN_IDS,
+  EVENT_SKIN_IDS,
+  ALL_SKIN_IDS,
+  CHRISTMAS_BANNER_END_MS,
+  isChristmasBannerActive,
+  renderChibiSVG
+} from "./skins.js";
 
-// ===== HÌNH NHÂN VẬT NAM / NỮ (SVG) =====
-const CHAR_SVG = {
-  male: `<svg viewBox="0 0 100 100">
-    <circle cx="50" cy="50" r="46" fill="#dbeafe"/>
-    <path d="M22 92 C24 68 76 68 78 92 Z" fill="#2563eb"/>
-    <circle cx="50" cy="44" r="22" fill="#fed7aa"/>
-    <path d="M26 42 C28 18 72 18 74 42 C66 30 36 30 26 42 Z" fill="#1e293b"/>
-    <circle cx="42" cy="46" r="3" fill="#0f172a"/>
-    <circle cx="58" cy="46" r="3" fill="#0f172a"/>
-    <path d="M43 55 Q50 61 57 55" stroke="#0f172a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  </svg>`,
-  female: `<svg viewBox="0 0 100 100">
-    <circle cx="50" cy="50" r="46" fill="#fce7f3"/>
-    <path d="M24 44 C20 72 28 84 36 86 L64 86 C72 84 80 72 76 44 Z" fill="#451a03"/>
-    <path d="M24 92 C28 68 72 68 76 92 Z" fill="#ec4899"/>
-    <circle cx="50" cy="44" r="21" fill="#fed7aa"/>
-    <path d="M28 42 C32 18 68 18 72 42 C60 28 40 28 28 42 Z" fill="#451a03"/>
-    <circle cx="42" cy="46" r="3" fill="#0f172a"/>
-    <circle cx="58" cy="46" r="3" fill="#0f172a"/>
-    <path d="M43 55 Q50 61 57 55" stroke="#0f172a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  </svg>`
-};
+// ===== CẤU HÌNH SHOP THƯỜNG & VÒNG QUAY =====
+const NORMAL_SHOP_ITEMS = [
+  {
+    id: "streak_shield",
+    icon: "🛡️",
+    name: "Khiên giữ chuỗi",
+    desc: "Tự động bảo vệ chuỗi ngày học (Streak) nếu bạn lỡ quên học 1 ngày. Tối đa mang 3 khiên.",
+    price: 40,
+    maxOwned: 3
+  },
+  {
+    id: "xp_boost",
+    icon: "⚡",
+    name: "Bình x2 Kinh nghiệm",
+    desc: "Nhân đôi (x2) toàn bộ XP nhận được trong 5 lượt học hoặc làm bài tiếp theo (cộng dồn lượt).",
+    price: 30
+  },
+  {
+    id: "hint_charm",
+    icon: "🔮",
+    name: "Bùa Gợi ý 50/50",
+    desc: "Dùng ngay trong bài tập thường để loại 2 đáp án sai (TN) hoặc hé lộ gợi ý (Đ/S, TLN).",
+    price: 25
+  },
+  {
+    id: "gender_swap",
+    icon: "🎭",
+    name: "Thẻ Đổi Giới Tính",
+    desc: "Chuyển đổi nhân vật Nam ↔ Nữ ngay lập tức. Toàn bộ trang phục trong Tủ đồ tự đổi theo giới tính mới!",
+    price: 50
+  }
+];
+
+const GACHA_COST_1 = 20;
+const GACHA_COST_10 = 200;
+const GACHA_PITY_MAX = 80;
+const DUPE_DUST_REWARD = 40;
 
 // ===== TRẠNG THÁI GAME =====
 const state = {
@@ -46,15 +70,30 @@ const state = {
   mapData: null,
   nodeIndex: {},
   activePath: ["start"],
-  isDashing: false
+  isDashing: false,
+  shopTab: "normal",
+  wardrobePreviewSkin: "default",
+  countdownTimer: null
 };
 
-// ===== DOM HELPER =====
 const $ = (id) => document.getElementById(id);
+
+function round2(n) {
+  return Math.round((Number(n) + Number.EPSILON) * 100) / 100;
+}
+
+function formatCoin(n) {
+  const val = round2(n || 0);
+  if (Number.isInteger(val)) return String(val);
+  return String(val).replace(".", ",");
+}
 
 function showScreen(id) {
   document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
   $(id).classList.add("active");
+  $("app").classList.toggle("on-map", id === "screen-map");
+  const showDock = id === "screen-home" || id === "screen-map";
+  $("corner-dock").classList.toggle("hidden", !showDock || !state.profile);
 }
 
 function showToast(msg) {
@@ -62,7 +101,7 @@ function showToast(msg) {
   t.textContent = msg;
   t.classList.remove("hidden");
   clearTimeout(showToast._timer);
-  showToast._timer = setTimeout(() => t.classList.add("hidden"), 2500);
+  showToast._timer = setTimeout(() => t.classList.add("hidden"), 2700);
 }
 
 function renderMath(el) {
@@ -84,11 +123,11 @@ function todayStr() {
   return `${d.getFullYear()}-${mm}-${dd}`;
 }
 
-function yesterdayStr() {
-  const d = new Date(Date.now() - 86400000);
-  const mm = String(d.getMonth() + 1).padStart(2, "0");
-  const dd = String(d.getDate()).padStart(2, "0");
-  return `${d.getFullYear()}-${mm}-${dd}`;
+function daysBetweenDates(oldDateStr, newDateStr) {
+  if (!oldDateStr || !newDateStr) return null;
+  const a = new Date(oldDateStr + "T00:00:00");
+  const b = new Date(newDateStr + "T00:00:00");
+  return Math.round((b - a) / 86400000);
 }
 
 function normalizeShortAns(str) {
@@ -105,10 +144,37 @@ function checkShortAnswer(userInput, acceptedList) {
   return accepted.includes(userNorm);
 }
 
+function ensureProfileDefaults(raw, fallbackName = "Học sinh") {
+  const p = raw || {};
+  return {
+    name: p.name || fallbackName,
+    gender: p.gender === "female" ? "female" : "male",
+    level: Number(p.level) || 1,
+    xp: Number(p.xp) || 0,
+    coin: round2(p.coin ?? 50),
+    dust: Number(p.dust) || 0,
+    shields: Math.min(3, Math.max(0, Number(p.shields) || 0)),
+    xpBoostTurns: Math.max(0, Number(p.xpBoostTurns) || 0),
+    hintCharms: Math.max(0, Number(p.hintCharms) || 0),
+    streak: Number(p.streak) || 0,
+    lastStudyDate: p.lastStudyDate || null,
+    lastClass: p.lastClass || null,
+    currentNode: p.currentNode || null,
+    settings: p.settings || { bgmVolume: 7, sfxVolume: 8 },
+    completedNodes: Array.isArray(p.completedNodes) ? p.completedNodes : [],
+    examScores: p.examScores && typeof p.examScores === "object" ? p.examScores : {},
+    questionCoinEarned:
+      p.questionCoinEarned && typeof p.questionCoinEarned === "object" ? p.questionCoinEarned : {},
+    ownedSkins: Array.isArray(p.ownedSkins) && p.ownedSkins.length > 0 ? Array.from(new Set(["default", ...p.ownedSkins])) : ["default"],
+    equippedSkin: p.equippedSkin && SKINS[p.equippedSkin] ? p.equippedSkin : "default",
+    gachaPity: Math.min(GACHA_PITY_MAX - 1, Math.max(0, Number(p.gachaPity) || 0))
+  };
+}
+
 // ===== KHỞI TẠO SỰ KIỆN GIAO DIỆN =====
 function initUI() {
-  $("preview-male").innerHTML = CHAR_SVG.male;
-  $("preview-female").innerHTML = CHAR_SVG.female;
+  $("preview-male").innerHTML = renderChibiSVG("male", "default", "full");
+  $("preview-female").innerHTML = renderChibiSVG("female", "default", "full");
 
   document.addEventListener(
     "pointerdown",
@@ -150,6 +216,25 @@ function initUI() {
     $("modal-settings").classList.remove("hidden");
   };
 
+  // Góc phải dưới cài đặt: Shop & Tủ đồ
+  $("btn-open-shop").onclick = () => {
+    audio.playClick();
+    openShopModal("normal");
+  };
+  $("btn-open-wardrobe").onclick = () => {
+    audio.playClick();
+    openWardrobeModal();
+  };
+
+  document.querySelectorAll(".shop-tab").forEach((tabBtn) => {
+    tabBtn.onclick = () => {
+      audio.playClick();
+      state.shopTab = tabBtn.dataset.tab;
+      document.querySelectorAll(".shop-tab").forEach((b) => b.classList.toggle("active", b === tabBtn));
+      renderShopTab();
+    };
+  });
+
   $("slider-bgm").oninput = (e) => {
     const val = Number(e.target.value);
     $("val-bgm").textContent = `${val} / 10`;
@@ -174,7 +259,9 @@ function initUI() {
   document.querySelectorAll(".close-modal").forEach((btn) => {
     btn.onclick = () => {
       audio.playClick();
-      $(btn.dataset.close).classList.add("hidden");
+      const target = btn.dataset.close;
+      $(target).classList.add("hidden");
+      if (target === "modal-shop") stopBannerCountdown();
     };
   });
 
@@ -203,20 +290,7 @@ async function handleAuthSubmit(e) {
     if (state.authMode === "register") {
       const name = $("input-name").value.trim() || "Chiến binh Toán";
       const cred = await createUserWithEmailAndPassword(auth, email, password);
-      const newProfile = {
-        name,
-        gender: state.selectedGender,
-        level: 1,
-        xp: 0,
-        coin: 50,
-        streak: 0,
-        lastStudyDate: null,
-        lastClass: null,
-        currentNode: null,
-        settings: { bgmVolume: 7, sfxVolume: 8 },
-        completedNodes: [],
-        examScores: {}
-      };
+      const newProfile = ensureProfileDefaults({ name, gender: state.selectedGender }, name);
       await setDoc(doc(db, "users", cred.user.uid), newProfile);
       state.profile = newProfile;
     } else {
@@ -243,6 +317,7 @@ onAuthStateChanged(auth, async (user) => {
     state.uid = null;
     state.profile = null;
     $("top-hud").classList.add("hidden");
+    $("corner-dock").classList.add("hidden");
     showScreen("screen-auth");
     return;
   }
@@ -252,24 +327,9 @@ onAuthStateChanged(auth, async (user) => {
   const snap = await getDoc(ref);
 
   if (snap.exists()) {
-    state.profile = snap.data();
-    if (!state.profile.examScores) state.profile.examScores = {};
-    if (!state.profile.completedNodes) state.profile.completedNodes = [];
+    state.profile = ensureProfileDefaults(snap.data(), user.email.split("@")[0]);
   } else {
-    state.profile = {
-      name: user.email.split("@")[0],
-      gender: "male",
-      level: 1,
-      xp: 0,
-      coin: 50,
-      streak: 0,
-      lastStudyDate: null,
-      lastClass: null,
-      currentNode: null,
-      settings: { bgmVolume: 7, sfxVolume: 8 },
-      completedNodes: [],
-      examScores: {}
-    };
+    state.profile = ensureProfileDefaults({}, user.email.split("@")[0]);
     await setDoc(ref, state.profile);
   }
 
@@ -293,10 +353,7 @@ function applySettingsUI() {
 let saveSettingsTimer = null;
 function saveSettings() {
   if (!state.uid || !state.profile) return;
-  state.profile.settings = {
-    bgmVolume: audio.bgmLevel,
-    sfxVolume: audio.sfxLevel
-  };
+  state.profile.settings = { bgmVolume: audio.bgmLevel, sfxVolume: audio.sfxLevel };
   clearTimeout(saveSettingsTimer);
   saveSettingsTimer = setTimeout(() => {
     updateDoc(doc(db, "users", state.uid), { settings: state.profile.settings });
@@ -305,17 +362,30 @@ function saveSettings() {
 
 function renderHUD() {
   const p = state.profile;
-  $("hud-avatar").innerHTML = CHAR_SVG[p.gender || "male"];
+  if (!p) return;
+  $("hud-avatar").innerHTML = renderChibiSVG(p.gender, p.equippedSkin, "avatar");
   $("hud-name").textContent = p.name;
   $("hud-lv").textContent = `LV ${p.level}`;
   $("hud-xp-fill").style.width = `${p.xp % 100}%`;
-  $("hud-coin").textContent = p.coin;
+  $("hud-coin").textContent = formatCoin(p.coin);
   $("hud-streak").textContent = p.streak;
+  $("hud-shield").textContent = `${p.shields}/3`;
+
+  const buffEl = $("hud-xp-buff");
+  if (p.xpBoostTurns > 0) {
+    buffEl.textContent = `x2 XP (${p.xpBoostTurns})`;
+    buffEl.classList.remove("hidden");
+  } else {
+    buffEl.classList.add("hidden");
+  }
+
+  $("shop-event-dot").classList.toggle("hidden", !isChristmasBannerActive());
 }
 
 function renderHome() {
   const p = state.profile;
-  $("home-character").innerHTML = CHAR_SVG[p.gender || "male"];
+  if (!p) return;
+  $("home-character").innerHTML = renderChibiSVG(p.gender, p.equippedSkin, "full");
   $("home-greeting").textContent = p.lastClass
     ? `Chào ${p.name}! Tiếp tục chinh phục Lớp ${p.lastClass} nhé!`
     : `Chào ${p.name}! Chọn một lớp để bắt đầu hành trình!`;
@@ -326,10 +396,553 @@ function renderHome() {
   });
 }
 
-// ===== TẢI & DỰNG BẢN ĐỒ TỪ DƯỚI LÊN TRÊN =====
+// ===== CẬP NHẬT STREAK (CÓ TỰ DÙNG KHIÊN GIỮ CHUỖI) & LƯU HỒ SƠ =====
+function applyStudyStreak(p) {
+  const today = todayStr();
+  let shieldMsg = null;
+  if (p.lastStudyDate === today) return shieldMsg;
+
+  const diff = daysBetweenDates(p.lastStudyDate, today);
+  if (diff === 1) {
+    p.streak += 1;
+  } else if (diff && diff > 1 && p.streak > 0) {
+    const missedDays = diff - 1;
+    if (p.shields >= missedDays) {
+      p.shields -= missedDays;
+      p.streak += 1;
+      shieldMsg = `🛡️ Đã dùng ${missedDays} khiên giữ chuỗi để bảo vệ Streak ${p.streak} ngày!`;
+    } else {
+      p.streak = 1;
+    }
+  } else {
+    p.streak = 1;
+  }
+  p.lastStudyDate = today;
+  return shieldMsg;
+}
+
+function applyXpWithBuff(p, baseXp) {
+  let finalXp = baseXp;
+  let usedBuff = false;
+  if (baseXp > 0 && p.xpBoostTurns > 0) {
+    finalXp = baseXp * 2;
+    p.xpBoostTurns -= 1;
+    usedBuff = true;
+  }
+  p.xp += finalXp;
+  p.level = Math.floor(p.xp / 100) + 1;
+  return { finalXp, usedBuff };
+}
+
+async function syncProfileToFirebase(fields) {
+  if (!state.uid) return;
+  await updateDoc(doc(db, "users", state.uid), fields);
+}
+
+// ===== SHOP (3 PHẦN: VẬT PHẨM • VÒNG QUAY PITY 80 • SHOP BỤI) =====
+function openShopModal(defaultTab = "normal") {
+  state.shopTab = defaultTab;
+  document.querySelectorAll(".shop-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === defaultTab));
+  updateShopHeaderBalances();
+  $("modal-shop").classList.remove("hidden");
+  renderShopTab();
+}
+
+function updateShopHeaderBalances() {
+  if (!state.profile) return;
+  $("shop-coin").textContent = formatCoin(state.profile.coin);
+  $("shop-dust").textContent = state.profile.dust;
+}
+
+function stopBannerCountdown() {
+  if (state.countdownTimer) {
+    clearInterval(state.countdownTimer);
+    state.countdownTimer = null;
+  }
+}
+
+function formatRemainingTime(endMs) {
+  const diff = Math.max(0, endMs - Date.now());
+  if (diff <= 0) return "Đã kết thúc";
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor((diff % 86400000) / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  const s = Math.floor((diff % 60000) / 1000);
+  const pad = (x) => String(x).padStart(2, "0");
+  return `Còn ${d} ngày ${pad(h)}:${pad(m)}:${pad(s)}`;
+}
+
+function getNextPullRatePercent(currentPity) {
+  const nextPull = currentPity + 1;
+  if (nextPull >= GACHA_PITY_MAX) return 100;
+  if (nextPull <= 10 || nextPull >= 71) return 10;
+  return 1;
+}
+
+function renderShopTab() {
+  stopBannerCountdown();
+  updateShopHeaderBalances();
+  const body = $("shop-body");
+  const p = state.profile;
+
+  if (state.shopTab === "normal") {
+    body.innerHTML = NORMAL_SHOP_ITEMS.map((item) => {
+      let ownedText = "";
+      let disabled = false;
+      let btnLabel = `${item.price} 🪙`;
+
+      if (item.id === "streak_shield") {
+        ownedText = `Đang sở hữu: ${p.shields} / ${item.maxOwned} khiên`;
+        if (p.shields >= item.maxOwned) {
+          disabled = true;
+          btnLabel = "Đã đầy (3/3)";
+        }
+      } else if (item.id === "xp_boost") {
+        ownedText = `Còn lại: ${p.xpBoostTurns} lượt x2 XP`;
+      } else if (item.id === "hint_charm") {
+        ownedText = `Đang có: ${p.hintCharms} bùa`;
+      } else if (item.id === "gender_swap") {
+        ownedText = `Hiện tại: Nhân vật ${p.gender === "male" ? "Nam" : "Nữ"}`;
+      }
+
+      return `
+        <div class="shop-item-card">
+          <div class="shop-item-icon">${item.icon}</div>
+          <div class="shop-item-info">
+            <div class="shop-item-title">${item.name}</div>
+            <div class="shop-item-desc">${item.desc}</div>
+            <div class="shop-item-owned">${ownedText}</div>
+          </div>
+          <button class="btn-buy" data-buy-item="${item.id}" ${disabled ? "disabled" : ""}>${btnLabel}</button>
+        </div>
+      `;
+    }).join("");
+
+    body.querySelectorAll("[data-buy-item]").forEach((btn) => {
+      btn.onclick = () => buyNormalItem(btn.dataset.buyItem);
+    });
+    return;
+  }
+
+  if (state.shopTab === "gacha") {
+    const active = isChristmasBannerActive();
+    const rateNow = getNextPullRatePercent(p.gachaPity);
+    const ownedXmas = p.ownedSkins.includes("christmas");
+    const pityPct = Math.min(100, (p.gachaPity / GACHA_PITY_MAX) * 100);
+
+    body.innerHTML = `
+      <div class="gacha-banner ${active ? "" : "expired"}">
+        <div class="gacha-badge-row">
+          <span class="gacha-pill">${active ? "🎄 SỰ KIỆN ĐANG MỞ" : "⏳ ĐÃ KẾT THÚC"}</span>
+          <span class="gacha-countdown" id="gacha-timer">${
+            active ? formatRemainingTime(CHRISTMAS_BANNER_END_MS) : "Đã chuyển vào Shop Bụi"
+          }</span>
+        </div>
+        <div class="gacha-hero-row">
+          <div class="gacha-chibi-box">${renderChibiSVG(p.gender, "christmas", "full")}</div>
+          <div>
+            <div class="gacha-title">Giáng Sinh Len Đỏ Trắng</div>
+            <div class="gacha-sub">
+              ${
+                active
+                  ? "Nón Noel & áo len đỏ trắng ấm áp (thiết kế riêng Nam/Nữ). Hết hạn trước <strong>00:00 ngày 20/01/2027</strong>, sau đó chuyển vào Shop Bụi (160 ✨)."
+                  : "Vòng quay Giáng Sinh đã khép lại. Bạn có thể sang tab <strong>Shop Bụi</strong> để đổi bộ này với giá 160 ✨!"
+              }
+            </div>
+            <div style="margin-top:6px;font-size:11.5px;font-weight:800;color:#fef08a;">
+              ${ownedXmas ? "✓ Bạn đã sở hữu bộ Giáng Sinh!" : "★ Chưa sở hữu"}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pity-card">
+        <div class="pity-top">
+          <span>🎯 Tiến độ Pity bảo hiểm</span>
+          <span>${p.gachaPity} / ${GACHA_PITY_MAX}</span>
+        </div>
+        <div class="pity-bar"><div class="pity-fill" style="width:${pityPct}%"></div></div>
+        <div class="pity-rate-hint">
+          Lượt quay kế tiếp (#${p.gachaPity + 1}): Tỷ lệ ra skin hiện tại là <strong>${rateNow}%</strong>
+        </div>
+      </div>
+
+      <div class="gacha-actions">
+        <button class="btn-pull btn-pull-1" id="btn-pull-1" ${active ? "" : "disabled"}>
+          <span>Quay 1 lần</span>
+          <small>${GACHA_COST_1} 🪙</small>
+        </button>
+        <button class="btn-pull btn-pull-10" id="btn-pull-10" ${active ? "" : "disabled"}>
+          <span>Quay 10 lần</span>
+          <small>${GACHA_COST_10} 🪙</small>
+        </button>
+      </div>
+
+      <div class="rate-table-box">
+        <strong>📜 Luật Vòng Quay (Pity 80):</strong><br/>
+        • <strong>10 lượt đầu (1–10)</strong> & <strong>10 lượt cuối (71–79)</strong>: tỷ lệ ra skin <strong>10%</strong>.<br/>
+        • <strong>Lượt 11–70</strong>: tỷ lệ ra skin <strong>1%</strong>.<br/>
+        • <strong>Lượt 80</strong>: chắc chắn <strong>100%</strong> ra skin (sau khi ra skin, Pity về 0).<br/>
+        • <strong>Cơ chế 50/50</strong>: 50% ra Skin Giáng Sinh / 50% ra 1 trong 5 Skin lệch chưa sở hữu (nếu trùng hoặc đã full 5 skin lệch → nhận <strong>40 ✨ Bụi ánh sáng</strong>).<br/>
+        • Mỗi lượt không ra skin nhận ngay <strong>+1 ✨ Bụi ánh sáng</strong>.
+      </div>
+    `;
+
+    if (active) {
+      state.countdownTimer = setInterval(() => {
+        const el = $("gacha-timer");
+        if (!el) return stopBannerCountdown();
+        if (!isChristmasBannerActive()) {
+          stopBannerCountdown();
+          renderShopTab();
+        } else {
+          el.textContent = formatRemainingTime(CHRISTMAS_BANNER_END_MS);
+        }
+      }, 1000);
+
+      $("btn-pull-1").onclick = () => performGachaPull(1);
+      $("btn-pull-10").onclick = () => performGachaPull(10);
+    }
+    return;
+  }
+
+  // Tab 3: Shop Bụi ánh sáng
+  const renderDustCard = (skinId, isPastEvent = false) => {
+    const sk = SKINS[skinId];
+    const owned = p.ownedSkins.includes(skinId);
+    const activeEventNow = isPastEvent && skinId === "christmas" && isChristmasBannerActive();
+    let btnHtml = "";
+    if (owned) {
+      btnHtml = `<button class="btn-buy btn-buy-owned full-width" disabled>Đã sở hữu ✓</button>`;
+    } else if (activeEventNow) {
+      btnHtml = `<button class="btn-buy full-width" disabled style="background:#94a3b8;box-shadow:none;">Mở sau 20/01/2027</button>`;
+    } else {
+      btnHtml = `<button class="btn-buy btn-buy-dust full-width" data-buy-dust="${skinId}">Đổi ${sk.dustCost} ✨</button>`;
+    }
+
+    return `
+      <div class="skin-card ${owned ? "equipped" : ""}">
+        ${renderChibiSVG(p.gender, skinId, "full")}
+        <span class="skin-rarity ${isPastEvent ? "event" : ""}">${isPastEvent ? "Sự kiện (160 ✨)" : "Skin lệch (80 ✨)"}</span>
+        <div class="skin-card-name">${sk.name}</div>
+        ${btnHtml}
+      </div>
+    `;
+  };
+
+  body.innerHTML = `
+    <div class="exam-pack-intro" style="background:#faf5ff;border-color:#d8b4fe;color:#581c87;">
+      <strong>✨ Bụi ánh sáng hiện có: ${p.dust} ✨</strong><br/>
+      Dùng Bụi ánh sáng để đổi trực tiếp 5 Skin lệch (<strong>80 ✨</strong>/bộ) hoặc Skin sự kiện đã kết thúc vòng quay (<strong>160 ✨</strong>/bộ).
+    </div>
+
+    <div class="section-heading">🌟 5 Skin Lệch (80 ✨ / bộ)</div>
+    <div class="skin-grid">
+      ${STANDARD_SKIN_IDS.map((id) => renderDustCard(id, false)).join("")}
+    </div>
+
+    <div class="section-heading">❄️ Skin Sự Kiện Trước Đó (160 ✨ / bộ)</div>
+    <div class="skin-grid">
+      ${EVENT_SKIN_IDS.map((id) => renderDustCard(id, true)).join("")}
+    </div>
+  `;
+
+  body.querySelectorAll("[data-buy-dust]").forEach((btn) => {
+    btn.onclick = () => buySkinWithDust(btn.dataset.buyDust);
+  });
+}
+
+async function buyNormalItem(itemId) {
+  const item = NORMAL_SHOP_ITEMS.find((x) => x.id === itemId);
+  const p = state.profile;
+  if (!item || !p) return;
+
+  if (itemId === "streak_shield" && p.shields >= item.maxOwned) {
+    audio.playWrong();
+    return showToast("Bạn đã mang đủ tối đa 3 khiên giữ chuỗi!");
+  }
+  if (p.coin < item.price) {
+    audio.playWrong();
+    return showToast(`Bạn cần ${item.price} 🪙 (hiện có ${formatCoin(p.coin)} 🪙)!`);
+  }
+
+  p.coin = round2(p.coin - item.price);
+  const patch = { coin: p.coin };
+
+  if (itemId === "streak_shield") {
+    p.shields += 1;
+    patch.shields = p.shields;
+    showToast(`🛡️ Đã mua Khiên giữ chuỗi (${p.shields}/3)!`);
+  } else if (itemId === "xp_boost") {
+    p.xpBoostTurns += 5;
+    patch.xpBoostTurns = p.xpBoostTurns;
+    showToast(`⚡ Đã kích hoạt +5 lượt x2 XP (tổng ${p.xpBoostTurns} lượt)!`);
+  } else if (itemId === "hint_charm") {
+    p.hintCharms += 1;
+    patch.hintCharms = p.hintCharms;
+    showToast(`🔮 Đã mua 1 Bùa Gợi ý 50/50 (đang có ${p.hintCharms})!`);
+  } else if (itemId === "gender_swap") {
+    p.gender = p.gender === "male" ? "female" : "male";
+    patch.gender = p.gender;
+    showToast(`🎭 Đã chuyển sang nhân vật ${p.gender === "male" ? "Nam" : "Nữ"}!`);
+  }
+
+  audio.playWin();
+  renderHUD();
+  renderHome();
+  renderShopTab();
+  await syncProfileToFirebase(patch);
+}
+
+async function performGachaPull(count) {
+  const p = state.profile;
+  if (!isChristmasBannerActive()) {
+    audio.playWrong();
+    renderShopTab();
+    return showToast("Vòng quay Giáng Sinh đã kết thúc! Skin đã chuyển sang Shop Bụi.");
+  }
+
+  const totalCost = count * GACHA_COST_1;
+  if (p.coin < totalCost) {
+    audio.playWrong();
+    return showToast(`Không đủ Coin! Cần ${totalCost} 🪙 (hiện có ${formatCoin(p.coin)} 🪙).`);
+  }
+
+  p.coin = round2(p.coin - totalCost);
+  const results = [];
+  let anySkin = false;
+
+  for (let i = 0; i < count; i++) {
+    const nextPull = p.gachaPity + 1;
+    let chance = 0.01;
+    if (nextPull >= GACHA_PITY_MAX) chance = 1.0;
+    else if (nextPull <= 10 || nextPull >= 71) chance = 0.1;
+
+    const hitSkin = Math.random() < chance;
+    if (hitSkin) {
+      anySkin = true;
+      p.gachaPity = 0;
+      const winFeatured = Math.random() < 0.5;
+
+      if (winFeatured) {
+        if (!p.ownedSkins.includes("christmas")) {
+          p.ownedSkins.push("christmas");
+          results.push({ kind: "skin", skinId: "christmas", isFeatured: true });
+        } else {
+          p.dust += DUPE_DUST_REWARD;
+          results.push({ kind: "dupe", skinId: "christmas", dust: DUPE_DUST_REWARD, label: "Trùng Giáng Sinh → +40 ✨" });
+        }
+      } else {
+        const unownedStd = STANDARD_SKIN_IDS.filter((id) => !p.ownedSkins.includes(id));
+        if (unownedStd.length > 0) {
+          const picked = unownedStd[Math.floor(Math.random() * unownedStd.length)];
+          p.ownedSkins.push(picked);
+          results.push({ kind: "skin", skinId: picked, isFeatured: false });
+        } else {
+          p.dust += DUPE_DUST_REWARD;
+          results.push({ kind: "dupe", skinId: null, dust: DUPE_DUST_REWARD, label: "Full 5 skin lệch → +40 ✨" });
+        }
+      }
+    } else {
+      p.gachaPity = nextPull;
+      p.dust += 1;
+      results.push({ kind: "dust", dust: 1 });
+    }
+  }
+
+  if (anySkin) audio.playWin();
+  else audio.playCorrect();
+
+  renderHUD();
+  renderShopTab();
+  showGachaResultModal(results);
+
+  await syncProfileToFirebase({
+    coin: p.coin,
+    dust: p.dust,
+    gachaPity: p.gachaPity,
+    ownedSkins: p.ownedSkins
+  });
+}
+
+function showGachaResultModal(results) {
+  const p = state.profile;
+  const totalDust = results.reduce((sum, r) => sum + (r.dust || 0), 0);
+  const newSkins = results.filter((r) => r.kind === "skin");
+
+  $("gacha-result-title").textContent =
+    newSkins.length > 0 ? `🌟 TRÚNG ${newSkins.length} TRANG PHỤC MỚI!` : `✨ Kết Quả Quay (${results.length} lượt)`;
+
+  const cardsHtml = results
+    .map((r) => {
+      if (r.kind === "skin") {
+        const sk = SKINS[r.skinId];
+        return `
+          <div class="pull-card ${r.isFeatured ? "hit-featured" : "hit-standard"}">
+            ${renderChibiSVG(p.gender, r.skinId, "full")}
+            <div class="pull-card-name">${sk.name}</div>
+            <div class="pull-card-tag" style="color:${r.isFeatured ? "#b45309" : "#6d28d9"}">
+              ${r.isFeatured ? "🎄 GIỚI HẠN MỚI!" : "⭐ SKIN LỆCH MỚI!"}
+            </div>
+          </div>`;
+      }
+      if (r.kind === "dupe") {
+        return `
+          <div class="pull-card hit-dupe">
+            <div style="font-size:38px;margin:14px 0 8px;">✨</div>
+            <div class="pull-card-name">+${r.dust} Bụi ánh sáng</div>
+            <div class="pull-card-tag">${r.label}</div>
+          </div>`;
+      }
+      return `
+        <div class="pull-card">
+          <div style="font-size:30px;margin:12px 0 4px;">✨</div>
+          <div class="pull-card-name">+1 Bụi ánh sáng</div>
+          <div class="pull-card-tag">Tích lũy đổi skin</div>
+        </div>`;
+    })
+    .join("");
+
+  $("gacha-result-body").innerHTML = `
+    <div style="text-align:center;font-size:13px;font-weight:800;color:#475569;margin-bottom:10px;">
+      Tổng nhận: ${newSkins.length} Skin mới • +${totalDust} ✨ Bụi ánh sáng | Pity hiện tại: ${p.gachaPity}/${GACHA_PITY_MAX}
+    </div>
+    <div class="pull-grid ${results.length === 1 ? "single" : ""}">${cardsHtml}</div>
+  `;
+
+  $("modal-gacha-result").classList.remove("hidden");
+}
+
+async function buySkinWithDust(skinId) {
+  const sk = SKINS[skinId];
+  const p = state.profile;
+  if (!sk || !p) return;
+
+  if (p.ownedSkins.includes(skinId)) return showToast("Bạn đã sở hữu bộ trang phục này!");
+  if (skinId === "christmas" && isChristmasBannerActive()) {
+    return showToast("Bộ Giáng Sinh sẽ mở đổi bằng Bụi sau 00:00 ngày 20/01/2027!");
+  }
+  if (p.dust < sk.dustCost) {
+    audio.playWrong();
+    return showToast(`Cần ${sk.dustCost} ✨ Bụi ánh sáng (hiện có ${p.dust} ✨)!`);
+  }
+
+  p.dust -= sk.dustCost;
+  p.ownedSkins.push(skinId);
+  audio.playWin();
+  renderShopTab();
+  showToast(`🎉 Đã đổi thành công bộ "${sk.name}"! Vào Tủ đồ để mặc ngay nhé!`);
+
+  await syncProfileToFirebase({
+    dust: p.dust,
+    ownedSkins: p.ownedSkins
+  });
+}
+
+// ===== TỦ ĐỒ (MẶC THEO SET - KHÔNG MẶC LẺ) =====
+function openWardrobeModal() {
+  state.wardrobePreviewSkin = state.profile.equippedSkin || "default";
+  $("modal-wardrobe").classList.remove("hidden");
+  renderWardrobe();
+}
+
+function renderWardrobe() {
+  const p = state.profile;
+  const previewId = state.wardrobePreviewSkin;
+  const sk = SKINS[previewId] || SKINS.default;
+  const owned = p.ownedSkins.includes(previewId);
+  const equipped = p.equippedSkin === previewId;
+
+  let actionBtn = "";
+  if (equipped) {
+    actionBtn = `<button class="btn-outline full-width" disabled>✓ Đang mặc bộ này</button>`;
+  } else if (owned) {
+    actionBtn = `<button id="btn-equip-skin" class="btn-green full-width">Mặc nguyên set này</button>`;
+  } else {
+    const hint =
+      previewId === "christmas"
+        ? isChristmasBannerActive()
+          ? "Mở ở Vòng quay Giáng Sinh"
+          : "Đổi 160 ✨ ở Shop Bụi"
+        : "Quay Vòng quay hoặc đổi 80 ✨ ở Shop Bụi";
+    actionBtn = `<button id="btn-goto-shop-from-wardrobe" class="btn-gold full-width">🔒 ${hint}</button>`;
+  }
+
+  const gridHtml = ALL_SKIN_IDS.map((id) => {
+    const item = SKINS[id];
+    const isOwned = p.ownedSkins.includes(id);
+    const isEq = p.equippedSkin === id;
+    const isSel = previewId === id;
+    const cls = [
+      "skin-card",
+      isEq ? "equipped" : "",
+      isSel ? "selected-preview" : "",
+      !isOwned ? "locked-skin" : ""
+    ].join(" ");
+    const rarityCls = item.category === "event" ? "event" : item.category === "base" ? "base" : "";
+    const statusText = isEq ? "✓ Đang mặc" : isOwned ? "Đã mở khóa" : "🔒 Chưa sở hữu";
+
+    return `
+      <div class="${cls}" data-preview-skin="${id}">
+        ${renderChibiSVG(p.gender, id, "full")}
+        <span class="skin-rarity ${rarityCls}">${item.rarity}</span>
+        <div class="skin-card-name">${item.name}</div>
+        <div style="font-size:11px;font-weight:800;color:${isEq ? "#16a34a" : isOwned ? "#2563eb" : "#64748b"}">${statusText}</div>
+      </div>
+    `;
+  }).join("");
+
+  $("wardrobe-body").innerHTML = `
+    <div class="wardrobe-stage">
+      <div class="wardrobe-stage-svg">${renderChibiSVG(p.gender, previewId, "full")}</div>
+      <div class="wardrobe-stage-info">
+        <span class="skin-rarity ${sk.category === "event" ? "event" : sk.category === "base" ? "base" : ""}">${sk.rarity} • Set ${p.gender === "male" ? "Nam" : "Nữ"}</span>
+        <div class="wardrobe-stage-name" style="margin-top:4px;">${sk.name}</div>
+        <div class="wardrobe-stage-desc">${sk.desc}</div>
+        ${actionBtn}
+      </div>
+    </div>
+
+    <div class="section-heading">Bộ sưu tập trang phục (${p.ownedSkins.length} / ${ALL_SKIN_IDS.length} set)</div>
+    <div class="skin-grid">${gridHtml}</div>
+  `;
+
+  $("wardrobe-body").querySelectorAll("[data-preview-skin]").forEach((card) => {
+    card.onclick = () => {
+      audio.playClick();
+      state.wardrobePreviewSkin = card.dataset.previewSkin;
+      renderWardrobe();
+    };
+  });
+
+  const equipBtn = $("btn-equip-skin");
+  if (equipBtn) {
+    equipBtn.onclick = async () => {
+      audio.playWin();
+      p.equippedSkin = previewId;
+      renderHUD();
+      renderHome();
+      if ($("screen-map").classList.contains("active")) renderMap();
+      renderWardrobe();
+      showToast(`👗 Đã mặc bộ "${sk.name}"!`);
+      await syncProfileToFirebase({ equippedSkin: p.equippedSkin });
+    };
+  }
+
+  const goShopBtn = $("btn-goto-shop-from-wardrobe");
+  if (goShopBtn) {
+    goShopBtn.onclick = () => {
+      audio.playClick();
+      $("modal-wardrobe").classList.add("hidden");
+      openShopModal(previewId === "christmas" && isChristmasBannerActive() ? "gacha" : "dust");
+    };
+  }
+}
+
+// ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=2`);
+    const res = await fetch(`data/map_${grade}.json?v=3`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -349,10 +962,7 @@ async function openGradeMap(grade) {
 
   state.profile.lastClass = grade;
   state.profile.currentNode = state.activePath[state.activePath.length - 1];
-  updateDoc(doc(db, "users", state.uid), {
-    lastClass: grade,
-    currentNode: state.profile.currentNode
-  });
+  syncProfileToFirebase({ lastClass: grade, currentNode: state.profile.currentNode });
 
   renderMap();
   showScreen("screen-map");
@@ -361,12 +971,8 @@ async function openGradeMap(grade) {
 function indexMapNodes(node, parentId) {
   if (parentId === null) state.nodeIndex = {};
   state.nodeIndex[node.id] = { node, parentId };
-  if (node.children) {
-    node.children.forEach((child) => indexMapNodes(child, node.id));
-  }
-  if (node.steps) {
-    node.steps.forEach((step) => indexMapNodes(step, node.id));
-  }
+  if (node.children) node.children.forEach((child) => indexMapNodes(child, node.id));
+  if (node.steps) node.steps.forEach((step) => indexMapNodes(step, node.id));
 }
 
 function buildPathToNode(nodeId) {
@@ -395,7 +1001,6 @@ function renderMap() {
   rowsEl.innerHTML = "";
   const currentId = state.activePath[state.activePath.length - 1];
 
-  // Breadcrumb
   const bcEl = $("map-breadcrumb");
   bcEl.innerHTML = "";
   state.activePath.forEach((id, idx) => {
@@ -403,9 +1008,7 @@ function renderMap() {
     const span = document.createElement("span");
     span.className = "crumb-item";
     span.textContent = info.node.shortTitle || info.node.title;
-    if (idx < state.activePath.length - 1) {
-      span.onclick = () => dashBackTo(idx);
-    }
+    if (idx < state.activePath.length - 1) span.onclick = () => dashBackTo(idx);
     bcEl.appendChild(span);
     if (idx < state.activePath.length - 1) {
       const sep = document.createElement("span");
@@ -415,7 +1018,6 @@ function renderMap() {
     }
   });
 
-  // 1. Các tầng đã đi qua từ dưới lên
   state.activePath.forEach((id, idx) => {
     const info = state.nodeIndex[id];
     const row = document.createElement("div");
@@ -424,38 +1026,21 @@ function renderMap() {
     rowsEl.appendChild(row);
   });
 
-  // 2. Các nhánh con phía trên nút đang đứng (hỗ trợ tách tầng theo tier/afterNode)
   const currentNode = state.nodeIndex[currentId].node;
 
   if (currentNode.children && currentNode.children.length > 0) {
-    const normalChildren = currentNode.children.filter((c) => !c.tier || c.tier === 1);
-    const tier2Children = currentNode.children.filter((c) => c.tier === 2);
-    const tier3Children = currentNode.children.filter((c) => c.tier === 3);
+    const t1 = currentNode.children.filter((c) => !c.tier || c.tier === 1);
+    const t2 = currentNode.children.filter((c) => c.tier === 2);
+    const t3 = currentNode.children.filter((c) => c.tier === 3);
 
-    if (normalChildren.length > 0) {
-      const r1 = document.createElement("div");
-      r1.className = "map-row";
-      normalChildren.forEach((child) => {
-        r1.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
-      });
-      rowsEl.appendChild(r1);
-    }
-    if (tier2Children.length > 0) {
-      const r2 = document.createElement("div");
-      r2.className = "map-row";
-      tier2Children.forEach((child) => {
-        r2.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
-      });
-      rowsEl.appendChild(r2);
-    }
-    if (tier3Children.length > 0) {
-      const r3 = document.createElement("div");
-      r3.className = "map-row";
-      tier3Children.forEach((child) => {
-        r3.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
-      });
-      rowsEl.appendChild(r3);
-    }
+    [t1, t2, t3].forEach((group) => {
+      if (group.length > 0) {
+        const r = document.createElement("div");
+        r.className = "map-row";
+        group.forEach((child) => r.appendChild(createNodeElement(child, false, null, child.afterNode || currentId)));
+        rowsEl.appendChild(r);
+      }
+    });
   } else if (currentNode.steps && currentNode.steps.length > 0) {
     const theory = currentNode.steps.find((s) => s.type === "theory");
     const exercise = currentNode.steps.find((s) => s.type === "exercise");
@@ -476,9 +1061,7 @@ function renderMap() {
     if (extras.length > 0) {
       const r3 = document.createElement("div");
       r3.className = "map-row";
-      extras.forEach((ex) => {
-        r3.appendChild(createNodeElement(ex, false, null, exercise ? exercise.id : currentId));
-      });
+      extras.forEach((ex) => r3.appendChild(createNodeElement(ex, false, null, exercise ? exercise.id : currentId)));
       rowsEl.appendChild(r3);
     }
   }
@@ -501,10 +1084,7 @@ function createNodeElement(node, isHere, ancestorIdx, connectFromId = null) {
 
   const ringBox = document.createElement("div");
   ringBox.className = "node-ring-box";
-
-  if (lock.total >= 2) {
-    ringBox.innerHTML = buildMultiLockRingSVG(lock.done, lock.total);
-  }
+  if (lock.total >= 2) ringBox.innerHTML = buildMultiLockRingSVG(lock.done, lock.total);
 
   const btn = document.createElement("button");
   btn.className = "node-btn " + getNodeColorClass(node.type, done, lock.unlocked);
@@ -515,7 +1095,7 @@ function createNodeElement(node, isHere, ancestorIdx, connectFromId = null) {
   if (isHere) {
     const token = document.createElement("div");
     token.className = "char-token";
-    token.innerHTML = CHAR_SVG[state.profile.gender || "male"];
+    token.innerHTML = renderChibiSVG(state.profile.gender, state.profile.equippedSkin, "avatar");
     ringBox.appendChild(token);
   }
 
@@ -542,7 +1122,6 @@ function buildMultiLockRingSVG(done, total) {
   const gap = 8;
   const segLen = Math.max(4, c / total - gap);
   let circles = "";
-
   for (let i = 0; i < total; i++) {
     const offset = -(i * (c / total));
     const color = i < done ? "#22c55e" : "#cbd5e1";
@@ -554,7 +1133,7 @@ function buildMultiLockRingSVG(done, total) {
 
 function getNodeColorClass(type, done, unlocked) {
   if (!unlocked) return "node-locked";
-  if (done && ["theory", "exercise", "hard", "tadao", "review", "exam_pack"].includes(type)) {
+  if (done && ["theory", "exercise", "hard", "tadao", "review", "review_chapter", "exam_pack"].includes(type)) {
     return "node-completed";
   }
   const map = {
@@ -565,13 +1144,14 @@ function getNodeColorClass(type, done, unlocked) {
     hard: "node-hard",
     tadao: "node-tadao",
     review: "node-review",
+    review_chapter: "node-review",
     exam_pack: "node-exam_pack"
   };
   return map[type] || "node-branch";
 }
 
 function getNodeIcon(type, done) {
-  if (done && ["theory", "exercise", "hard", "tadao", "review", "exam_pack"].includes(type)) return "✓";
+  if (done && ["theory", "exercise", "hard", "tadao", "review", "review_chapter", "exam_pack"].includes(type)) return "✓";
   const icons = {
     start: "🚩",
     branch: "📘",
@@ -580,6 +1160,7 @@ function getNodeIcon(type, done) {
     hard: "🔥",
     tadao: "⚡",
     review: "🏆",
+    review_chapter: "👑",
     exam_pack: "📝"
   };
   return icons[type] || "⭐";
@@ -599,13 +1180,12 @@ function drawDashedLines() {
 
     const pBtn = parentEl.querySelector(".node-btn").getBoundingClientRect();
     const cBtn = childEl.querySelector(".node-btn").getBoundingClientRect();
-
     const x1 = pBtn.left + pBtn.width / 2 - stageRect.left;
     const y1 = pBtn.top + pBtn.height / 2 - stageRect.top;
     const x2 = cBtn.left + cBtn.width / 2 - stageRect.left;
     const y2 = cBtn.top + cBtn.height / 2 - stageRect.top;
-
     const midY = (y1 + y2) / 2;
+
     const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
     path.setAttribute("d", `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`);
     path.setAttribute("fill", "none");
@@ -617,7 +1197,6 @@ function drawDashedLines() {
   });
 }
 
-// ===== XỬ LÝ DI CHUYỂN & LƯỚT LÙI =====
 async function handleNodeClick(node, ancestorIdx, lock) {
   if (state.isDashing) return;
 
@@ -660,27 +1239,25 @@ async function handleNodeClick(node, ancestorIdx, lock) {
 async function dashBackTo(targetIndex) {
   if (state.isDashing || state.activePath.length - 1 <= targetIndex) return;
   state.isDashing = true;
-
   while (state.activePath.length - 1 > targetIndex) {
     state.activePath.pop();
     audio.playDash();
     renderMap();
     await new Promise((r) => setTimeout(r, 200));
   }
-
   saveCurrentNode(state.activePath[state.activePath.length - 1]);
   state.isDashing = false;
 }
 
 function saveCurrentNode(nodeId) {
   state.profile.currentNode = nodeId;
-  updateDoc(doc(db, "users", state.uid), { currentNode: nodeId });
+  syncProfileToFirebase({ currentNode: nodeId });
 }
 
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=2`);
+    const res = await fetch(`${node.file}?v=3`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -701,9 +1278,14 @@ async function openContentFile(node) {
   }
 }
 
+// ===== LÝ THUYẾT (20 COIN LẦN ĐẦU) & TÀ ĐẠO (0 COIN) =====
 function renderTheoryView(node, data) {
   const body = $("content-body");
   const isTadao = data.mode === "tadao";
+  const alreadyDone = isCompleted(node.id);
+  const coinReward = isTadao ? 0 : alreadyDone ? 0 : data.rewardCoin ?? 20;
+  const xpReward = alreadyDone ? 5 : data.rewardXp ?? (isTadao ? 25 : 20);
+
   body.innerHTML = (data.sections || [])
     .map(
       (sec) => `
@@ -720,49 +1302,106 @@ function renderTheoryView(node, data) {
 
   renderMath(body);
 
-  $("content-footer").innerHTML = `
-    <button id="btn-finish-theory" class="btn-green full-width">
-      Đã hiểu xong! (+${data.rewardXp || 20} XP, +${data.rewardCoin || 10} 🪙)
-    </button>
-  `;
+  const rewardText =
+    coinReward > 0
+      ? `Đã hiểu xong! (+${xpReward} XP, +${coinReward} 🪙)`
+      : isTadao
+      ? `Đã nắm bí kíp! (+${xpReward} XP • Tà đạo không cộng Coin)`
+      : `Ôn lại xong! (+${xpReward} XP • Đã nhận Coin lần đầu)`;
+
+  $("content-footer").innerHTML = `<button id="btn-finish-theory" class="btn-green full-width">${rewardText}</button>`;
   $("btn-finish-theory").onclick = async () => {
-    await completeNode(node.id, data.rewardXp || 20, data.rewardCoin || 10);
+    await completeLessonOrTadao(node.id, xpReward, coinReward);
     $("modal-content").classList.add("hidden");
   };
 }
 
-// ===== CHẾ ĐỘ BÀI TẬP THƯỜNG (TỪNG CÂU) =====
+async function completeLessonOrTadao(nodeId, baseXp, addCoin) {
+  audio.playWin();
+  const p = state.profile;
+  if (!isCompleted(nodeId)) p.completedNodes = [...p.completedNodes, nodeId];
+
+  const { finalXp, usedBuff } = applyXpWithBuff(p, baseXp);
+  p.coin = round2(p.coin + addCoin);
+  const shieldMsg = applyStudyStreak(p);
+
+  renderHUD();
+  renderMap();
+  showToast(
+    shieldMsg ||
+      `+${finalXp} XP${usedBuff ? " (x2!)" : ""}${addCoin > 0 ? ` • +${formatCoin(addCoin)} 🪙` : ""}`
+  );
+
+  await syncProfileToFirebase({
+    xp: p.xp,
+    level: p.level,
+    coin: p.coin,
+    xpBoostTurns: p.xpBoostTurns,
+    streak: p.streak,
+    shields: p.shields,
+    lastStudyDate: p.lastStudyDate,
+    completedNodes: p.completedNodes
+  });
+}
+
+// ===== BÀI TẬP THƯỜNG: CHIA COIN TỪNG CÂU + KHÔNG NHẬN LẠI CÂU ĐÃ ĐÚNG =====
+function getQuizDefaultTotalCoin(nodeType) {
+  if (nodeType === "hard") return 40;
+  if (nodeType === "review") return 60;
+  if (nodeType === "review_chapter") return 120;
+  return 20; // exercise dễ/vừa
+}
+
 function startQuizView(node, data) {
+  const questions = data.questions || [];
+  const defaultTotal = data.rewardCoin ?? getQuizDefaultTotalCoin(node.type);
+  const perQuestionCoins = questions.map((q) =>
+    q.coin !== undefined ? round2(q.coin) : round2(defaultTotal / Math.max(1, questions.length))
+  );
+
   let idx = 0;
   let score = 0;
-  const questions = data.questions || [];
+  let runNewCoin = 0;
+  const runNewlyEarnedMap = {};
 
   function diffBadgeHtml(diff) {
     if (!diff) return "";
-    const map = {
-      easy: ["Dễ", "diff-easy"],
-      medium: ["Vừa", "diff-medium"],
-      hard: ["Khó", "diff-hard"]
-    };
+    const map = { easy: ["Dễ", "diff-easy"], medium: ["Vừa", "diff-medium"], hard: ["Khó", "diff-hard"] };
     const [label, cls] = map[diff] || [diff, "diff-medium"];
     return `<span class="diff-badge ${cls}">${label}</span>`;
   }
 
   function renderQuestion() {
     const q = questions[idx];
+    const qKey = `${node.id}__q${idx}`;
+    const qCoin = perQuestionCoins[idx];
+    const prevEarned = state.profile.questionCoinEarned[qKey] || 0;
+    const remainCoin = round2(Math.max(0, qCoin - prevEarned));
+
     const body = $("content-body");
     const footer = $("content-footer");
+    let hintUsed = false;
+
+    const hintBtnHtml =
+      state.profile.hintCharms > 0
+        ? `<button type="button" id="btn-use-hint" class="btn-hint-inline">🔮 Gợi ý (${state.profile.hintCharms})</button>`
+        : "";
 
     let html = `<div class="quiz-top-meta">
       <div class="quiz-progress">Câu ${idx + 1} / ${questions.length}</div>
-      ${diffBadgeHtml(q.difficulty)}
+      <div style="display:flex;gap:5px;align-items:center;">
+        ${diffBadgeHtml(q.difficulty)}
+        <span class="coin-tag ${remainCoin <= 0 ? "claimed" : ""}">
+          ${remainCoin > 0 ? `+${formatCoin(remainCoin)} 🪙` : "✓ Đã nhận Coin"}
+        </span>
+        ${hintBtnHtml}
+      </div>
     </div>`;
+
     html += `<div class="quiz-question">${q.prompt}</div>`;
 
     if (q.type === "mcq") {
-      html += q.options
-        .map((opt, i) => `<button class="option-btn" data-idx="${i}">${opt}</button>`)
-        .join("");
+      html += q.options.map((opt, i) => `<button class="option-btn" data-idx="${i}">${opt}</button>`).join("");
     } else if (q.type === "true_false") {
       html += q.statements
         .map(
@@ -780,12 +1419,42 @@ function startQuizView(node, data) {
       html += `<input type="text" id="short-ans-input" class="short-input" placeholder="Nhập kết quả (VD: 2 hoặc 1,5)..." autocomplete="off" />`;
     }
 
-    html += `<div id="quiz-feedback"></div>`;
+    html += `<div id="quiz-hint-area"></div><div id="quiz-feedback"></div>`;
     body.innerHTML = html;
     renderMath(body);
 
     let selectedMcq = null;
     const tfPicked = {};
+
+    const hintBtn = $("btn-use-hint");
+    if (hintBtn) {
+      hintBtn.onclick = async () => {
+        if (hintUsed || state.profile.hintCharms <= 0) return;
+        hintUsed = true;
+        state.profile.hintCharms -= 1;
+        hintBtn.disabled = true;
+        hintBtn.textContent = "🔮 Đã dùng";
+        audio.playCorrect();
+
+        if (q.type === "mcq") {
+          const wrongIdxs = q.options.map((_, i) => i).filter((i) => i !== q.answer);
+          const toElim = wrongIdxs.sort(() => Math.random() - 0.5).slice(0, 2);
+          body.querySelectorAll(".option-btn").forEach((b) => {
+            if (toElim.includes(Number(b.dataset.idx))) b.classList.add("eliminated");
+          });
+          showToast("🔮 Đã loại 2 đáp án sai!");
+        } else if (q.type === "true_false") {
+          const st0 = q.statements[0];
+          $("quiz-hint-area").innerHTML = `<div class="note-box">🔮 <strong>Gợi ý:</strong> Ý đầu tiên là <strong>${
+            st0.answer ? "ĐÚNG" : "SAI"
+          }</strong>!</div>`;
+        } else if (q.type === "short_answer") {
+          const ansStr = String(Array.isArray(q.answer) ? q.answer[0] : q.answer);
+          $("quiz-hint-area").innerHTML = `<div class="note-box">🔮 <strong>Gợi ý:</strong> Kết quả có ${ansStr.length} ký tự và bắt đầu bằng "<strong>${ansStr[0]}</strong>".</div>`;
+        }
+        await syncProfileToFirebase({ hintCharms: state.profile.hintCharms });
+      };
+    }
 
     body.querySelectorAll(".option-btn").forEach((btn) => {
       btn.onclick = () => {
@@ -842,9 +1511,19 @@ function startQuizView(node, data) {
         $("short-ans-input").disabled = true;
       }
 
+      if (hintBtn) hintBtn.disabled = true;
+
+      let coinNote = "";
       if (isRight) {
         score++;
         audio.playCorrect();
+        if (remainCoin > 0) {
+          runNewCoin = round2(runNewCoin + remainCoin);
+          runNewlyEarnedMap[qKey] = qCoin;
+          coinNote = ` (+${formatCoin(remainCoin)} 🪙)`;
+        } else {
+          coinNote = " (Câu này đã nhận Coin trước đó)";
+        }
       } else {
         audio.playWrong();
       }
@@ -855,7 +1534,7 @@ function startQuizView(node, data) {
         !isRight && q.type === "short_answer"
           ? `<br/><strong>Đáp án đúng:</strong> ${Array.isArray(q.answer) ? q.answer[0] : q.answer}`
           : "";
-      fb.innerHTML = `<strong>${isRight ? "Chính xác!" : "Chưa đúng rồi!"}</strong>${ansHint}<br/>${q.explanation || ""}`;
+      fb.innerHTML = `<strong>${isRight ? "Chính xác!" + coinNote : "Chưa đúng rồi!"}</strong>${ansHint}<br/>${q.explanation || ""}`;
       renderMath(fb);
 
       footer.innerHTML = `<button id="btn-next-q" class="btn-green full-width">${
@@ -871,43 +1550,93 @@ function startQuizView(node, data) {
     };
   }
 
-  function showQuizResult() {
+  async function showQuizResult() {
     const passRate = questions.length > 0 ? score / questions.length : 1;
     const passed = passRate >= 0.6;
+    const p = state.profile;
+    const alreadyDone = isCompleted(node.id);
+
+    // Trao ngay coin cho những câu MỚI làm đúng (kể cả chưa đạt 60%, tránh mất công & đúng luật không nhận lại)
+    const earnedCoinNow = runNewCoin;
+    let earnedXpNow = 0;
+    let usedBuff = false;
+    let shieldMsg = null;
+
+    if (earnedCoinNow > 0 || passed) {
+      Object.assign(p.questionCoinEarned, runNewlyEarnedMap);
+      p.coin = round2(p.coin + earnedCoinNow);
+
+      if (passed) {
+        if (!alreadyDone) p.completedNodes = [...p.completedNodes, node.id];
+        const baseXp = alreadyDone ? 10 : data.rewardXp || 30;
+        const xpRes = applyXpWithBuff(p, baseXp);
+        earnedXpNow = xpRes.finalXp;
+        usedBuff = xpRes.usedBuff;
+        shieldMsg = applyStudyStreak(p);
+        audio.playWin();
+      }
+
+      renderHUD();
+      renderMap();
+
+      await syncProfileToFirebase({
+        xp: p.xp,
+        level: p.level,
+        coin: p.coin,
+        xpBoostTurns: p.xpBoostTurns,
+        streak: p.streak,
+        shields: p.shields,
+        lastStudyDate: p.lastStudyDate,
+        completedNodes: p.completedNodes,
+        questionCoinEarned: p.questionCoinEarned
+      });
+    }
+
+    if (shieldMsg) showToast(shieldMsg);
+
     const body = $("content-body");
     const footer = $("content-footer");
 
     body.innerHTML = `
-      <div class="center-box" style="padding:30px 10px;text-align:center;">
-        <div style="font-size:56px;">${passed ? "🎉" : "💪"}</div>
-        <h2>${passed ? "Vượt màn thành công!" : "Cần cố gắng thêm chút nữa!"}</h2>
+      <div class="center-box" style="padding:24px 10px;text-align:center;">
+        <div style="font-size:52px;">${passed ? "🎉" : "💪"}</div>
+        <h2>${passed ? "Vượt màn thành công!" : "Chưa đạt 60% để mở chặng tiếp"}</h2>
         <p style="font-size:18px;font-weight:800;color:#2563eb;">Đúng ${score} / ${questions.length} câu</p>
-        <p style="color:#64748b;">${
+        <div class="note-box" style="width:100%;text-align:center;">
+          <strong>Thưởng lượt này:</strong>
+          +${earnedXpNow} XP${usedBuff ? " (x2!)" : ""} •
+          <strong>+${formatCoin(earnedCoinNow)} 🪙</strong>
+          ${
+            earnedCoinNow === 0 && score > 0
+              ? "<br/><small>Các câu bạn làm đúng đều đã nhận Coin ở lượt trước.</small>"
+              : ""
+          }
+        </div>
+        <p style="color:#64748b;font-size:13px;">${
           passed
-            ? "Bạn đã mở khóa chặng tiếp theo trên lộ trình!"
-            : "Hãy đạt tối thiểu 60% số câu đúng để mở khóa ô tiếp theo nhé."
+            ? "Bạn có thể làm lại để gỡ Coin ở những câu vừa làm sai!"
+            : "Các câu làm đúng vừa rồi đã cộng Coin. Bấm làm lại để gỡ các câu sai nhé!"
         }</p>
       </div>
     `;
 
-    if (passed) {
-      footer.innerHTML = `<button id="btn-claim-quiz" class="btn-green full-width">
-        Nhận thưởng (+${data.rewardXp || 30} XP, +${data.rewardCoin || 20} 🪙)
-      </button>`;
-      $("btn-claim-quiz").onclick = async () => {
-        await completeNode(node.id, data.rewardXp || 30, data.rewardCoin || 20);
-        $("modal-content").classList.add("hidden");
-      };
-    } else {
-      footer.innerHTML = `<button id="btn-retry-quiz" class="btn-primary full-width" style="margin-top:0">Làm lại ngay</button>`;
-      $("btn-retry-quiz").onclick = () => startQuizView(node, data);
-    }
+    footer.innerHTML = `
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button id="btn-retry-quiz" class="btn-outline">Làm lại</button>
+        <button id="btn-close-quiz" class="btn-green">Quay lại bản đồ</button>
+      </div>
+    `;
+    $("btn-retry-quiz").onclick = () => startQuizView(node, data);
+    $("btn-close-quiz").onclick = () => {
+      audio.playClick();
+      $("modal-content").classList.add("hidden");
+    };
   }
 
   renderQuestion();
 }
 
-// ===== CHẾ ĐỘ BỘ ĐỀ ÔN TẬP THÊM (5 ĐỀ BÀI / 10 ĐỀ CHƯƠNG - FORM 3-4-3) =====
+// ===== BỘ ĐỀ ÔN TẬP THÊM (FORM 3-4-3: BÀI 100 COIN / CHƯƠNG 200 COIN) =====
 function renderExamPackMenu(node, packData) {
   $("content-title").textContent = packData.title || node.title;
   const scores = state.profile.examScores || {};
@@ -915,14 +1644,17 @@ function renderExamPackMenu(node, packData) {
 
   const exams = packData.exams || [];
   const passedCount = exams.filter((ex) => (scores[ex.id] || 0) >= 6).length;
+  const isChapter = packData.scope === "chapter";
+  const maxCoin = isChapter ? 200 : 100;
 
   let html = `
     <div class="exam-pack-intro">
-      <strong>Cấu trúc chuẩn 3 – 4 – 3 (Thang 10 điểm):</strong><br/>
-      • Phần I: 12 câu Trắc nghiệm (3,0 điểm)<br/>
-      • Phần II: 4 câu Đúng/Sai (4,0 điểm — chấm lũy tiến 0,1 / 0,25 / 0,5 / 1,0)<br/>
-      • Phần III: 6 câu Trả lời ngắn (3,0 điểm — chú ý kỹ yêu cầu làm tròn!)<br/>
-      <strong>Tiến độ của bạn:</strong> ${passedCount} / ${exams.length} đề đạt (≥ 6,0 điểm)
+      <strong>Cấu trúc chuẩn 3 – 4 – 3 (Thang 10 điểm • Tối đa ${maxCoin} 🪙/đề):</strong><br/>
+      • Phần I: 12 TN (3,0 đ) • Phần II: 4 Đ/S (4,0 đ) • Phần III: 6 TLN (3,0 đ)<br/>
+      • <strong>Quy đổi Coin:</strong> ${
+        isChapter ? "1 điểm = 20 🪙 (VD: 5,25 đ = 105 🪙)" : "1 điểm = 10 🪙 (VD: 5,25 đ = 52,5 🪙)"
+      }. Câu đã đúng & nhận Coin rồi sẽ không cộng lại khi làm lại!<br/>
+      <strong>Tiến độ:</strong> ${passedCount} / ${exams.length} đề đạt (≥ 6,0 điểm)
     </div>
   `;
 
@@ -935,7 +1667,7 @@ function renderExamPackMenu(node, packData) {
       <div class="exam-card ${passed ? "passed" : ""}" data-exam-idx="${i}">
         <div>
           <div class="exam-card-title">${ex.title}</div>
-          <div class="exam-card-sub">${ex.subtitle || "22 câu • Form 3 – 4 – 3"}</div>
+          <div class="exam-card-sub">${ex.subtitle || `22 câu • Form 3 – 4 – 3 • Tối đa ${maxCoin} 🪙`}</div>
         </div>
         <div class="exam-score-pill">${hasDone ? `${best.toFixed(2)} đ` : "Làm đề →"}</div>
       </div>`;
@@ -954,7 +1686,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=2`);
+        const res = await fetch(`${exMeta.file}?v=3`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);
@@ -967,10 +1699,14 @@ function renderExamPackMenu(node, packData) {
 
 function startExam343View(packNode, examData, packData) {
   const questions = examData.questions || [];
+  const isChapter = examData.scope === "chapter" || (packData && packData.scope === "chapter");
+  const coinMultiplier = isChapter ? 20 : 10; // 10đ = 100 coin (bài) hoặc 200 coin (chương)
+
   let idx = 0;
   let submitted = false;
-  const userAnswers = {}; // key: idx -> number | {0:bool,...} | string
+  const userAnswers = {};
   let gradingResult = null;
+  let rewardInfo = null;
 
   $("content-title").textContent = examData.title || "Đề thi Form 3 – 4 – 3";
 
@@ -978,17 +1714,13 @@ function startExam343View(packNode, examData, packData) {
     const q = questions[qIdx];
     const ans = userAnswers[qIdx];
     if (q.type === "mcq") return ans !== undefined;
-    if (q.type === "true_false") {
-      return ans && Object.keys(ans).length === q.statements.length;
-    }
+    if (q.type === "true_false") return ans && Object.keys(ans).length === q.statements.length;
     if (q.type === "short_answer") return typeof ans === "string" && ans.trim().length > 0;
     return false;
   }
 
   function gradeExam() {
-    let p1 = 0;
-    let p2 = 0;
-    let p3 = 0;
+    let p1 = 0, p2 = 0, p3 = 0;
     const details = [];
 
     questions.forEach((q, i) => {
@@ -997,7 +1729,7 @@ function startExam343View(packNode, examData, packData) {
         const ok = ans === q.answer;
         const pts = ok ? 0.25 : 0;
         p1 += pts;
-        details.push({ pts, max: 0.25, status: ok ? "ok" : "fail" });
+        details.push({ pts, max: 0.25, coinVal: round2(pts * coinMultiplier), status: ok ? "ok" : "fail" });
       } else if (q.type === "true_false") {
         let rightCount = 0;
         q.statements.forEach((st, si) => {
@@ -1007,29 +1739,32 @@ function startExam343View(packNode, examData, packData) {
         const pts = table[rightCount] || 0;
         p2 += pts;
         const status = rightCount === 4 ? "ok" : rightCount === 0 ? "fail" : "part";
-        details.push({ pts, max: 1.0, rightCount, status });
+        details.push({ pts, max: 1.0, rightCount, coinVal: round2(pts * coinMultiplier), status });
       } else if (q.type === "short_answer") {
         const ok = checkShortAnswer(ans || "", q.answer);
         const pts = ok ? 0.5 : 0;
         p3 += pts;
-        details.push({ pts, max: 0.5, status: ok ? "ok" : "fail" });
+        details.push({ pts, max: 0.5, coinVal: round2(pts * coinMultiplier), status: ok ? "ok" : "fail" });
       }
     });
 
-    const total = Math.round((p1 + p2 + p3) * 100) / 100;
+    const total = round2(p1 + p2 + p3);
     return {
-      p1: Math.round(p1 * 100) / 100,
-      p2: Math.round(p2 * 100) / 100,
-      p3: Math.round(p3 * 100) / 100,
+      p1: round2(p1),
+      p2: round2(p2),
+      p3: round2(p3),
       total,
+      totalCoinEquivalent: round2(total * coinMultiplier),
       details
     };
   }
 
   function partBannerText(q) {
-    if (q.part === 1 || q.type === "mcq") return "PHẦN I: Trắc nghiệm 4 đáp án (0,25 đ/câu • Tối đa 3,0 đ)";
-    if (q.part === 2 || q.type === "true_false") return "PHẦN II: Đúng / Sai 4 ý (0,1 – 0,25 – 0,5 – 1,0 đ • Tối đa 4,0 đ)";
-    return "PHẦN III: Trả lời ngắn (0,5 đ/câu • Tối đa 3,0 đ)";
+    if (q.part === 1 || q.type === "mcq")
+      return `PHẦN I: Trắc nghiệm 4 đáp án (0,25 đ = ${formatCoin(0.25 * coinMultiplier)} 🪙 / câu)`;
+    if (q.part === 2 || q.type === "true_false")
+      return `PHẦN II: Đúng / Sai 4 ý (tối đa 1,0 đ = ${formatCoin(1.0 * coinMultiplier)} 🪙 / câu)`;
+    return `PHẦN III: Trả lời ngắn (0,5 đ = ${formatCoin(0.5 * coinMultiplier)} 🪙 / câu)`;
   }
 
   function renderExamQuestion() {
@@ -1037,7 +1772,6 @@ function startExam343View(packNode, examData, packData) {
     const body = $("content-body");
     const footer = $("content-footer");
 
-    // Navigator 1..22
     const navHtml = `<div class="exam-nav">
       ${questions
         .map((_, i) => {
@@ -1102,13 +1836,20 @@ function startExam343View(packNode, examData, packData) {
 
     if (submitted) {
       const d = gradingResult.details[idx];
+      const deltaC = rewardInfo ? rewardInfo.perQuestionDelta[idx] : 0;
       const okClass = d.status === "ok" ? "ok" : "fail";
       const ansLine =
         q.type === "short_answer"
           ? `<br/><strong>Đáp án chuẩn:</strong> ${Array.isArray(q.answer) ? q.answer[0] : q.answer}`
           : "";
+      const coinLine =
+        deltaC > 0
+          ? ` • Nhận mới +${formatCoin(deltaC)} 🪙`
+          : d.coinVal > 0
+          ? " • (Đã nhận Coin câu này trước đó)"
+          : "";
       html += `<div class="feedback-box ${okClass}">
-        <strong>Điểm câu này: ${d.pts} / ${d.max} đ</strong>${ansLine}<br/>
+        <strong>Điểm câu này: ${d.pts} / ${d.max} đ${coinLine}</strong>${ansLine}<br/>
         ${q.explanation || ""}
       </div>`;
     }
@@ -1116,7 +1857,6 @@ function startExam343View(packNode, examData, packData) {
     body.innerHTML = html;
     renderMath(body);
 
-    // Gắn sự kiện Navigator
     body.querySelectorAll(".nav-dot").forEach((b) => {
       b.onclick = () => {
         audio.playClick();
@@ -1162,27 +1902,17 @@ function startExam343View(packNode, examData, packData) {
       `;
 
       $("btn-ex-prev").onclick = () => {
-        if (idx > 0) {
-          audio.playClick();
-          idx--;
-          renderExamQuestion();
-        }
+        if (idx > 0) { audio.playClick(); idx--; renderExamQuestion(); }
       };
       $("btn-ex-next").onclick = () => {
-        if (idx < questions.length - 1) {
-          audio.playClick();
-          idx++;
-          renderExamQuestion();
-        }
+        if (idx < questions.length - 1) { audio.playClick(); idx++; renderExamQuestion(); }
       };
       $("btn-ex-submit").onclick = async () => {
         const missing = questions.length - questions.filter((_, i) => isAnswered(i)).length;
-        if (missing > 0 && !confirm(`Bạn còn ${missing} câu chưa điền đủ. Vẫn nộp bài chứ?`)) {
-          return;
-        }
+        if (missing > 0 && !confirm(`Bạn còn ${missing} câu chưa điền đủ. Vẫn nộp bài chứ?`)) return;
         submitted = true;
         gradingResult = gradeExam();
-        await saveExamOutcome(packNode, examData, gradingResult);
+        rewardInfo = await saveExamOutcome(packNode, examData, gradingResult);
         renderExamSummary();
       };
     } else {
@@ -1194,18 +1924,10 @@ function startExam343View(packNode, examData, packData) {
         </div>
       `;
       $("btn-ex-prev").onclick = () => {
-        if (idx > 0) {
-          audio.playClick();
-          idx--;
-          renderExamQuestion();
-        }
+        if (idx > 0) { audio.playClick(); idx--; renderExamQuestion(); }
       };
       $("btn-ex-next").onclick = () => {
-        if (idx < questions.length - 1) {
-          audio.playClick();
-          idx++;
-          renderExamQuestion();
-        }
+        if (idx < questions.length - 1) { audio.playClick(); idx++; renderExamQuestion(); }
       };
       $("btn-ex-summary").onclick = () => {
         audio.playClick();
@@ -1221,19 +1943,24 @@ function startExam343View(packNode, examData, packData) {
     const footer = $("content-footer");
 
     body.innerHTML = `
-      <div style="text-align:center;padding:12px 4px;">
-        <div style="font-size:48px;">${passed ? "🏆" : "📝"}</div>
+      <div style="text-align:center;padding:10px 4px;">
+        <div style="font-size:46px;">${passed ? "🏆" : "📝"}</div>
         <h2 style="margin-top:4px;">${passed ? "Đạt yêu cầu!" : "Chưa đạt (cần ≥ 6,0 đ)"}</h2>
-        <div style="font-size:34px;font-weight:900;color:${passed ? "#16a34a" : "#dc2626"};margin:6px 0;">
-          ${r.total.toFixed(2)} / 10,00
+        <div style="font-size:32px;font-weight:900;color:${passed ? "#16a34a" : "#dc2626"};margin:6px 0;">
+          ${r.total.toFixed(2).replace(".", ",")} / 10,00
         </div>
         <div class="score-summary-grid">
           <div class="score-box"><strong>${r.p1.toFixed(2)}/3</strong><span>Phần I (TN)</span></div>
           <div class="score-box"><strong>${r.p2.toFixed(2)}/4</strong><span>Phần II (Đ/S)</span></div>
           <div class="score-box"><strong>${r.p3.toFixed(2)}/3</strong><span>Phần III (TLN)</span></div>
         </div>
-        <p style="font-size:13px;color:#64748b;">
-          Bấm <strong>Xem giải chi tiết</strong> để kiểm tra lại đáp án, bẫy làm tròn và lời giải của từng câu trong đề.
+        <div class="note-box" style="text-align:center;">
+          Giá trị Coin của bài làm: <strong>${formatCoin(r.totalCoinEquivalent)} 🪙</strong><br/>
+          Coin thực nhận mới (chỉ tính câu trước chưa đúng): <strong>+${formatCoin(rewardInfo.addedCoin)} 🪙</strong> •
+          <strong>+${rewardInfo.addedXp} XP${rewardInfo.usedBuff ? " (x2!)" : ""}</strong>
+        </div>
+        <p style="font-size:12.5px;color:#64748b;margin-top:8px;">
+          Bấm <strong>Xem giải chi tiết</strong> để xem đáp án từng câu và các câu bạn vừa gỡ thêm Coin!
         </p>
       </div>
     `;
@@ -1262,88 +1989,60 @@ function startExam343View(packNode, examData, packData) {
 
 async function saveExamOutcome(packNode, examData, result) {
   const p = state.profile;
-  if (!p.examScores) p.examScores = {};
   const examId = examData.id || packNode.id;
   const prevBest = p.examScores[examId] ?? -1;
-  const isNewBest = result.total > prevBest;
-  if (isNewBest) p.examScores[examId] = result.total;
+  if (result.total > prevBest) p.examScores[examId] = result.total;
+
+  // Chỉ cộng coin cho những câu sai trước đây nay làm đúng (hoặc cải thiện ý Đ/S)
+  let addedCoin = 0;
+  const perQuestionDelta = [];
+  result.details.forEach((d, i) => {
+    const qKey = `${examId}__q${i}`;
+    const prevEarned = p.questionCoinEarned[qKey] || 0;
+    const delta = round2(Math.max(0, d.coinVal - prevEarned));
+    perQuestionDelta.push(delta);
+    if (delta > 0) {
+      p.questionCoinEarned[qKey] = d.coinVal;
+      addedCoin = round2(addedCoin + delta);
+    }
+  });
 
   const passed = result.total >= 6.0;
-  let addXp = passed ? (examData.rewardXp || 60) : 15;
-  let addCoin = passed ? (examData.rewardCoin || 45) : 5;
-
-  if (prevBest >= 6.0) {
-    addXp = Math.round(addXp * 0.35);
-    addCoin = Math.round(addCoin * 0.35);
-  }
+  let baseXp = passed ? examData.rewardXp || 60 : 15;
+  if (prevBest >= 6.0) baseXp = Math.round(baseXp * 0.35);
+  const { finalXp, usedBuff } = applyXpWithBuff(p, baseXp);
 
   if (passed && !isCompleted(packNode.id)) {
-    p.completedNodes = [...(p.completedNodes || []), packNode.id];
+    p.completedNodes = [...p.completedNodes, packNode.id];
   }
 
-  p.xp += addXp;
-  p.level = Math.floor(p.xp / 100) + 1;
-  p.coin += addCoin;
-
-  const today = todayStr();
-  if (p.lastStudyDate !== today) {
-    p.streak = p.lastStudyDate === yesterdayStr() ? p.streak + 1 : 1;
-    p.lastStudyDate = today;
-  }
+  p.coin = round2(p.coin + addedCoin);
+  const shieldMsg = applyStudyStreak(p);
 
   if (passed) audio.playWin();
   else audio.playWrong();
 
   renderHUD();
   renderMap();
-  showToast(`Đạt ${result.total.toFixed(2)} đ • +${addXp} XP • +${addCoin} Coin`);
+  showToast(
+    shieldMsg ||
+      `Đạt ${result.total.toFixed(2)} đ • +${finalXp} XP${usedBuff ? " (x2!)" : ""} • +${formatCoin(addedCoin)} 🪙`
+  );
 
-  await updateDoc(doc(db, "users", state.uid), {
+  await syncProfileToFirebase({
     xp: p.xp,
     level: p.level,
     coin: p.coin,
+    xpBoostTurns: p.xpBoostTurns,
     streak: p.streak,
+    shields: p.shields,
     lastStudyDate: p.lastStudyDate,
     completedNodes: p.completedNodes,
-    examScores: p.examScores
+    examScores: p.examScores,
+    questionCoinEarned: p.questionCoinEarned
   });
-}
 
-// ===== LƯU TIẾN ĐỘ BÀI HỌC THƯỜNG =====
-async function completeNode(nodeId, addXp, addCoin) {
-  audio.playWin();
-  const p = state.profile;
-  const alreadyDone = isCompleted(nodeId);
-
-  if (!alreadyDone) {
-    p.completedNodes = [...(p.completedNodes || []), nodeId];
-  } else {
-    addXp = Math.max(5, Math.round(addXp * 0.3));
-    addCoin = Math.max(2, Math.round(addCoin * 0.3));
-  }
-
-  p.xp += addXp;
-  p.level = Math.floor(p.xp / 100) + 1;
-  p.coin += addCoin;
-
-  const today = todayStr();
-  if (p.lastStudyDate !== today) {
-    p.streak = p.lastStudyDate === yesterdayStr() ? p.streak + 1 : 1;
-    p.lastStudyDate = today;
-  }
-
-  renderHUD();
-  renderMap();
-  showToast(`+${addXp} XP • +${addCoin} Coin!`);
-
-  await updateDoc(doc(db, "users", state.uid), {
-    xp: p.xp,
-    level: p.level,
-    coin: p.coin,
-    streak: p.streak,
-    lastStudyDate: p.lastStudyDate,
-    completedNodes: p.completedNodes
-  });
+  return { addedCoin, addedXp: finalXp, usedBuff, perQuestionDelta };
 }
 
 initUI();

@@ -3,7 +3,6 @@
   "title": "Bài 1 — Đề số 1 (Form 3–4–3)",
   "mode": "exam_343",
   "rewardXp": 60,
-  "rewardCoin": 45,
   "questions": [
     {
       "part": 1,
@@ -311,5 +310,7 @@
       ],
       "explanation": "$x = 1 + \\sqrt{3} \\approx 1 + 1{,}73205 = 2{,}73205...$ Làm tròn đến hàng phần trăm được $2{,}73$."
     }
-  ]
+  ],
+  "scope": "lesson",
+  "maxCoin": 100
 }

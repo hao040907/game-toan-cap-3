@@ -3,7 +3,6 @@
   "title": "Bài 1 — Đề số 4 (Form 3–4–3)",
   "mode": "exam_343",
   "rewardXp": 60,
-  "rewardCoin": 45,
   "questions": [
     {
       "part": 1,
@@ -311,5 +310,7 @@
       ],
       "explanation": "$h = \\frac{4\\sqrt{3}}{2} = 2\\sqrt{3} \\approx 3{,}4641...$ Làm tròn đến hàng phần trăm được $3{,}46$."
     }
-  ]
+  ],
+  "scope": "lesson",
+  "maxCoin": 100
 }

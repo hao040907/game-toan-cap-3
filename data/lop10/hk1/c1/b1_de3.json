@@ -3,7 +3,6 @@
   "title": "Bài 1 — Đề số 3 (Form 3–4–3)",
   "mode": "exam_343",
   "rewardXp": 60,
-  "rewardCoin": 45,
   "questions": [
     {
       "part": 1,
@@ -311,5 +310,7 @@
       ],
       "explanation": "$0 \\le x \\le 4 \\Rightarrow x \\in \\{0; 1; 2; 3; 4\\}$. Chú ý KHÔNG quên số $0$! Có đúng $5$ số nguyên."
     }
-  ]
+  ],
+  "scope": "lesson",
+  "maxCoin": 100
 }

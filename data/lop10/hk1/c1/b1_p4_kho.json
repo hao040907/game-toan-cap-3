@@ -2,7 +2,7 @@
   "title": "Bài khó Phần 4: Tham số với ∀ và ∃",
   "mode": "quiz",
   "rewardXp": 45,
-  "rewardCoin": 35,
+  "rewardCoin": 40,
   "questions": [
     {
       "difficulty": "hard",
@@ -11,7 +11,8 @@
       "answer": [
         "5"
       ],
-      "explanation": "$x^2 - 4x + m = (x - 2)^2 + (m - 4) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow m - 4 > 0 \\Leftrightarrow m > 4$. Số nguyên nhỏ nhất là $m = 5$."
+      "explanation": "$x^2 - 4x + m = (x - 2)^2 + (m - 4) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow m - 4 > 0 \\Leftrightarrow m > 4$. Số nguyên nhỏ nhất là $m = 5$.",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -24,7 +25,8 @@
         "D. $\\forall x \\in \\mathbb{R}, x^2 > 4 \\Rightarrow x > -2$"
       ],
       "answer": 2,
-      "explanation": "A sai với $x=0$; B sai với $x=-3$; D sai với $x=-3$. Chỉ C đúng vì $x > 2 > 0 \\Rightarrow x^2 > 4$."
+      "explanation": "A sai với $x=0$; B sai với $x=-3$; D sai với $x=-3$. Chỉ C đúng vì $x > 2 > 0 \\Rightarrow x^2 > 4$.",
+      "coin": 10
     },
     {
       "difficulty": "hard",
@@ -33,7 +35,18 @@
       "answer": [
         "5"
       ],
-      "explanation": "Mệnh đề $\\exists$ SAI $\\Leftrightarrow$ phương trình vô nghiệm $\\Leftrightarrow \\Delta' = m^2 - 9 < 0 \\Leftrightarrow -3 < m < 3$. Các số nguyên $m \\in \\{-2; -1; 0; 1; 2\\}$, có $5$ giá trị."
+      "explanation": "Mệnh đề $\\exists$ SAI $\\Leftrightarrow$ phương trình vô nghiệm $\\Leftrightarrow \\Delta' = m^2 - 9 < 0 \\Leftrightarrow -3 < m < 3$. Các số nguyên $m \\in \\{-2; -1; 0; 1; 2\\}$, có $5$ giá trị.",
+      "coin": 10
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>lớn nhất</strong> sao cho mệnh đề \"$\\forall x \\in \\mathbb{R}, -x^2 + 2x + m < 0$\" là mệnh đề đúng.",
+      "answer": [
+        "-2"
+      ],
+      "explanation": "$-x^2 + 2x + m = -(x-1)^2 + (m+1) < 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow m + 1 < 0 \\Leftrightarrow m < -1$. Số nguyên lớn nhất là $m = -2$.",
+      "coin": 10
     }
   ]
 }

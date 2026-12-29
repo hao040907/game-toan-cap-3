@@ -15,7 +15,8 @@
         "D. $P$ là điều kiện cần và đủ để có $Q$."
       ],
       "answer": 2,
-      "explanation": "Với $P \\Rightarrow Q$: đứng trước dấu mũi tên ($P$) là điều kiện ĐỦ; đứng sau mũi tên ($Q$) là điều kiện CẦN."
+      "explanation": "Với $P \\Rightarrow Q$: đứng trước dấu mũi tên ($P$) là điều kiện ĐỦ; đứng sau mũi tên ($Q$) là điều kiện CẦN.",
+      "coin": 5
     },
     {
       "difficulty": "easy",
@@ -28,7 +29,8 @@
         "D. Không xác định được"
       ],
       "answer": 0,
-      "explanation": "Vì $P$ sai và $Q$ sai nên theo bảng chân trị, $P \\Rightarrow Q$ vẫn là mệnh đề <strong>ĐÚNG</strong>."
+      "explanation": "Vì $P$ sai và $Q$ sai nên theo bảng chân trị, $P \\Rightarrow Q$ vẫn là mệnh đề <strong>ĐÚNG</strong>.",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -52,7 +54,8 @@
           "answer": false
         }
       ],
-      "explanation": "Hình vuông luôn là hình chữ nhật ($A$ đúng), nhưng hình chữ nhật chưa chắc là hình vuông (mệnh đề đảo sai $\\Rightarrow$ không phải điều kiện cần và đủ)."
+      "explanation": "Hình vuông luôn là hình chữ nhật ($A$ đúng), nhưng hình chữ nhật chưa chắc là hình vuông (mệnh đề đảo sai $\\Rightarrow$ không phải điều kiện cần và đủ).",
+      "coin": 5
     },
     {
       "difficulty": "medium",
@@ -61,7 +64,8 @@
       "answer": [
         "2"
       ],
-      "explanation": "(1) đảo sai ($a=-b$); (2) hai chiều đúng; (3) đảo sai ($n=3$); (4) hai chiều đúng (vì hàm $x^3$ đồng biến trên $\\mathbb{R}$). Vậy có 2 mệnh đề là (2) và (4)."
+      "explanation": "(1) đảo sai ($a=-b$); (2) hai chiều đúng; (3) đảo sai ($n=3$); (4) hai chiều đúng (vì hàm $x^3$ đồng biến trên $\\mathbb{R}$). Vậy có 2 mệnh đề là (2) và (4).",
+      "coin": 5
     }
   ]
 }
