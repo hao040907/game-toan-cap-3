@@ -1,0 +1,67 @@
+{
+  "title": "Bài tập Phần 3: Kéo theo, đảo & tương đương",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "type": "mcq",
+      "prompt": "Trong định lí \"$P \\Rightarrow Q$\", cách phát biểu nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P$ là điều kiện cần để có $Q$.",
+        "B. $Q$ là điều kiện đủ để có $P$.",
+        "C. $P$ là điều kiện đủ để có $Q$.",
+        "D. $P$ là điều kiện cần và đủ để có $Q$."
+      ],
+      "answer": 2,
+      "explanation": "Với $P \\Rightarrow Q$: đứng trước dấu mũi tên ($P$) là điều kiện ĐỦ; đứng sau mũi tên ($Q$) là điều kiện CẦN."
+    },
+    {
+      "difficulty": "easy",
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$2 > 5$\" và $Q$: \"$3 + 4 = 8$\". Tính đúng – sai của mệnh đề $P \\Rightarrow Q$ là:",
+      "options": [
+        "A. Đúng",
+        "B. Sai",
+        "C. Vừa đúng vừa sai",
+        "D. Không xác định được"
+      ],
+      "answer": 0,
+      "explanation": "Vì $P$ sai và $Q$ sai nên theo bảng chân trị, $P \\Rightarrow Q$ vẫn là mệnh đề <strong>ĐÚNG</strong>."
+    },
+    {
+      "difficulty": "medium",
+      "type": "true_false",
+      "prompt": "Xét mệnh đề $A$: \"Nếu tứ giác $ABCD$ là hình vuông thì $ABCD$ là hình chữ nhật\".",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $A$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề đảo của $A$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) \"Tứ giác $ABCD$ là hình chữ nhật\" là điều kiện cần để $ABCD$ là hình vuông.",
+          "answer": true
+        },
+        {
+          "text": "d) \"Tứ giác $ABCD$ là hình vuông\" là điều kiện cần và đủ để $ABCD$ là hình chữ nhật.",
+          "answer": false
+        }
+      ],
+      "explanation": "Hình vuông luôn là hình chữ nhật ($A$ đúng), nhưng hình chữ nhật chưa chắc là hình vuông (mệnh đề đảo sai $\\Rightarrow$ không phải điều kiện cần và đủ)."
+    },
+    {
+      "difficulty": "medium",
+      "type": "short_answer",
+      "prompt": "Trong các mệnh đề sau, có bao nhiêu mệnh đề mà <strong>cả mệnh đề thuận và mệnh đề đảo đều ĐÚNG</strong>?<br/>(1) Nếu $a = b$ thì $a^2 = b^2$.<br/>(2) Nếu $\\triangle ABC$ đều thì $\\triangle ABC$ có ba góc bằng $60^\\circ$.<br/>(3) Nếu $n$ chia hết cho $6$ thì $n$ chia hết cho $3$.<br/>(4) Nếu $x > 2$ thì $x^3 > 8$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "(1) đảo sai ($a=-b$); (2) hai chiều đúng; (3) đảo sai ($n=3$); (4) hai chiều đúng (vì hàm $x^3$ đồng biến trên $\\mathbb{R}$). Vậy có 2 mệnh đề là (2) và (4)."
+    }
+  ]
+}

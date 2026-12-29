@@ -1,0 +1,18 @@
+{
+  "title": "Phần 4: Mệnh đề chứa kí hiệu ∀ và ∃",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 10,
+  "sections": [
+    {
+      "heading": "1. Ý nghĩa và cách xét đúng/sai",
+      "content": "• $\\forall x \\in X, P(x)$ (\"Với mọi $x$ thuộc $X$, $P(x)$ đúng\"): Đúng khi mọi $x \\in X$ đều thỏa mãn; <strong>SAI</strong> chỉ cần tìm ra <strong>1 phản ví dụ</strong> $x_0 \\in X$ làm $P(x_0)$ sai.<br/>• $\\exists x \\in X, P(x)$ (\"Tồn tại ít nhất một $x$ thuộc $X$ sao cho $P(x)$ đúng\"): <strong>ĐÚNG</strong> chỉ cần tìm ra <strong>1 giá trị</strong> $x_0 \\in X$ làm $P(x_0)$ đúng; sai khi không có giá trị nào thỏa mãn.",
+      "example": "$\\forall x \\in \\mathbb{R}, x^2 \\ge 0$ (Đúng); $\\exists n \\in \\mathbb{N}, n^2 = 2$ (Sai vì $n = \\pm\\sqrt{2} \\notin \\mathbb{N}$)."
+    },
+    {
+      "heading": "2. Quy tắc phủ định mệnh đề chứa $\\forall, \\exists$",
+      "content": "Đổi $\\forall \\leftrightarrow \\exists$ đồng thời <strong>phủ định phần tính chất</strong> phía sau (giữ nguyên tập $x \\in X$):<br/>$$\\overline{\\forall x \\in X, P(x)} \\;\\text{là}\\; \\exists x \\in X, \\overline{P(x)}$$<br/>$$\\overline{\\exists x \\in X, P(x)} \\;\\text{là}\\; \\forall x \\in X, \\overline{P(x)}$$",
+      "note": "Tuyệt đối KHÔNG đổi dấu $\\in$ thành $\\notin$ khi lấy phủ định!"
+    }
+  ]
+}

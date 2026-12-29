@@ -1,16 +1,19 @@
 {
-  "title": "Phần 2: Ký hiệu ∀ (với mọi) và ∃ (tồn tại)",
+  "title": "Phần 2: Mệnh đề phủ định",
   "mode": "theory",
   "rewardXp": 20,
   "rewardCoin": 10,
   "sections": [
     {
-      "heading": "1. Ý nghĩa",
-      "content": "$\\forall$ đọc là \"với mọi\"; $\\exists$ đọc là \"tồn tại ít nhất một\"."
+      "heading": "1. Định nghĩa & Bảng chân trị",
+      "content": "Để phủ định mệnh đề $P$, ta thêm (hoặc bớt) từ \"không\" / \"không phải\" vào trước vị ngữ của $P$. Kí hiệu: $\\overline{P}$. Hai mệnh đề $P$ và $\\overline{P}$ luôn có tính đúng – sai trái ngược nhau.",
+      "table": "<table class='mini-table'><tr><th>$P$</th><th>$\\overline{P}$</th></tr><tr><td>Đúng</td><td>Sai</td></tr><tr><td>Sai</td><td>Đúng</td></tr></table>"
     },
     {
-      "heading": "2. Quy tắc lấy phủ định",
-      "content": "Đổi $\\forall \\leftrightarrow \\exists$ đồng thời phủ định phần tính chất phía sau. VD: Phủ định của $\\forall x \\in \\mathbb{R}, x^2 \\ge 0$ là $\\exists x \\in \\mathbb{R}, x^2 < 0$."
+      "heading": "2. Bảng chuyển đổi dấu khi lập phủ định",
+      "content": "Trong toán học, khi phủ định các quan hệ so sánh hoặc từ khóa liên kết, cần đổi đúng cặp đối lập:",
+      "table": "<table class='mini-table'><tr><th>Gốc ($P$)</th><th>Phủ định ($\\overline{P}$)</th></tr><tr><td>$=$</td><td>$\\ne$</td></tr><tr><td>$<$</td><td>$\\ge$</td></tr><tr><td>$>$</td><td>$\\le$</td></tr><tr><td>và</td><td>hoặc</td></tr><tr><td>ít nhất một</td><td>không có ... nào</td></tr></table>",
+      "example": "$P$: \"$\\sqrt{2} > 1{,}5$\" (Sai) $\\Rightarrow \\overline{P}$: \"$\\sqrt{2} \\le 1{,}5$\" (Đúng)."
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "title": "Bài khó Phần 4: Tham số với ∀ và ∃",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 35,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>nhỏ nhất</strong> để mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 4x + m > 0$\" là mệnh đề đúng.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$x^2 - 4x + m = (x - 2)^2 + (m - 4) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow m - 4 > 0 \\Leftrightarrow m > 4$. Số nguyên nhỏ nhất là $m = 5$."
+    },
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x > -2 \\Rightarrow x^2 > 4$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 > 4 \\Rightarrow x > 2$",
+        "C. $\\forall x \\in \\mathbb{R}, x > 2 \\Rightarrow x^2 > 4$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 > 4 \\Rightarrow x > -2$"
+      ],
+      "answer": 2,
+      "explanation": "A sai với $x=0$; B sai với $x=-3$; D sai với $x=-3$. Chỉ C đúng vì $x > 2 > 0 \\Rightarrow x^2 > 4$."
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên $m \\in [-5; 5]$ để mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 2mx + 9 = 0$\" là mệnh đề <strong>SAI</strong>?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Mệnh đề $\\exists$ SAI $\\Leftrightarrow$ phương trình vô nghiệm $\\Leftrightarrow \\Delta' = m^2 - 9 < 0 \\Leftrightarrow -3 < m < 3$. Các số nguyên $m \\in \\{-2; -1; 0; 1; 2\\}$, có $5$ giá trị."
+    }
+  ]
+}

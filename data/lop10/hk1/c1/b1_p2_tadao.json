@@ -1,0 +1,18 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo đổi dấu không bao giờ sai",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 25,
+  "sections": [
+    {
+      "heading": "⚡ Câu thần chú: Có gạch thì bỏ, thiếu gạch thì thêm",
+      "content": "Khi phủ định bất đẳng thức: luôn <strong>quay ngược mũi tên</strong>, đồng thời nếu dấu ban đầu <em>chưa có gạch bằng</em> ($<, >$) thì <strong>thêm gạch</strong> ($\\ge, \\le$); nếu <em>đã có gạch</em> ($\\le, \\ge$) thì <strong>bỏ gạch</strong> ($>, <$).",
+      "note": "Tuyệt đối nhớ quy tắc De Morgan: phủ định của <strong>VÀ</strong> là <strong>HOẶC</strong>, phủ định của <strong>HOẶC</strong> là <strong>VÀ</strong>!"
+    },
+    {
+      "heading": "⚡ Mẹo Casio kiểm tra nhanh tính đúng sai của $\\overline{P}$",
+      "content": "Thay vì đoán tính đúng sai của $\\overline{P}$, hãy bấm máy tính kiểm tra mệnh đề gốc $P$ rồi <strong>lấy ngược lại</strong>.",
+      "casio": "VD kiểm tra P: \"√7 > 2,65\". Bấm √7 - 2.65 ≈ -0.0042 < 0 ⇒ P SAI ⇒ Phủ định của P ĐÚNG!"
+    }
+  ]
+}

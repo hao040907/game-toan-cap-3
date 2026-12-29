@@ -1,0 +1,315 @@
+{
+  "id": "l10_c1_b1_de4",
+  "title": "Bài 1 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "rewardXp": 60,
+  "rewardCoin": 45,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tứ giác $ABCD$. Mệnh đề nào sau đây là mệnh đề <strong>tương đương ĐÚNG</strong>?",
+      "options": [
+        "A. $ABCD$ là hình chữ nhật $\\Leftrightarrow$ $ABCD$ có hai đường chéo bằng nhau.",
+        "B. $ABCD$ là hình thoi $\\Leftrightarrow$ $ABCD$ có hai đường chéo vuông góc.",
+        "C. $ABCD$ là hình bình hành $\\Leftrightarrow$ $ABCD$ có hai đường chéo cắt nhau tại trung điểm của mỗi đường.",
+        "D. $ABCD$ là hình vuông $\\Leftrightarrow$ $ABCD$ có bốn cạnh bằng nhau."
+      ],
+      "answer": 2,
+      "explanation": "Dấu hiệu nhận biết hình bình hành là điều kiện cần và đủ (hai chiều đều đúng). A sai với hình thang cân; B sai với tứ giác có hai đường chéo vuông góc bất kì; D sai với hình thoi."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hình học phẳng, điều kiện <strong>cần và đủ</strong> để tam giác $ABC$ cân tại $A$ là:",
+      "options": [
+        "A. Đường cao kẻ từ $A$ trùng với đường trung tuyến kẻ từ $A$.",
+        "B. $AB^2 + AC^2 = BC^2$.",
+        "C. $\\widehat{A} = 60^\\circ$.",
+        "D. $AB + AC > BC$."
+      ],
+      "answer": 0,
+      "explanation": "Trong tam giác, đường cao xuất phát từ $A$ trùng với đường trung tuyến xuất phát từ $A$ khi và chỉ khi tam giác cân tại $A$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xét hai mệnh đề $P$: \"Tứ giác $ABCD$ nội tiếp được đường tròn\" và $Q$: \"Tổng hai góc đối của tứ giác $ABCD$ bằng $180^\\circ$\". Khẳng định nào đúng?",
+      "options": [
+        "A. $P$ là điều kiện đủ nhưng không phải điều kiện cần để có $Q$.",
+        "B. $P$ là điều kiện cần nhưng không phải điều kiện đủ để có $Q$.",
+        "C. $P$ là điều kiện cần và đủ để có $Q$.",
+        "D. Cả $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều sai."
+      ],
+      "answer": 2,
+      "explanation": "Đây là tính chất hai chiều quen thuộc của tứ giác nội tiếp."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Mọi tam giác cân đều có hai góc ở đáy bằng nhau\" là:",
+      "options": [
+        "A. Mọi tam giác cân đều không có hai góc ở đáy bằng nhau.",
+        "B. Tồn tại ít nhất một tam giác cân không có hai góc ở đáy bằng nhau.",
+        "C. Tồn tại ít nhất một tam giác không cân có hai góc bằng nhau.",
+        "D. Không có tam giác cân nào có hai góc ở đáy bằng nhau."
+      ],
+      "answer": 1,
+      "explanation": "Phủ định của \"Mọi $X$ đều có tính chất $A$\" là \"Tồn tại ít nhất một $X$ không có tính chất $A$\"."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. Hai tam giác có diện tích bằng nhau là điều kiện đủ để chúng bằng nhau.",
+        "B. Hai tam giác có chu vi bằng nhau là điều kiện đủ để chúng bằng nhau.",
+        "C. Hai tam giác bằng nhau là điều kiện đủ để chúng có diện tích bằng nhau.",
+        "D. Hai tam giác có ba góc tương ứng bằng nhau là điều kiện đủ để chúng bằng nhau."
+      ],
+      "answer": 2,
+      "explanation": "Hai tam giác bằng nhau $\\Rightarrow$ diện tích bằng nhau (chiều đúng nên đứng trước là điều kiện đủ)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 4 > 0$\". Tập tất cả các giá trị thực của $m$ để mệnh đề đúng là:",
+      "options": [
+        "A. $-2 < m < 2$",
+        "B. $-2 \\le m \\le 2$",
+        "C. $m > 2$",
+        "D. $m < -2$ hoặc $m > 2$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số $a = 1 > 0$, cần $\\Delta' = m^2 - 4 < 0 \\Leftrightarrow -2 < m < 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P(x)$: \"$x^2 - 5x + 6 = 0$\" và $Q(x)$: \"$x = 2$\". Với $x \\in \\mathbb{R}$, mệnh đề nào sau đây đúng?",
+      "options": [
+        "A. $P(x) \\Rightarrow Q(x)$",
+        "B. $Q(x) \\Rightarrow P(x)$",
+        "C. $P(x) \\Leftrightarrow Q(x)$",
+        "D. $\\overline{Q(x)} \\Rightarrow \\overline{P(x)}$"
+      ],
+      "answer": 1,
+      "explanation": "$x = 2 \\Rightarrow 2^2 - 5\\cdot 2 + 6 = 0$ đúng ($Q \\Rightarrow P$ đúng). Chiều ngược sai khi $x = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với giá trị nào của $m$ thì mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 + 2x + m = 0$\" là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. $m = 0$",
+        "B. $m = 1$",
+        "C. $m = -3$",
+        "D. $m = 2$"
+      ],
+      "answer": 3,
+      "explanation": "Mệnh đề $\\exists$ SAI $\\Leftrightarrow$ phương trình vô nghiệm $\\Leftrightarrow \\Delta' = 1 - m < 0 \\Leftrightarrow m > 1$. Trong 4 đáp án chỉ có $m = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề đảo của mệnh đề \"Nếu $a + b$ là số chẵn thì $a$ và $b$ cùng là số chẵn\" là mệnh đề nào và có tính đúng – sai ra sao?",
+      "options": [
+        "A. \"Nếu $a$ và $b$ cùng là số chẵn thì $a + b$ là số chẵn\" — Mệnh đề ĐÚNG.",
+        "B. \"Nếu $a$ và $b$ cùng là số chẵn thì $a + b$ là số chẵn\" — Mệnh đề SAI.",
+        "C. \"Nếu $a$ và $b$ không cùng chẵn thì $a + b$ là số lẻ\" — Mệnh đề ĐÚNG.",
+        "D. \"Nếu $a + b$ là số lẻ thì $a$ và $b$ cùng là số lẻ\" — Mệnh đề SAI."
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề gốc sai (VD $1+3=4$ chẵn), nhưng mệnh đề đảo \"Nếu $a, b$ cùng chẵn thì $a+b$ chẵn\" là mệnh đề ĐÚNG!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 4x + m \\ge 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 - 4x + m \\le 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 - 4x + m < 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 - 4x + m < 0$",
+        "D. $\\exists x \\in \\mathbb{R}, x^2 - 4x + m > 0$"
+      ],
+      "answer": 1,
+      "explanation": "Đổi $\\forall \\to \\exists$ và $\\ge \\to <$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là <strong>SAI</strong>?",
+      "options": [
+        "A. Nếu $a > b$ thì $a + c > b + c$.",
+        "B. Nếu $a > b > 0$ thì $a^2 > b^2$.",
+        "C. Nếu $a > b$ và $c > d$ thì $a + c > b + d$.",
+        "D. Nếu $a > b$ thì $ac > bc$ với mọi $c \\in \\mathbb{R}$."
+      ],
+      "answer": 3,
+      "explanation": "D sai khi $c \\le 0$ (nhân hai vế bất đẳng thức với số âm phải đổi chiều)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"Nếu $n$ là số nguyên tố lớn hơn $2$ thì $n$ là số lẻ\". Mệnh đề nào sau đây tương đương với $P$?",
+      "options": [
+        "A. Nếu $n$ là số chẵn thì $n$ không phải số nguyên tố lớn hơn $2$.",
+        "B. Nếu $n$ là số lẻ thì $n$ là số nguyên tố lớn hơn $2$.",
+        "C. Nếu $n$ không phải số nguyên tố lớn hơn $2$ thì $n$ là số chẵn.",
+        "D. $n$ là số lẻ là điều kiện đủ để $n$ là số nguyên tố lớn hơn $2$."
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ luôn có cùng tính đúng/sai với $P \\Rightarrow Q$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(m)$: \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + m + 2 > 0$\". Xét các khẳng định:",
+      "statements": [
+        {
+          "text": "a) $P(m)$ đúng khi và chỉ khi $\\Delta' = m^2 - m - 2 < 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(0)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) $P(2)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "d) Có đúng $2$ số nguyên $m$ để $P(m)$ là mệnh đề đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "$m^2 - m - 2 < 0 \\Leftrightarrow -1 < m < 2$. Các số nguyên là $m \\in \\{0; 1\\}$ (2 giá trị). Tại $m=2$, $x^2-4x+4 = (x-2)^2$ bằng $0$ tại $x=2$ nên không $> 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho các phát biểu hình học sau về tam giác $ABC$:",
+      "statements": [
+        {
+          "text": "a) \"$\\triangle ABC$ có hai góc bằng $60^\\circ$\" là điều kiện cần và đủ để $\\triangle ABC$ đều.",
+          "answer": true
+        },
+        {
+          "text": "b) \"$\\triangle ABC$ vuông tại $A$\" là điều kiện cần để $\\triangle ABC$ có góc $A$ lớn nhất.",
+          "answer": false
+        },
+        {
+          "text": "c) \"Độ dài ba cạnh $a, b, c$ thỏa mãn $a^2 + b^2 = c^2$\" là điều kiện đủ để $\\triangle ABC$ vuông tại $C$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mệnh đề \"Nếu $\\triangle ABC$ đều thì $\\triangle ABC$ nhọn\" có mệnh đề đảo đúng.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) Sai (tam giác tù hoặc nhọn vẫn có thể có góc $A$ lớn nhất). d) Đảo sai vì tam giác nhọn chưa chắc đều."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai mệnh đề $P(x)$: \"$x^2 - 4 \\le 0$\" và $Q(x)$: \"$|x| \\le 2$\" (với $x \\in \\mathbb{R}$).",
+      "statements": [
+        {
+          "text": "a) $P(x) \\Rightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $Q(x) \\Rightarrow P(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $P(x)$ là điều kiện cần và đủ để có $Q(x)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phủ định của $Q(x)$ là \"$|x| < 2$\".",
+          "answer": false
+        }
+      ],
+      "explanation": "$x^2 \\le 4 \\Leftrightarrow |x| \\le 2$, nên hai mệnh đề tương đương. Phủ định của $|x| \\le 2$ phải là $|x| > 2$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "text": "a) \"Nếu $2026$ là số nguyên tố thì $\\sqrt{2}$ là số hữu tỉ\" là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) \"Nếu $2025$ chia hết cho $9$ thì $2025$ chia hết cho $10$\" là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "c) Phủ định của \"Tồn tại tam giác có tổng ba góc khác $180^\\circ$\" là \"Mọi tam giác đều có tổng ba góc bằng $180^\\circ$\".",
+          "answer": true
+        },
+        {
+          "text": "d) Mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 2x$\" là mệnh đề sai.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Giả thiết sai (2026 chẵn > 2 không là số NT) nên kéo theo ĐÚNG! b) $2025 \\vdots 9$ (Đ) mà $2025 \\not\\vdots 10$ (S) nên kéo theo SAI (khẳng định nói sai là Đúng!). d) Sai vì tại $x=1$ ta có $1+1 \\le 2$ (đúng)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m$ để mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 16 > 0$\" là mệnh đề <strong>ĐÚNG</strong>?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$\\Delta' = m^2 - 16 < 0 \\Leftrightarrow -4 < m < 4 \\Rightarrow m \\in \\{-3;-2;-1;0;1;2;3\\}$, gồm $7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị thực nhỏ nhất của $m$ sao cho mệnh đề \"$\\forall x \\in \\mathbb{R}, 3x^2 - 4x + m \\ge 0$\" đúng (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "1.33"
+      ],
+      "explanation": "$\\Delta' = 4 - 3m \\le 0 \\Leftrightarrow m \\ge \\frac{4}{3} \\approx 1{,}3333...$ Làm tròn đến hàng phần trăm là $1{,}33$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ có cạnh bằng $3$. Biết mệnh đề \"Độ dài đường chéo $AC$ bằng $d$\" là mệnh đề đúng. Tính $d$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "4.2"
+      ],
+      "explanation": "$d = 3\\sqrt{2} \\approx 4{,}2426...$ Làm tròn đến hàng phần mười được $4{,}2$ (bẫy nếu viết $4{,}24$)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên dương $m$ để mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 6x + m = 0$\" là mệnh đề <strong>ĐÚNG</strong>?",
+      "answer": [
+        "9"
+      ],
+      "explanation": "PT có nghiệm $\\Leftrightarrow \\Delta' = 9 - m \\ge 0 \\Leftrightarrow m \\le 9$. Bẫy: đề hỏi số <strong>nguyên dương</strong> ($m \\in \\mathbb{N}^*$) nên $m \\in \\{1;2;\\dots;9\\}$, có đúng $9$ giá trị (KHÔNG tính $0$!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^2 - 3x + 2 = 0$\". Tính trung bình cộng tất cả các giá trị thực của $x$ làm $P(x)$ đúng (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "1.5"
+      ],
+      "explanation": "Hai nghiệm là $x = 1$ và $x = 2$, trung bình cộng bằng $\\frac{1+2}{2} = 1{,}5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều $ABC$ cạnh bằng $4$. Biết mệnh đề \"Chiều cao của $\\triangle ABC$ bằng $h$\" là mệnh đề đúng. Tính $h$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "3.46"
+      ],
+      "explanation": "$h = \\frac{4\\sqrt{3}}{2} = 2\\sqrt{3} \\approx 3{,}4641...$ Làm tròn đến hàng phần trăm được $3{,}46$."
+    }
+  ]
+}

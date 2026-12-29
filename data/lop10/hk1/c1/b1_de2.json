@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_b1_de2",
+  "title": "Bài 1 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "rewardXp": 60,
+  "rewardCoin": 45,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong các câu sau, câu nào <strong>KHÔNG</strong> phải là mệnh đề?",
+      "options": [
+        "A. $10^2 = 100$",
+        "B. Mặt Trời mọc ở hướng Tây.",
+        "C. Bạn có đi học thêm chiều nay không?",
+        "D. $19$ là số hợp số."
+      ],
+      "answer": 2,
+      "explanation": "C là câu hỏi nên không phải mệnh đề."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\pi \\ge 3{,}14$\" là:",
+      "options": [
+        "A. $\\pi \\le 3{,}14$",
+        "B. $\\pi < 3{,}14$",
+        "C. $\\pi > 3{,}14$",
+        "D. $\\pi \\ne 3{,}14$"
+      ],
+      "answer": 1,
+      "explanation": "Đổi $\\ge$ thành $<$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$a > 1$ hoặc $b > 1$\" là:",
+      "options": [
+        "A. $a \\le 1$ hoặc $b \\le 1$",
+        "B. $a < 1$ và $b < 1$",
+        "C. $a \\le 1$ và $b \\le 1$",
+        "D. $a > 1$ và $b \\le 1$"
+      ],
+      "answer": 2,
+      "explanation": "Phủ định của \"hoặc\" là \"và\"; phủ định của $>$ là $\\le$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"Nếu $a$ chia hết cho $9$ thì $a$ chia hết cho $3$\". Phát biểu nào dùng \"điều kiện cần\" là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. \"$a$ chia hết cho $9$\" là điều kiện cần để $a$ chia hết cho $3$.",
+        "B. \"$a$ chia hết cho $3$\" là điều kiện cần để $a$ chia hết cho $9$.",
+        "C. \"$a$ chia hết cho $3$\" là điều kiện đủ để $a$ chia hết cho $9$.",
+        "D. \"$a$ chia hết cho $9$\" là điều kiện cần và đủ để $a$ chia hết cho $3$."
+      ],
+      "answer": 1,
+      "explanation": "Đứng sau mũi tên ($a \\vdots 3$) là điều kiện cần."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây có <strong>mệnh đề đảo ĐÚNG</strong>?",
+      "options": [
+        "A. Nếu $x > 2$ thì $x^2 > 4$.",
+        "B. Nếu hai tam giác bằng nhau thì diện tích của chúng bằng nhau.",
+        "C. Nếu tứ giác là hình chữ nhật thì hai đường chéo bằng nhau.",
+        "D. Nếu tam giác $ABC$ có $AB = AC$ thì $\\widehat{B} = \\widehat{C}$."
+      ],
+      "answer": 3,
+      "explanation": "Mệnh đề đảo của D: \"Nếu $\\widehat{B} = \\widehat{C}$ thì $AB = AC$\" (Đúng). Các câu A, B, C đều có đảo sai."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - x + 1 > 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 - x + 1 < 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 - x + 1 \\le 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 - x + 1 \\le 0$",
+        "D. $\\exists x \\in \\mathbb{R}, x^2 - x + 1 = 0$"
+      ],
+      "answer": 1,
+      "explanation": "Đổi $\\forall \\to \\exists$ và $> \\to \\le$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$\\sqrt{2}$ là số hữu tỉ\" và $Q$: \"$4$ là số lẻ\". Khi đó:",
+      "options": [
+        "A. $P \\Rightarrow Q$ sai.",
+        "B. $P \\Leftrightarrow Q$ đúng.",
+        "C. $\\overline{P}$ sai.",
+        "D. $Q \\Rightarrow \\overline{P}$ sai."
+      ],
+      "answer": 1,
+      "explanation": "Cả $P$ và $Q$ đều SAI nên hai mệnh đề cùng giá trị chân lí $\\Rightarrow P \\Leftrightarrow Q$ ĐÚNG!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^3 - x = 0$\". Có bao nhiêu giá trị thực của $x$ làm $P(x)$ đúng?",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. Vô số"
+      ],
+      "answer": 2,
+      "explanation": "$x(x-1)(x+1) = 0 \\Leftrightarrow x \\in \\{-1; 0; 1\\}$, có 3 giá trị."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Có ít nhất một học sinh trong lớp 10A không thích môn Toán\" là:",
+      "options": [
+        "A. Mọi học sinh trong lớp 10A đều không thích môn Toán.",
+        "B. Có ít nhất một học sinh trong lớp 10A thích môn Toán.",
+        "C. Mọi học sinh trong lớp 10A đều thích môn Toán.",
+        "D. Không có học sinh nào lớp 10A thích môn Toán."
+      ],
+      "answer": 2,
+      "explanation": "Đổi \"Có ít nhất một ... không thích\" thành \"Mọi ... đều thích\"."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xét câu: \"Điều kiện đủ để tứ giác là hình vuông là tứ giác đó có bốn góc vuông\". Tính đúng/sai của phát biểu này là:",
+      "options": [
+        "A. Đúng",
+        "B. Sai",
+        "C. Không phải mệnh đề",
+        "D. Vừa đúng vừa sai"
+      ],
+      "answer": 1,
+      "explanation": "Phát biểu tương đương \"Nếu tứ giác có bốn góc vuông thì nó là hình vuông\" — SAI (có thể là hình chữ nhật)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 < 0{,}01$",
+        "B. $\\forall x \\in \\mathbb{R}, (x - 1)^2 \\ge 0$",
+        "C. $\\exists n \\in \\mathbb{N}, n^2 + n = 6$",
+        "D. $\\forall n \\in \\mathbb{N}, n^2 + 1$ là số lẻ"
+      ],
+      "answer": 3,
+      "explanation": "D sai với $n = 1$: $1^2 + 1 = 2$ là số chẵn."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với $a, b \\in \\mathbb{R}$, mệnh đề \"$ab = 0 \\Leftrightarrow a = 0$ hoặc $b = 0$\" thuộc loại nào?",
+      "options": [
+        "A. Mệnh đề tương đương đúng",
+        "B. Mệnh đề tương đương sai",
+        "C. Mệnh đề chứa biến không xác định đúng sai",
+        "D. Mệnh đề kéo theo một chiều"
+      ],
+      "answer": 0,
+      "explanation": "Cả hai chiều $ab=0 \\Rightarrow (a=0 \\text{ hoặc } b=0)$ và chiều ngược lại đều đúng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $A$: \"Tất cả các số nguyên tố đều là số lẻ\".",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $A$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "b) Phủ định $\\overline{A}$ là \"Tồn tại ít nhất một số nguyên tố không phải số lẻ\".",
+          "answer": true
+        },
+        {
+          "text": "c) Số $2$ là một phản ví dụ chứng tỏ $A$ sai.",
+          "answer": true
+        },
+        {
+          "text": "d) Mệnh đề $\\overline{A}$ là mệnh đề đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "Số 2 là số nguyên tố chẵn nên $A$ sai, suy ra $\\overline{A}$ đúng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai mệnh đề $P$: \"$x^2 = 16$\" và $Q$: \"$x = 4$\" (với $x \\in \\mathbb{R}$).",
+      "statements": [
+        {
+          "text": "a) $Q \\Rightarrow P$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) $P \\Rightarrow Q$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) $P$ là điều kiện cần để có $Q$.",
+          "answer": true
+        },
+        {
+          "text": "d) $Q$ là điều kiện cần để có $P$.",
+          "answer": false
+        }
+      ],
+      "explanation": "$Q \\Rightarrow P$ đúng nên $Q$ đủ, $P$ cần. Còn $P \\Rightarrow Q$ sai khi $x = -4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^2 - 3x - 4 < 0$\".",
+      "statements": [
+        {
+          "text": "a) $P(0)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(4)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) $P(-1)$ là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $4$ số nguyên $x$ làm $P(x)$ đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "$-1 < x < 4 \\Rightarrow x \\in \\{0; 1; 2; 3\\}$ (4 số nguyên). Tại $x=4$ và $x=-1$ biểu thức bằng $0$ nên không thỏa $< 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các mệnh đề phủ định sau (đúng cách lập phủ định hay sai?):",
+      "statements": [
+        {
+          "text": "a) Phủ định của \"$\\forall x \\in \\mathbb{R}, x^2 + 1 \\ne 0$\" là \"$\\exists x \\in \\mathbb{R}, x^2 + 1 = 0$\".",
+          "answer": true
+        },
+        {
+          "text": "b) Phủ định của \"$x$ là số chẵn và $x > 2$\" là \"$x$ là số lẻ hoặc $x \\le 2$\".",
+          "answer": true
+        },
+        {
+          "text": "c) Phủ định của \"$\\exists x \\in \\mathbb{Q}, x^2 = 2$\" là \"$\\forall x \\in \\mathbb{Q}, x^2 \\ne 2$\".",
+          "answer": true
+        },
+        {
+          "text": "d) Phủ định của \"$a \\le b$\" là \"$a \\ge b$\".",
+          "answer": false
+        }
+      ],
+      "explanation": "Ý d sai vì phủ định của $\\le$ phải là $>$ (không có dấu bằng)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$|x - 2| \\le 3$\". Có bao nhiêu số nguyên $x$ làm cho $\\overline{P(x)}$ trở thành mệnh đề <strong>SAI</strong>?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$\\overline{P(x)}$ SAI $\\Leftrightarrow P(x)$ ĐÚNG $\\Leftrightarrow -1 \\le x \\le 5 \\Rightarrow x \\in \\{-1;0;1;2;3;4;5\\}$ gồm $7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho phương trình $x^2 - 5 = 0$. Tìm nghiệm âm $x_0$ làm mệnh đề \"$x_0^2 - 5 = 0$\" đúng (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "-2.2"
+      ],
+      "explanation": "$x_0 = -\\sqrt{5} \\approx -2{,}236...$ Làm tròn đến hàng phần mười là $-2{,}2$ (chú ý dấu âm!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [-4; 4]$ sao cho mệnh đề \"Phương trình $x^2 + 2x + m = 0$ vô nghiệm\" là mệnh đề <strong>ĐÚNG</strong>?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$\\Delta' = 1 - m < 0 \\Leftrightarrow m > 1$. Trong $[-4; 4]$ có $m \\in \\{2; 3; 4\\}$, gồm $3$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề \"$\\forall x \\in \\mathbb{R}, 2x^2 - 6x + m > 0$\". Tìm giá trị nguyên <strong>nhỏ nhất</strong> của $m$ để mệnh đề trên đúng.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\Delta' = 9 - 2m < 0 \\Leftrightarrow m > 4{,}5$. Giá trị nguyên nhỏ nhất là $m = 5$ (không phải 4,5 vì hỏi số nguyên!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính giá trị biểu thức $T = \\sqrt{10} + \\frac{1}{3}$ để kiểm tra mệnh đề \"$T > 3{,}49$\" (<em>làm tròn $T$ đến hàng phần trăm</em>).",
+      "answer": [
+        "3.50",
+        "3.5"
+      ],
+      "explanation": "$\\sqrt{10} \\approx 3{,}16227766$, $\\frac{1}{3} \\approx 0{,}33333333$, tổng $T \\approx 3{,}49561...$ Làm tròn đến hàng phần trăm được $3{,}50$ (hoặc $3{,}5$)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $P(x)$: \"$2x - 1 > 3$\" và $Q(x)$: \"$x > a$\". Tìm giá trị thực <strong>lớn nhất</strong> của $a$ để mệnh đề \"$P(x) \\Rightarrow Q(x)$\" đúng với mọi $x \\in \\mathbb{R}$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$P(x) \\Leftrightarrow x > 2$. Để $(x > 2) \\Rightarrow (x > a)$ đúng với mọi $x$, cần $(2; +\\infty) \\subset (a; +\\infty) \\Leftrightarrow a \\le 2$. Vậy $a_{\\max} = 2$."
+    }
+  ]
+}

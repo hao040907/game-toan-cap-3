@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 3: Thần chú Cần – Đủ & Lời hứa vỡ",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 25,
+  "sections": [
+    {
+      "heading": "⚡ Thần chú: ĐỦ đi trước – CẦN đi sau",
+      "content": "Cứ vẽ mũi tên $A \\Rightarrow B$ theo chiều <strong>ĐÚNG</strong>:<br/>• Đứng <strong>trước</strong> mũi tên ($A$) = Điều kiện <strong>ĐỦ</strong>.<br/>• Đứng <strong>sau</strong> mũi tên ($B$) = Điều kiện <strong>CẦN</strong>.<br/>• Mũi tên <strong>hai chiều</strong> ($\\Leftrightarrow$) = Điều kiện <strong>CẦN VÀ ĐỦ</strong>.",
+      "example": "Ta biết $x = 2 \\Rightarrow x^2 = 4$ (chiều ngược sai). Nên \"$x=2$\" là điều kiện ĐỦ để có \"$x^2=4$\", còn \"$x^2=4$\" là điều kiện CẦN để có \"$x=2$\"."
+    },
+    {
+      "heading": "⚡ Mẹo \"Lời hứa vỡ\" xét nhanh bảng chân trị $P \\Rightarrow Q$",
+      "content": "Coi $P \\Rightarrow Q$ như lời hứa: \"Nếu được 10 điểm ($P$) thì mua trà sữa ($Q$)\". Lời hứa chỉ bị <strong>phá vỡ (SAI)</strong> khi đã được 10 điểm ($P$ Đúng) mà KHÔNG mua trà sữa ($Q$ Sai). Nếu không được 10 điểm ($P$ Sai) thì dù có mua hay không, lời hứa cũng <strong>không bị vỡ (LUÔN ĐÚNG)</strong>!"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Bài khó Phần 3: Lập luận kéo theo & tương đương",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 35,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. \"Nếu $2 = 3$ thì $\\pi$ là số hữu tỉ\".",
+        "B. \"Nếu $\\sqrt{4} = 2$ thì $1 + 1 = 3$\".",
+        "C. \"Nếu $5 < 1$ thì $10$ chia hết cho $2$\".",
+        "D. \"$\\triangle ABC$ cân tại $A \\Leftrightarrow AB = AC$\"."
+      ],
+      "answer": 1,
+      "explanation": "Ở câu B, giả thiết $\\sqrt{4}=2$ ĐÚNG nhưng kết luận $1+1=3$ SAI nên $P \\Rightarrow Q$ SAI. Ở A và C giả thiết đã sai sẵn nên kéo theo đều đúng!"
+    },
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Cho hai mệnh đề $P$: \"$x^2 = 9$\" và $Q$: \"$x = 3$\". Phát biểu nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P$ là điều kiện đủ để có $Q$.",
+        "B. $P$ là điều kiện cần để có $Q$.",
+        "C. $Q$ là điều kiện cần để có $P$.",
+        "D. $P$ là điều kiện cần và đủ để có $Q$."
+      ],
+      "answer": 1,
+      "explanation": "Ta có $x = 3 \\Rightarrow x^2 = 9$, tức là $Q \\Rightarrow P$ đúng (còn $P \\Rightarrow Q$ sai khi $x=-3$). Vì $Q \\Rightarrow P$ đúng nên $P$ đứng sau mũi tên $\\Rightarrow P$ là <strong>điều kiện cần</strong> để có $Q$."
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Cho hai mệnh đề chứa biến $P(x)$: \"$x > m$\" và $Q(x)$: \"$x > 5$\". Tìm giá trị nguyên <strong>nhỏ nhất</strong> của $m$ sao cho mệnh đề $P(x) \\Rightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Để $x > m \\Rightarrow x > 5$ đúng với mọi $x$, tập $(m; +\\infty)$ phải là tập con của $(5; +\\infty)$, tức là $m \\ge 5$. Giá trị nguyên nhỏ nhất là $m = 5$."
+    }
+  ]
+}

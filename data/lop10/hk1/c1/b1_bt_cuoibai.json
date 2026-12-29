@@ -1,0 +1,148 @@
+{
+  "title": "Bài tập cuối Bài 1: Tổng hợp Mệnh đề",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "type": "mcq",
+      "prompt": "Trong các câu sau, câu nào <strong>KHÔNG</strong> phải là mệnh đề?",
+      "options": [
+        "A. $7 + 8 = 15$",
+        "B. $2026$ là số lẻ",
+        "C. $x + 2y = 5$",
+        "D. Hai đường thẳng song song không có điểm chung"
+      ],
+      "answer": 2,
+      "explanation": "$x + 2y = 5$ là mệnh đề chứa biến, chưa xác định được đúng/sai."
+    },
+    {
+      "difficulty": "easy",
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\exists x \\in \\mathbb{R}, 3x^2 - 1 = 0$\" là:",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, 3x^2 - 1 \\ne 0$",
+        "B. $\\exists x \\in \\mathbb{R}, 3x^2 - 1 \\ne 0$",
+        "C. $\\forall x \\in \\mathbb{R}, 3x^2 - 1 > 0$",
+        "D. $\\forall x \\in \\mathbb{R}, 3x^2 - 1 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$ và đổi $= \\to \\ne$."
+    },
+    {
+      "difficulty": "medium",
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây có <strong>mệnh đề đảo SAI</strong>?",
+      "options": [
+        "A. Hai góc đối đỉnh thì bằng nhau.",
+        "B. Tam giác có ba cạnh bằng nhau thì có ba góc bằng nhau.",
+        "C. Số nguyên tận cùng bằng $0$ hoặc $5$ thì chia hết cho $5$.",
+        "D. Tứ giác có các cạnh đối song song là hình bình hành."
+      ],
+      "answer": 0,
+      "explanation": "Mệnh đề đảo của A là \"Hai góc bằng nhau thì đối đỉnh\" — đây là mệnh đề SAI."
+    },
+    {
+      "difficulty": "medium",
+      "type": "mcq",
+      "prompt": "Cho hai mệnh đề $P$: \"$\\triangle ABC$ vuông tại $A$\" và $Q$: \"$AB^2 + AC^2 = BC^2$\". Khẳng định nào đúng?",
+      "options": [
+        "A. $P$ chỉ là điều kiện đủ để có $Q$.",
+        "B. $P$ chỉ là điều kiện cần để có $Q$.",
+        "C. $P$ là điều kiện cần và đủ để có $Q$.",
+        "D. $P \\Rightarrow Q$ đúng nhưng $Q \\Rightarrow P$ sai."
+      ],
+      "answer": 2,
+      "explanation": "Theo định lí Pythagore thuận và đảo, $P \\Leftrightarrow Q$ đúng nên $P$ là điều kiện cần và đủ để có $Q$."
+    },
+    {
+      "difficulty": "medium",
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 + 2x + 3 > 0$",
+        "B. $\\exists x \\in \\mathbb{Z}, x^2 = 9$",
+        "C. $\\forall n \\in \\mathbb{N}, n^2 \\ge n$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 \\ge x$"
+      ],
+      "answer": 3,
+      "explanation": "D sai với phản ví dụ $x = 0{,}5 \\in \\mathbb{R}$ vì $0{,}5^2 = 0{,}25 < 0{,}5$. (C đúng vì với mọi số tự nhiên $n \\in \\{0, 1, 2, \\dots\\}$ thì $n(n-1) \\ge 0$)."
+    },
+    {
+      "difficulty": "medium",
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $P$: \"Nếu số tự nhiên $n$ chia hết cho $12$ thì $n$ chia hết cho $4$\". Xét các khẳng định sau:",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $P$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề đảo của $P$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) \"$n$ chia hết cho $4$\" là điều kiện cần để $n$ chia hết cho $12$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phủ định của \"$n$ chia hết cho $4$\" là \"$n$ chia hết cho $3$\".",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng ($12 \\vdots 4$). b) Sai (chọn $n=4$ chia hết cho 4 nhưng không chia hết cho 12). c) Đúng (đứng sau mũi tên). d) Sai (phủ định phải là \"$n$ không chia hết cho $4$\")."
+    },
+    {
+      "difficulty": "hard",
+      "type": "true_false",
+      "prompt": "Xét các mệnh đề sau với $x, y \\in \\mathbb{R}$:",
+      "statements": [
+        {
+          "text": "a) $\\forall x \\in \\mathbb{R}, |x| \\ge x$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\exists x \\in \\mathbb{Q}, 2x^2 - 1 = 0$.",
+          "answer": false
+        },
+        {
+          "text": "c) Nếu $x + y > 2$ thì ít nhất một trong hai số $x, y$ lớn hơn $1$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\forall x \\in \\mathbb{R}, x^2 > 1 \\Rightarrow x > 1$.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai ($x = \\pm\\frac{\\sqrt{2}}{2} \\notin \\mathbb{Q}$). c) Đúng (nếu cả hai $\\le 1$ thì $x+y \\le 2$). d) Sai với $x = -2$."
+    },
+    {
+      "difficulty": "medium",
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $x$ thuộc đoạn $[-3; 3]$ để mệnh đề chứa biến $P(x)$: \"$x^2 - 2x < 3$\" là mệnh đề đúng?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$x^2 - 2x - 3 < 0 \\Leftrightarrow -1 < x < 3$. Các số nguyên thỏa là $0, 1, 2$ (gồm 3 giá trị)."
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ <strong>nhỏ nhất</strong> để mệnh đề \"$n^2 + 3n + 1$ là hợp số\" là mệnh đề đúng.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Thử $n=1 \\to 5$ (NT), $n=2 \\to 11$ (NT), $n=3 \\to 19$ (NT), $n=4 \\to 29$ (NT), $n=5 \\to 41$ (NT), $n=6 \\to 36+18+1=55=5\\times 11$ (hợp số). Vậy $n=6$."
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [0; 10]$ sao cho mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 6x + m \\ge 0$\" là mệnh đề đúng?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$(x-3)^2 + (m-9) \\ge 0, \\forall x \\Leftrightarrow m \\ge 9$. Trong $[0; 10]$ có $m \\in \\{9; 10\\}$, gồm $2$ giá trị."
+    }
+  ]
+}

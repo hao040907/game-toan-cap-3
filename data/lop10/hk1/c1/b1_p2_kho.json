@@ -1,0 +1,43 @@
+{
+  "title": "Bài khó Phần 2: Phủ định mệnh đề ghép & tham số",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 35,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$a$ và $b$ đều chia hết cho $3$\" là:",
+      "options": [
+        "A. $a$ và $b$ đều không chia hết cho $3$.",
+        "B. $a$ không chia hết cho $3$ và $b$ chia hết cho $3$.",
+        "C. Ít nhất một trong hai số $a, b$ không chia hết cho $3$.",
+        "D. Cả $a$ và $b$ cùng không chia hết cho $3$."
+      ],
+      "answer": 2,
+      "explanation": "\"$a$ chia hết cho 3 VÀ $b$ chia hết cho 3\" phủ định thành \"$a$ không chia hết cho 3 HOẶC $b$ không chia hết cho 3\", tức là \"Ít nhất một trong hai số không chia hết cho 3\"."
+    },
+    {
+      "difficulty": "hard",
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề chứa biến $P(m)$: \"Phương trình $x^2 - 2x + m = 0$ có hai nghiệm phân biệt\". Có bao nhiêu số nguyên $m \\in [-3; 5]$ sao cho mệnh đề phủ định $\\overline{P(m)}$ là mệnh đề <strong>ĐÚNG</strong>?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\overline{P(m)}$ đúng $\\Leftrightarrow$ phương trình vô nghiệm hoặc có nghiệm kép $\\Leftrightarrow \\Delta' = 1 - m \\le 0 \\Leftrightarrow m \\ge 1$. Với $m \\in [-3; 5]$ có $m \\in \\{1; 2; 3; 4; 5\\}$, gồm 5 giá trị."
+    },
+    {
+      "difficulty": "hard",
+      "type": "mcq",
+      "prompt": "Phủ định của câu \"Phương trình có duy nhất một nghiệm\" là:",
+      "options": [
+        "A. Phương trình vô nghiệm.",
+        "B. Phương trình có ít nhất hai nghiệm.",
+        "C. Phương trình có nhiều hơn một nghiệm.",
+        "D. Phương trình vô nghiệm hoặc có ít nhất hai nghiệm."
+      ],
+      "answer": 3,
+      "explanation": "Số nghiệm của phương trình là $k \\in \\{0, 1, 2, \\dots\\}$. Phủ định của $k = 1$ là $k \\ne 1$, tức là $k = 0$ (vô nghiệm) hoặc $k \\ge 2$ (ít nhất hai nghiệm)."
+    }
+  ]
+}

@@ -1,20 +1,19 @@
 {
-  "title": "Phần 1: Khái niệm mệnh đề",
+  "title": "Phần 1: Mệnh đề và mệnh đề chứa biến",
   "mode": "theory",
   "rewardXp": 20,
   "rewardCoin": 10,
   "sections": [
     {
-      "heading": "1. Mệnh đề là gì?",
-      "content": "Mệnh đề toán học là một câu khẳng định <strong>hoặc đúng, hoặc sai</strong>. Một mệnh đề không thể vừa đúng vừa sai."
+      "heading": "1. Khái niệm mệnh đề",
+      "content": "Mỗi <strong>mệnh đề</strong> phải hoặc <strong>đúng</strong> hoặc <strong>sai</strong>. Một mệnh đề không thể vừa đúng vừa sai.",
+      "example": "\"Hà Nội là thủ đô của Việt Nam\" (mệnh đề đúng); \"$2 + 3 = 6$\" (mệnh đề sai).",
+      "note": "Các câu hỏi (?), câu cảm thán (!), câu mệnh lệnh (Hãy..., Đừng...) <strong>không phải là mệnh đề</strong>. Mệnh đề liên quan đến toán học gọi là <em>mệnh đề toán học</em>."
     },
     {
-      "heading": "2. Câu nào KHÔNG phải mệnh đề?",
-      "content": "Các câu hỏi, câu cảm thán, câu mệnh lệnh (VD: \"Hôm nay trời đẹp quá!\", \"Bạn làm bài chưa?\") không phải là mệnh đề."
-    },
-    {
-      "heading": "3. Mệnh đề phủ định",
-      "content": "Phủ định của mệnh đề $P$ ký hiệu là $\\overline{P}$. Nếu $P$ đúng thì $\\overline{P}$ sai và ngược lại. VD: $P: \"\\pi < 3\"$ (sai) $\\Rightarrow \\overline{P}: \"\\pi \\ge 3\"$ (đúng)."
+      "heading": "2. Mệnh đề chứa biến",
+      "content": "Là câu khẳng định có chứa một hay nhiều biến số ($x, y, n, \\dots$) mà tính đúng – sai chưa xác định được ngay, chỉ xác định khi ta thay biến bằng những giá trị cụ thể.",
+      "example": "Xét $P(n)$: \"$n$ chia hết cho $3$\". Bản thân $P(n)$ không phải mệnh đề, nhưng $P(6)$: \"$6$ chia hết cho $3$\" là mệnh đề đúng, còn $P(5)$: \"$5$ chia hết cho $3$\" là mệnh đề sai."
     }
   ]
 }

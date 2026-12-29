@@ -1,17 +1,18 @@
 {
-  "title": "Tà đạo: Mẹo nhìn nhanh & Bấm Casio",
+  "title": "Tà đạo Phần 1: Loại nhanh & Dò TABLE",
   "mode": "tadao",
   "rewardXp": 25,
   "rewardCoin": 25,
   "sections": [
     {
-      "heading": "⚡ Mẹo phủ định không bao giờ quên dấu =",
-      "content": "Cứ thấy dấu so sánh không có gạch dưới ($<, >$) thì khi phủ định phải <strong>đảo chiều VÀ thêm gạch dưới</strong> ($\\ge, \\le$). Ngược lại, có sẵn gạch dưới thì bỏ đi."
+      "heading": "⚡ Quy tắc 3 giây nhận diện mệnh đề",
+      "content": "Gặp câu hỏi \"Đâu là mệnh đề?\", quét mắt loại ngay 3 nhóm: (1) Có dấu <code>?</code> hoặc <code>!</code>; (2) Câu ra lệnh / nhờ vả; (3) Câu có ẩn $x, y, n$ mà <strong>không</strong> có kí hiệu $\\forall, \\exists$ đứng trước.",
+      "note": "Một câu khẳng định <strong>SAI</strong> (như \"$1 + 1 = 5$\") <strong>VẪN LÀ MỆNH ĐỀ</strong>. Rất nhiều bạn nhầm mệnh đề sai là \"không phải mệnh đề\"!"
     },
     {
-      "heading": "⚡ Bấm Casio kiểm tra mệnh đề chứa $n$ hoặc $x$",
-      "content": "Khi gặp câu hỏi dạng \"Mệnh đề $\\forall x \\in \\mathbb{R}, f(x) > 0$ đúng hay sai?\", dùng bảng giá trị TABLE để dò nhanh phản ví dụ thay vì giải tay.",
-      "casio": "MODE 8 (hoặc MENU 8) → Nhập f(x) → Start: -5, End: 5, Step: 0.5 → Nếu thấy 1 giá trị ≤ 0 là kết luận SAI ngay!"
+      "heading": "⚡ Bấm Casio đếm số nguyên làm P(x) đúng",
+      "content": "Khi gặp bất phương trình hoặc bài toán chia hết $P(n)$ trên đoạn nguyên $[a; b]$, dùng chế độ bảng giá trị để đếm ngay không cần giải tay.",
+      "casio": "fx-580VN X: MENU 8 → Nhập f(x) → Start: a, End: b, Step: 1 → Đếm số dòng thỏa mãn điều kiện đề bài."
     }
   ]
 }

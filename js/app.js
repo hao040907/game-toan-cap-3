@@ -45,7 +45,7 @@ const state = {
   currentGrade: null,
   mapData: null,
   nodeIndex: {},
-  activePath: ["start"], // Lộ trình đang đứng từ start lên trên
+  activePath: ["start"],
   isDashing: false
 };
 
@@ -62,7 +62,7 @@ function showToast(msg) {
   t.textContent = msg;
   t.classList.remove("hidden");
   clearTimeout(showToast._timer);
-  showToast._timer = setTimeout(() => t.classList.add("hidden"), 2300);
+  showToast._timer = setTimeout(() => t.classList.add("hidden"), 2500);
 }
 
 function renderMath(el) {
@@ -91,17 +91,33 @@ function yesterdayStr() {
   return `${d.getFullYear()}-${mm}-${dd}`;
 }
 
+function normalizeShortAns(str) {
+  return String(str ?? "")
+    .trim()
+    .replace(/\s+/g, "")
+    .replace(/,/g, ".");
+}
+
+function checkShortAnswer(userInput, acceptedList) {
+  const userNorm = normalizeShortAns(userInput);
+  if (!userNorm) return false;
+  const accepted = (Array.isArray(acceptedList) ? acceptedList : [acceptedList]).map(normalizeShortAns);
+  return accepted.includes(userNorm);
+}
+
 // ===== KHỞI TẠO SỰ KIỆN GIAO DIỆN =====
 function initUI() {
   $("preview-male").innerHTML = CHAR_SVG.male;
   $("preview-female").innerHTML = CHAR_SVG.female;
 
-  // Bật nhạc nền sau cú chạm đầu tiên của người chơi
-  document.addEventListener("pointerdown", () => {
-    if (state.profile && audio.bgmLevel > 0) audio.startBgm();
-  }, { once: true });
+  document.addEventListener(
+    "pointerdown",
+    () => {
+      if (state.profile && audio.bgmLevel > 0) audio.startBgm();
+    },
+    { once: true }
+  );
 
-  // Chuyển tab Đăng nhập / Đăng ký
   $("tab-login").onclick = () => switchAuthTab("login");
   $("tab-register").onclick = () => switchAuthTab("register");
 
@@ -115,7 +131,6 @@ function initUI() {
 
   $("auth-form").onsubmit = handleAuthSubmit;
 
-  // Chọn 3 lớp ở màn hình chính
   document.querySelectorAll(".class-card").forEach((card) => {
     card.onclick = () => {
       audio.playClick();
@@ -123,7 +138,6 @@ function initUI() {
     };
   });
 
-  // Thanh điều khiển bản đồ
   $("btn-back-home").onclick = () => {
     audio.playClick();
     renderHome();
@@ -131,7 +145,6 @@ function initUI() {
   };
   $("btn-dash-start").onclick = () => dashBackTo(0);
 
-  // Cài đặt âm lượng 10 mức
   $("btn-open-settings").onclick = () => {
     audio.playClick();
     $("modal-settings").classList.remove("hidden");
@@ -158,7 +171,6 @@ function initUI() {
     $("modal-settings").classList.add("hidden");
   };
 
-  // Đóng modal
   document.querySelectorAll(".close-modal").forEach((btn) => {
     btn.onclick = () => {
       audio.playClick();
@@ -202,7 +214,8 @@ async function handleAuthSubmit(e) {
         lastClass: null,
         currentNode: null,
         settings: { bgmVolume: 7, sfxVolume: 8 },
-        completedNodes: []
+        completedNodes: [],
+        examScores: {}
       };
       await setDoc(doc(db, "users", cred.user.uid), newProfile);
       state.profile = newProfile;
@@ -240,6 +253,8 @@ onAuthStateChanged(auth, async (user) => {
 
   if (snap.exists()) {
     state.profile = snap.data();
+    if (!state.profile.examScores) state.profile.examScores = {};
+    if (!state.profile.completedNodes) state.profile.completedNodes = [];
   } else {
     state.profile = {
       name: user.email.split("@")[0],
@@ -252,7 +267,8 @@ onAuthStateChanged(auth, async (user) => {
       lastClass: null,
       currentNode: null,
       settings: { bgmVolume: 7, sfxVolume: 8 },
-      completedNodes: []
+      completedNodes: [],
+      examScores: {}
     };
     await setDoc(ref, state.profile);
   }
@@ -313,7 +329,7 @@ function renderHome() {
 // ===== TẢI & DỰNG BẢN ĐỒ TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json`);
+    const res = await fetch(`data/map_${grade}.json?v=2`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -324,7 +340,6 @@ async function openGradeMap(grade) {
   state.currentGrade = grade;
   indexMapNodes(state.mapData.root, null);
 
-  // Nếu lần trước đang học ở lớp này thì đặt nhân vật đúng vị trí cũ
   const savedNode = state.profile.currentNode;
   if (state.profile.lastClass === grade && savedNode && state.nodeIndex[savedNode]) {
     state.activePath = buildPathToNode(savedNode);
@@ -332,7 +347,6 @@ async function openGradeMap(grade) {
     state.activePath = [state.mapData.root.id];
   }
 
-  // Lưu lớp gần nhất
   state.profile.lastClass = grade;
   state.profile.currentNode = state.activePath[state.activePath.length - 1];
   updateDoc(doc(db, "users", state.uid), {
@@ -401,7 +415,7 @@ function renderMap() {
     }
   });
 
-  // 1. Dựng các hàng đã đi qua từ dưới lên (Start -> HK -> Chương -> Bài -> Phần)
+  // 1. Các tầng đã đi qua từ dưới lên
   state.activePath.forEach((id, idx) => {
     const info = state.nodeIndex[id];
     const row = document.createElement("div");
@@ -410,18 +424,39 @@ function renderMap() {
     rowsEl.appendChild(row);
   });
 
-  // 2. Dựng nhánh con phía trên nút đang đứng
+  // 2. Các nhánh con phía trên nút đang đứng (hỗ trợ tách tầng theo tier/afterNode)
   const currentNode = state.nodeIndex[currentId].node;
 
   if (currentNode.children && currentNode.children.length > 0) {
-    const childRow = document.createElement("div");
-    childRow.className = "map-row";
-    currentNode.children.forEach((child) => {
-      childRow.appendChild(createNodeElement(child, false, null, currentId));
-    });
-    rowsEl.appendChild(childRow);
+    const normalChildren = currentNode.children.filter((c) => !c.tier || c.tier === 1);
+    const tier2Children = currentNode.children.filter((c) => c.tier === 2);
+    const tier3Children = currentNode.children.filter((c) => c.tier === 3);
+
+    if (normalChildren.length > 0) {
+      const r1 = document.createElement("div");
+      r1.className = "map-row";
+      normalChildren.forEach((child) => {
+        r1.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
+      });
+      rowsEl.appendChild(r1);
+    }
+    if (tier2Children.length > 0) {
+      const r2 = document.createElement("div");
+      r2.className = "map-row";
+      tier2Children.forEach((child) => {
+        r2.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
+      });
+      rowsEl.appendChild(r2);
+    }
+    if (tier3Children.length > 0) {
+      const r3 = document.createElement("div");
+      r3.className = "map-row";
+      tier3Children.forEach((child) => {
+        r3.appendChild(createNodeElement(child, false, null, child.afterNode || currentId));
+      });
+      rowsEl.appendChild(r3);
+    }
   } else if (currentNode.steps && currentNode.steps.length > 0) {
-    // Trong 1 Phần học: Lý thuyết -> Bài tập -> (Khó + Tà đạo) đi từ dưới lên
     const theory = currentNode.steps.find((s) => s.type === "theory");
     const exercise = currentNode.steps.find((s) => s.type === "exercise");
     const extras = currentNode.steps.filter((s) => s.type === "hard" || s.type === "tadao");
@@ -450,7 +485,6 @@ function renderMap() {
 
   requestAnimationFrame(() => {
     drawDashedLines();
-    // Cuộn lên đỉnh để thấy rõ các lựa chọn phía trên nhân vật
     $("map-scroll").scrollTop = 0;
   });
 }
@@ -468,7 +502,6 @@ function createNodeElement(node, isHere, ancestorIdx, connectFromId = null) {
   const ringBox = document.createElement("div");
   ringBox.className = "node-ring-box";
 
-  // Vòng tròn đa khóa sáng từng khúc (khi cần >= 2 khóa)
   if (lock.total >= 2) {
     ringBox.innerHTML = buildMultiLockRingSVG(lock.done, lock.total);
   }
@@ -476,7 +509,6 @@ function createNodeElement(node, isHere, ancestorIdx, connectFromId = null) {
   const btn = document.createElement("button");
   btn.className = "node-btn " + getNodeColorClass(node.type, done, lock.unlocked);
   btn.innerHTML = lock.unlocked ? getNodeIcon(node.type, done) : "🔒";
-
   btn.onclick = () => handleNodeClick(node, ancestorIdx, lock);
   ringBox.appendChild(btn);
 
@@ -522,7 +554,7 @@ function buildMultiLockRingSVG(done, total) {
 
 function getNodeColorClass(type, done, unlocked) {
   if (!unlocked) return "node-locked";
-  if (done && ["theory", "exercise", "hard", "tadao", "review"].includes(type)) {
+  if (done && ["theory", "exercise", "hard", "tadao", "review", "exam_pack"].includes(type)) {
     return "node-completed";
   }
   const map = {
@@ -532,13 +564,14 @@ function getNodeColorClass(type, done, unlocked) {
     exercise: "node-exercise",
     hard: "node-hard",
     tadao: "node-tadao",
-    review: "node-review"
+    review: "node-review",
+    exam_pack: "node-exam_pack"
   };
   return map[type] || "node-branch";
 }
 
 function getNodeIcon(type, done) {
-  if (done && ["theory", "exercise", "hard", "tadao", "review"].includes(type)) return "✓";
+  if (done && ["theory", "exercise", "hard", "tadao", "review", "exam_pack"].includes(type)) return "✓";
   const icons = {
     start: "🚩",
     branch: "📘",
@@ -546,12 +579,12 @@ function getNodeIcon(type, done) {
     exercise: "✏️",
     hard: "🔥",
     tadao: "⚡",
-    review: "🏆"
+    review: "🏆",
+    exam_pack: "📝"
   };
   return icons[type] || "⭐";
 }
 
-// Vẽ đường nét đứt nối các nút từ dưới lên
 function drawDashedLines() {
   const svg = $("map-lines");
   const stageRect = $("map-stage").getBoundingClientRect();
@@ -584,7 +617,7 @@ function drawDashedLines() {
   });
 }
 
-// ===== XỬ LÝ DI CHUYỂN LÊN & TỰ ĐỘNG LƯỚT LÙI VỀ =====
+// ===== XỬ LÝ DI CHUYỂN & LƯỚT LÙI =====
 async function handleNodeClick(node, ancestorIdx, lock) {
   if (state.isDashing) return;
 
@@ -592,21 +625,23 @@ async function handleNodeClick(node, ancestorIdx, lock) {
     audio.playWrong();
     showToast(
       lock.total >= 2
-        ? `Cần mở đủ ${lock.total} khóa (hiện có ${lock.done}/${lock.total}) để vào ôn tập!`
+        ? `Cần mở đủ ${lock.total} khóa (hiện có ${lock.done}/${lock.total}) để mở mục này!`
         : "Hãy hoàn thành ô phía dưới trước để mở khóa ô này!"
     );
     return;
   }
 
-  // Nếu bấm vào ô tổ tiên phía dưới -> tự động lướt lùi từng bước về ô đó
   if (ancestorIdx !== null && ancestorIdx < state.activePath.length - 1) {
     await dashBackTo(ancestorIdx);
     return;
   }
 
-  // Nếu là nhánh điều hướng (HK / Chương / Bài / Phần) -> đi lên 1 bước
   if (node.type === "branch" || node.type === "start") {
     if (state.activePath[state.activePath.length - 1] === node.id) return;
+    if ((!node.children || node.children.length === 0) && (!node.steps || node.steps.length === 0)) {
+      showToast("Nội dung phần này đang được biên soạn!");
+      return;
+    }
     audio.playClick();
     state.activePath.push(node.id);
     saveCurrentNode(node.id);
@@ -614,7 +649,6 @@ async function handleNodeClick(node, ancestorIdx, lock) {
     return;
   }
 
-  // Nếu là ô học tập / bài tập / khó / tà đạo / ôn tập -> tải file JSON riêng
   if (node.file) {
     audio.playClick();
     openContentFile(node);
@@ -631,7 +665,7 @@ async function dashBackTo(targetIndex) {
     state.activePath.pop();
     audio.playDash();
     renderMap();
-    await new Promise((r) => setTimeout(r, 220));
+    await new Promise((r) => setTimeout(r, 200));
   }
 
   saveCurrentNode(state.activePath[state.activePath.length - 1]);
@@ -643,10 +677,10 @@ function saveCurrentNode(nodeId) {
   updateDoc(doc(db, "users", state.uid), { currentNode: nodeId });
 }
 
-// ===== MỞ FILE JSON RIÊNG CỦA TỪNG Ô (LÝ THUYẾT / TÀ ĐẠO / BÀI TẬP) =====
+// ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(node.file);
+    const res = await fetch(`${node.file}?v=2`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -657,6 +691,10 @@ async function openContentFile(node) {
       renderTheoryView(node, data);
     } else if (data.mode === "quiz") {
       startQuizView(node, data);
+    } else if (data.mode === "exam_pack") {
+      renderExamPackMenu(node, data);
+    } else if (data.mode === "exam_343") {
+      startExam343View(node, data, null);
     }
   } catch {
     showToast("Chưa có file nội dung cho ô này (" + node.file + ")");
@@ -666,13 +704,16 @@ async function openContentFile(node) {
 function renderTheoryView(node, data) {
   const body = $("content-body");
   const isTadao = data.mode === "tadao";
-  body.innerHTML = data.sections
+  body.innerHTML = (data.sections || [])
     .map(
       (sec) => `
       <div class="${isTadao ? "tadao-card" : "theory-card"}">
         <h3 style="margin-bottom:6px;font-size:15px;">${sec.heading}</h3>
-        <p>${sec.content}</p>
-        ${sec.casio ? `<div class="casio-box">🧮 Casio: ${sec.casio}</div>` : ""}
+        <div>${sec.content}</div>
+        ${sec.table ? sec.table : ""}
+        ${sec.example ? `<div class="example-box"><strong>Ví dụ:</strong> ${sec.example}</div>` : ""}
+        ${sec.note ? `<div class="note-box">💡 <strong>Lưu ý:</strong> ${sec.note}</div>` : ""}
+        ${sec.casio ? `<div class="casio-box">🧮 <strong>Casio:</strong> ${sec.casio}</div>` : ""}
       </div>`
     )
     .join("");
@@ -690,18 +731,32 @@ function renderTheoryView(node, data) {
   };
 }
 
-// ===== BỘ LÀM BÀI TẬP (TRẮC NGHIỆM, ĐÚNG/SAI, TRẢ LỜI NGẮN) =====
+// ===== CHẾ ĐỘ BÀI TẬP THƯỜNG (TỪNG CÂU) =====
 function startQuizView(node, data) {
   let idx = 0;
   let score = 0;
   const questions = data.questions || [];
+
+  function diffBadgeHtml(diff) {
+    if (!diff) return "";
+    const map = {
+      easy: ["Dễ", "diff-easy"],
+      medium: ["Vừa", "diff-medium"],
+      hard: ["Khó", "diff-hard"]
+    };
+    const [label, cls] = map[diff] || [diff, "diff-medium"];
+    return `<span class="diff-badge ${cls}">${label}</span>`;
+  }
 
   function renderQuestion() {
     const q = questions[idx];
     const body = $("content-body");
     const footer = $("content-footer");
 
-    let html = `<div class="quiz-progress">Câu ${idx + 1} / ${questions.length}</div>`;
+    let html = `<div class="quiz-top-meta">
+      <div class="quiz-progress">Câu ${idx + 1} / ${questions.length}</div>
+      ${diffBadgeHtml(q.difficulty)}
+    </div>`;
     html += `<div class="quiz-question">${q.prompt}</div>`;
 
     if (q.type === "mcq") {
@@ -722,7 +777,7 @@ function startQuizView(node, data) {
         )
         .join("");
     } else if (q.type === "short_answer") {
-      html += `<input type="text" id="short-ans-input" class="short-input" placeholder="Nhập kết quả..." autocomplete="off" />`;
+      html += `<input type="text" id="short-ans-input" class="short-input" placeholder="Nhập kết quả (VD: 2 hoặc 1,5)..." autocomplete="off" />`;
     }
 
     html += `<div id="quiz-feedback"></div>`;
@@ -781,12 +836,9 @@ function startQuizView(node, data) {
         });
         isRight = allOk;
       } else if (q.type === "short_answer") {
-        const raw = $("short-ans-input").value.trim().replace(",", ".");
-        if (!raw) return showToast("Hãy nhập kết quả của bạn!");
-        const accepted = (Array.isArray(q.answer) ? q.answer : [q.answer]).map((a) =>
-          String(a).trim().replace(",", ".")
-        );
-        isRight = accepted.includes(raw);
+        const raw = $("short-ans-input").value;
+        if (!raw.trim()) return showToast("Hãy nhập kết quả của bạn!");
+        isRight = checkShortAnswer(raw, q.answer);
         $("short-ans-input").disabled = true;
       }
 
@@ -799,7 +851,11 @@ function startQuizView(node, data) {
 
       const fb = $("quiz-feedback");
       fb.className = "feedback-box " + (isRight ? "ok" : "fail");
-      fb.innerHTML = `<strong>${isRight ? "Chính xác!" : "Chưa đúng rồi!"}</strong><br/>${q.explanation || ""}`;
+      const ansHint =
+        !isRight && q.type === "short_answer"
+          ? `<br/><strong>Đáp án đúng:</strong> ${Array.isArray(q.answer) ? q.answer[0] : q.answer}`
+          : "";
+      fb.innerHTML = `<strong>${isRight ? "Chính xác!" : "Chưa đúng rồi!"}</strong>${ansHint}<br/>${q.explanation || ""}`;
       renderMath(fb);
 
       footer.innerHTML = `<button id="btn-next-q" class="btn-green full-width">${
@@ -851,7 +907,409 @@ function startQuizView(node, data) {
   renderQuestion();
 }
 
-// ===== LƯU TIẾN ĐỘ, XP, LV, COIN, STREAK LÊN FIREBASE =====
+// ===== CHẾ ĐỘ BỘ ĐỀ ÔN TẬP THÊM (5 ĐỀ BÀI / 10 ĐỀ CHƯƠNG - FORM 3-4-3) =====
+function renderExamPackMenu(node, packData) {
+  $("content-title").textContent = packData.title || node.title;
+  const scores = state.profile.examScores || {};
+  const body = $("content-body");
+
+  const exams = packData.exams || [];
+  const passedCount = exams.filter((ex) => (scores[ex.id] || 0) >= 6).length;
+
+  let html = `
+    <div class="exam-pack-intro">
+      <strong>Cấu trúc chuẩn 3 – 4 – 3 (Thang 10 điểm):</strong><br/>
+      • Phần I: 12 câu Trắc nghiệm (3,0 điểm)<br/>
+      • Phần II: 4 câu Đúng/Sai (4,0 điểm — chấm lũy tiến 0,1 / 0,25 / 0,5 / 1,0)<br/>
+      • Phần III: 6 câu Trả lời ngắn (3,0 điểm — chú ý kỹ yêu cầu làm tròn!)<br/>
+      <strong>Tiến độ của bạn:</strong> ${passedCount} / ${exams.length} đề đạt (≥ 6,0 điểm)
+    </div>
+  `;
+
+  html += exams
+    .map((ex, i) => {
+      const best = scores[ex.id];
+      const hasDone = best !== undefined;
+      const passed = hasDone && best >= 6;
+      return `
+      <div class="exam-card ${passed ? "passed" : ""}" data-exam-idx="${i}">
+        <div>
+          <div class="exam-card-title">${ex.title}</div>
+          <div class="exam-card-sub">${ex.subtitle || "22 câu • Form 3 – 4 – 3"}</div>
+        </div>
+        <div class="exam-score-pill">${hasDone ? `${best.toFixed(2)} đ` : "Làm đề →"}</div>
+      </div>`;
+    })
+    .join("");
+
+  body.innerHTML = html;
+  $("content-footer").innerHTML = `<button id="btn-close-pack" class="btn-outline full-width">Quay lại bản đồ</button>`;
+  $("btn-close-pack").onclick = () => {
+    audio.playClick();
+    $("modal-content").classList.add("hidden");
+  };
+
+  body.querySelectorAll(".exam-card").forEach((card) => {
+    card.onclick = async () => {
+      audio.playClick();
+      const exMeta = exams[Number(card.dataset.examIdx)];
+      try {
+        const res = await fetch(`${exMeta.file}?v=2`);
+        if (!res.ok) throw new Error();
+        const examData = await res.json();
+        startExam343View(node, examData, packData);
+      } catch {
+        showToast("Không tải được file đề thi: " + exMeta.file);
+      }
+    };
+  });
+}
+
+function startExam343View(packNode, examData, packData) {
+  const questions = examData.questions || [];
+  let idx = 0;
+  let submitted = false;
+  const userAnswers = {}; // key: idx -> number | {0:bool,...} | string
+  let gradingResult = null;
+
+  $("content-title").textContent = examData.title || "Đề thi Form 3 – 4 – 3";
+
+  function isAnswered(qIdx) {
+    const q = questions[qIdx];
+    const ans = userAnswers[qIdx];
+    if (q.type === "mcq") return ans !== undefined;
+    if (q.type === "true_false") {
+      return ans && Object.keys(ans).length === q.statements.length;
+    }
+    if (q.type === "short_answer") return typeof ans === "string" && ans.trim().length > 0;
+    return false;
+  }
+
+  function gradeExam() {
+    let p1 = 0;
+    let p2 = 0;
+    let p3 = 0;
+    const details = [];
+
+    questions.forEach((q, i) => {
+      const ans = userAnswers[i];
+      if (q.type === "mcq") {
+        const ok = ans === q.answer;
+        const pts = ok ? 0.25 : 0;
+        p1 += pts;
+        details.push({ pts, max: 0.25, status: ok ? "ok" : "fail" });
+      } else if (q.type === "true_false") {
+        let rightCount = 0;
+        q.statements.forEach((st, si) => {
+          if (ans && ans[si] === st.answer) rightCount++;
+        });
+        const table = [0, 0.1, 0.25, 0.5, 1.0];
+        const pts = table[rightCount] || 0;
+        p2 += pts;
+        const status = rightCount === 4 ? "ok" : rightCount === 0 ? "fail" : "part";
+        details.push({ pts, max: 1.0, rightCount, status });
+      } else if (q.type === "short_answer") {
+        const ok = checkShortAnswer(ans || "", q.answer);
+        const pts = ok ? 0.5 : 0;
+        p3 += pts;
+        details.push({ pts, max: 0.5, status: ok ? "ok" : "fail" });
+      }
+    });
+
+    const total = Math.round((p1 + p2 + p3) * 100) / 100;
+    return {
+      p1: Math.round(p1 * 100) / 100,
+      p2: Math.round(p2 * 100) / 100,
+      p3: Math.round(p3 * 100) / 100,
+      total,
+      details
+    };
+  }
+
+  function partBannerText(q) {
+    if (q.part === 1 || q.type === "mcq") return "PHẦN I: Trắc nghiệm 4 đáp án (0,25 đ/câu • Tối đa 3,0 đ)";
+    if (q.part === 2 || q.type === "true_false") return "PHẦN II: Đúng / Sai 4 ý (0,1 – 0,25 – 0,5 – 1,0 đ • Tối đa 4,0 đ)";
+    return "PHẦN III: Trả lời ngắn (0,5 đ/câu • Tối đa 3,0 đ)";
+  }
+
+  function renderExamQuestion() {
+    const q = questions[idx];
+    const body = $("content-body");
+    const footer = $("content-footer");
+
+    // Navigator 1..22
+    const navHtml = `<div class="exam-nav">
+      ${questions
+        .map((_, i) => {
+          let cls = "nav-dot";
+          if (i === idx) cls += " current";
+          else if (submitted) {
+            const st = gradingResult.details[i].status;
+            cls += st === "ok" ? " rev-ok" : st === "part" ? " rev-part" : " rev-fail";
+          } else if (isAnswered(i)) {
+            cls += " answered";
+          }
+          return `<button type="button" class="${cls}" data-jump="${i}">${i + 1}</button>`;
+        })
+        .join("")}
+    </div>`;
+
+    let html = navHtml;
+    html += `<div class="exam-part-banner">${partBannerText(q)}</div>`;
+    html += `<div class="quiz-question">Câu ${idx + 1}: ${q.prompt}</div>`;
+
+    const curAns = userAnswers[idx];
+
+    if (q.type === "mcq") {
+      html += q.options
+        .map((opt, i) => {
+          let cls = "option-btn";
+          if (!submitted) {
+            if (curAns === i) cls += " selected";
+          } else {
+            if (i === q.answer) cls += " correct";
+            else if (curAns === i) cls += " wrong";
+          }
+          return `<button class="${cls}" data-idx="${i}" ${submitted ? "disabled" : ""}>${opt}</button>`;
+        })
+        .join("");
+    } else if (q.type === "true_false") {
+      const picked = curAns || {};
+      html += q.statements
+        .map((st, si) => {
+          const val = picked[si];
+          const clsT = !submitted
+            ? val === true ? "selected" : ""
+            : st.answer === true ? "correct" : val === true ? "wrong" : "";
+          const clsF = !submitted
+            ? val === false ? "selected" : ""
+            : st.answer === false ? "correct" : val === false ? "wrong" : "";
+          return `
+          <div class="tf-row">
+            <div>${st.text}</div>
+            <div class="tf-actions">
+              <button type="button" class="tf-btn ${clsT}" data-st="${si}" data-val="true" ${submitted ? "disabled" : ""}>Đúng</button>
+              <button type="button" class="tf-btn ${clsF}" data-st="${si}" data-val="false" ${submitted ? "disabled" : ""}>Sai</button>
+            </div>
+          </div>`;
+        })
+        .join("");
+    } else if (q.type === "short_answer") {
+      html += `<input type="text" id="exam-short-input" class="short-input"
+        value="${(curAns || "").replace(/"/g, "&quot;")}"
+        placeholder="Nhập số kết quả..." autocomplete="off" ${submitted ? "disabled" : ""} />`;
+    }
+
+    if (submitted) {
+      const d = gradingResult.details[idx];
+      const okClass = d.status === "ok" ? "ok" : "fail";
+      const ansLine =
+        q.type === "short_answer"
+          ? `<br/><strong>Đáp án chuẩn:</strong> ${Array.isArray(q.answer) ? q.answer[0] : q.answer}`
+          : "";
+      html += `<div class="feedback-box ${okClass}">
+        <strong>Điểm câu này: ${d.pts} / ${d.max} đ</strong>${ansLine}<br/>
+        ${q.explanation || ""}
+      </div>`;
+    }
+
+    body.innerHTML = html;
+    renderMath(body);
+
+    // Gắn sự kiện Navigator
+    body.querySelectorAll(".nav-dot").forEach((b) => {
+      b.onclick = () => {
+        audio.playClick();
+        idx = Number(b.dataset.jump);
+        renderExamQuestion();
+      };
+    });
+
+    if (!submitted) {
+      body.querySelectorAll(".option-btn").forEach((btn) => {
+        btn.onclick = () => {
+          audio.playClick();
+          userAnswers[idx] = Number(btn.dataset.idx);
+          renderExamQuestion();
+        };
+      });
+
+      body.querySelectorAll(".tf-btn").forEach((btn) => {
+        btn.onclick = () => {
+          audio.playClick();
+          if (!userAnswers[idx]) userAnswers[idx] = {};
+          userAnswers[idx][Number(btn.dataset.st)] = btn.dataset.val === "true";
+          renderExamQuestion();
+        };
+      });
+
+      const shortEl = $("exam-short-input");
+      if (shortEl) {
+        shortEl.oninput = (e) => {
+          userAnswers[idx] = e.target.value;
+          const dot = body.querySelector(`.nav-dot[data-jump="${idx}"]`);
+          if (dot && e.target.value.trim()) dot.classList.add("answered");
+        };
+      }
+
+      const answeredCount = questions.filter((_, i) => isAnswered(i)).length;
+      footer.innerHTML = `
+        <div class="exam-footer-row">
+          <button id="btn-ex-prev" class="btn-outline" ${idx === 0 ? "disabled" : ""}>← Trước</button>
+          <button id="btn-ex-next" class="btn-outline" ${idx === questions.length - 1 ? "disabled" : ""}>Sau →</button>
+          <button id="btn-ex-submit" class="btn-green">Nộp (${answeredCount}/${questions.length})</button>
+        </div>
+      `;
+
+      $("btn-ex-prev").onclick = () => {
+        if (idx > 0) {
+          audio.playClick();
+          idx--;
+          renderExamQuestion();
+        }
+      };
+      $("btn-ex-next").onclick = () => {
+        if (idx < questions.length - 1) {
+          audio.playClick();
+          idx++;
+          renderExamQuestion();
+        }
+      };
+      $("btn-ex-submit").onclick = async () => {
+        const missing = questions.length - questions.filter((_, i) => isAnswered(i)).length;
+        if (missing > 0 && !confirm(`Bạn còn ${missing} câu chưa điền đủ. Vẫn nộp bài chứ?`)) {
+          return;
+        }
+        submitted = true;
+        gradingResult = gradeExam();
+        await saveExamOutcome(packNode, examData, gradingResult);
+        renderExamSummary();
+      };
+    } else {
+      footer.innerHTML = `
+        <div class="exam-footer-row">
+          <button id="btn-ex-prev" class="btn-outline" ${idx === 0 ? "disabled" : ""}>← Trước</button>
+          <button id="btn-ex-summary" class="btn-primary" style="margin-top:0">Bảng điểm</button>
+          <button id="btn-ex-next" class="btn-outline" ${idx === questions.length - 1 ? "disabled" : ""}>Sau →</button>
+        </div>
+      `;
+      $("btn-ex-prev").onclick = () => {
+        if (idx > 0) {
+          audio.playClick();
+          idx--;
+          renderExamQuestion();
+        }
+      };
+      $("btn-ex-next").onclick = () => {
+        if (idx < questions.length - 1) {
+          audio.playClick();
+          idx++;
+          renderExamQuestion();
+        }
+      };
+      $("btn-ex-summary").onclick = () => {
+        audio.playClick();
+        renderExamSummary();
+      };
+    }
+  }
+
+  function renderExamSummary() {
+    const r = gradingResult;
+    const passed = r.total >= 6.0;
+    const body = $("content-body");
+    const footer = $("content-footer");
+
+    body.innerHTML = `
+      <div style="text-align:center;padding:12px 4px;">
+        <div style="font-size:48px;">${passed ? "🏆" : "📝"}</div>
+        <h2 style="margin-top:4px;">${passed ? "Đạt yêu cầu!" : "Chưa đạt (cần ≥ 6,0 đ)"}</h2>
+        <div style="font-size:34px;font-weight:900;color:${passed ? "#16a34a" : "#dc2626"};margin:6px 0;">
+          ${r.total.toFixed(2)} / 10,00
+        </div>
+        <div class="score-summary-grid">
+          <div class="score-box"><strong>${r.p1.toFixed(2)}/3</strong><span>Phần I (TN)</span></div>
+          <div class="score-box"><strong>${r.p2.toFixed(2)}/4</strong><span>Phần II (Đ/S)</span></div>
+          <div class="score-box"><strong>${r.p3.toFixed(2)}/3</strong><span>Phần III (TLN)</span></div>
+        </div>
+        <p style="font-size:13px;color:#64748b;">
+          Bấm <strong>Xem giải chi tiết</strong> để kiểm tra lại đáp án, bẫy làm tròn và lời giải của từng câu trong đề.
+        </p>
+      </div>
+    `;
+
+    footer.innerHTML = `
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button id="btn-review-detail" class="btn-primary" style="margin-top:0">Xem giải chi tiết</button>
+        <button id="btn-back-pack" class="btn-green">${packData ? "Danh sách 5 đề" : "Hoàn tất"}</button>
+      </div>
+    `;
+
+    $("btn-review-detail").onclick = () => {
+      audio.playClick();
+      idx = 0;
+      renderExamQuestion();
+    };
+    $("btn-back-pack").onclick = () => {
+      audio.playClick();
+      if (packData) renderExamPackMenu(packNode, packData);
+      else $("modal-content").classList.add("hidden");
+    };
+  }
+
+  renderExamQuestion();
+}
+
+async function saveExamOutcome(packNode, examData, result) {
+  const p = state.profile;
+  if (!p.examScores) p.examScores = {};
+  const examId = examData.id || packNode.id;
+  const prevBest = p.examScores[examId] ?? -1;
+  const isNewBest = result.total > prevBest;
+  if (isNewBest) p.examScores[examId] = result.total;
+
+  const passed = result.total >= 6.0;
+  let addXp = passed ? (examData.rewardXp || 60) : 15;
+  let addCoin = passed ? (examData.rewardCoin || 45) : 5;
+
+  if (prevBest >= 6.0) {
+    addXp = Math.round(addXp * 0.35);
+    addCoin = Math.round(addCoin * 0.35);
+  }
+
+  if (passed && !isCompleted(packNode.id)) {
+    p.completedNodes = [...(p.completedNodes || []), packNode.id];
+  }
+
+  p.xp += addXp;
+  p.level = Math.floor(p.xp / 100) + 1;
+  p.coin += addCoin;
+
+  const today = todayStr();
+  if (p.lastStudyDate !== today) {
+    p.streak = p.lastStudyDate === yesterdayStr() ? p.streak + 1 : 1;
+    p.lastStudyDate = today;
+  }
+
+  if (passed) audio.playWin();
+  else audio.playWrong();
+
+  renderHUD();
+  renderMap();
+  showToast(`Đạt ${result.total.toFixed(2)} đ • +${addXp} XP • +${addCoin} Coin`);
+
+  await updateDoc(doc(db, "users", state.uid), {
+    xp: p.xp,
+    level: p.level,
+    coin: p.coin,
+    streak: p.streak,
+    lastStudyDate: p.lastStudyDate,
+    completedNodes: p.completedNodes,
+    examScores: p.examScores
+  });
+}
+
+// ===== LƯU TIẾN ĐỘ BÀI HỌC THƯỜNG =====
 async function completeNode(nodeId, addXp, addCoin) {
   audio.playWin();
   const p = state.profile;
@@ -860,7 +1318,6 @@ async function completeNode(nodeId, addXp, addCoin) {
   if (!alreadyDone) {
     p.completedNodes = [...(p.completedNodes || []), nodeId];
   } else {
-    // Ôn lại vẫn thưởng nhẹ 30%
     addXp = Math.max(5, Math.round(addXp * 0.3));
     addCoin = Math.max(2, Math.round(addCoin * 0.3));
   }
@@ -869,7 +1326,6 @@ async function completeNode(nodeId, addXp, addCoin) {
   p.level = Math.floor(p.xp / 100) + 1;
   p.coin += addCoin;
 
-  // Cập nhật chuỗi ngày học (Streak)
   const today = todayStr();
   if (p.lastStudyDate !== today) {
     p.streak = p.lastStudyDate === yesterdayStr() ? p.streak + 1 : 1;

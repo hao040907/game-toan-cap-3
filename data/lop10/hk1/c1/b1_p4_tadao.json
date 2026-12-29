@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 4: Casio dò phản ví dụ & BPT bậc 2",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 25,
+  "sections": [
+    {
+      "heading": "⚡ Bấm Casio tìm phản ví dụ cho $\\forall$ trong 5 giây",
+      "content": "Gặp mệnh đề $\\forall x \\in \\mathbb{R}, f(x) > 0$ hoặc $\\forall n \\in \\mathbb{N}, f(n)$ nguyên tố, đừng vội chứng minh tay — hãy bấm máy kiểm tra trước!",
+      "casio": "fx-580VN X: MENU A → 2 (BPT bậc 2) → Chọn chiều > 0 → Nhập a, b, c. Nếu máy hiện 'All Real Numbers' ⇒ Mệnh đề ∀ ĐÚNG! Nếu hiện khoảng nghiệm hạn chế ⇒ SAI ngay!"
+    },
+    {
+      "heading": "⚡ Bẫy tập số $\\mathbb{N}, \\mathbb{N}^*, \\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}$",
+      "content": "Luôn liếc mắt xem biến thuộc tập nào:<br/>• $x \\in \\mathbb{R}$: hay bẫy số $x = 0$ hoặc số phân số $x = 0{,}5$ (lúc đó $x^2 < x$!).<br/>• $n \\in \\mathbb{N}$: <strong>CÓ số $0$</strong>, còn $\\mathbb{N}^*$ thì KHÔNG có số $0$.<br/>• $x \\in \\mathbb{Q}$: các nghiệm $\\sqrt{2}, \\sqrt{3}, \\pi$ đều KHÔNG thuộc $\\mathbb{Q}$."
+    }
+  ]
+}

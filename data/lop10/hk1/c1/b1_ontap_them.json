@@ -1,0 +1,36 @@
+{
+  "title": "Ôn tập thêm Bài 1 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "exams": [
+    {
+      "id": "l10_c1_b1_de1",
+      "title": "Đề số 1 — Chuẩn nền tảng",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ)",
+      "file": "data/lop10/hk1/c1/b1_de1.json"
+    },
+    {
+      "id": "l10_c1_b1_de2",
+      "title": "Đề số 2 — Bẫy phủ định & điều kiện",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ)",
+      "file": "data/lop10/hk1/c1/b1_de2.json"
+    },
+    {
+      "id": "l10_c1_b1_de3",
+      "title": "Đề số 3 — Lượng từ ∀, ∃ & Số học",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ)",
+      "file": "data/lop10/hk1/c1/b1_de3.json"
+    },
+    {
+      "id": "l10_c1_b1_de4",
+      "title": "Đề số 4 — Tham số & Ứng dụng hình học",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ)",
+      "file": "data/lop10/hk1/c1/b1_de4.json"
+    },
+    {
+      "id": "l10_c1_b1_de5",
+      "title": "Đề số 5 — Tổng lực & Bẫy tâm lý",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ)",
+      "file": "data/lop10/hk1/c1/b1_de5.json"
+    }
+  ]
+}

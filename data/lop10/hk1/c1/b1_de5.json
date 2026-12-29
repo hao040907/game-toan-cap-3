@@ -1,0 +1,315 @@
+{
+  "id": "l10_c1_b1_de5",
+  "title": "Bài 1 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "rewardXp": 70,
+  "rewardCoin": 55,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong các phát biểu sau, phát biểu nào là một <strong>mệnh đề toán học SAI</strong>?",
+      "options": [
+        "A. Tổng ba góc trong một tam giác bằng $180^\\circ$.",
+        "B. $x^2 + 1 > 0$.",
+        "C. Số $91$ là số nguyên tố.",
+        "D. Mọi số chia hết cho $4$ đều là số chẵn."
+      ],
+      "answer": 2,
+      "explanation": "B là mệnh đề chứa biến; A và D đúng; C là mệnh đề SAI vì $91 = 7 \\times 13$ (hợp số)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"Có ít nhất một số tự nhiên $n$ sao cho $n^2 = 2n$\". Phủ định của $P$ là:",
+      "options": [
+        "A. $\\forall n \\in \\mathbb{N}, n^2 \\ne 2n$",
+        "B. $\\exists n \\in \\mathbb{N}, n^2 \\ne 2n$",
+        "C. $\\forall n \\in \\mathbb{N}, n^2 > 2n$",
+        "D. $\\forall n \\in \\mathbb{Z}, n^2 \\ne 2n$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi \"Có ít nhất một\" ($\\exists$) thành \"Với mọi\" ($\\forall$), giữ nguyên tập $\\mathbb{N}$, đổi $=$ thành $\\ne$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x > -1 \\Rightarrow x^2 > 1$",
+        "B. $\\forall x \\in \\mathbb{R}, |x| > 2 \\Rightarrow x > 2$",
+        "C. $\\forall x \\in \\mathbb{R}, x < -2 \\Rightarrow x^2 > 4$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 < 4 \\Rightarrow x < 2$ và $x > 0$"
+      ],
+      "answer": 2,
+      "explanation": "Nếu $x < -2$ thì $-x > 2 > 0 \\Rightarrow x^2 = (-x)^2 > 4$ (Đúng). A sai tại $x=0$; B sai tại $x=-3$; D sai tại $x=-1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P$: \"Nếu $a^2 + b^2 = 0$ thì $a = 0$ và $b = 0$\" ($a, b \\in \\mathbb{R}$). Phát biểu nào <strong>SAI</strong>?",
+      "options": [
+        "A. Mệnh đề $P$ đúng.",
+        "B. Mệnh đề đảo của $P$ đúng.",
+        "C. Phủ định của kết luận là \"$a \\ne 0$ và $b \\ne 0$\".",
+        "D. $a^2 + b^2 = 0$ là điều kiện cần và đủ để $a = 0$ và $b = 0$."
+      ],
+      "answer": 2,
+      "explanation": "Phủ định của \"$a = 0$ VÀ $b = 0$\" phải là \"$a \\ne 0$ HOẶC $b \\ne 0$\"! Vậy C sai."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$3 + 5 = 9$\" và $Q$: \"$\\pi > 4$\". Khẳng định nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P \\Rightarrow Q$ sai.",
+        "B. $Q \\Rightarrow P$ sai.",
+        "C. $P \\Leftrightarrow Q$ đúng.",
+        "D. $\\overline{P} \\Rightarrow Q$ đúng."
+      ],
+      "answer": 2,
+      "explanation": "$P$ sai và $Q$ sai nên cả $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều đúng $\\Rightarrow P \\Leftrightarrow Q$ ĐÚNG! (D sai vì $\\overline{P}$ đúng mà $Q$ sai)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. $\\forall n \\in \\mathbb{N}, n^2 + 3n + 2$ chia hết cho $2$.",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 - 3x + 2 < 0$.",
+        "C. $\\forall x \\in \\mathbb{R}, (x + 2)^2 > 0$.",
+        "D. $\\exists n \\in \\mathbb{N}, n^3 = n$."
+      ],
+      "answer": 2,
+      "explanation": "C sai ngay tại $x = -2$ vì $(-2+2)^2 = 0$ không lớn hơn hẳn $0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với $n \\in \\mathbb{N}$, mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $n$ chia hết cho $4$ và $6 \\Leftrightarrow n$ chia hết cho $24$.",
+        "B. $n$ chia hết cho $4$ và $6 \\Leftrightarrow n$ chia hết cho $12$.",
+        "C. $n$ chia hết cho $6 \\Rightarrow n$ chia hết cho $4$.",
+        "D. $n$ chia hết cho $2$ hoặc $3 \\Leftrightarrow n$ chia hết cho $6$."
+      ],
+      "answer": 1,
+      "explanation": "$\\text{BCNN}(4, 6) = 12$, nên chia hết đồng thời cho $4$ và $6$ tương đương chia hết cho $12$ (A sai với $n = 12$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của câu \"Trong lớp có đúng một bạn đạt điểm $10$\" là:",
+      "options": [
+        "A. Trong lớp không có bạn nào đạt điểm $10$.",
+        "B. Trong lớp có ít nhất hai bạn đạt điểm $10$.",
+        "C. Trong lớp không có bạn nào hoặc có ít nhất hai bạn đạt điểm $10$.",
+        "D. Trong lớp mọi bạn đều không đạt điểm $10$."
+      ],
+      "answer": 2,
+      "explanation": "Số bạn đạt điểm 10 là $k \\in \\mathbb{N}$. Phủ định của $k = 1$ là $k = 0$ hoặc $k \\ge 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$\\forall x \\in \\mathbb{R}, x^2 + 1 \\ge 2x$\". Nhận xét nào đúng?",
+      "options": [
+        "A. $P$ sai vì tại $x = 1$ hai vế bằng nhau.",
+        "B. $P$ đúng vì $(x - 1)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$.",
+        "C. $\\overline{P}$: \"$\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 2x$\" và $\\overline{P}$ sai.",
+        "D. $P$ chỉ đúng với $x > 0$."
+      ],
+      "answer": 1,
+      "explanation": "$x^2 + 1 - 2x = (x-1)^2 \\ge 0, \\forall x \\in \\mathbb{R}$ nên $P$ đúng (dấu $\\ge$ cho phép dấu bằng)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm tất cả các giá trị thực của $a$ để mệnh đề \"$\\exists x \\in \\mathbb{R}, a x^2 + 1 = 0$\" là mệnh đề <strong>ĐÚNG</strong>.",
+      "options": [
+        "A. $a < 0$",
+        "B. $a \\le 0$",
+        "C. $a \\ne 0$",
+        "D. $a > 0$"
+      ],
+      "answer": 0,
+      "explanation": "Nếu $a = 0$: $1 = 0$ (vô nghiệm). Nếu $a > 0$: $ax^2 + 1 \\ge 1 > 0$ (vô nghiệm). Nếu $a < 0$: $x^2 = -\\frac{1}{a} > 0$ có nghiệm thực."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, \\forall y \\in \\mathbb{R}, x^2 + y^2 > 0$.",
+        "B. $\\forall x \\in \\mathbb{R}, \\exists y \\in \\mathbb{R}, x + y = 0$.",
+        "C. $\\exists x \\in \\mathbb{R}, \\forall y \\in \\mathbb{R}, x + y = 0$.",
+        "D. $\\exists x \\in \\mathbb{Z}, 2x + 1 = 4$."
+      ],
+      "answer": 1,
+      "explanation": "B đúng: với mỗi số thực $x$, luôn tồn tại số đối $y = -x \\in \\mathbb{R}$ sao cho $x + y = 0$. A sai tại $x=y=0$; C sai vì không có một $x$ cố định nào cộng với MỌI $y$ đều ra $0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề chứa biến $P(n)$: \"$n^2$ là số lẻ\" và $Q(n)$: \"$n$ là số lẻ\" ($n \\in \\mathbb{Z}$). Khẳng định nào đúng?",
+      "options": [
+        "A. $P(n) \\Rightarrow Q(n)$ sai.",
+        "B. $Q(n) \\Rightarrow P(n)$ sai.",
+        "C. $P(n) \\Leftrightarrow Q(n)$ đúng với mọi $n \\in \\mathbb{Z}$.",
+        "D. $P(n)$ chỉ là điều kiện cần để có $Q(n)$."
+      ],
+      "answer": 2,
+      "explanation": "Bình phương số chẵn là số chẵn, bình phương số lẻ là số lẻ $\\Rightarrow n^2$ lẻ $\\Leftrightarrow n$ lẻ."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các mệnh đề sau (cẩn thận bẫy logic!):",
+      "statements": [
+        {
+          "text": "a) Nếu $P$ đúng và $Q$ sai thì mệnh đề $\\overline{P} \\Rightarrow Q$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Nếu $P$ đúng và $Q$ sai thì mệnh đề $P \\Rightarrow \\overline{Q}$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) Mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 + x + 1 > 0$\" và phủ định của nó đều có thể sai.",
+          "answer": false
+        },
+        {
+          "text": "d) Nếu $P \\Rightarrow Q$ đúng và $Q \\Rightarrow R$ đúng thì $P \\Rightarrow R$ đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) $\\overline{P}$ sai nên $\\overline{P} \\Rightarrow Q$ ĐÚNG. b) $\\overline{Q}$ đúng nên $P \\Rightarrow \\overline{Q}$ ĐÚNG. c) Trong hai mệnh đề $A$ và $\\overline{A}$ luôn có đúng 1 đúng, 1 sai. d) Tính chất bắc cầu đúng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(n)$: \"$n^2 + 5n + 6$ chia hết cho $6$\" với $n \\in \\mathbb{N}$.",
+      "statements": [
+        {
+          "text": "a) $P(0)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(1)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) $P(2)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "d) Mệnh đề \"$\\forall n \\in \\mathbb{N}, P(n)$\" là mệnh đề đúng.",
+          "answer": false
+        }
+      ],
+      "explanation": "$n^2+5n+6 = (n+2)(n+3)$. Tại $n=0$: $6 \\vdots 6$ (Đ); $n=1$: $12 \\vdots 6$ (Đ); $n=2$: $4\\cdot 5 = 20 \\not\\vdots 6$ (S) $\\Rightarrow \\forall$ sai."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $A(m)$: \"$\\forall x \\in \\mathbb{R}, mx^2 - 2x + 1 > 0$\". (Chú ý trường hợp $m = 0$!)",
+      "statements": [
+        {
+          "text": "a) Khi $m = 0$, $A(0)$ trở thành \"$\\forall x \\in \\mathbb{R}, -2x + 1 > 0$\" và là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m = 1$, $A(1)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) Khi $m = 2$, $A(2)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "d) $A(m)$ đúng khi và chỉ khi $m > 1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Khi $m=1$: $(x-1)^2 > 0$ sai tại $x=1$. Khi $m > 0$ và $\\Delta' = 1 - m < 0 \\Leftrightarrow m > 1$ thì $A(m)$ đúng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các nhận định về tập số và bất đẳng thức:",
+      "statements": [
+        {
+          "text": "a) $\\exists x \\in \\mathbb{R}, x^2 < x^3 < x$ là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\forall x \\in \\mathbb{R}, x > 0 \\Rightarrow x + \\frac{1}{x} \\ge 2$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) Phủ định của \"$\\forall x \\in \\mathbb{R}, x > 0 \\Rightarrow x + \\frac{1}{x} \\ge 2$\" là \"$\\exists x \\in \\mathbb{R}, x > 0$ và $x + \\frac{1}{x} < 2$\".",
+          "answer": true
+        },
+        {
+          "text": "d) $\\forall x \\in \\mathbb{N}^*, \\frac{1}{x} \\le 1$ là mệnh đề đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Nếu $x^2 < x$ thì $0 < x < 1$, khi đó $x^3 < x^2$, không thể có $x^2 < x^3$ nên a là mệnh đề sai $\\Rightarrow$ nhận định nói sai là ĐÚNG! b) BĐT AM-GM. c) Phủ định của $P \\Rightarrow Q$ là ($P$ và $\\overline{Q}$). d) $x \\ge 1 \\Rightarrow 1/x \\le 1$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $x$ thuộc đoạn $[-4; 4]$ sao cho mệnh đề chứa biến \"$x^2 - 3x - 4 \\le 0$\" đúng?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$-1 \\le x \\le 4 \\Rightarrow x \\in \\{-1; 0; 1; 2; 3; 4\\}$, gồm $6$ số nguyên (bẫy nếu quên $-1$ hoặc $0$)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + m + 6 \\ge 0$\" đúng khi $m \\in [a; b]$. Tính giá trị $b - a$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\Delta' = m^2 - m - 6 \\le 0 \\Leftrightarrow -2 \\le m \\le 3$. Vậy $a = -2, b = 3 \\Rightarrow b - a = 3 - (-2) = 5$ (bẫy dấu trừ!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 4x + 1 = 0$\" đúng. Tính giá trị nghiệm nhỏ hơn của phương trình trên (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "0.27"
+      ],
+      "explanation": "$x = 2 - \\sqrt{3} \\approx 2 - 1{,}73205 = 0{,}26794...$ Làm tròn đến hàng phần trăm được $0{,}27$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên tố $p$ <strong>nhỏ nhất</strong> làm phản ví dụ chứng tỏ mệnh đề \"$\\forall p \\text{ nguyên tố}, 2^p - 1 \\text{ là số nguyên tố}$\" là mệnh đề <strong>SAI</strong>.",
+      "answer": [
+        "11"
+      ],
+      "explanation": "$p=2 \\to 3$ (NT); $p=3 \\to 7$ (NT); $p=5 \\to 31$ (NT); $p=7 \\to 127$ (NT); $p=11 \\to 2^{11}-1 = 2047 = 23 \\times 89$ (hợp số!). Vậy $p = 11$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho phương trình $4x^2 - 12x + 5 = 0$. Biết hai nghiệm của phương trình làm mệnh đề \"$4x^2 - 12x + 5 = 0$\" đúng. Tính hiệu giữa nghiệm lớn và nghiệm nhỏ (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$4x^2 - 12x + 5 = (2x-1)(2x-5) = 0 \\Rightarrow x_1 = 0{,}5, x_2 = 2{,}5$. Hiệu $2{,}5 - 0{,}5 = 2$ (bẫy tâm lý: ra số nguyên đẹp $2$!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Giá trị nhỏ nhất của biểu thức $A = x^2 - \\sqrt{5}x + 3$ (với $x \\in \\mathbb{R}$) là $m_0$, tức mệnh đề \"$\\forall x \\in \\mathbb{R}, A \\ge m_0$\" đúng. Tìm $m_0$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "1.8"
+      ],
+      "explanation": "$A = (x - \\frac{\\sqrt{5}}{2})^2 + 3 - \\frac{5}{4} = (x - \\frac{\\sqrt{5}}{2})^2 + 1{,}75 \\ge 1{,}75$. Làm tròn $1{,}75$ đến hàng phần mười (quy tắc quá bán $5$ làm tròn lên) được $1{,}8$!"
+    }
+  ]
+}
