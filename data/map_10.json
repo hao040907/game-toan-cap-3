@@ -1,0 +1,112 @@
+{
+  "grade": 10,
+  "root": {
+    "id": "start",
+    "type": "start",
+    "title": "Bắt đầu Lớp 10",
+    "shortTitle": "Lớp 10",
+    "children": [
+      {
+        "id": "l10_hk1",
+        "type": "branch",
+        "title": "Học kỳ 1",
+        "shortTitle": "HK1",
+        "children": [
+          {
+            "id": "l10_hk1_c1",
+            "type": "branch",
+            "title": "Chương 1: Mệnh đề & Tập hợp",
+            "shortTitle": "Chương 1",
+            "children": [
+              {
+                "id": "l10_hk1_c1_b1",
+                "type": "branch",
+                "title": "Bài 1: Mệnh đề",
+                "shortTitle": "Bài 1",
+                "children": [
+                  {
+                    "id": "l10_hk1_c1_b1_p1",
+                    "type": "branch",
+                    "title": "Phần 1: Khái niệm mệnh đề",
+                    "shortTitle": "Phần 1",
+                    "steps": [
+                      {
+                        "id": "l10_c1_b1_p1_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c1/b1_p1_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c1_b1_p1_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": ["l10_c1_b1_p1_lt"],
+                        "file": "data/lop10/hk1/c1/b1_p1_bt.json"
+                      },
+                      {
+                        "id": "l10_c1_b1_p1_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": ["l10_c1_b1_p1_bt"],
+                        "file": "data/lop10/hk1/c1/b1_p1_kho.json"
+                      },
+                      {
+                        "id": "l10_c1_b1_p1_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": ["l10_c1_b1_p1_bt"],
+                        "file": "data/lop10/hk1/c1/b1_p1_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_hk1_c1_b1_p2",
+                    "type": "branch",
+                    "title": "Phần 2: Ký hiệu ∀ và ∃",
+                    "shortTitle": "Phần 2",
+                    "steps": [
+                      {
+                        "id": "l10_c1_b1_p2_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c1/b1_p2_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c1_b1_p2_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": ["l10_c1_b1_p2_lt"],
+                        "file": "data/lop10/hk1/c1/b1_p2_bt.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_c1_b1_ontap",
+                    "type": "review",
+                    "title": "Ôn tập Bài 1",
+                    "requires": ["l10_c1_b1_p1_bt", "l10_c1_b1_p2_bt"],
+                    "file": "data/lop10/hk1/c1/b1_ontap.json"
+                  }
+                ]
+              },
+              {
+                "id": "l10_c1_ontap",
+                "type": "review",
+                "title": "Kiểm tra Chương 1",
+                "requires": ["l10_c1_b1_ontap", "l10_c1_b1_p1_bt"],
+                "file": "data/lop10/hk1/c1/b1_ontap.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l10_hk2",
+        "type": "branch",
+        "title": "Học kỳ 2",
+        "shortTitle": "HK2",
+        "children": []
+      }
+    ]
+  }
+}

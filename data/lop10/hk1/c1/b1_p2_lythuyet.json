@@ -1,0 +1,16 @@
+{
+  "title": "Phần 2: Ký hiệu ∀ (với mọi) và ∃ (tồn tại)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 10,
+  "sections": [
+    {
+      "heading": "1. Ý nghĩa",
+      "content": "$\\forall$ đọc là \"với mọi\"; $\\exists$ đọc là \"tồn tại ít nhất một\"."
+    },
+    {
+      "heading": "2. Quy tắc lấy phủ định",
+      "content": "Đổi $\\forall \\leftrightarrow \\exists$ đồng thời phủ định phần tính chất phía sau. VD: Phủ định của $\\forall x \\in \\mathbb{R}, x^2 \\ge 0$ là $\\exists x \\in \\mathbb{R}, x^2 < 0$."
+    }
+  ]
+}

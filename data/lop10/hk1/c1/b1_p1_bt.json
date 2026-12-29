@@ -1,0 +1,36 @@
+{
+  "title": "Bài tập: Khái niệm mệnh đề",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Câu nào sau đây là một mệnh đề toán học?",
+      "options": [
+        "A. Hôm nay trời mưa to quá!",
+        "B. $2 + 3 = 6$",
+        "C. Bạn có thích học Toán không?",
+        "D. Hãy đóng cửa lại!"
+      ],
+      "answer": 1,
+      "explanation": "Câu $2 + 3 = 6$ là câu khẳng định có tính đúng/sai rõ ràng (cụ thể là mệnh đề sai)."
+    },
+    {
+      "type": "true_false",
+      "prompt": "Xét tính đúng sai của các mệnh đề sau:",
+      "statements": [
+        { "text": "a) Số $7$ là số nguyên tố.", "answer": true },
+        { "text": "b) Phương trình $x^2 + 1 = 0$ có nghiệm thực.", "answer": false },
+        { "text": "c) Mệnh đề phủ định của \"$x > 2$\" là \"$x \\le 2$\".", "answer": true }
+      ],
+      "explanation": "Lưu ý phủ định của dấu $>$ là $\\le$ (có thêm dấu bằng)."
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Trong các câu: (1) $15$ chia hết cho $3$; (2) $x + 1 = 5$; (3) Đà Lạt là thủ đô của Việt Nam; (4) Đẹp quá!. Có bao nhiêu câu là mệnh đề?",
+      "answer": ["2"],
+      "explanation": "Chỉ có câu (1) (đúng) và câu (3) (sai) là mệnh đề. Câu (2) là mệnh đề chứa biến, câu (4) là câu cảm thán."
+    }
+  ]
+}

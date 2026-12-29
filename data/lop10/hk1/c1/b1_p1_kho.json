@@ -1,0 +1,20 @@
+{
+  "title": "Bài khó: Mệnh đề kéo theo & Tương đương",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 35,
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Mệnh đề kéo theo $P \\Rightarrow Q$ chỉ SAI trong trường hợp nào?",
+      "options": [
+        "A. $P$ đúng và $Q$ sai",
+        "B. $P$ sai và $Q$ đúng",
+        "C. Cả $P$ và $Q$ đều sai",
+        "D. Cả $P$ và $Q$ đều đúng"
+      ],
+      "answer": 0,
+      "explanation": "$P \\Rightarrow Q$ chỉ sai duy nhất khi giả thiết $P$ đúng nhưng kết luận $Q$ sai."
+    }
+  ]
+}

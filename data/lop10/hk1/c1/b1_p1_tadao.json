@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo: Mẹo nhìn nhanh & Bấm Casio",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 25,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo phủ định không bao giờ quên dấu =",
+      "content": "Cứ thấy dấu so sánh không có gạch dưới ($<, >$) thì khi phủ định phải <strong>đảo chiều VÀ thêm gạch dưới</strong> ($\\ge, \\le$). Ngược lại, có sẵn gạch dưới thì bỏ đi."
+    },
+    {
+      "heading": "⚡ Bấm Casio kiểm tra mệnh đề chứa $n$ hoặc $x$",
+      "content": "Khi gặp câu hỏi dạng \"Mệnh đề $\\forall x \\in \\mathbb{R}, f(x) > 0$ đúng hay sai?\", dùng bảng giá trị TABLE để dò nhanh phản ví dụ thay vì giải tay.",
+      "casio": "MODE 8 (hoặc MENU 8) → Nhập f(x) → Start: -5, End: 5, Step: 0.5 → Nếu thấy 1 giá trị ≤ 0 là kết luận SAI ngay!"
+    }
+  ]
+}
