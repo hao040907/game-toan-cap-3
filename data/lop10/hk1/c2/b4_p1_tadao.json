@@ -11,7 +11,7 @@
     },
     {
       "heading": "⚡ Công thức chia nhanh diện tích tứ giác $OABC$ ở góc phần tư I",
-      "content": "Nếu miền nghiệm có 4 đỉnh $O(0;0)$, $A(0; y_A)$, $B(x_B; y_B)$, $C(x_C; 0)$ thì nối $OB$ chia thành 2 tam giác tính nhẩm trong 3 giây:<br/>$$S_{OABC} = \\frac{1}{2} y_A \\cdot x_B + \\frac{1}{2} x_C \\cdot y_B$$",
+      "content": "Nếu miền nghiệm có 4 đỉnh $O(0;0)$, $A(0; y_A)$, $B(x_B; y_B)$, $C(x_C; 0)$ thì nối $OB$ chia thành 2 tam giác tính nhẩm trong 3 giây:$$S_{OABC} = \\frac{1}{2} y_A \\cdot x_B + \\frac{1}{2} x_C \\cdot y_B$$",
       "example": "Với $A(0;4), B(2;3), C(4;0)$: $S = \\frac{1}{2}(4\\cdot 2 + 4\\cdot 3) = \\frac{20}{2} = 10$!"
     }
   ]

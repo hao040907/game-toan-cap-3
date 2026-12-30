@@ -6,7 +6,7 @@
   "sections": [
     {
       "heading": "1. Quan hệ bao hàm giữa các tập hợp số",
-      "content": "Các tập số quen thuộc xếp từ nhỏ đến lớn:<br/>$$\\mathbb{N}^* \\subset \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$$<br/>Trong đó: $\\mathbb{N}^* = \\{1;2;3;\\dots\\}$, $\\mathbb{N} = \\{0;1;2;\\dots\\}$, $\\mathbb{Z}$ là số nguyên, $\\mathbb{Q}$ là số hữu tỉ (phân số), $\\mathbb{R}$ là số thực (gồm cả số vô tỉ như $\\sqrt{2}, \\pi$).",
+      "content": "Các tập số quen thuộc xếp từ nhỏ đến lớn:$$\\mathbb{N}^* \\subset \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$$Trong đó: $\\mathbb{N}^* = \\{1;2;3;\\dots\\}$, $\\mathbb{N} = \\{0;1;2;\\dots\\}$, $\\mathbb{Z}$ là số nguyên, $\\mathbb{Q}$ là số hữu tỉ (phân số), $\\mathbb{R}$ là số thực (gồm cả số vô tỉ như $\\sqrt{2}, \\pi$).",
       "note": "Mọi số nguyên đều là số hữu tỉ ($\\mathbb{Z} \\subset \\mathbb{Q}$), nhưng số vô tỉ thì thuộc $\\mathbb{R} \\setminus \\mathbb{Q}$."
     },
     {

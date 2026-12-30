@@ -853,3 +853,68 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
   border-radius: 10px;
   margin-bottom: 10px;
 }
+
+/* ===== CHỐNG TRÀN NGANG & TỰ ĐỘNG XUỐNG HÀNG CÔNG THỨC TOÁN (v6) ===== */
+.modal-box {
+  overflow-x: hidden;
+}
+.content-body {
+  overflow-x: hidden;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  padding: 12px 4px;
+}
+.theory-card,
+.tadao-card,
+.example-box,
+.note-box,
+.casio-box,
+.quiz-question,
+.option-btn,
+.tf-row,
+.feedback-box,
+.exam-pack-intro,
+.rate-table-box {
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.casio-box {
+  white-space: pre-wrap;
+}
+.math-block {
+  display: block;
+  text-align: center;
+  margin: 8px 0;
+  max-width: 100%;
+  line-height: 1.75;
+}
+.katex {
+  white-space: normal !important;
+  line-height: 1.6;
+  max-width: 100%;
+  font-size: 1em;
+}
+.katex .base {
+  display: inline-block;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  max-width: 100%;
+}
+.katex-display {
+  display: block;
+  margin: 8px 0 !important;
+  text-align: center;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+.katex-display > .katex {
+  white-space: normal !important;
+  display: block;
+  max-width: 100%;
+}
+.katex-display > .katex > .katex-html {
+  white-space: normal !important;
+  display: inline;
+}

@@ -104,8 +104,37 @@ function showToast(msg) {
   showToast._timer = setTimeout(() => t.classList.add("hidden"), 2700);
 }
 
+function convertDisplayMathToWrappingBlocks(rootEl) {
+  const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  let node;
+  while ((node = walker.nextNode())) {
+    if (node.nodeValue && node.nodeValue.includes("$$")) {
+      textNodes.push(node);
+    }
+  }
+  textNodes.forEach((tn) => {
+    const parts = tn.nodeValue.split(/(\$\$[\s\S]+?\$\$)/g);
+    if (parts.length <= 1) return;
+    const frag = document.createDocumentFragment();
+    parts.forEach((part) => {
+      if (part.startsWith("$$") && part.endsWith("$$") && part.length > 4) {
+        const inner = part.slice(2, -2).trim();
+        const div = document.createElement("div");
+        div.className = "math-block";
+        div.textContent = `$\\displaystyle ${inner}$`;
+        frag.appendChild(div);
+      } else if (part) {
+        frag.appendChild(document.createTextNode(part));
+      }
+    });
+    tn.parentNode.replaceChild(frag, tn);
+  });
+}
+
 function renderMath(el) {
   if (window.renderMathInElement) {
+    convertDisplayMathToWrappingBlocks(el);
     window.renderMathInElement(el, {
       delimiters: [
         { left: "$$", right: "$$", display: true },
@@ -946,7 +975,7 @@ function renderWardrobe() {
 // ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=5`);
+    const res = await fetch(`data/map_${grade}.json?v=6`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -1261,7 +1290,7 @@ function saveCurrentNode(nodeId) {
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=5`);
+    const res = await fetch(`${node.file}?v=6`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -1768,7 +1797,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=5`);
+        const res = await fetch(`${exMeta.file}?v=6`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);

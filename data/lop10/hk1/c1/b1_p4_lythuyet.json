@@ -11,7 +11,7 @@
     },
     {
       "heading": "2. Quy tắc phủ định mệnh đề chứa $\\forall, \\exists$",
-      "content": "Đổi $\\forall \\leftrightarrow \\exists$ đồng thời <strong>phủ định phần tính chất</strong> phía sau (giữ nguyên tập $x \\in X$):<br/>$$\\overline{\\forall x \\in X, P(x)} \\;\\text{là}\\; \\exists x \\in X, \\overline{P(x)}$$<br/>$$\\overline{\\exists x \\in X, P(x)} \\;\\text{là}\\; \\forall x \\in X, \\overline{P(x)}$$",
+      "content": "Đổi $\\forall \\leftrightarrow \\exists$ đồng thời <strong>phủ định phần tính chất</strong> phía sau (giữ nguyên tập $x \\in X$):$$\\overline{\\forall x \\in X, P(x)} \\;\\text{là}\\; \\exists x \\in X, \\overline{P(x)}$$$$\\overline{\\exists x \\in X, P(x)} \\;\\text{là}\\; \\forall x \\in X, \\overline{P(x)}$$",
       "note": "Tuyệt đối KHÔNG đổi dấu $\\in$ thành $\\notin$ khi lấy phủ định!"
     }
   ]

@@ -19,7 +19,7 @@
     },
     {
       "heading": "3. Công thức đếm phần tử (Biểu đồ Ven thực tế)",
-      "content": "Với hai tập hợp hữu hạn $A, B$ bất kì:<br/>$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$",
+      "content": "Với hai tập hợp hữu hạn $A, B$ bất kì:$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$",
       "example": "Lớp có 25 bạn thích Toán, 20 bạn thích Văn, 10 bạn thích cả hai môn. Số bạn thích ít nhất một trong hai môn là $25 + 20 - 10 = 35$ bạn."
     }
   ]

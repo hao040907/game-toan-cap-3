@@ -6,7 +6,7 @@
   "sections": [
     {
       "heading": "1. Dạng tổng quát của bất phương trình bậc nhất hai ẩn",
-      "content": "Bất phương trình bậc nhất hai ẩn $x, y$ có một trong bốn dạng sau:<br/>$$ax + by < c, \\quad ax + by > c, \\quad ax + by \\le c, \\quad ax + by \\ge c$$<br/>trong đó $a, b, c$ là các số thực đã cho, với điều kiện <strong>$a$ và $b$ không đồng thời bằng $0$</strong> ($a^2 + b^2 \\ne 0$).",
+      "content": "Bất phương trình bậc nhất hai ẩn $x, y$ có một trong bốn dạng sau:$$ax + by < c, \\quad ax + by > c$$$$ax + by \\le c, \\quad ax + by \\ge c$$trong đó $a, b, c$ là các số thực đã cho, với điều kiện <strong>$a$ và $b$ không đồng thời bằng $0$</strong> ($a^2 + b^2 \\ne 0$).",
       "example": "$2x - 3y \\le 6$ và $y > 2x + 1$ là các BPT bậc nhất hai ẩn. Còn $x^2 + y < 3$, $xy \\ge 1$, $\\frac{1}{x} + y > 2$ <strong>không phải</strong> BPT bậc nhất hai ẩn.",
       "note": "Một trong hai hệ số $a$ hoặc $b$ vẫn có thể bằng $0$! Ví dụ $x \\ge 2$ (tức $1\\cdot x + 0\\cdot y \\ge 2$) vẫn là BPT bậc nhất hai ẩn."
     },
