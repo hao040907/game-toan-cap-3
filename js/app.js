@@ -132,6 +132,192 @@ function convertDisplayMathToWrappingBlocks(rootEl) {
   });
 }
 
+function chunkKatexByLogicalUnits(katexEl) {
+  const khtml = katexEl.querySelector(".katex-html");
+  if (!khtml || khtml.dataset.chunked === "1") return [];
+  khtml.dataset.chunked = "1";
+
+  const children = Array.from(khtml.children);
+  if (children.length === 0) return [];
+
+  const fullText = khtml.textContent || "";
+  const openBraces = (fullText.match(/\{/g) || []).length;
+  const closeBraces = (fullText.match(/\}/g) || []).length;
+  const trackBraces = openBraces === closeBraces && openBraces > 0;
+
+  const chunks = [];
+  let cur = [];
+  let depth = 0;
+
+  const flush = () => {
+    if (cur.length === 0) return;
+    const span = document.createElement("span");
+    span.className = "math-chunk";
+    cur.forEach((n) => span.appendChild(n));
+    chunks.push(span);
+    cur = [];
+  };
+
+  children.forEach((node, i) => {
+    const isLast = i === children.length - 1;
+    const isWideSpace =
+      node.classList.contains("mspace") &&
+      /[\d.]+em/.test(node.style.marginRight || "") &&
+      parseFloat(node.style.marginRight) >= 0.7;
+
+    if (isWideSpace && depth === 0 && cur.length > 0) {
+      flush();
+      chunks.push(node);
+      return;
+    }
+
+    cur.push(node);
+
+    const txt = node.textContent || "";
+    for (const ch of txt) {
+      if (ch === "(" || ch === "[" || (trackBraces && ch === "{")) depth++;
+      else if (ch === ")" || ch === "]" || (trackBraces && ch === "}")) depth = Math.max(0, depth - 1);
+    }
+
+    if (depth === 0 && !isLast) {
+      const lastEl = node.lastElementChild;
+      const isBreakPunct = lastEl && lastEl.classList.contains("mpunct") && /^[,;]$/.test(lastEl.textContent.trim());
+      const isBreakArrow = lastEl && lastEl.classList.contains("mrel") && /[⇒⇔⇐]/.test(lastEl.textContent);
+      if (isBreakPunct || isBreakArrow) {
+        flush();
+      }
+    }
+  });
+  flush();
+
+  khtml.innerHTML = "";
+  chunks.forEach((ch, idx) => {
+    khtml.appendChild(ch);
+    if (idx < chunks.length - 1 && ch.classList.contains("math-chunk")) {
+      khtml.appendChild(document.createTextNode(" "));
+    }
+  });
+
+  return Array.from(khtml.querySelectorAll(":scope > .math-chunk"));
+}
+
+function makeExtPunct(text) {
+  const s = document.createElement("span");
+  s.className = "math-ext-punct";
+  s.textContent = text;
+  return s;
+}
+
+function enhanceMathWrapping(rootEl) {
+  const katexList = Array.from(rootEl.querySelectorAll(".katex"));
+
+  katexList.forEach((katexEl) => {
+    const isDisplay = !!katexEl.closest(".math-block, .katex-display");
+    const host =
+      katexEl.closest(".theory-card, .tadao-card, .example-box, .note-box, .option-btn, .tf-row, .feedback-box, .quiz-question, .content-body") ||
+      rootEl;
+    const maxW = Math.max(200, (host.clientWidth || 320) - 28);
+
+    // 1. Gom các phần tử KaTeX thành từng cụm logic (không cắt giữa x = x0 hay trong (x0; y0))
+    const chunks = chunkKatexByLogicalUnits(katexEl);
+    const naturalW = katexEl.getBoundingClientRect().width;
+
+    if (isDisplay) {
+      katexEl.classList.add("katex-chunked");
+      chunks.forEach((ch) => {
+        if (ch.getBoundingClientRect().width > maxW) ch.classList.add("chunk-wide");
+      });
+      return;
+    }
+
+    // 2. Xét dấu ngoặc mở ngay trước và dấu ngoặc đóng / dấu câu ngay sau công thức inline
+    const prev = katexEl.previousSibling;
+    const next = katexEl.nextSibling;
+
+    let openText = "";
+    let closeText = "";
+
+    if (prev && prev.nodeType === Node.TEXT_NODE) {
+      const mOpen = prev.nodeValue.match(/([(\[“"])$/);
+      if (mOpen) openText = mOpen[1];
+    }
+    if (next && next.nodeType === Node.TEXT_NODE) {
+      const mClose = next.nodeValue.match(/^([)\]}”".,;:!?]+)/);
+      if (mClose) closeText = mClose[1];
+    }
+
+    const isWrappedInParens = openText === "(" && closeText.startsWith(")");
+    const fitsSingleLine = naturalW <= maxW;
+
+    // 3. Nếu nằm trong ngoặc (...) và vừa 1 dòng, HOẶC chỉ có 1 cụm duy nhất -> giữ nguyên 1 khối liền
+    if ((isWrappedInParens && fitsSingleLine) || (chunks.length <= 1 && fitsSingleLine)) {
+      if (openText || closeText) {
+        const wrap = document.createElement("span");
+        wrap.className = "math-nowrap";
+        if (openText) prev.nodeValue = prev.nodeValue.slice(0, -openText.length);
+        if (closeText) next.nodeValue = next.nodeValue.slice(closeText.length);
+        katexEl.parentNode.insertBefore(wrap, katexEl);
+        if (openText) wrap.appendChild(document.createTextNode(openText));
+        wrap.appendChild(katexEl);
+        if (closeText) wrap.appendChild(document.createTextNode(closeText));
+      }
+      return;
+    }
+
+    // 4. Công thức có nhiều cụm (VD: x = x0, y = y0 hoặc chuỗi A ⇔ B ⇔ C) -> chỉ ngắt dòng GIỮA các cụm
+    katexEl.classList.add("katex-chunked");
+
+    if (openText && chunks.length > 0) {
+      prev.nodeValue = prev.nodeValue.slice(0, -openText.length);
+      chunks[0].insertBefore(makeExtPunct(openText), chunks[0].firstChild);
+    }
+    if (closeText && chunks.length > 0) {
+      next.nodeValue = next.nodeValue.slice(closeText.length);
+      chunks[chunks.length - 1].appendChild(makeExtPunct(closeText));
+    }
+
+    // Nếu 1 cụm đơn lẻ vẫn quá rộng so với màn hình thì mới cho phép tách nhỏ cụm đó
+    chunks.forEach((ch) => {
+      if (ch.getBoundingClientRect().width > maxW) ch.classList.add("chunk-wide");
+    });
+  });
+
+  // 5. Gộp cụm ngoặc ngắn có xen chữ + công thức (VD: "(≤ hoặc ≥)", "(kể cả 0)") để xuống dòng chung 1 cụm
+  const containers = [rootEl, ...rootEl.querySelectorAll(".theory-card, .tadao-card, .example-box, .note-box, .feedback-box, .quiz-question, .tf-row")];
+  containers.forEach((box) => {
+    const wraps = Array.from(box.querySelectorAll(":scope > .math-nowrap, :scope > div > .math-nowrap"));
+    wraps.forEach((startEl) => {
+      if (!startEl.isConnected) return;
+      const startTxt = startEl.textContent || "";
+      if (!startTxt.startsWith("(") || startTxt.includes(")")) return;
+
+      const collected = [startEl];
+      let totalLen = startTxt.length;
+      let cur = startEl.nextSibling;
+      let foundEnd = false;
+
+      while (cur && collected.length < 5 && totalLen <= 24) {
+        if (cur.nodeType === Node.ELEMENT_NODE && cur.tagName === "BR") break;
+        const t = cur.textContent || "";
+        collected.push(cur);
+        totalLen += t.length;
+        if (t.includes(")")) {
+          foundEnd = true;
+          break;
+        }
+        cur = cur.nextSibling;
+      }
+
+      if (foundEnd && totalLen <= 24 && collected.length > 1) {
+        const group = document.createElement("span");
+        group.className = "math-nowrap";
+        startEl.parentNode.insertBefore(group, startEl);
+        collected.forEach((n) => group.appendChild(n));
+      }
+    });
+  });
+}
+
 function renderMath(el) {
   if (window.renderMathInElement) {
     convertDisplayMathToWrappingBlocks(el);
@@ -142,6 +328,7 @@ function renderMath(el) {
       ],
       throwOnError: false
     });
+    enhanceMathWrapping(el);
   }
 }
 
@@ -975,7 +1162,7 @@ function renderWardrobe() {
 // ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=6`);
+    const res = await fetch(`data/map_${grade}.json?v=7`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -1290,7 +1477,7 @@ function saveCurrentNode(nodeId) {
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=6`);
+    const res = await fetch(`${node.file}?v=7`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -1797,7 +1984,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=6`);
+        const res = await fetch(`${exMeta.file}?v=7`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);
