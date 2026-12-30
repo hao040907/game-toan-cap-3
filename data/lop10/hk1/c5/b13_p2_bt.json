@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Trung vị & Tứ phân vị",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tìm trung vị của mẫu số liệu: $9, 3, 7, 5, 11$.",
+      "options": [
+        "A. $7$",
+        "B. $5$",
+        "C. $9$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Sắp xếp tăng dần: $3, 5, 7, 9, 11 \\Rightarrow M_e = 7$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tìm trung vị của mẫu số liệu: $2, 4, 6, 8, 10, 14$.",
+      "options": [
+        "A. $6$",
+        "B. $7$",
+        "C. $8$",
+        "D. $7{,}5$"
+      ],
+      "answer": 1,
+      "explanation": "Cỡ mẫu $n = 6$ chẵn $\\Rightarrow M_e = \\frac{6 + 8}{2} = 7$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu đã sắp xếp: $3, 5, 6, 8, 10, 12, 15$. Xét các tứ phân vị:",
+      "statements": [
+        {
+          "text": "a) Trung vị $Q_2 = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tứ phân vị thứ nhất $Q_1 = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tứ phân vị thứ ba $Q_3 = 12$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng $Q_1 + Q_2 + Q_3 = 26$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $5 + 8 + 12 = 25 \\ne 26$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $12, 4, 8, 16, 6, 10, 14, 2$. Tìm tứ phân vị thứ ba $Q_3$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "13"
+      ],
+      "explanation": "Sắp xếp: $2, 4, 6, 8, 10, 12, 14, 16$ ($n=8$). Nửa phải $\\{10, 12, 14, 16\\} \\Rightarrow Q_3 = \\frac{12+14}{2} = 13$."
+    }
+  ]
+}

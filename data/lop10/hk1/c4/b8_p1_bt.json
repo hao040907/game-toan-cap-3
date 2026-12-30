@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Tổng hai vectơ",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Với $3$ điểm bất kì $M, N, P$, đẳng thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{MN} + \\overrightarrow{NP} = \\overrightarrow{MP}$",
+        "B. $\\overrightarrow{MN} + \\overrightarrow{MP} = \\overrightarrow{NP}$",
+        "C. $\\overrightarrow{MN} + \\overrightarrow{PN} = \\overrightarrow{MP}$",
+        "D. $\\overrightarrow{NM} + \\overrightarrow{NP} = \\overrightarrow{MP}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc ba điểm nối đuôi tại $N$: $\\overrightarrow{MN} + \\overrightarrow{NP} = \\overrightarrow{MP}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Tổng $\\overrightarrow{AB} + \\overrightarrow{AD}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{BD}$",
+        "B. $\\overrightarrow{AC}$",
+        "C. $\\overrightarrow{CA}$",
+        "D. $\\overrightarrow{DB}$"
+      ],
+      "answer": 1,
+      "explanation": "Theo quy tắc hình bình hành, $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 3, AD = 4$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{AB} + \\overrightarrow{AD}| = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\overrightarrow{AB} + \\overrightarrow{AD}| = |\\overrightarrow{AB}| + |\\overrightarrow{AD}| = 7$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA} = \\vec{0}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai! Độ dài của tổng KHÔNG bằng tổng hai độ dài ($|\\overrightarrow{AC}| = 5 \\ne 7$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $a = 5\\sqrt{2}$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AD}|$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$|\\overrightarrow{AB} + \\overrightarrow{AD}| = |\\overrightarrow{AC}| = 5\\sqrt{2}\\cdot\\sqrt{2} = 10$."
+    }
+  ]
+}

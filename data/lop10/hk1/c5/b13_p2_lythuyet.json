@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Trung vị và Tứ phân vị",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Trung vị ($M_e$)",
+      "content": "<strong>Bước 1 (QUAN TRỌNG NHẤT):</strong> Sắp xếp mẫu số liệu theo thứ tự <strong>không giảm</strong> ($x_1 \\le x_2 \\le \\dots \\le x_n$).<br/><strong>Bước 2:</strong><br/>• Nếu $n$ lẻ: $M_e$ là số đứng chính giữa (vị trí $\\frac{n+1}{2}$).<br/>• Nếu $n$ chẵn: $M_e$ là trung bình cộng hai số đứng giữa (vị trí $\\frac{n}{2}$ và $\\frac{n}{2}+1$).",
+      "note": "Quên sắp xếp tăng dần trước khi lấy số giữa là lỗi sai phổ biến nhất của Chương 5!"
+    },
+    {
+      "heading": "2. Tứ phân vị ($Q_1, Q_2, Q_3$)",
+      "content": "Tứ phân vị chia mẫu số liệu đã sắp xếp thành <strong>4 phần có số lượng phần tử bằng nhau</strong>:<br/>• $Q_2 = M_e$ (trung vị toàn bộ mẫu).<br/>• $Q_1$ là trung vị của <strong>nửa dữ liệu bên trái $Q_2$</strong>.<br/>• $Q_3$ là trung vị của <strong>nửa dữ liệu bên phải $Q_2$</strong>.<br/>(<em>Lưu ý chuẩn SGK KNTT:</em> Nếu $n$ lẻ thì <strong>KHÔNG</strong> tính phần tử chính giữa vào hai nửa trái/phải!).",
+      "example": "Mẫu đã xếp $2, 4, 5, 7, 9, 11, 15$ ($n = 7$ lẻ):<br/>• $Q_2 = 7$.<br/>• Nửa trái $\\{2, 4, 5\\} \\Rightarrow Q_1 = 4$.<br/>• Nửa phải $\\{9, 11, 15\\} \\Rightarrow Q_3 = 11$."
+    }
+  ]
+}

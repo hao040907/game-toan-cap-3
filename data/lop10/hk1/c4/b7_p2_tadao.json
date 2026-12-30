@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo bẫy $\\vec{0}$ & Hình lục giác đều",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy \"bắc cầu qua vectơ-không $\\vec{0}$\"",
+      "content": "Trong câu trắc nghiệm lý thuyết, câu \"Nếu $\\vec{a}, \\vec{b}$ cùng phương với $\\vec{c}$ thì $\\vec{a}, \\vec{b}$ cùng phương\" là <strong>SAI</strong> nếu thiếu điều kiện $\\vec{c} \\ne \\vec{0}$! Vì $\\vec{0}$ cùng phương với MỌI vectơ."
+    },
+    {
+      "heading": "⚡ Tỉ lệ vàng trong lục giác đều $ABCDEF$ tâm $O$",
+      "content": "Lục giác đều chia thành $6$ tam giác đều bằng nhau. Mỗi cạnh (như $\\overrightarrow{AB}$) luôn có đúng <strong>3 vectơ khác bằng nó</strong> ($\\overrightarrow{FO}, \\overrightarrow{OC}, \\overrightarrow{ED}$) và đường chéo chính bằng <strong>2 lần cạnh</strong> ($\\overrightarrow{FC} = 2\\overrightarrow{AB}$)."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 8: Tổng và hiệu hai vectơ",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Tổng $\\overrightarrow{PQ} + \\overrightarrow{QR} + \\overrightarrow{RS}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{PS}$",
+        "B. $\\overrightarrow{SP}$",
+        "C. $\\overrightarrow{PR}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng quy tắc 3 điểm liên tiếp: $\\overrightarrow{PQ} + \\overrightarrow{QR} + \\overrightarrow{RS} = \\overrightarrow{PS}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hiệu $\\overrightarrow{MA} - \\overrightarrow{MB}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{AB}$",
+        "B. $\\overrightarrow{BA}$",
+        "C. $\\overrightarrow{AM}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc hiệu chung gốc $M$: $\\overrightarrow{MA} - \\overrightarrow{MB} = \\overrightarrow{BA}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Hiệu $\\overrightarrow{AC} - \\overrightarrow{AB}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{AD}$",
+        "B. $\\overrightarrow{DA}$",
+        "C. $\\overrightarrow{CD}$",
+        "D. $\\overrightarrow{BD}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AC} - \\overrightarrow{AB} = \\overrightarrow{BC} = \\overrightarrow{AD}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $a$. Độ dài $|\\overrightarrow{AB} + \\overrightarrow{CB}|$ bằng:",
+      "options": [
+        "A. $a$",
+        "B. $a\\sqrt{2}$",
+        "C. $2a$",
+        "D. $0$"
+      ],
+      "answer": 1,
+      "explanation": "$\\overrightarrow{CB} = \\overrightarrow{DA} \\Rightarrow \\overrightarrow{AB} + \\overrightarrow{DA} = \\overrightarrow{DB}$, có độ dài $a\\sqrt{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ đều cạnh $a$. Độ dài $|\\overrightarrow{AB} + \\overrightarrow{BC}|$ bằng:",
+      "options": [
+        "A. $2a$",
+        "B. $a\\sqrt{3}$",
+        "C. $a$",
+        "D. $0$"
+      ],
+      "answer": 2,
+      "explanation": "$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC} \\Rightarrow |\\overrightarrow{AC}| = a$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 6, AD = 8$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AB} + \\overrightarrow{AD}| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{AB} - \\overrightarrow{AD}| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AB} + \\overrightarrow{CD} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AC} + \\overrightarrow{BD} = \\vec{0}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $\\overrightarrow{AC} + \\overrightarrow{BD} = (\\overrightarrow{AB}+\\overrightarrow{BC}) + (\\overrightarrow{BA}+\\overrightarrow{AD}) = 2\\overrightarrow{BC} \\ne \\vec{0}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $4$ điểm bất kì $A, B, C, D$. Xét các đẳng thức vectơ:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{CD} = \\overrightarrow{AD} + \\overrightarrow{CB}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB} - \\overrightarrow{CD} = \\overrightarrow{AC} - \\overrightarrow{BD}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $|\\overrightarrow{AB} + \\overrightarrow{BC}| = AB + BC$ với mọi vị trí $A, B, C$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ bằng khi $B$ nằm trên đoạn $AC$; nói chung $|\\overrightarrow{AC}| \\le AB + BC$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $3$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AD}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.24"
+      ],
+      "explanation": "$|\\overrightarrow{AC}| = 3\\sqrt{2} \\approx 4{,}2426... \\approx 4{,}24$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho hai lực $\\vec{F_1}, \\vec{F_2}$ có độ lớn $6$ N và $8$ N tác động vuông góc lên một vật. Tính độ lớn hợp lực $|\\vec{F_1} + \\vec{F_2}|$ (đơn vị N).",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$F = \\sqrt{6^2 + 8^2} = 10$ N."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 3, AC = 5$ và $\\widehat{BAC} = 120^\\circ$. Tính độ dài $|\\overrightarrow{AB} - \\overrightarrow{AC}|$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$|\\overrightarrow{AB} - \\overrightarrow{AC}| = BC = \\sqrt{3^2+5^2+15} = 7$."
+    }
+  ]
+}

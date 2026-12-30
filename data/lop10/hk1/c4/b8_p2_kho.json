@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 2: Biến đổi & tính độ dài hiệu vectơ",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tam giác $ABC$ có $AB = 5, AC = 8$ và $\\widehat{A} = 60^\\circ$. Tính độ dài $|\\overrightarrow{AB} - \\overrightarrow{AC}|$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$|\\overrightarrow{AB} - \\overrightarrow{AC}| = |\\overrightarrow{CB}| = BC = \\sqrt{5^2+8^2-2\\cdot 5\\cdot 8\\cos 60^\\circ} = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Rút gọn biểu thức $\\vec{u} = \\overrightarrow{AB} - \\overrightarrow{AC} + \\overrightarrow{BD} - \\overrightarrow{CD}$:",
+      "options": [
+        "A. $\\vec{0}$",
+        "B. $2\\overrightarrow{CB}$",
+        "C. $\\overrightarrow{AD}$",
+        "D. $2\\overrightarrow{BC}$"
+      ],
+      "answer": 0,
+      "explanation": "$(\\overrightarrow{AB} - \\overrightarrow{AC}) + (\\overrightarrow{BD} - \\overrightarrow{CD}) = \\overrightarrow{CB} + (\\overrightarrow{BD} + \\overrightarrow{DC}) = \\overrightarrow{CB} + \\overrightarrow{BC} = \\vec{0}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình thoi $ABCD$ có cạnh bằng $6$ và $\\widehat{BAD} = 120^\\circ$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AD}|$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$|\\overrightarrow{AB}+\\overrightarrow{AD}| = AC$. Vì $\\triangle ABD$ có $AB=AD=6, \\widehat{BAD}=120^\\circ \\Rightarrow \\triangle ABC$ đều cạnh $6 \\Rightarrow AC = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 5, BC = 12$. Tính độ dài $|\\overrightarrow{DA} - \\overrightarrow{DC}|$.",
+      "answer": [
+        "13"
+      ],
+      "explanation": "$|\\overrightarrow{DA} - \\overrightarrow{DC}| = |\\overrightarrow{CA}| = AC = \\sqrt{5^2 + 12^2} = 13$."
+    }
+  ]
+}

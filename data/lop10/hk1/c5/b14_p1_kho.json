@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Đếm ngoại lệ & Xác định ngưỡng",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $1, 14, 15, 16, 17, 18, 19, 20, 42$. Hỏi mẫu số liệu có bao nhiêu <strong>giá trị ngoại lệ</strong>?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$n=9$: $Q_2=17$; Trái $\\{1,14,15,16\\} \\Rightarrow Q_1=14{,}5$; Phải $\\{18,19,20,42\\} \\Rightarrow Q_3=19{,}5$. $\\Delta_Q = 5$. Hàng rào $[7; 27]$. Cả $1 < 7$ và $42 > 27$ đều là ngoại lệ (2 giá trị)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu $6, 8, 9, 10, 11, 12, x$ ($x \\ge 12$). Tìm giá trị nguyên <strong>nhỏ nhất</strong> của $x$ sao cho $x$ trở thành giá trị ngoại lệ.",
+      "answer": [
+        "19"
+      ],
+      "explanation": "$Q_1 = 8, Q_3 = 12 \\Rightarrow \\Delta_Q = 4$. Ngưỡng trên $12 + 1{,}5\\cdot 4 = 18$. Để $x > 18$, số nguyên nhỏ nhất là $x = 19$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $5, 7, 8, 9, 10, 12, 15, 20$. Tính tỉ số $\\frac{R}{\\Delta_Q}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "2.5"
+      ],
+      "explanation": "$R = 20 - 5 = 15$. Nửa trái $\\{5,7,8,9\\} \\Rightarrow Q_1 = 7{,}5$; nửa phải $\\{10,12,15,20\\} \\Rightarrow Q_3 = 13{,}5$. $\\Delta_Q = 6 \\Rightarrow \\frac{15}{6} = 2{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Nếu tăng mỗi số liệu trong một mẫu lên $10$ đơn vị thì khoảng tứ phân vị $\\Delta_Q$ thay đổi (tăng thêm) bao nhiêu đơn vị?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "Cả $Q_3$ và $Q_1$ đều tăng $10$ nên $Q_3 - Q_1$ hoàn toàn <strong>không đổi</strong> (tăng $0$)."
+    }
+  ]
+}

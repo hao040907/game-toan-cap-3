@@ -1,0 +1,18 @@
+{
+  "title": "Phần 1: Số trung bình cộng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức tính số trung bình ($\\overline{x}$)",
+      "content": "Cho mẫu số liệu $x_1, x_2, \\dots, x_n$. Số trung bình (còn gọi là trung bình cộng) kí hiệu là $\\overline{x}$:$$\\overline{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}$$Nếu mẫu cho dưới dạng bảng tần số (giá trị $x_i$ xuất hiện $n_i$ lần, tổng $n = n_1 + \\dots + n_k$):$$\\overline{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{n}$$",
+      "example": "Mẫu điểm $6, 7, 8, 9, 10$ có $\\overline{x} = \\frac{6+7+8+9+10}{5} = 8$."
+    },
+    {
+      "heading": "2. Ý nghĩa và hạn chế của số trung bình",
+      "content": "Số trung bình dùng làm đại diện cho vị trí trung tâm của mẫu số liệu. Tuy nhiên, nó rất <strong>nhạy cảm (dễ bị kéo lệch)</strong> nếu mẫu có chứa một vài giá trị quá lớn hoặc quá nhỏ bất thường.",
+      "note": "Ví dụ lương 5 người là $8, 9, 10, 10, 103$ triệu $\\Rightarrow \\overline{x} = 28$ triệu, không phản ánh đúng mức lương chung của 4 người đầu!"
+    }
+  ]
+}

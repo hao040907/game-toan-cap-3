@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_de8",
+  "title": "Chương 4 — Đề số 8 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $5$ điểm phân biệt, số vectơ khác $\\vec{0}$ tạo thành là:",
+      "options": [
+        "A. $20$",
+        "B. $10$",
+        "C. $25$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "$5\\cdot 4 = 20$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Đẳng thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$",
+        "B. $\\overrightarrow{AB} + \\overrightarrow{AC} = \\overrightarrow{AD}$",
+        "C. $\\overrightarrow{AB} - \\overrightarrow{AD} = \\overrightarrow{BD}$",
+        "D. $\\overrightarrow{AB} = \\overrightarrow{CD}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc hình bình hành."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $G$ là trọng tâm $\\triangle ABC$ và $M$ bất kì. Tổng $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}$ bằng:",
+      "options": [
+        "A. $3\\overrightarrow{MG}$",
+        "B. $\\overrightarrow{MG}$",
+        "C. $3\\overrightarrow{GM}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ thức trọng tâm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A(-3; 1)$ và $B(5; 7)$. Độ dài đoạn $AB$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $14$",
+        "C. $20$",
+        "D. $2$"
+      ],
+      "answer": 0,
+      "explanation": "$AB = \\sqrt{8^2+6^2} = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trọng tâm $G$ của $\\triangle ABC$ với $A(-3; 1)$, $B(5; 7)$, $C(4; -2)$ là:",
+      "options": [
+        "A. $(2; 2)$",
+        "B. $(2; 2)$",
+        "C. $(6; 6)$",
+        "D. $(3; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "$G(2; 2)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đỉnh $D$ để $ABCD$ là hình bình hành với $A, B, C$ như câu trên có tọa độ:",
+      "options": [
+        "A. $(-4; -8)$",
+        "B. $(-8; -4)$",
+        "C. $(12; 4)$",
+        "D. $(-2; 10)$"
+      ],
+      "answer": 0,
+      "explanation": "$D = A + C - B = (-4; -8)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (-4; 3)$ và $\\vec{v} = (2; -1)$. Tọa độ $3\\vec{u} - 2\\vec{v}$ là:",
+      "options": [
+        "A. $(-16; 11)$",
+        "B. $(-8; 7)$",
+        "C. $(11; -16)$",
+        "D. $(-6; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "$(3\\cdot -4-2\\cdot 2; 3\\cdot 3-2\\cdot -1) = (-16; 11)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $\\vec{u} = (-4; 3)$ và $\\vec{w} = (m; 6)$ cùng phương:",
+      "options": [
+        "A. $m = -8$",
+        "B. $m = 8$",
+        "C. $m = -4$",
+        "D. $m = 6$"
+      ],
+      "answer": 0,
+      "explanation": "Nhân tỉ lệ $2 \\Rightarrow m = -8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $\\vec{a} = (m; 3)$ và $\\vec{b} = (2; -4)$ vuông góc với nhau:",
+      "options": [
+        "A. $m = 6$",
+        "B. $m = -6$",
+        "C. $m = 3$",
+        "D. $m = 12$"
+      ],
+      "answer": 0,
+      "explanation": "$2m - 4(3) = 0 \\Leftrightarrow m = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (-4; 3)$ và $\\vec{v} = (2; -1)$. Tích vô hướng $\\vec{u}\\cdot\\vec{v}$ bằng:",
+      "options": [
+        "A. $-11$",
+        "B. $11$",
+        "C. $-2$",
+        "D. $-9$"
+      ],
+      "answer": 0,
+      "explanation": "$-4(2) + (3)(-1) = -11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 5, |\\vec{b}| = 7$ và $(\\vec{a}, \\vec{b}) = 120^\\circ$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:",
+      "options": [
+        "A. $-17$",
+        "B. $17$",
+        "C. $35$",
+        "D. $-34$"
+      ],
+      "answer": 0,
+      "explanation": "$5\\cdot 7\\cdot\\cos 120^\\circ = -17$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $11$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ bằng:",
+      "options": [
+        "A. $-60{,}5$",
+        "B. $60{,}5$",
+        "C. $-121$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "Góc $120^\\circ \\Rightarrow 11^2\\cdot(-0{,}5) = -60{,}5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A(-3; 1)$, $B(5; 7)$, $C(4; -2)$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = (8; 6)$ và $AB = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trọng tâm $G$ của $\\triangle ABC$ là $(2; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đỉnh $D$ của hình bình hành $ABCD$ là $(-4; -8)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = 2\\overrightarrow{AC}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vòng khép kín nên tổng bằng $\\vec{0}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\vec{u} = (-4; 3)$ và $\\vec{v} = (2; -1)$.",
+      "statements": [
+        {
+          "text": "a) $|\\vec{u}|^2 = 25$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\vec{u}\\cdot\\vec{v} = -11$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\vec{u}$ và $\\vec{v}$ cùng phương.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\vec{u} \\perp \\vec{v}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Kiểm tra tích chéo $= -2$, tích vô hướng $= -11$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $|\\vec{a}| = 5, |\\vec{b}| = 7$ và $(\\vec{a}, \\vec{b}) = 120^\\circ$.",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = -17$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\vec{a} + \\vec{b}|^2 = 40$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\vec{a} - \\vec{b}|^2 = 108$.",
+          "answer": true
+        },
+        {
+          "text": "d) $|\\vec{a} + \\vec{b}| = |\\vec{a}| + |\\vec{b}|$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ bằng khi góc bằng $0^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hình vuông $ABCD$ tâm $O$ cạnh $11$.",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AB} + \\overrightarrow{AD}| = 11\\sqrt{2}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 121$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AC}\\cdot\\overrightarrow{BD} = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(\\overrightarrow{AB}, \\overrightarrow{BD}) = 45^\\circ$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Nối đuôi tại $B$ nên $(\\overrightarrow{AB}, \\overrightarrow{BD}) = 180^\\circ - 45^\\circ = 135^\\circ$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một lực $36$ N kéo vật dịch chuyển $10$ m theo hướng hợp với lực góc $60^\\circ$. Tính công sinh ra (đơn vị Jun).",
+      "answer": [
+        "180"
+      ],
+      "explanation": "$A = 36\\cdot 10\\cdot 0{,}5 = 180$ J."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A(-3; 1)$, $B(5; 7)$ và $E(21; m)$. Tìm $m$ để $A, B, E$ thẳng hàng.",
+      "answer": [
+        "19"
+      ],
+      "explanation": "$\\overrightarrow{AE} = 3\\overrightarrow{AB} \\Rightarrow m = 19$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 5, |\\vec{b}| = 7$ và $(\\vec{a}, \\vec{b}) = 120^\\circ$. Tính $|\\vec{a} + \\vec{b}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "6.32"
+      ],
+      "explanation": "$\\sqrt{40} \\approx 6.32$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\vec{u} = (-4; 3)$, $\\vec{v} = (2; -1)$. Tính $\\cos(\\vec{u}, \\vec{v})$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "-0.98"
+      ],
+      "explanation": "$\\cos = \\frac{-11}{\\sqrt{25}\\cdot\\sqrt{5}} \\approx -0.98$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 5, AC = 7$ và $BC = 8$. Tính $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\frac{5^2+7^2-8^2}{2} = 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A(-3; 1)$ và $C(4; -2)$. Tính độ dài đoạn $AC$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "7.6"
+      ],
+      "explanation": "$AC = \\sqrt{(7)^2+(-3)^2} \\approx 7.6$."
+    }
+  ]
+}

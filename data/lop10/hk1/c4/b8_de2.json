@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_b8_de2",
+  "title": "Bài 8 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với $3$ điểm bất kì $A, B, C$, tổng $\\overrightarrow{AB} + \\overrightarrow{BC}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{AC}$",
+        "B. $\\overrightarrow{CA}$",
+        "C. $\\overrightarrow{BA}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc 3 điểm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với $3$ điểm bất kì $O, M, N$, hiệu $\\overrightarrow{OM} - \\overrightarrow{ON}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{NM}$",
+        "B. $\\overrightarrow{MN}$",
+        "C. $\\overrightarrow{OM}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc hiệu: lấy điểm sau trừ điểm trước, đọc ngược $\\overrightarrow{NM}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Tổng $\\overrightarrow{BA} + \\overrightarrow{BC}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{BD}$",
+        "B. $\\overrightarrow{AC}$",
+        "C. $\\overrightarrow{DB}$",
+        "D. $\\overrightarrow{CA}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc hình bình hành tại đỉnh $B$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Rút gọn $\\overrightarrow{AB} + \\overrightarrow{CD} + \\overrightarrow{BC} + \\overrightarrow{DE}$ ta được:",
+      "options": [
+        "A. $\\overrightarrow{AE}$",
+        "B. $\\overrightarrow{EA}$",
+        "C. $\\overrightarrow{AD}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Sắp xếp nối đuôi $A \\to B \\to C \\to D \\to E \\Rightarrow \\overrightarrow{AE}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 6, AD = 8$. Độ dài $|\\overrightarrow{AB} + \\overrightarrow{AD}|$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $14$",
+        "C. $2$",
+        "D. $20$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{AC}| = \\sqrt{6^2+8^2} = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 6, AD = 8$. Độ dài $|\\overrightarrow{AB} - \\overrightarrow{AD}|$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $2$",
+        "C. $0$",
+        "D. $14$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{DB}| = BD = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$. Độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $6\\sqrt{3}$",
+        "B. $6$",
+        "C. $12$",
+        "D. $6\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{AB} + \\overrightarrow{AC}| = a\\sqrt{3} = 6\\sqrt{3}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$. Độ dài $|\\overrightarrow{AB} - \\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $6$",
+        "B. $6\\sqrt{3}$",
+        "C. $0$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{AB} - \\overrightarrow{AC}| = |\\overrightarrow{CB}| = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hai lực có độ lớn $60$ N và $100$ N hợp với nhau góc $60^\\circ$. Độ lớn hợp lực bằng:",
+      "options": [
+        "A. $140$ N",
+        "B. $160$ N",
+        "C. $40$ N",
+        "D. $150$ N"
+      ],
+      "answer": 0,
+      "explanation": "$F = \\sqrt{60^2+100^2+2\\cdot 60\\cdot 100\\cos 60^\\circ} = 140$ N."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Hiệu $\\overrightarrow{AD} - \\overrightarrow{AB}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{BD}$",
+        "B. $\\overrightarrow{DB}$",
+        "C. $\\overrightarrow{AC}$",
+        "D. $\\overrightarrow{CA}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AD} - \\overrightarrow{AB} = \\overrightarrow{BD}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Rút gọn $\\overrightarrow{MN} - \\overrightarrow{PN} + \\overrightarrow{PQ}$:",
+      "options": [
+        "A. $\\overrightarrow{MQ}$",
+        "B. $\\overrightarrow{QM}$",
+        "C. $\\overrightarrow{MP}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{MN} + \\overrightarrow{NP} + \\overrightarrow{PQ} = \\overrightarrow{MQ}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 3, AC = 8, \\widehat{A} = 60^\\circ$. Độ dài $|\\overrightarrow{AB} - \\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $11$",
+        "C. $5$",
+        "D. $9$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{CB}| = BC = 7$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ tâm $O$ có $AB = 6, BC = 8$.",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AB} + \\overrightarrow{BC}| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{BA} + \\overrightarrow{BC}| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $|\\overrightarrow{AB} + \\overrightarrow{AD}| = AB + AD$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $AB \\perp AD$ nên $|\\overrightarrow{AB}+\\overrightarrow{AD}| = \\sqrt{AB^2+AD^2} < AB + AD$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$ có trung điểm $M$ của $BC$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{MB} + \\overrightarrow{MC} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{AB} - \\overrightarrow{AC}| = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\overrightarrow{AB} + \\overrightarrow{AC}| = 6\\sqrt{3}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = 2\\overrightarrow{AC}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vòng khép kín nên tổng bằng $\\vec{0}$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các đẳng thức đúng hay sai với $4$ điểm bất kì $A, B, C, D$:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{CD} = \\overrightarrow{AD} + \\overrightarrow{CB}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AB} - \\overrightarrow{CD} = \\overrightarrow{AC} - \\overrightarrow{BD}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{CA}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $\\overrightarrow{AC}$ (ngược dấu với $\\overrightarrow{CA}$)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai lực $\\vec{F_1}, \\vec{F_2}$ có độ lớn $60$ N và $80$ N tác động vào cùng một điểm $O$.",
+      "statements": [
+        {
+          "text": "a) Khi hai lực cùng hướng, hợp lực có độ lớn $140$ N.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi hai lực ngược hướng, hợp lực có độ lớn $20$ N.",
+          "answer": true
+        },
+        {
+          "text": "c) Khi hai lực vuông góc, hợp lực có độ lớn $100$ N.",
+          "answer": true
+        },
+        {
+          "text": "d) Độ lớn hợp lực có thể vượt quá $140$ N.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Luôn có $|F_1 - F_2| \\le |\\vec{F_1}+\\vec{F_2}| \\le F_1 + F_2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $7$. Tính $|\\overrightarrow{AB} + \\overrightarrow{AC}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "12.12"
+      ],
+      "explanation": "$7\\sqrt{3} \\approx 12.12$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $8$. Tính $|\\overrightarrow{AB} - \\overrightarrow{AD}|$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "11.3"
+      ],
+      "explanation": "$8\\sqrt{2} \\approx 11.3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hai lực có độ lớn $6$ N và $8$ N hợp với nhau góc $60^\\circ$. Tính độ lớn hợp lực (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "12.17"
+      ],
+      "explanation": "$\\sqrt{6^2+8^2+6\\cdot 8} = \\sqrt{148} \\approx 12.17$ N."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 6, AC = 8$ và $M$ là trung điểm $BC$. Tính $|\\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{AM}|$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$|\\overrightarrow{AM}| = \\frac{BC}{2} = \\frac{10}{2} = 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình thoi $ABCD$ cạnh $9$ có $\\widehat{BAD} = 120^\\circ$. Tính $|\\overrightarrow{AB} + \\overrightarrow{AD}|$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$\\triangle ABC$ đều nên $AC = 9$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hai lực có độ lớn $8$ N và $9$ N hợp với nhau góc $120^\\circ$. Tính độ lớn hợp lực (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "$F = \\sqrt{73} \\approx 8.5$ N."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Tích vô hướng trong tọa độ Oxy",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (3; -2)$ và $\\vec{v} = (4; 5)$. Tích vô hướng $\\vec{u}\\cdot\\vec{v}$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $22$",
+        "C. $-2$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$\\vec{u}\\cdot\\vec{v} = 3\\cdot 4 + (-2)\\cdot 5 = 12 - 10 = 2$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cặp vectơ nào sau đây <strong>vuông góc</strong> với nhau?",
+      "options": [
+        "A. $(2; 3)$ và $(3; 2)$",
+        "B. $(2; -3)$ và $(3; 2)$",
+        "C. $(1; 2)$ và $(2; 4)$",
+        "D. $(-1; 3)$ và $(3; -1)$"
+      ],
+      "answer": 1,
+      "explanation": "$2\\cdot 3 + (-3)\\cdot 2 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $A(1; 1)$, $B(4; 1)$, $C(1; 5)$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = (3; 0)$ và $\\overrightarrow{AC} = (0; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\triangle ABC$ vuông tại $A$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\cos(\\overrightarrow{BA}, \\overrightarrow{BC}) = \\frac{4}{5}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{BA}=(-3;0), \\overrightarrow{BC}=(-3;4) \\Rightarrow \\cos B = \\frac{9}{3\\cdot 5} = \\frac{3}{5} \\ne \\frac{4}{5}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để hai vectơ $\\vec{a} = (m; 2)$ và $\\vec{b} = (3; -6)$ vuông góc với nhau.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$3m - 12 = 0 \\Leftrightarrow m = 4$."
+    }
+  ]
+}

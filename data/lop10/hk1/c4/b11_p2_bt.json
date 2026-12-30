@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Tích vô hướng hình học",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 3, |\\vec{b}| = 4$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:",
+      "options": [
+        "A. $6$",
+        "B. $12$",
+        "C. $6\\sqrt{3}$",
+        "D. $-6$"
+      ],
+      "answer": 0,
+      "explanation": "$\\vec{a}\\cdot\\vec{b} = 3\\cdot 4\\cdot\\cos 60^\\circ = 12\\cdot 0{,}5 = 6$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $a = 4$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng:",
+      "options": [
+        "A. $8$",
+        "B. $16$",
+        "C. $16\\sqrt{2}$",
+        "D. $0$"
+      ],
+      "answer": 1,
+      "explanation": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 4\\sqrt{2}\\cdot\\cos 45^\\circ = 16\\sqrt{2}\\cdot\\frac{\\sqrt{2}}{2} = 16$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 18$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = 18$.",
+          "answer": false
+        },
+        {
+          "text": "c) $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = -18$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(\\overrightarrow{AB} + \\overrightarrow{AC})\\cdot\\overrightarrow{BC} = 0$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b, c) Góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ \\Rightarrow 6\\cdot 6\\cdot(-0{,}5) = -18$. d) $\\overrightarrow{AB}+\\overrightarrow{AC} = 2\\overrightarrow{AM} \\perp \\overrightarrow{BC}$ nên tích bằng $0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Một lực $\\vec{F}$ có độ lớn $20$ N kéo một vật dịch chuyển $10$ m theo hướng hợp với $\\vec{F}$ một góc $60^\\circ$. Tính công $A$ do lực $\\vec{F}$ sinh ra (đơn vị Jun).",
+      "answer": [
+        "100"
+      ],
+      "explanation": "$A = 20\\cdot 10\\cdot\\cos 60^\\circ = 100$ J."
+    }
+  ]
+}

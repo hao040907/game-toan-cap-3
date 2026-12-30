@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_b7_de4",
+  "title": "Bài 7 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $7$ điểm phân biệt trên mặt phẳng, lập được bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là $2$ trong $7$ điểm đó?",
+      "options": [
+        "A. $42$",
+        "B. $21$",
+        "C. $49$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$n(n-1) = 7\\cdot 6 = 42$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hai vectơ bằng nhau khi và chỉ khi chúng:",
+      "options": [
+        "A. Cùng hướng và cùng độ dài.",
+        "B. Cùng phương và cùng độ dài.",
+        "C. Có giá song song.",
+        "D. Cùng độ dài."
+      ],
+      "answer": 0,
+      "explanation": "Định nghĩa hai vectơ bằng nhau."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Vectơ nào sau đây bằng $\\overrightarrow{BC}$?",
+      "options": [
+        "A. $\\overrightarrow{AD}$",
+        "B. $\\overrightarrow{DA}$",
+        "C. $\\overrightarrow{CB}$",
+        "D. $\\overrightarrow{DC}$"
+      ],
+      "answer": 0,
+      "explanation": "$BC \\parallel AD$, $BC=AD$ và cùng hướng nên $\\overrightarrow{BC} = \\overrightarrow{AD}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 8, BC = 15$. Độ dài $|\\overrightarrow{BD}|$ bằng:",
+      "options": [
+        "A. $17$",
+        "B. $23$",
+        "C. $7$",
+        "D. $34$"
+      ],
+      "answer": 0,
+      "explanation": "$BD = \\sqrt{8^2+15^2} = 17$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $10$. Độ dài $|\\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $10\\sqrt{2}$",
+        "B. $10$",
+        "C. $20$",
+        "D. $5\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Đường chéo hình vuông cạnh $a$ là $a\\sqrt{2} = 10\\sqrt{2}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây về vectơ-không $\\vec{0}$ là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\vec{0}$ cùng phương và cùng hướng với mọi vectơ.",
+        "B. $\\vec{0}$ không cùng phương với vectơ nào.",
+        "C. $|\\vec{0}| = 1$.",
+        "D. $\\overrightarrow{AA} \\ne \\overrightarrow{BB}$."
+      ],
+      "answer": 0,
+      "explanation": "Theo quy ước SGK, $\\vec{0}$ có độ dài $0$ và cùng phương, cùng hướng với mọi vectơ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ với $M, N, P$ lần lượt là trung điểm $BC, CA, AB$. Vectơ bằng $\\overrightarrow{BM}$ là:",
+      "options": [
+        "A. $\\overrightarrow{PN}$",
+        "B. $\\overrightarrow{NP}$",
+        "C. $\\overrightarrow{CM}$",
+        "D. $\\overrightarrow{MN}$"
+      ],
+      "answer": 0,
+      "explanation": "$PN$ là đường trung bình ứng với $BC$ nên $\\overrightarrow{PN} = \\overrightarrow{BM} = \\overrightarrow{MC}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu $4$ điểm $A, B, C, D$ không thẳng hàng thỏa $\\overrightarrow{AC} = \\overrightarrow{BD}$ thì tứ giác nào là hình bình hành?",
+      "options": [
+        "A. $ABDC$",
+        "B. $ABCD$",
+        "C. $ACBD$",
+        "D. $ADBC$"
+      ],
+      "answer": 0,
+      "explanation": "$AC \\parallel BD$ và cùng hướng nên đọc vòng quanh là $ABDC$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình thoi $ABCD$ cạnh $17$, đường chéo $AC = 16$. Độ dài $|\\overrightarrow{BD}|$ bằng:",
+      "options": [
+        "A. $30$",
+        "B. $15$",
+        "C. $34$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "Nửa $BD = \\sqrt{17^2 - (8)^2} = 15 \\Rightarrow BD = 30$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$ cạnh $5$. Độ dài đường chéo chính $|\\overrightarrow{AD}|$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $5$",
+        "C. $5\\sqrt{3}$",
+        "D. $15$"
+      ],
+      "answer": 0,
+      "explanation": "Đường chéo chính lục giác đều gấp đôi cạnh: $AD = 2\\cdot 5 = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hình bình hành $ABCD$ tâm $O$, cặp vectơ nào sau đây <strong>ngược hướng</strong>?",
+      "options": [
+        "A. $\\overrightarrow{OA}$ và $\\overrightarrow{OC}$",
+        "B. $\\overrightarrow{OA}$ và $\\overrightarrow{CO}$",
+        "C. $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$",
+        "D. $\\overrightarrow{AD}$ và $\\overrightarrow{BC}$"
+      ],
+      "answer": 0,
+      "explanation": "$O$ là trung điểm $AC$ nên $\\overrightarrow{OA}$ và $\\overrightarrow{OC}$ ngược hướng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $3$ điểm $A, B, C$ phân biệt thẳng hàng với $B$ nằm giữa $A$ và $C$. Cặp vectơ nào <strong>cùng hướng</strong>?",
+      "options": [
+        "A. $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$",
+        "B. $\\overrightarrow{BA}$ và $\\overrightarrow{BC}$",
+        "C. $\\overrightarrow{CA}$ và $\\overrightarrow{AB}$",
+        "D. $\\overrightarrow{CB}$ và $\\overrightarrow{AC}$"
+      ],
+      "answer": 0,
+      "explanation": "$B$ nằm giữa $A$ và $C$ nên chiều $A \\to B$ trùng chiều $B \\to C$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ tâm $O$ có $AB = 8, AD = 15$.",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AB}| = |\\overrightarrow{CD}| = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{OA}| = 8{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{OA} = \\overrightarrow{OC}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $\\overrightarrow{OA}$ và $\\overrightarrow{OC}$ ngược hướng nhau."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$ cạnh $5$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = \\overrightarrow{FO} = \\overrightarrow{OC} = \\overrightarrow{ED}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{OA}$ và $\\overrightarrow{OD}$ cùng hướng.",
+          "answer": false
+        },
+        {
+          "text": "c) $|\\overrightarrow{BE}| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $3$ vectơ khác $\\vec{0}$ (từ các đỉnh và $O$) bằng $\\overrightarrow{OA}$ (không kể $\\overrightarrow{OA}$).",
+          "answer": true
+        }
+      ],
+      "explanation": "b) $\\overrightarrow{OA}$ và $\\overrightarrow{OD}$ ngược hướng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các khẳng định lý thuyết về vectơ:",
+      "statements": [
+        {
+          "text": "a) Hai vectơ cùng hướng thì luôn cùng phương.",
+          "answer": true
+        },
+        {
+          "text": "b) Hai vectơ cùng phương thì luôn cùng hướng.",
+          "answer": false
+        },
+        {
+          "text": "c) Nếu $\\vec{a} = \\vec{b}$ thì $|\\vec{a}| = |\\vec{b}|$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu $|\\vec{a}| = |\\vec{b}|$ thì $\\vec{a} = \\vec{b}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) Cùng phương có thể ngược hướng; d) Cùng độ dài có thể khác phương/hướng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $M, N, P$ lần lượt là trung điểm $BC, CA, AB$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{PM} = \\overrightarrow{AN} = \\overrightarrow{NC}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{MN}$ và $\\overrightarrow{BA}$ cùng hướng.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\overrightarrow{NP}| = \\frac{1}{2}BC$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{MB} = \\overrightarrow{MC}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{MB}$ và $\\overrightarrow{MC}$ ngược hướng."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $10$ điểm phân biệt. Hỏi tạo được bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là $2$ trong các điểm đó?",
+      "answer": [
+        "90"
+      ],
+      "explanation": "$10\\cdot 9 = 90$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $n$ điểm phân biệt tạo được đúng $72$ vectơ khác $\\vec{0}$. Tìm $n$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$n(n-1) = 72 \\Rightarrow n = 9$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $8$. Tính độ dài $|\\overrightarrow{AC}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "11.31"
+      ],
+      "explanation": "$AC = 8\\sqrt{2} \\approx 11.31$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $12$ có đường cao $AH$. Tính $|\\overrightarrow{AH}|$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "10.4"
+      ],
+      "explanation": "$AH = 6\\sqrt{3} \\approx 10.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình chữ nhật $ABCD$ tâm $O$ có $AB = 8, BC = 15$. Tính $|\\overrightarrow{OA}|$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "$OA = \\frac{AC}{2} = \\frac{17}{2} = 8.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$ cạnh $5$. Tính tổng $|\\overrightarrow{AB}| + |\\overrightarrow{AD}| + |\\overrightarrow{AO}|$.",
+      "answer": [
+        "20"
+      ],
+      "explanation": "$5 + 10 + 5 = 20$."
+    }
+  ]
+}

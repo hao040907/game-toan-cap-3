@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Tọa độ vectơ & điểm",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong hệ trục $Oxy$, tọa độ của vectơ $\\vec{u} = 3\\vec{i} - 5\\vec{j}$ là:",
+      "options": [
+        "A. $(3; 5)$",
+        "B. $(3; -5)$",
+        "C. $(-5; 3)$",
+        "D. $(-3; 5)$"
+      ],
+      "answer": 1,
+      "explanation": "Hệ số của $\\vec{i}$ là hoành độ ($3$), hệ số của $\\vec{j}$ là tung độ ($-5$)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho hai điểm $A(2; -1)$ và $B(5; 3)$. Tọa độ của vectơ $\\overrightarrow{AB}$ là:",
+      "options": [
+        "A. $(3; 4)$",
+        "B. $(-3; -4)$",
+        "C. $(7; 2)$",
+        "D. $(3; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AB} = (5-2; 3-(-1)) = (3; 4)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Trong mặt phẳng $Oxy$, cho $A(-1; 2)$, $B(3; 5)$ và $\\vec{v} = -2\\vec{j} + 4\\vec{i}$.",
+      "statements": [
+        {
+          "text": "a) Tọa độ của vectơ $\\vec{v}$ là $(-2; 4)$.",
+          "answer": false
+        },
+        {
+          "text": "b) Tọa độ của vectơ $\\vec{v}$ là $(4; -2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AB} = (4; 3)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{OA} = (-1; 2)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Cẩn thận bẫy đảo thứ tự $\\vec{j}, \\vec{i}$: $\\vec{v} = 4\\vec{i} - 2\\vec{j} \\Rightarrow (4; -2)$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; -3)$ và $\\overrightarrow{AB} = (4; 5)$. Biết tọa độ điểm $B(x_B; y_B)$, tính $x_B + y_B$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$x_B = 2 + 4 = 6$; $y_B = -3 + 5 = 2 \\Rightarrow x_B + y_B = 8$."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Cùng phương, cùng hướng, bằng nhau & vectơ-không",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Hai vectơ cùng phương, cùng hướng và ngược hướng",
+      "content": "• Hai vectơ gọi là <strong>cùng phương</strong> nếu giá của chúng <strong>song song hoặc trùng nhau</strong>.<br/>• Khi đã cùng phương, hai vectơ chỉ có thể <strong>cùng hướng</strong> hoặc <strong>ngược hướng</strong>.",
+      "example": "Trong hình bình hành $ABCD$: $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ cùng hướng; $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ ngược hướng."
+    },
+    {
+      "heading": "2. Hai vectơ bằng nhau và vectơ-không",
+      "content": "• Hai vectơ <strong>bằng nhau</strong> ($\\vec{a} = \\vec{b}$) khi và chỉ khi chúng <strong>cùng hướng</strong> và <strong>cùng độ dài</strong>.<br/>• <strong>Vectơ-không ($\\vec{0}$):</strong> có điểm đầu trùng điểm cuối ($\\overrightarrow{AA} = \\overrightarrow{BB} = \\vec{0}$), có độ dài $|\\vec{0}| = 0$, và quy ước <strong>cùng phương, cùng hướng với mọi vectơ</strong>.",
+      "note": "Trong hình bình hành $ABCD$, luôn có $\\overrightarrow{AB} = \\overrightarrow{DC}$ và $\\overrightarrow{AD} = \\overrightarrow{BC}$ (chú ý thứ tự đỉnh kẻo nhầm thành $\\overrightarrow{CD}$!)."
+    }
+  ]
+}

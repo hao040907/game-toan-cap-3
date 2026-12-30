@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_b11_de5",
+  "title": "Bài 11 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 70,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 8, |\\vec{b}| = 10$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:",
+      "options": [
+        "A. $40$",
+        "B. $-40$",
+        "C. $80$",
+        "D. $80$"
+      ],
+      "answer": 0,
+      "explanation": "$\\vec{a}\\cdot\\vec{b} = 8\\cdot 10\\cdot\\cos 60^\\circ = 40$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (-3; -2)$ và $\\vec{v} = (4; -1)$. Tích vô hướng $\\vec{u}\\cdot\\vec{v}$ bằng:",
+      "options": [
+        "A. $-10$",
+        "B. $10$",
+        "C. $11$",
+        "D. $-6$"
+      ],
+      "answer": 0,
+      "explanation": "$-3(4) + (-2)(-1) = -10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $\\vec{a} = (m; 2)$ vuông góc với $\\vec{b} = (2; -6)$:",
+      "options": [
+        "A. $m = 6$",
+        "B. $m = -6$",
+        "C. $m = 12$",
+        "D. $m = 6$"
+      ],
+      "answer": 0,
+      "explanation": "$2m - 12 = 0 \\Leftrightarrow m = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $8$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng:",
+      "options": [
+        "A. $32$",
+        "B. $-32$",
+        "C. $64$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "$(\\overrightarrow{AB}, \\overrightarrow{AC}) = 60^\\circ \\Rightarrow 8^2\\cdot 0{,}5 = 32$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $8$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ bằng (cẩn thận góc nối đuôi!):",
+      "options": [
+        "A. $-32$",
+        "B. $32$",
+        "C. $-64$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "$(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ \\Rightarrow 8^2\\cdot(-0{,}5) = -32$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $8$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng:",
+      "options": [
+        "A. $64$",
+        "B. $64\\sqrt{2}$",
+        "C. $8$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "$8\\cdot 8\\sqrt{2}\\cdot\\cos 45^\\circ = 64$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hai vectơ khác $\\vec{0}$ vuông góc với nhau khi và chỉ khi:",
+      "options": [
+        "A. $\\vec{a}\\cdot\\vec{b} = 0$",
+        "B. $\\vec{a} + \\vec{b} = \\vec{0}$",
+        "C. $x_1 y_2 - x_2 y_1 = 0$",
+        "D. $\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện vuông góc."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a} = (1; 1)$ và $\\vec{b} = (0; -3)$. Góc $(\\vec{a}, \\vec{b})$ bằng:",
+      "options": [
+        "A. $135^\\circ$",
+        "B. $45^\\circ$",
+        "C. $90^\\circ$",
+        "D. $120^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos = \\frac{-3}{\\sqrt{2}\\cdot 3} = -\\frac{\\sqrt{2}}{2} \\Rightarrow 135^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ tâm $O$. Tích vô hướng $\\overrightarrow{AC}\\cdot\\overrightarrow{BD}$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $AB^2$",
+        "C. $-AB^2$",
+        "D. $2AB^2$"
+      ],
+      "answer": 0,
+      "explanation": "Hai đường chéo hình vuông vuông góc nhau nên tích vô hướng bằng $0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một lực $50$ N kéo vật đi $14$ m theo hướng hợp với phương dịch chuyển góc $60^\\circ$. Công sinh ra bằng:",
+      "options": [
+        "A. $350$ J",
+        "B. $700$ J",
+        "C. $700$ J",
+        "D. $64$ J"
+      ],
+      "answer": 0,
+      "explanation": "$A = 50\\cdot 14\\cdot\\cos 60^\\circ = 350$ J."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 3, |\\vec{b}| = 5$ và $\\vec{a} \\perp \\vec{b}$. Giá trị của $(\\vec{a} + \\vec{b})\\cdot(\\vec{a} - \\vec{b})$ bằng:",
+      "options": [
+        "A. $-16$",
+        "B. $16$",
+        "C. $34$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\vec{a}|^2 - |\\vec{b}|^2 = 9 - 25 = -16$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong $\\triangle ABC$ vuông tại $A$ có $\\widehat{B} = 40^\\circ$. Góc $(\\overrightarrow{AB}, \\overrightarrow{BC})$ bằng:",
+      "options": [
+        "A. $140^\\circ$",
+        "B. $40^\\circ$",
+        "C. $50^\\circ$",
+        "D. $130^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "Nối đuôi tại $B$ nên lấy $180^\\circ - 40^\\circ = 140^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 6, AD = 9$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB}\\cdot\\overrightarrow{AD} = 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 36$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AC}\\cdot\\overrightarrow{BD} = 45$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AC} \\perp \\overrightarrow{BD}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $AD^2 - AB^2 = 45 \\ne 0$ (nên d sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\vec{a} = (1; 2)$, $\\vec{b} = (3; 1)$ và $\\vec{c} = (-2; 1)$.",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = 5$.",
+          "answer": true
+        },
+        {
+          "text": "b) $(\\vec{a}, \\vec{b}) = 45^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\vec{a} \\perp \\vec{c}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\vec{b} \\perp \\vec{c}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\vec{b}\\cdot\\vec{c} = -6+1 = -5 \\ne 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $|\\vec{a}| = 8, |\\vec{b}| = 10$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$.",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = 40$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\vec{a} + \\vec{b}|^2 = 244$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\vec{a} - \\vec{b}|^2 = 84$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(\\vec{a} + \\vec{b})\\cdot(\\vec{a} - \\vec{b}) = 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $|\\vec{a}|^2 - |\\vec{b}|^2 = -36 \\ne 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các tính chất tích vô hướng:",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = \\vec{b}\\cdot\\vec{a}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\vec{a}\\cdot(\\vec{b} + \\vec{c}) = \\vec{a}\\cdot\\vec{b} + \\vec{a}\\cdot\\vec{c}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $(\\vec{a}\\cdot\\vec{b})\\vec{c} = \\vec{a}(\\vec{b}\\cdot\\vec{c})$ với mọi $\\vec{a}, \\vec{b}, \\vec{c}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\vec{a}^2 = |\\vec{a}|^2$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai! Tích vô hướng là số thực nên hai vế cùng phương với hai vectơ khác nhau."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 6, AC = 9, BC = 10$. Tính $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "$\\frac{6^2+9^2-10^2}{2} = 8.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\vec{u} = (-3; -2)$ và $\\vec{v} = (4; -1)$. Tính $\\cos(\\vec{u}, \\vec{v})$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "-0.67"
+      ],
+      "explanation": "$\\cos = \\frac{-10}{\\sqrt{13}\\cdot\\sqrt{17}} \\approx -0.67$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; 2)$ và $B(7; 2)$. Tìm hoành độ lớn hơn của điểm $M$ trên trục $Ox$ sao cho $\\triangle MAB$ vuông tại $M$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$\\overrightarrow{MA}\\cdot\\overrightarrow{MB} = 0 \\Rightarrow x_M = 6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 8, |\\vec{b}| = 10$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tính $|\\vec{a} + \\vec{b}|$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "15.6"
+      ],
+      "explanation": "$\\sqrt{244} \\approx 15.6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính số đo góc $(\\vec{u}, \\vec{v})$ (đơn vị độ, <em>làm tròn đến hàng phần mười</em>) với $\\vec{u} = (-3; -2)$ và $\\vec{v} = (4; -1)$.",
+      "answer": [
+        "132.3"
+      ],
+      "explanation": "$\\arccos(-0.6727) \\approx 132.3^\\circ$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 3, |\\vec{b}| = 4$ và $|\\vec{a} + \\vec{b}| = 9$. Tính tích vô hướng $\\vec{a}\\cdot\\vec{b}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "28"
+      ],
+      "explanation": "$\\vec{a}\\cdot\\vec{b} = \\frac{81 - 25}{2} = 28$."
+    }
+  ]
+}

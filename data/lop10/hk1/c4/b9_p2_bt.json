@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Trung điểm, Trọng tâm & Thẳng hàng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $G$ là trọng tâm tam giác $ABC$ và $M$ là điểm bất kì. Đẳng thức nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = \\overrightarrow{MG}$",
+        "B. $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$",
+        "C. $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{GM}$",
+        "D. $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = 3\\overrightarrow{MG}$"
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc trọng tâm: $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $I$ là trung điểm của đoạn thẳng $AB$. Đẳng thức nào sau đây <strong>SAI</strong>?",
+      "options": [
+        "A. $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$",
+        "B. $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$",
+        "C. $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$",
+        "D. $\\overrightarrow{IA} = \\overrightarrow{IB}$"
+      ],
+      "answer": 3,
+      "explanation": "$\\overrightarrow{IA}$ và $\\overrightarrow{IB}$ ngược hướng nhau nên $\\overrightarrow{IA} = -\\overrightarrow{IB}$ (D sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có trọng tâm $G$ và $M$ là trung điểm cạnh $BC$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AM}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AG} = \\frac{2}{3}\\overrightarrow{AM}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AG} = \\frac{1}{3}(\\overrightarrow{AB} + \\overrightarrow{AC})$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{GA} = 2\\overrightarrow{GM}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{GA}$ và $\\overrightarrow{GM}$ ngược hướng nên $\\overrightarrow{GA} = -2\\overrightarrow{GM}$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ đều cạnh $6$ có trọng tâm $G$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$ chia cho $|\\overrightarrow{AG}|$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AM} = 3\\overrightarrow{AG}$, nên tỉ số độ dài bằng đúng $3$!"
+    }
+  ]
+}

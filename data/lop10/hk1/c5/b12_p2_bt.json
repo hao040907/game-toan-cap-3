@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Quy tròn số gần đúng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Số quy tròn của số gần đúng $a = 15{,}376$ với độ chính xác $d = 0{,}02$ là:",
+      "options": [
+        "A. $15{,}4$",
+        "B. $15{,}38$",
+        "C. $15{,}3$",
+        "D. $15$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 0{,}02$ ở hàng phần trăm $\\Rightarrow$ quy tròn lên 1 bậc là hàng phần mười: $15{,}4$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Số quy tròn của số gần đúng $a = 24865$ với độ chính xác $d = 300$ là:",
+      "options": [
+        "A. $24900$",
+        "B. $25000$",
+        "C. $24800$",
+        "D. $24870$"
+      ],
+      "answer": 1,
+      "explanation": "$d = 300$ ở hàng trăm $\\Rightarrow$ quy tròn lên 1 bậc là hàng nghìn: $25000$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Kiểm tra kết quả quy tròn theo độ chính xác $d$ sau đây (Đúng hay Sai?):",
+      "statements": [
+        {
+          "text": "a) $a = 2{,}71828 \\pm 0{,}003$ quy tròn được $2{,}72$.",
+          "answer": true
+        },
+        {
+          "text": "b) $a = 4567 \\pm 40$ quy tròn được $4570$.",
+          "answer": false
+        },
+        {
+          "text": "c) $a = 4567 \\pm 40$ quy tròn được $4600$.",
+          "answer": true
+        },
+        {
+          "text": "d) $a = 0{,}485 \\pm 0{,}05$ quy tròn được $0{,}5$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b, c) $d = 40$ ở hàng chục nên phải quy tròn lên hàng trăm là $4600$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 17658$ biết $\\bar{a} = 17658 \\pm 16$.",
+      "answer": [
+        "17700"
+      ],
+      "explanation": "$d = 16$ có chữ số khác $0$ đầu tiên là $1$ (hàng chục) $\\Rightarrow$ quy tròn đến hàng trăm: $17700$."
+    }
+  ]
+}

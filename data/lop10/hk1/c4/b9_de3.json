@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_b9_de3",
+  "title": "Bài 9 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 7$. Độ dài vectơ $|-3\\vec{a}|$ bằng:",
+      "options": [
+        "A. $21$",
+        "B. $-21$",
+        "C. $7$",
+        "D. $42$"
+      ],
+      "answer": 0,
+      "explanation": "$|-3|\\cdot 7 = 21$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Thu gọn $2(2\\vec{a} - \\vec{b}) + 5(\\vec{a} + 2\\vec{b})$ ta được:",
+      "options": [
+        "A. $9\\vec{a} + 8\\vec{b}$",
+        "B. $-1\\vec{a} + 12\\vec{b}$",
+        "C. $9\\vec{a} - 8\\vec{b}$",
+        "D. $7\\vec{a} + 3\\vec{b}$"
+      ],
+      "answer": 0,
+      "explanation": "Nhân phân phối: $9\\vec{a} + 8\\vec{b}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $I$ là trung điểm $AB$ và $M$ bất kì. Khẳng định nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$",
+        "B. $\\overrightarrow{MA} + \\overrightarrow{MB} = \\overrightarrow{MI}$",
+        "C. $\\overrightarrow{MA} - \\overrightarrow{MB} = 2\\overrightarrow{MI}$",
+        "D. $\\overrightarrow{IA} = \\overrightarrow{IB}$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ thức trung điểm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $G$ là trọng tâm $\\triangle ABC$. Đẳng thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$",
+        "B. $\\overrightarrow{GA} + \\overrightarrow{GB} = \\overrightarrow{GC}$",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AG}$",
+        "D. $\\overrightarrow{AG} = \\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$"
+      ],
+      "answer": 0,
+      "explanation": "Tính chất trọng tâm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a}, \\vec{b}$ không cùng phương. Tìm $m$ để $\\vec{u} = 2\\vec{a} + 5\\vec{b}$ và $\\vec{v} = m\\vec{a} - 10\\vec{b}$ cùng phương:",
+      "options": [
+        "A. $m = -4$",
+        "B. $m = 4$",
+        "C. $m = 2$",
+        "D. $m = -5$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{m}{2} = \\frac{-10}{5} = -2 \\Rightarrow m = -4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 5, AC = 12$. Độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $13$",
+        "B. $17$",
+        "C. $26$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\overrightarrow{AB}+\\overrightarrow{AC}| = 2m_a = BC = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho điểm $M$ nằm trên đoạn $AB$ sao cho $MA = 2MB$. Đẳng thức nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{MA} = -2\\overrightarrow{MB}$",
+        "B. $\\overrightarrow{MA} = 2\\overrightarrow{MB}$",
+        "C. $\\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB}$",
+        "D. $\\overrightarrow{BM} = \\frac{2}{3}\\overrightarrow{BA}$"
+      ],
+      "answer": 0,
+      "explanation": "$M$ nằm giữa $A, B$ nên $\\overrightarrow{MA}$ và $\\overrightarrow{MB}$ ngược hướng $\\Rightarrow \\overrightarrow{MA} = -2\\overrightarrow{MB}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$, gọi $N$ là trung điểm của $CD$. Khi đó $\\overrightarrow{AN}$ bằng:",
+      "options": [
+        "A. $\\frac{1}{2}\\overrightarrow{AB} + \\overrightarrow{AD}$",
+        "B. $\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AD}$",
+        "C. $\\frac{1}{2}\\overrightarrow{AB} - \\overrightarrow{AD}$",
+        "D. $\\overrightarrow{AB} + \\overrightarrow{AD}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AN} = \\overrightarrow{AD} + \\frac{1}{2}\\overrightarrow{AB}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Ba điểm phân biệt $A, B, C$ thẳng hàng khi và chỉ khi tồn tại số thực $k \\ne 0$ sao cho:",
+      "options": [
+        "A. $\\overrightarrow{AB} = k\\overrightarrow{AC}$",
+        "B. $|\\overrightarrow{AB}| = k|\\overrightarrow{AC}|$",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{AC} = k\\vec{0}$",
+        "D. $\\overrightarrow{AB} - \\overrightarrow{AC} = \\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện 3 điểm thẳng hàng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $M$ trên cạnh $BC$ sao cho $3MB = 1MC$. Phân tích $\\overrightarrow{AM}$ theo $\\overrightarrow{AB}, \\overrightarrow{AC}$:",
+      "options": [
+        "A. $\\frac{3}{4}\\overrightarrow{AB} + \\frac{1}{4}\\overrightarrow{AC}$",
+        "B. $\\frac{1}{4}\\overrightarrow{AB} + \\frac{3}{4}\\overrightarrow{AC}$",
+        "C. $\\frac{3}{4}\\overrightarrow{AB} - \\frac{1}{4}\\overrightarrow{AC}$",
+        "D. $\\frac{1}{2}\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AC}$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc nhân chéo: hệ số đi với $\\overrightarrow{AB}$ là $\\frac{3}{4}$, đi với $\\overrightarrow{AC}$ là $\\frac{1}{4}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tứ giác $ABCD$ có $I, J$ là trung điểm $AB, CD$. Tổng $\\overrightarrow{AC} + \\overrightarrow{BD}$ bằng:",
+      "options": [
+        "A. $2\\overrightarrow{IJ}$",
+        "B. $\\overrightarrow{IJ}$",
+        "C. $2\\overrightarrow{JI}$",
+        "D. $\\vec{0}$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ thức trung điểm tứ giác: $\\overrightarrow{AC}+\\overrightarrow{BD} = 2\\overrightarrow{IJ}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giải phương trình vectơ $4\\vec{x} - 2\\vec{a} = 2\\vec{x} + 6\\vec{a}$ theo $\\vec{a}$:",
+      "options": [
+        "A. $\\vec{x} = 4\\vec{a}$",
+        "B. $\\vec{x} = 2\\vec{a}$",
+        "C. $\\vec{x} = 8\\vec{a}$",
+        "D. $\\vec{x} = 2\\vec{a}$"
+      ],
+      "answer": 0,
+      "explanation": "$2\\vec{x} = 8\\vec{a} \\Rightarrow \\vec{x} = 4\\vec{a}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 5, AC = 12$, trung điểm $M$ của $BC$ và trọng tâm $G$.",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AM}| = 6{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{AB} + \\overrightarrow{AC}| = 13$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AG} = \\frac{1}{3}\\overrightarrow{AM}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Trọng tâm chia trung tuyến tỉ lệ $2/3$: $\\overrightarrow{AG} = \\frac{2}{3}\\overrightarrow{AM}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đoạn thẳng $AB = 12$ và điểm $M$ nằm trên đoạn $AB$ sao cho $AM = 3$.",
+      "statements": [
+        {
+          "text": "a) $MB = 9$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AM} = \\frac{1}{4}\\overrightarrow{AB}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $3\\overrightarrow{MA} + 1\\overrightarrow{MB} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{MA}$ và $\\overrightarrow{MB}$ cùng hướng.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $M$ nằm giữa $A, B$ nên $\\overrightarrow{MA}$ và $\\overrightarrow{MB}$ ngược hướng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$, $I$ là trung điểm $BC$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{AD} = 2\\overrightarrow{AO}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AI} = \\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AD}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{OI} = \\frac{1}{2}\\overrightarrow{AB}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD} = 2\\overrightarrow{AC}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Vì $\\overrightarrow{AB}+\\overrightarrow{AD} = \\overrightarrow{AC}$ nên tổng 3 vectơ bằng $2\\overrightarrow{AC}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các khẳng định về $k\\vec{a}$:",
+      "statements": [
+        {
+          "text": "a) Với mọi số thực $k$, $|k\\vec{a}| = |k|\\cdot|\\vec{a}|$.",
+          "answer": true
+        },
+        {
+          "text": "b) Nếu $k < 0$ và $\\vec{a} \\ne \\vec{0}$ thì $k\\vec{a}$ ngược hướng $\\vec{a}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $k\\vec{a} = \\vec{0} \\Leftrightarrow k = 0$ và $\\vec{a} = \\vec{0}$.",
+          "answer": false
+        },
+        {
+          "text": "d) Hai vectơ $\\vec{a}, \\vec{b}$ ($\\vec{a} \\ne \\vec{0}$) cùng phương $\\Leftrightarrow \\exists k \\in \\mathbb{R}: \\vec{b} = k\\vec{a}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai! Phải là \"HOẶC\": $k = 0$ hoặc $\\vec{a} = \\vec{0}$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $M$ trên cạnh $BC$ với $\\frac{MB}{MC} = \\frac{1}{3}$ và $\\overrightarrow{AM} = x\\overrightarrow{AB} + y\\overrightarrow{AC}$. Tính $x$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.75"
+      ],
+      "explanation": "$x = \\frac{3}{4} \\approx 0.75$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 5, AC = 12$ và trọng tâm $G$. Tính $|\\overrightarrow{GB} + \\overrightarrow{GC}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.33"
+      ],
+      "explanation": "$|\\overrightarrow{GB}+\\overrightarrow{GC}| = GA = \\frac{13}{3} \\approx 4.33$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 6$, tìm số thực dương $k$ sao cho $|(2k - 1)\\vec{a}| = 30$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$|2k-1| = 5$. Vì $k > 0$ nên $2k-1 = 5 \\Rightarrow k = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ đều cạnh $8$ có trọng tâm $G$. Tính độ dài $|\\overrightarrow{GA}|$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "4.6"
+      ],
+      "explanation": "$GA = \\frac{8\\sqrt{3}}{3} \\approx 4.6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\vec{a}, \\vec{b}$ không cùng phương. Tìm $m$ để $\\vec{u} = (2m - 1)\\vec{a} + 5\\vec{b}$ cùng phương với $\\vec{v} = 2\\vec{a} + 10\\vec{b}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$\\frac{2m-1}{2} = \\frac{1}{2} \\Leftrightarrow m = 1$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $G$ là trọng tâm $\\triangle ABC$. Biết $|\\overrightarrow{AB} + \\overrightarrow{AC}| = 15$. Tính độ dài $|\\overrightarrow{AG}|$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\overrightarrow{AB}+\\overrightarrow{AC} = 3\\overrightarrow{AG} \\Rightarrow |\\overrightarrow{AG}| = 5$."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Khái niệm vectơ",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa vectơ",
+      "content": "<strong>Vectơ</strong> là một đoạn thẳng có hướng (tức là trong hai điểm mút của đoạn thẳng, đã chỉ rõ điểm đầu và điểm cuối).<br/>• Vectơ có điểm đầu $A$, điểm cuối $B$ kí hiệu là $\\overrightarrow{AB}$. Ngoài ra có thể kí hiệu bằng một chữ cái có mũi tên như $\\vec{a}, \\vec{b}, \\vec{u}, \\vec{v}$.<br/>• Đường thẳng đi qua hai điểm đầu và cuối của một vectơ gọi là <strong>giá</strong> của vectơ đó.",
+      "example": "Với hai điểm phân biệt $A, B$ ta tạo được đúng $2$ vectơ khác vectơ-không là $\\overrightarrow{AB}$ và $\\overrightarrow{BA}$."
+    },
+    {
+      "heading": "2. Độ dài của vectơ",
+      "content": "Độ dài của vectơ $\\overrightarrow{AB}$ là khoảng cách giữa điểm đầu $A$ và điểm cuối $B$, kí hiệu là $|\\overrightarrow{AB}| = AB$.",
+      "example": "Trong hình vuông $ABCD$ cạnh $a$, ta có $|\\overrightarrow{AB}| = a$ và $|\\overrightarrow{AC}| = a\\sqrt{2}$.",
+      "note": "Từ $n$ điểm phân biệt, số vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối thuộc $n$ điểm đó là $n(n - 1)$."
+    }
+  ]
+}

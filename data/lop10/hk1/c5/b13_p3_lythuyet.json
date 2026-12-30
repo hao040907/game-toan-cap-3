@@ -1,0 +1,18 @@
+{
+  "title": "Phần 3: Mốt của mẫu số liệu",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Khái niệm Mốt ($M_o$)",
+      "content": "<strong>Mốt</strong> của mẫu số liệu (kí hiệu $M_o$) là giá trị xuất hiện với <strong>tần số lớn nhất</strong> trong mẫu số liệu.",
+      "example": "Mẫu cỡ giày bán được: $38, 39, 39, 40, 40, 40, 41, 42$ có mốt $M_o = 40$ (xuất hiện 3 lần, nhiều nhất)."
+    },
+    {
+      "heading": "2. Đặc điểm nổi bật của Mốt",
+      "content": "• Một mẫu số liệu có thể có <strong>một mốt hoặc nhiều mốt</strong> (nếu có nhiều giá trị cùng đạt tần số lớn nhất).<br/>• Mốt là số đặc trưng duy nhất dùng được cho cả <strong>dữ liệu định tính</strong> (màu sắc, cỡ áo S/M/L, môn học yêu thích) lẫn dữ liệu định lượng.",
+      "note": "Trong kinh doanh (nhập cỡ áo, cỡ giày, màu điện thoại), người ta dùng <strong>Mốt</strong> chứ không dùng Số trung bình!"
+    }
+  ]
+}

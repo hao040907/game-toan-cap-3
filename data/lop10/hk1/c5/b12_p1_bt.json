@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Sai số tuyệt đối & tương đối",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Nếu $a$ là số gần đúng của số đúng $\\bar{a}$ thì sai số tuyệt đối của $a$ là:",
+      "options": [
+        "A. $\\Delta_a = |\\bar{a} - a|$",
+        "B. $\\Delta_a = \\bar{a} - a$",
+        "C. $\\Delta_a = \\frac{|\\bar{a}-a|}{|a|}$",
+        "D. $\\Delta_a = \\bar{a} + a$"
+      ],
+      "answer": 0,
+      "explanation": "Sai số tuyệt đối luôn không âm: $\\Delta_a = |\\bar{a} - a|$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Kết quả đo chiều dài một đoạn đường là $200\\text{ m} \\pm 0{,}4\\text{ m}$. Sai số tương đối của phép đo không vượt quá:",
+      "options": [
+        "A. $0{,}2\\%$",
+        "B. $0{,}4\\%$",
+        "C. $2\\%$",
+        "D. $0{,}02\\%$"
+      ],
+      "answer": 0,
+      "explanation": "$\\delta \\le \\frac{0{,}4}{200} = 0{,}002 = 0{,}2\\%$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Một tấm gỗ có chiều dài đúng $\\bar{l} = 12{,}5\\text{ m} \\pm 0{,}05\\text{ m}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Số gần đúng là $a = 12{,}5$ và độ chính xác là $d = 0{,}05$.",
+          "answer": true
+        },
+        {
+          "text": "b) Chiều dài đúng nằm trong đoạn $[12{,}45;\\; 12{,}55]$ m.",
+          "answer": true
+        },
+        {
+          "text": "c) Sai số tương đối không vượt quá $0{,}4\\%$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chiều dài đúng có thể bằng $12{,}58$ m.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $\\frac{0{,}05}{12{,}5} = 0{,}004 = 0{,}4\\%$ (Đ). d) $12{,}58 > 12{,}55$ (S)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Khi thay $\\frac{1}{3}$ bằng số gần đúng $0{,}33$, sai số tuyệt đối không vượt quá bao nhiêu (biết $\\frac{1}{3} = 0{,}3333...$, <em>làm tròn đến hàng phần nghìn</em>)?",
+      "answer": [
+        "0.003"
+      ],
+      "explanation": "$|\\frac{1}{3} - 0{,}33| = \\frac{1}{300} = 0{,}00333... \\approx 0{,}003$."
+    }
+  ]
+}

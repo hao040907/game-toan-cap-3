@@ -1,0 +1,49 @@
+{
+  "title": "Bài khó Phần 1: Đếm vectơ & Độ dài trong hình học",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $n$ điểm phân biệt ($n \\ge 2$). Biết số vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối thuộc $n$ điểm đó bằng $56$. Tìm $n$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$n(n-1) = 56 = 8 \\times 7 \\Rightarrow n = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$ có đường cao $AH$. Tính độ dài $|\\overrightarrow{AH}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.20",
+        "5.2"
+      ],
+      "explanation": "$AH = \\frac{6\\sqrt{3}}{2} = 3\\sqrt{3} \\approx 5{,}1961... \\approx 5{,}20$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$ cạnh $2$. Tính tổng độ dài $|\\overrightarrow{AD}| + |\\overrightarrow{OA}|$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Đường chéo chính $AD = 2\\cdot 2 = 4$; $OA = 2 \\Rightarrow |\\overrightarrow{AD}| + |\\overrightarrow{OA}| = 4 + 2 = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình thoi $ABCD$ có cạnh bằng $5$ và đường chéo $AC = 6$. Tính độ dài $|\\overrightarrow{BD}|$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Hai đường chéo vuông góc cắt nhau tại trung điểm $O$: $OA = 3 \\Rightarrow OB = \\sqrt{5^2-3^2} = 4 \\Rightarrow BD = 8$."
+    }
+  ]
+}

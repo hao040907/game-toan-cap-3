@@ -1,0 +1,18 @@
+{
+  "title": "Phần 3: Biểu thức tọa độ của tích vô hướng & ứng dụng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Biểu thức tọa độ của tích vô hướng",
+      "content": "Trong hệ trục $Oxy$, cho $\\vec{u} = (x_1; y_1)$ và $\\vec{v} = (x_2; y_2)$:$$\\vec{u}\\cdot\\vec{v} = x_1 x_2 + y_1 y_2$$• <strong>Điều kiện vuông góc:</strong> $\\vec{u} \\perp \\vec{v} \\Leftrightarrow x_1 x_2 + y_1 y_2 = 0$.",
+      "example": "Cho $\\vec{u} = (2; -3)$ và $\\vec{v} = (6; 4)$: $\\vec{u}\\cdot\\vec{v} = 2(6) + (-3)(4) = 0 \\Rightarrow \\vec{u} \\perp \\vec{v}$."
+    },
+    {
+      "heading": "2. Công thức tính góc giữa hai vectơ theo tọa độ",
+      "content": "Với hai vectơ khác $\\vec{0}$:$$\\cos(\\vec{u}, \\vec{v}) = \\frac{\\vec{u}\\cdot\\vec{v}}{|\\vec{u}|\\cdot|\\vec{v}|} = \\frac{x_1 x_2 + y_1 y_2}{\\sqrt{x_1^2 + y_1^2}\\cdot\\sqrt{x_2^2 + y_2^2}}$$",
+      "example": "$\\vec{u} = (1; 0), \\vec{v} = (1; 1) \\Rightarrow \\cos(\\vec{u}, \\vec{v}) = \\frac{1}{1\\cdot\\sqrt{2}} = \\frac{\\sqrt{2}}{2} \\Rightarrow (\\vec{u}, \\vec{v}) = 45^\\circ$."
+    }
+  ]
+}

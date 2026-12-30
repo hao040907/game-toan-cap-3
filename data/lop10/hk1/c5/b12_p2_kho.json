@@ -1,0 +1,54 @@
+{
+  "title": "Bài khó Phần 2: Quy tròn đặc biệt & Bẫy d = 0,05 / 0,5 / 500",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 372945$ biết $\\bar{a} = 372945 \\pm 450$.",
+      "answer": [
+        "373000"
+      ],
+      "explanation": "$d = 450$ ở hàng trăm $\\Rightarrow$ quy tròn lên hàng nghìn: $373000$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 9{,}996$ với độ chính xác $d = 0{,}004$.",
+      "answer": [
+        "10",
+        "10.00",
+        "10.0"
+      ],
+      "explanation": "$d = 0{,}004$ ở hàng phần nghìn $\\Rightarrow$ quy tròn đến hàng phần trăm: $9{,}996 \\to 10{,}00 = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho $\\bar{a} = 5{,}4372 \\pm 0{,}0008$. Nếu quy tròn $a$ theo đúng quy tắc SGK, số quy tròn thu được là:",
+      "options": [
+        "A. $5{,}437$",
+        "B. $5{,}44$",
+        "C. $5{,}4372$",
+        "D. $5{,}4$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 0{,}0008$ ở hàng phần chục nghìn $\\Rightarrow$ quy tròn lên hàng phần nghìn: $5{,}437$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của $a = 124950$ biết $\\bar{a} = 124950 \\pm 500$.",
+      "answer": [
+        "125000"
+      ],
+      "explanation": "$d = 500$ ở hàng trăm $\\Rightarrow$ quy tròn lên hàng nghìn: $125000$."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Phần 2: Biểu thức tọa độ các phép toán vectơ",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Cộng, trừ, nhân số, độ dài và cùng phương",
+      "content": "Cho $\\vec{u} = (x_1; y_1)$ và $\\vec{v} = (x_2; y_2)$:$$\\vec{u} \\pm \\vec{v} = (x_1 \\pm x_2;\\; y_1 \\pm y_2), \\quad k\\vec{u} = (kx_1;\\; ky_1)$$$$|\\vec{u}| = \\sqrt{x_1^2 + y_1^2}, \\quad AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$$• <strong>Điều kiện cùng phương:</strong> $\\vec{u}$ cùng phương $\\vec{v} \\Leftrightarrow x_1 y_2 - x_2 y_1 = 0$."
+    },
+    {
+      "heading": "2. Tọa độ trung điểm và trọng tâm",
+      "content": "• <strong>Trung điểm $I$ của đoạn $AB$:</strong>$$I\\left(\\frac{x_A + x_B}{2};\\; \\frac{y_A + y_B}{2}\\right)$$• <strong>Trọng tâm $G$ của $\\triangle ABC$:</strong>$$G\\left(\\frac{x_A + x_B + x_C}{3};\\; \\frac{y_A + y_B + y_C}{3}\\right)$$",
+      "example": "Cho $A(1; 2), B(5; 4), C(0; 6)$ thì trung điểm $AB$ là $I(3; 3)$ và trọng tâm $\\triangle ABC$ là $G(2; 4)$."
+    }
+  ]
+}

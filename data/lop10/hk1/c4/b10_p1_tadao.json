@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Công thức 2 giây tìm đỉnh thứ 4 hình bình hành",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo \"Hai đỉnh kề trừ đỉnh đối\" cho hình bình hành $ABCD$",
+      "content": "Trong hình bình hành $ABCD$, hai đường chéo cắt nhau tại trung điểm nên luôn có $A + C = B + D$. Muốn tìm đỉnh $D$:$$D = A + C - B$$<strong>Mẹo:</strong> Lấy tổng <strong>hai đỉnh kề với $D$</strong> ($A + C$) trừ đi <strong>đỉnh đối diện với $D$</strong> ($B$). Nhẩm 2 giây không cần viết phương trình vectơ!",
+      "example": "$A(1;2), B(4;3), C(5;7) \\Rightarrow D = (1+5-4; 2+7-3) = (2; 6)$."
+    },
+    {
+      "heading": "⚡ Bẫy đổi vị trí $\\vec{i}$ và $\\vec{j}$",
+      "content": "Đề rất hay gài bẫy kiểu $\\vec{u} = 5\\vec{j} - 2\\vec{i}$. Luôn lấy hệ số đi với $\\vec{i}$ đứng trước $\\Rightarrow (-2; 5)$!"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 11: Tích vô hướng hai vectơ",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $|\\vec{a}| = 4, |\\vec{b}| = 5$ và $(\\vec{a}, \\vec{b}) = 120^\\circ$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $-10$",
+        "C. $10\\sqrt{3}$",
+        "D. $-10\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "$4\\cdot 5\\cdot\\cos 120^\\circ = 20\\cdot(-0{,}5) = -10$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (-2; 4)$ và $\\vec{v} = (3; 1)$. Tích vô hướng $\\vec{u}\\cdot\\vec{v}$ bằng:",
+      "options": [
+        "A. $-2$",
+        "B. $10$",
+        "C. $-10$",
+        "D. $2$"
+      ],
+      "answer": 0,
+      "explanation": "$(-2)(3) + 4(1) = -6 + 4 = -2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để hai vectơ $\\vec{u} = (m; 3)$ và $\\vec{v} = (2; -4)$ vuông góc với nhau:",
+      "options": [
+        "A. $m = 6$",
+        "B. $m = -6$",
+        "C. $m = 2$",
+        "D. $m = -2$"
+      ],
+      "answer": 0,
+      "explanation": "$2m - 12 = 0 \\Leftrightarrow m = 6$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a} = (1; -1)$ và $\\vec{b} = (0; 2)$. Góc $(\\vec{a}, \\vec{b})$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $135^\\circ$",
+        "C. $60^\\circ$",
+        "D. $120^\\circ$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cos(\\vec{a}, \\vec{b}) = \\frac{-2}{\\sqrt{2}\\cdot 2} = -\\frac{\\sqrt{2}}{2} \\Rightarrow 135^\\circ$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ đều cạnh $a = 2$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $-2$",
+        "C. $2\\sqrt{3}$",
+        "D. $-2\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "Góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ \\Rightarrow 2\\cdot 2\\cdot(-0{,}5) = -2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Trong mặt phẳng $Oxy$, cho $A(1; 2)$, $B(4; 2)$, $C(1; 6)$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\triangle ABC$ vuông tại $A$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{BA}\\cdot\\overrightarrow{BC} = 9$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = 9$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{AB} = -\\overrightarrow{BA}$ nên $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = -9$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $|\\vec{a}| = 3, |\\vec{b}| = 4$ và $\\vec{a}\\perp\\vec{b}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\vec{a} + \\vec{b}| = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\vec{a} - \\vec{b}| = 5$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(\\vec{a} + \\vec{b})\\cdot(\\vec{a} - \\vec{b}) = 7$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(\\vec{a}+\\vec{b})(\\vec{a}-\\vec{b}) = |\\vec{a}|^2 - |\\vec{b}|^2 = 9 - 16 = -7$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $5$. Tính tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$.",
+      "answer": [
+        "25"
+      ],
+      "explanation": "$5\\cdot 5\\sqrt{2}\\cdot\\cos 45^\\circ = 25$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; 1)$, $B(5; 4)$, $C(m; 2)$. Tìm $m$ để $\\triangle ABC$ vuông tại $A$.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$\\overrightarrow{AB}=(3;3)$, $\\overrightarrow{AC}=(m-2; 1)$. Vuông tại $A \\Leftrightarrow 3(m-2) + 3 = 0 \\Leftrightarrow m = 1$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 2, |\\vec{b}| = 5$ và $|\\vec{a} - \\vec{b}| = 4$. Tính tích vô hướng $\\vec{a}\\cdot\\vec{b}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "6.5"
+      ],
+      "explanation": "$16 = 4 + 25 - 2\\vec{a}\\cdot\\vec{b} \\Rightarrow 2\\vec{a}\\cdot\\vec{b} = 13 \\Rightarrow \\vec{a}\\cdot\\vec{b} = 6{,}5$."
+    }
+  ]
+}

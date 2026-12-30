@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Bình phương vô hướng & Chiếu hình học",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 3, |\\vec{b}| = 5$ và $|\\vec{a} + \\vec{b}| = 7$. Tính tích vô hướng $\\vec{a}\\cdot\\vec{b}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "7.5"
+      ],
+      "explanation": "$|\\vec{a}+\\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + 2\\vec{a}\\cdot\\vec{b} \\Rightarrow 49 = 9 + 25 + 2\\vec{a}\\cdot\\vec{b} \\Rightarrow \\vec{a}\\cdot\\vec{b} = 7{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 4, AC = 5, BC = 6$. Tính tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "2.5"
+      ],
+      "explanation": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = \\frac{AB^2 + AC^2 - BC^2}{2} = \\frac{16 + 25 - 36}{2} = 2{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 4, AD = 3$. Tính tích vô hướng $\\overrightarrow{AC}\\cdot\\overrightarrow{BD}$.",
+      "answer": [
+        "-7"
+      ],
+      "explanation": "$\\overrightarrow{AC}\\cdot\\overrightarrow{BD} = (\\overrightarrow{AB}+\\overrightarrow{AD})(\\overrightarrow{AD}-\\overrightarrow{AB}) = AD^2 - AB^2 = 9 - 16 = -7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $|\\vec{a}| = 2, |\\vec{b}| = 3$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tính $|2\\vec{a} - \\vec{b}|^2$.",
+      "answer": [
+        "13"
+      ],
+      "explanation": "$|2\\vec{a}-\\vec{b}|^2 = 4|\\vec{a}|^2 - 4\\vec{a}\\cdot\\vec{b} + |\\vec{b}|^2 = 4(4) - 4(3) + 9 = 13$."
+    }
+  ]
+}

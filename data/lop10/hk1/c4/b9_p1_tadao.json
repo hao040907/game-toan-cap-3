@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 1: Công thức chia tỉ lệ chéo siêu tốc",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức \"Nhân chéo\" cho điểm $M$ chia đoạn $BC$",
+      "content": "Nếu $M$ nằm trên đoạn $BC$ sao cho $MB = p, MC = q$ (tức $p\\overrightarrow{MC} + q\\overrightarrow{MB} = \\vec{0}$), thì với mọi đỉnh $A$:$$\\overrightarrow{AM} = \\frac{q}{p+q}\\overrightarrow{AB} + \\frac{p}{p+q}\\overrightarrow{AC}$$<strong>Mẹo nhớ:</strong> Hệ số đi với $\\overrightarrow{AB}$ là đoạn <strong>đối diện $MC$</strong>, hệ số đi với $\\overrightarrow{AC}$ là đoạn <strong>đối diện $MB$</strong>! Tổng hai hệ số luôn bằng $1$."
+    },
+    {
+      "heading": "⚡ Bẫy dấu âm khi điểm nằm trên đoạn vs nằm ngoài đoạn",
+      "content": "Nếu $M$ nằm <strong>giữa</strong> $B, C$ thì $\\overrightarrow{MB}$ và $\\overrightarrow{MC}$ ngược hướng (dấu <strong>trừ</strong>); nếu $M$ nằm <strong>ngoài</strong> đoạn $BC$ thì chúng cùng hướng (dấu <strong>cộng</strong>)."
+    }
+  ]
+}

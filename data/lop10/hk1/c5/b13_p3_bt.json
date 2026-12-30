@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Mốt của mẫu số liệu",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Mốt của mẫu số liệu: $5, 7, 8, 7, 9, 7, 6, 8$ là:",
+      "options": [
+        "A. $7$",
+        "B. $8$",
+        "C. $9$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Giá trị $7$ xuất hiện $3$ lần (nhiều nhất). Cẩn thận bẫy khoanh nhầm tần số $3$!"
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Số đặc trưng nào sau đây có thể dùng cho dữ liệu <strong>định tính</strong> (ví dụ: màu xe được ưa chuộng nhất)?",
+      "options": [
+        "A. Số trung bình",
+        "B. Trung vị",
+        "C. Mốt",
+        "D. Tứ phân vị"
+      ],
+      "answer": 2,
+      "explanation": "Chỉ có Mốt dùng được cho dữ liệu định tính."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu về cỡ giày bán ra: $37, 38, 38, 39, 39, 39, 40, 40, 40, 41$.",
+      "statements": [
+        {
+          "text": "a) Tần số lớn nhất trong mẫu là $3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Mẫu số liệu trên chỉ có duy nhất một mốt.",
+          "answer": false
+        },
+        {
+          "text": "c) Mẫu số liệu có hai mốt là $39$ và $40$.",
+          "answer": true
+        },
+        {
+          "text": "d) Cửa hàng nên ưu tiên nhập nhiều cỡ giày $39$ và $40$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Cả $39$ và $40$ đều xuất hiện $3$ lần (nhiều nhất) nên mẫu có $2$ mốt."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Một bảng tần số có các giá trị $10, 12, 15, 18, 20$ với tần số lần lượt là $4, 7, 11, 9, 5$. Tìm mốt $M_o$ của mẫu số liệu.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "Tần số lớn nhất là $11$, ứng với giá trị $M_o = 15$."
+    }
+  ]
+}

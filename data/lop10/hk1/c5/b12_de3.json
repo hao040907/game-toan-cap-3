@@ -1,0 +1,317 @@
+{
+  "id": "l10_c5_b12_de3",
+  "title": "Bài 12 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho số gần đúng $a$ của số đúng $\\bar{a}$. Sai số tuyệt đối của $a$ là:",
+      "options": [
+        "A. $|\\bar{a} - a|$",
+        "B. $\\bar{a} - a$",
+        "C. $\\frac{|\\bar{a}-a|}{|a|}$",
+        "D. $a - \\bar{a}$"
+      ],
+      "answer": 0,
+      "explanation": "Sai số tuyệt đối luôn không âm: $|\\bar{a} - a|$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Kết quả đo là $400\\text{ m} \\pm 1{,}2\\text{ m}$. Sai số tương đối không vượt quá:",
+      "options": [
+        "A. $0{,}3\\%$",
+        "B. $0{,}6\\%$",
+        "C. $1{,}2\\%$",
+        "D. $3\\%$"
+      ],
+      "answer": 0,
+      "explanation": "$\\delta \\le \\frac{1{,}2}{400} \\times 100\\% = 0{,}3\\%$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của số gần đúng $a = 58629$ với độ chính xác $d = 25$ là:",
+      "options": [
+        "A. $58600$",
+        "B. $58630$",
+        "C. $59000$",
+        "D. $58700$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 25$ hàng chục $\\Rightarrow$ quy tròn lên hàng trăm: $58600$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của số gần đúng $a = 25{,}387$ với độ chính xác $d = 0{,}005$ là:",
+      "options": [
+        "A. $25{,}39$",
+        "B. $25{,}4$",
+        "C. $25{,}387$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 0{,}005$ hàng phần nghìn $\\Rightarrow$ quy tròn hàng phần trăm: $25{,}39$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của $a = 629450$ với độ chính xác $d = 250$ là:",
+      "options": [
+        "A. $629000$",
+        "B. $629500$",
+        "C. $630000$",
+        "D. $628000$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 250$ hàng trăm $\\Rightarrow$ quy tròn lên hàng nghìn: $629000$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\bar{a} = 400 \\pm 1{,}2$. Giá trị đúng $\\bar{a}$ luôn nằm trong đoạn:",
+      "options": [
+        "A. $[398{,}8;\\; 401{,}2]$",
+        "B. $[400;\\; 401{,}2]$",
+        "C. $[398{,}8;\\; 400]$",
+        "D. $[397{,}6;\\; 402{,}4]$"
+      ],
+      "answer": 0,
+      "explanation": "Theo định nghĩa, $a - d \\le \\bar{a} \\le a + d$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phép đo $A: 50 \\pm 0{,}25$ và phép đo $B: 200 \\pm 0{,}6$. Kết luận nào đúng?",
+      "options": [
+        "A. Phép đo $B$ chính xác hơn phép đo $A$.",
+        "B. Phép đo $A$ chính xác hơn phép đo $B$.",
+        "C. Hai phép đo chính xác như nhau.",
+        "D. Không so sánh được."
+      ],
+      "answer": 0,
+      "explanation": "$\\delta_A \\le 0{,}5\\%$, $\\delta_B \\le 0{,}3\\% < \\delta_A \\Rightarrow B$ tốt hơn!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Quy tròn số $25{,}3875$ đến hàng phần trăm ta được:",
+      "options": [
+        "A. $25{,}39$",
+        "B. $25{,}4$",
+        "C. $25{,}388$",
+        "D. $25{,}40$"
+      ],
+      "answer": 0,
+      "explanation": "Xét chữ số hàng phần nghìn rồi quy tròn theo quy tắc quá bán 5."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị nào sau đây <strong>KHÔNG</strong> thể là số đúng của $\\bar{x} = 400 \\pm 1{,}2$?",
+      "options": [
+        "A. $401{,}4$",
+        "B. $401{,}2$",
+        "C. $398{,}8$",
+        "D. $400$"
+      ],
+      "answer": 0,
+      "explanation": "$401{,}4 > 401{,}2$ nằm ngoài đoạn cho phép."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi quy tròn $a$ theo độ chính xác $d$, nếu chữ số khác $0$ đầu tiên của $d$ ở hàng trăm thì ta quy tròn $a$ đến:",
+      "options": [
+        "A. Hàng nghìn",
+        "B. Hàng trăm",
+        "C. Hàng chục",
+        "D. Hàng chục nghìn"
+      ],
+      "answer": 0,
+      "explanation": "Luôn quy tròn lên 1 bậc lớn hơn hàng đầu tiên khác $0$ của $d$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đo cạnh hình vuông được $a = 20 \\pm 0{,}15$ (m). Độ chính xác của chu vi $4a$ là:",
+      "options": [
+        "A. $0{,}6$ m",
+        "B. $0{,}15$ m",
+        "C. $0{,}3$ m",
+        "D. $0{,}038$ m"
+      ],
+      "answer": 0,
+      "explanation": "Nhân đại lượng với $4$ thì sai số tuyệt đối cũng nhân $4$: $4\\cdot 0{,}15 = 0{,}6$ m."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số gần đúng nào có sai số tương đối nhỏ nhất?",
+      "options": [
+        "A. $1000 \\pm 1$",
+        "B. $100 \\pm 0{,}5$",
+        "C. $50 \\pm 0{,}2$",
+        "D. $200 \\pm 0{,}6$"
+      ],
+      "answer": 0,
+      "explanation": "Các sai số tương đối lần lượt là $0{,}1\\%, 0{,}5\\%, 0{,}4\\%, 0{,}3\\%$. Nhỏ nhất là A ($0{,}1\\%$)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho kết quả đo $\\bar{a} = 400 \\pm 1{,}2$.",
+      "statements": [
+        {
+          "text": "a) Độ chính xác của phép đo là $d = 1{,}2$.",
+          "answer": true
+        },
+        {
+          "text": "b) Sai số tuyệt đối không vượt quá $1{,}2$.",
+          "answer": true
+        },
+        {
+          "text": "c) Sai số tương đối không vượt quá $0{,}3\\%$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số đúng $\\bar{a}$ có thể nhận giá trị $402{,}4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vượt quá cận trên $a + d$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai phép đo $A: 50 \\pm 0{,}25$ và $B: 200 \\pm 0{,}6$.",
+      "statements": [
+        {
+          "text": "a) Sai số tương đối của $A$ không vượt quá $0{,}5\\%$.",
+          "answer": true
+        },
+        {
+          "text": "b) Sai số tương đối của $B$ không vượt quá $0{,}3\\%$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phép đo $B$ có chất lượng tốt hơn phép đo $A$.",
+          "answer": true
+        },
+        {
+          "text": "d) Vì độ chính xác $d$ của $B$ lớn hơn của $A$ nên $B$ đo kém chính xác hơn $A$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải so sánh sai số TƯƠNG ĐỐI, không so sánh sai số tuyệt đối $d$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai số gần đúng: (1) $a = 58629 \\pm 25$ và (2) $b = 25{,}387 \\pm 0{,}005$.",
+      "statements": [
+        {
+          "text": "a) Với (1), cần quy tròn $a$ đến hàng trăm.",
+          "answer": true
+        },
+        {
+          "text": "b) Số quy tròn của $a$ là $58600$.",
+          "answer": true
+        },
+        {
+          "text": "c) Với (2), cần quy tròn $b$ đến hàng phần nghìn.",
+          "answer": false
+        },
+        {
+          "text": "d) Số quy tròn của $b$ là $25{,}39$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $d$ ở hàng phần nghìn nên phải quy tròn LÊN hàng phần trăm!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Đo hai cạnh hình chữ nhật được $a = 20 \\pm 0{,}15$ (m) và $b = 12 \\pm 0{,}05$ (m).",
+      "statements": [
+        {
+          "text": "a) Chu vi gần đúng của hình chữ nhật là $P = 64$ m.",
+          "answer": true
+        },
+        {
+          "text": "b) Sai số tuyệt đối của tổng $a + b$ không vượt quá $0{,}2$ m.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ chính xác của chu vi $P$ là $d_P = 0{,}4$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Chu vi đúng chắc chắn lớn hơn $64$ m.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chu vi đúng nằm trong $[P - d_P; P + d_P]$, có thể nhỏ hơn $P$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 58629$ với độ chính xác $d = 25$.",
+      "answer": [
+        "58600"
+      ],
+      "explanation": "$d=25$ hàng chục $\\Rightarrow$ quy tròn hàng trăm: $58600$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 629450$ với độ chính xác $d = 250$.",
+      "answer": [
+        "629000"
+      ],
+      "explanation": "$d=250$ hàng trăm $\\Rightarrow$ quy tròn hàng nghìn: $629000$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 25{,}387$ với độ chính xác $d = 0{,}005$.",
+      "answer": [
+        "25.39"
+      ],
+      "explanation": "$d=0{,}005$ hàng phần nghìn $\\Rightarrow$ quy tròn hàng phần trăm: $25{,}39$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\bar{x} = 400 \\pm 1{,}2$. Sai số tương đối không vượt quá bao nhiêu phần trăm (%) (<em>nhập chính xác, không ghi %</em>)?",
+      "answer": [
+        "0.3"
+      ],
+      "explanation": "$\\frac{1{,}2}{400}\\times 100 = 0.3\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đo hai cạnh hình chữ nhật được $a = 20 \\pm 0{,}15$ (m) và $b = 12 \\pm 0{,}05$ (m). Chu vi có dạng $P = 64 \\pm d$ (m). Tìm giá trị nhỏ nhất của $d$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "0.40",
+        "0.4"
+      ],
+      "explanation": "$d = 2(0{,}15 + 0{,}05) = 0{,}4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Lấy $a = 2{,}24$ làm số gần đúng cho $\\sqrt{5}$. Tính sai số tương đối $\\delta_a$ theo phần trăm (%) (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "0.18"
+      ],
+      "explanation": "$\\delta_a = \\frac{|\\sqrt{5} - 2{,}24|}{2{,}24}\\times 100\\% \\approx 0.18\\%$."
+    }
+  ]
+}

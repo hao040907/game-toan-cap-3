@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Biến đổi tuyến tính của $s^2, s$ & Công thức nhanh",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một mẫu số liệu có phương sai $s^2 = 4$. Nếu nhân mỗi số liệu với $3$ rồi cộng thêm $10$ thì phương sai mới bằng bao nhiêu?",
+      "answer": [
+        "36"
+      ],
+      "explanation": "Khi $y_i = a x_i + b$: $s_y^2 = a^2 s_x^2 = 3^2 \\cdot 4 = 36$ (cộng thêm $10$ không làm đổi phương sai!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu gồm $5$ giá trị có $\\sum x_i = 30$ và $\\sum x_i^2 = 200$. Tính phương sai $s^2$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$\\overline{x} = 6 \\Rightarrow s^2 = \\frac{200}{5} - 6^2 = 40 - 36 = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $2, 5, 6, 7, 10$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.61"
+      ],
+      "explanation": "$\\overline{x} = 6 \\Rightarrow s^2 = \\frac{16+1+0+1+16}{5} = \\frac{34}{5} = 6{,}8 \\Rightarrow s = \\sqrt{6{,}8} \\approx 2{,}60768... \\approx 2{,}61$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một mẫu có độ lệch chuẩn $s = 2{,}5$. Nếu nhân mỗi giá trị trong mẫu với $-2$ rồi cộng thêm $7$ thì độ lệch chuẩn mới bằng bao nhiêu?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$s_y = |a|\\cdot s_x = |-2|\\cdot 2{,}5 = 5$."
+    }
+  ]
+}

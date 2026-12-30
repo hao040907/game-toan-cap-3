@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 12 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c5_b12_de1",
+      "title": "Đề số 1 — Sai số tuyệt đối & tương đối",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c5/b12_de1.json"
+    },
+    {
+      "id": "l10_c5_b12_de2",
+      "title": "Đề số 2 — Quy tròn theo hàng & độ chính xác d",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c5/b12_de2.json"
+    },
+    {
+      "id": "l10_c5_b12_de3",
+      "title": "Đề số 3 — So sánh chất lượng phép đo",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c5/b12_de3.json"
+    },
+    {
+      "id": "l10_c5_b12_de4",
+      "title": "Đề số 4 — Sai số chu vi & khoảng giá trị đúng",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c5/b12_de4.json"
+    },
+    {
+      "id": "l10_c5_b12_de5",
+      "title": "Đề số 5 — Tổng lực Bài 12 & Bẫy quy tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c5/b12_de5.json"
+    }
+  ]
+}

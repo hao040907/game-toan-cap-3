@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Hiệu của hai vectơ",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Vectơ đối",
+      "content": "Vectơ có cùng độ dài và ngược hướng với $\\vec{a}$ gọi là <strong>vectơ đối</strong> của $\\vec{a}$, kí hiệu $-\\vec{a}$.<br/>• Đặc biệt: $-\\overrightarrow{AB} = \\overrightarrow{BA}$ và $\\vec{a} + (-\\vec{a}) = \\vec{0}$.<br/>• Điểm $I$ là trung điểm đoạn $AB \\Leftrightarrow \\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$."
+    },
+    {
+      "heading": "2. Hiệu hai vectơ và Quy tắc hiệu",
+      "content": "Hiệu của $\\vec{a}$ và $\\vec{b}$ là tổng của $\\vec{a}$ với vectơ đối của $\\vec{b}$: $\\vec{a} - \\vec{b} = \\vec{a} + (-\\vec{b})$.<br/><strong>Quy tắc hiệu (chung điểm đầu $O$):</strong> Với mọi điểm $O, A, B$:$$\\overrightarrow{OB} - \\overrightarrow{OA} = \\overrightarrow{AB}$$",
+      "example": "$\\overrightarrow{AC} - \\overrightarrow{AB} = \\overrightarrow{BC}$; $\\overrightarrow{MN} - \\overrightarrow{MP} = \\overrightarrow{PN}$.",
+      "note": "Thần chú quy tắc hiệu: <strong>\"Chung đầu thì lấy SAU trừ TRƯỚC, đọc ngược từ cuối về đầu!\"</strong> ($\\overrightarrow{O\\mathbf{B}} - \\overrightarrow{O\\mathbf{A}} = \\overrightarrow{\\mathbf{A}\\mathbf{B}}$)."
+    }
+  ]
+}

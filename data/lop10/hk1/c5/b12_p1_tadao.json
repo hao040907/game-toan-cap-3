@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 1: Đừng nhìn $d$ mà đoán chất lượng phép đo!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy so sánh hai phép đo khác kích thước",
+      "content": "Đo bàn dài $1$ m sai $1$ cm ($\\delta = 1\\%$) sẽ <strong>KÉM chính xác hơn</strong> đo cầu dài $100$ m sai $10$ cm ($\\delta = 0{,}1\\%$). Muốn biết ai đo chuẩn hơn, LUÔN tính <strong>$\\frac{d}{|a|}$</strong> (nhỏ hơn là tốt hơn!)."
+    },
+    {
+      "heading": "⚡ Mẹo nhớ đổi ra phần trăm",
+      "content": "Bấm $\\frac{d}{|a|} \\times 100$ trực tiếp trên Casio để ra thẳng số phần trăm, khỏi lo đếm nhầm số chữ số $0$!"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 9: Tích vectơ với một số",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a} \\ne \\vec{0}$, độ dài của vectơ $-5\\vec{a}$ bằng:",
+      "options": [
+        "A. $-5|\\vec{a}|$",
+        "B. $5|\\vec{a}|$",
+        "C. $\\frac{1}{5}|\\vec{a}|$",
+        "D. $25|\\vec{a}|$"
+      ],
+      "answer": 1,
+      "explanation": "$|-5\\vec{a}| = |-5|\\cdot|\\vec{a}| = 5|\\vec{a}|$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $M$ là trung điểm $AB$. Với mọi điểm $O$, vectơ $\\overrightarrow{OA} + \\overrightarrow{OB}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{OM}$",
+        "B. $2\\overrightarrow{OM}$",
+        "C. $2\\overrightarrow{MO}$",
+        "D. $\\frac{1}{2}\\overrightarrow{OM}$"
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc trung điểm: $\\overrightarrow{OA} + \\overrightarrow{OB} = 2\\overrightarrow{OM}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $G$ là trọng tâm $\\triangle ABC$. Đẳng thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{AG}$",
+        "B. $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AG}$",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{AC} = \\frac{3}{2}\\overrightarrow{AG}$",
+        "D. $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{GA}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AM} = 3\\overrightarrow{AG}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a}, \\vec{b}$ không cùng phương. Giá trị của $m$ để $\\vec{u} = m\\vec{a} + 2\\vec{b}$ cùng phương với $\\vec{v} = 3\\vec{a} - 6\\vec{b}$ là:",
+      "options": [
+        "A. $m = -1$",
+        "B. $m = 1$",
+        "C. $m = -4$",
+        "D. $m = 4$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{m}{3} = \\frac{2}{-6} = -\\frac{1}{3} \\Rightarrow m = -1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho điểm $M$ thuộc đoạn $AB$ sao cho $MA = 3MB$. Đẳng thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\overrightarrow{MA} = 3\\overrightarrow{MB}$",
+        "B. $\\overrightarrow{MA} = -3\\overrightarrow{MB}$",
+        "C. $\\overrightarrow{AM} = \\frac{1}{4}\\overrightarrow{AB}$",
+        "D. $\\overrightarrow{BM} = \\frac{3}{4}\\overrightarrow{BA}$"
+      ],
+      "answer": 1,
+      "explanation": "$M$ nằm giữa $A$ và $B$ nên $\\overrightarrow{MA}, \\overrightarrow{MB}$ ngược hướng $\\Rightarrow \\overrightarrow{MA} = -3\\overrightarrow{MB}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$, $M$ là trung điểm $CD$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} + \\overrightarrow{AD} = 2\\overrightarrow{AO}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AM} = \\overrightarrow{AD} + \\frac{1}{2}\\overrightarrow{AB}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{CM} = \\frac{1}{2}\\overrightarrow{AB}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{CM}$ và $\\overrightarrow{AB}$ ngược hướng nhau nên $\\overrightarrow{CM} = -\\frac{1}{2}\\overrightarrow{AB}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có trọng tâm $G$, trung điểm các cạnh $BC, CA, AB$ lần lượt là $M, N, P$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AM} + \\overrightarrow{BN} + \\overrightarrow{CP} = \\vec{0}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trọng tâm $\\triangle MNP$ trùng với $G$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{GA} + \\overrightarrow{GB} = \\overrightarrow{GC}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\overrightarrow{AN} + \\overrightarrow{AP} = \\overrightarrow{AM}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Phải là $\\overrightarrow{GA} + \\overrightarrow{GB} = -\\overrightarrow{GC}$. d) $\\frac{1}{2}(\\overrightarrow{AC}+\\overrightarrow{AB}) = \\overrightarrow{AM}$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 5, AC = 12$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$.",
+      "answer": [
+        "13"
+      ],
+      "explanation": "$|\\overrightarrow{AB}+\\overrightarrow{AC}| = 2m_a = BC = \\sqrt{5^2+12^2} = 13$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $M$ trên cạnh $BC$ sao cho $BM = 3MC$. Biết $\\overrightarrow{AM} = x\\overrightarrow{AB} + y\\overrightarrow{AC}$. Tính giá trị của $y - x$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.5"
+      ],
+      "explanation": "$\\overrightarrow{AM} = \\frac{1}{4}\\overrightarrow{AB} + \\frac{3}{4}\\overrightarrow{AC} \\Rightarrow y - x = 0{,}75 - 0{,}25 = 0{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 9, AC = 12$ và trọng tâm $G$. Tính độ dài $|\\overrightarrow{GB} + \\overrightarrow{GC}|$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$BC = 15 \\Rightarrow m_a = 7{,}5 \\Rightarrow |\\overrightarrow{GB}+\\overrightarrow{GC}| = GA = \\frac{2}{3}\\cdot 7{,}5 = 5$."
+    }
+  ]
+}

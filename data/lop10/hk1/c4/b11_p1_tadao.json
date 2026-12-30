@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Quy tắc 'Chung đầu = Góc trong, Nối đuôi = 180° trừ góc trong'",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Quy tắc 1 giây không bao giờ nhầm góc tù / nhọn",
+      "content": "• <strong>Cùng điểm đầu</strong> ($\\overrightarrow{\\mathbf{A}B}, \\overrightarrow{\\mathbf{A}C}$) hoặc <strong>cùng điểm cuối</strong> ($\\overrightarrow{B\\mathbf{A}}, \\overrightarrow{C\\mathbf{A}}$) $\\Rightarrow$ bằng đúng góc trong $\\widehat{A}$.<br/>• <strong>Nối đuôi</strong> (cuối vectơ này là đầu vectơ kia, như $\\overrightarrow{A\\mathbf{B}}, \\overrightarrow{\\mathbf{B}C}$) $\\Rightarrow$ lấy <strong>$180^\\circ - \\widehat{B}$</strong>!"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Cùng phương, bằng nhau & vectơ-không",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hai vectơ bằng nhau khi và chỉ khi chúng:",
+      "options": [
+        "A. Có cùng độ dài.",
+        "B. Có giá song song.",
+        "C. Cùng phương và cùng độ dài.",
+        "D. Cùng hướng và cùng độ dài."
+      ],
+      "answer": 3,
+      "explanation": "Cần đủ hai điều kiện: cùng hướng và cùng độ dài (cùng phương vẫn có thể ngược hướng!)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$. Vectơ nào sau đây bằng vectơ $\\overrightarrow{AB}$?",
+      "options": [
+        "A. $\\overrightarrow{CD}$",
+        "B. $\\overrightarrow{DC}$",
+        "C. $\\overrightarrow{BC}$",
+        "D. $\\overrightarrow{AD}$"
+      ],
+      "answer": 1,
+      "explanation": "$AB \\parallel DC$, $AB = DC$ và cùng hướng từ trái sang phải $\\Rightarrow \\overrightarrow{AB} = \\overrightarrow{DC}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{OA} = \\overrightarrow{DO}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB}$ và $\\overrightarrow{ED}$ cùng hướng.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $3$ vectơ khác $\\vec{0}$ bằng vectơ $\\overrightarrow{OA}$ (từ các đỉnh và tâm $O$).",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} = \\overrightarrow{BC}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Các vectơ bằng $\\overrightarrow{OA}$ là $\\overrightarrow{DO}, \\overrightarrow{CB}, \\overrightarrow{EF}$ (3 vectơ). d) Sai vì $AB$ và $BC$ không cùng phương."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$. Có bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là các đỉnh hoặc tâm $O$ sao cho <strong>bằng</strong> với vectơ $\\overrightarrow{AB}$ (không tính chính $\\overrightarrow{AB}$)?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Ba vectơ bằng $\\overrightarrow{AB}$ là $\\overrightarrow{FO}, \\overrightarrow{OC}, \\overrightarrow{ED}$."
+    }
+  ]
+}

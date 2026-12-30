@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Phân tích vectơ theo hai vectơ không cùng phương",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có điểm $M$ trên cạnh $BC$ sao cho $MB = 2MC$. Biết $\\overrightarrow{AM} = x\\overrightarrow{AB} + y\\overrightarrow{AC}$. Tính $3(x + y)$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$\\overrightarrow{MB} = -2\\overrightarrow{MC} \\Rightarrow \\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC} \\Rightarrow x + y = 1 \\Rightarrow 3(x+y) = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ giả thiết câu trên ($M$ trên cạnh $BC$ với $MB = 2MC$, $\\overrightarrow{AM} = x\\overrightarrow{AB} + y\\overrightarrow{AC}$), tính giá trị $6y - 3x$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$x = \\frac{1}{3}, y = \\frac{2}{3} \\Rightarrow 6y - 3x = 4 - 1 = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$, gọi $M$ là trung điểm của $BC$. Phân tích $\\overrightarrow{AM}$ theo $\\overrightarrow{AB}$ và $\\overrightarrow{AD}$:",
+      "options": [
+        "A. $\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AD}$",
+        "B. $\\frac{1}{2}\\overrightarrow{AB} + \\overrightarrow{AD}$",
+        "C. $\\overrightarrow{AB} - \\frac{1}{2}\\overrightarrow{AD}$",
+        "D. $\\frac{1}{2}\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AD}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{AM} = \\overrightarrow{AB} + \\overrightarrow{BM} = \\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{BC} = \\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AD}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $3\\vec{x} - 2\\vec{a} = \\vec{x} + 4\\vec{a}$. Biết $\\vec{x} = k\\vec{a}$ ($\\vec{a} \\ne \\vec{0}$). Tìm giá trị của $k$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$2\\vec{x} = 6\\vec{a} \\Rightarrow \\vec{x} = 3\\vec{a} \\Rightarrow k = 3$."
+    }
+  ]
+}

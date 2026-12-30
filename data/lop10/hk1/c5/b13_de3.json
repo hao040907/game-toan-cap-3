@@ -1,0 +1,317 @@
+{
+  "id": "l10_c5_b13_de3",
+  "title": "Bài 13 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số trung bình cộng của mẫu số liệu $17, 5, 11, 9, 13, 19, 21$ là:",
+      "options": [
+        "A. $13{,}5714285714$",
+        "B. $14{,}5714285714$",
+        "C. $12{,}5714285714$",
+        "D. $19$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = \\frac{95}{7} = 13{,}5714285714$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trung vị của mẫu số liệu $17, 5, 11, 9, 13, 19, 21$ là:",
+      "options": [
+        "A. $13$",
+        "B. $9$",
+        "C. $19$",
+        "D. $9$"
+      ],
+      "answer": 0,
+      "explanation": "Sắp xếp tăng dần được trung vị $Q_2 = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tứ phân vị thứ nhất $Q_1$ của mẫu $17, 5, 11, 9, 13, 19, 21$ là:",
+      "options": [
+        "A. $9$",
+        "B. $13$",
+        "C. $19$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "Nửa trái gồm $3$ số đầu nên $Q_1 = 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trung vị của mẫu số liệu $10, 4, 14, 6, 8, 16, 2, 18$ ($n = 8$) là:",
+      "options": [
+        "A. $9$",
+        "B. $5$",
+        "C. $15$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "Sắp xếp tăng dần rồi lấy trung bình cộng số thứ 4 và 5: $9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tứ phân vị thứ ba $Q_3$ của mẫu $10, 4, 14, 6, 8, 16, 2, 18$ là:",
+      "options": [
+        "A. $15$",
+        "B. $9$",
+        "C. $5$",
+        "D. $18$"
+      ],
+      "answer": 0,
+      "explanation": "Trung vị của 4 số lớn nhất là $Q_3 = 15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mốt của mẫu số liệu $4, 6, 6, 7, 6, 8, 5, 7$ là:",
+      "options": [
+        "A. $6$",
+        "B. $3$",
+        "C. $8$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "Giá trị $6$ xuất hiện nhiều nhất ($3$ lần)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Bảng tần số có giá trị $5, 7, 9, 11$ với tần số lần lượt là $2, 7, 4, 3$. Mốt của mẫu là:",
+      "options": [
+        "A. $7$",
+        "B. $7$",
+        "C. $5$",
+        "D. $11$"
+      ],
+      "answer": 0,
+      "explanation": "Tần số lớn nhất là $7$, ứng với giá trị $M_o = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số đặc trưng nào dùng được cho dữ liệu định tính (như màu sắc, cỡ áo S/M/L)?",
+      "options": [
+        "A. Mốt",
+        "B. Số trung bình",
+        "C. Trung vị",
+        "D. Tứ phân vị"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ Mốt dùng được cho dữ liệu định tính."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu mẫu số liệu có một giá trị cực lớn bất thường thì số đặc trưng nào phản ánh trung tâm tốt hơn số trung bình?",
+      "options": [
+        "A. Trung vị",
+        "B. Tổng mẫu",
+        "C. Giá trị lớn nhất",
+        "D. Giá trị nhỏ nhất"
+      ],
+      "answer": 0,
+      "explanation": "Trung vị không bị kéo lệch bởi giá trị ngoại lệ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Biết số trung bình của $5$ số $3, 8, 10, 14, x$ bằng $9$. Giá trị $x$ là:",
+      "options": [
+        "A. $10$",
+        "B. $12$",
+        "C. $8$",
+        "D. $9$"
+      ],
+      "answer": 0,
+      "explanation": "$x = 5\\cdot 9 - 35 = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu mẫu có $\\overline{x} = 9$ và ta cộng thêm $3$ vào mỗi giá trị thì số trung bình mới bằng:",
+      "options": [
+        "A. $12$",
+        "B. $9$",
+        "C. $27$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{y} = \\overline{x} + 3 = 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Ba tứ phân vị chia mẫu số liệu đã sắp xếp thành mấy phần có số phần tử bằng nhau?",
+      "options": [
+        "A. $4$ phần",
+        "B. $3$ phần",
+        "C. $2$ phần",
+        "D. $5$ phần"
+      ],
+      "answer": 0,
+      "explanation": "$Q_1, Q_2, Q_3$ chia mẫu thành $4$ phần bằng nhau (mỗi phần $25\\%$)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $17, 5, 11, 9, 13, 19, 21$.",
+      "statements": [
+        {
+          "text": "a) Số trung bình cộng là $\\overline{x} = 13{,}5714285714$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trung vị là $Q_2 = 13$.",
+          "answer": true
+        },
+        {
+          "text": "c) $Q_1 = 9$ và $Q_3 = 19$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng $Q_1 + Q_2 + Q_3 = 43$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng đúng là $41$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $10, 4, 14, 6, 8, 16, 2, 18$.",
+      "statements": [
+        {
+          "text": "a) Cỡ mẫu là $n = 8$ (chẵn).",
+          "answer": true
+        },
+        {
+          "text": "b) Trung vị $M_e = 9$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tứ phân vị thứ nhất $Q_1 = 5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tứ phân vị thứ ba $Q_3 = 15$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Sắp xếp tăng dần rồi chia đôi thành 4 số trái và 4 số phải."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Tổ 1 có $8$ học sinh điểm TB $8$, Tổ 2 có $12$ học sinh điểm TB $7$.",
+      "statements": [
+        {
+          "text": "a) Tổng điểm Tổ 1 là $64$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tổng điểm Tổ 2 là $84$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm TB chung hai tổ là $7{,}4$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm TB chung luôn bằng $\\frac{8 + 7}{2}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ bằng trung bình cộng hai điểm TB khi hai tổ có cùng số học sinh!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bảng tần số: giá trị $5, 7, 9, 11$ với tần số tương ứng $2, 7, 4, 3$.",
+      "statements": [
+        {
+          "text": "a) Cỡ mẫu là $n = 16$.",
+          "answer": true
+        },
+        {
+          "text": "b) Mốt của mẫu số liệu là $M_o = 7$.",
+          "answer": true
+        },
+        {
+          "text": "c) Mốt của mẫu số liệu là $7$.",
+          "answer": false
+        },
+        {
+          "text": "d) Giá trị lớn nhất của mẫu là $11$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Nhầm tần số với giá trị Mốt!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tổ 1 có $8$ bạn điểm TB $8$, Tổ 2 có $12$ bạn điểm TB $7$. Tính điểm TB chung của cả hai tổ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "7.4"
+      ],
+      "explanation": "$\\overline{x} = 7.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính số trung bình của bảng tần số: giá trị $5, 7, 9, 11$ với tần số $2, 7, 4, 3$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "8.00",
+        "8"
+      ],
+      "explanation": "$\\overline{x} = \\frac{8}{1} \\approx 8.00$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $10, 4, 14, 6, 8, 16, 2, 18$. Tính tổng $Q_1 + Q_2 + Q_3$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "29"
+      ],
+      "explanation": "$Q_1=5, Q_2=9, Q_3=15 \\Rightarrow$ tổng $= 29$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một mẫu gồm $9$ số liệu có trung bình bằng $12$. Khi bỏ đi một số liệu có giá trị $28$, tính số trung bình của $8$ số còn lại.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Tổng $9$ số là $108$; bỏ $28$ còn $80 \\Rightarrow \\overline{x} = 10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $5$ số đã xếp tăng dần: $2, 4, x, 10, 18$. Biết trung vị bằng số trung bình cộng của mẫu. Tìm $x$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "$4x = 34 \\Rightarrow x = 8.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính số trung bình của mẫu số liệu gồm $6$ số: $17, 5, 11, 9, 13, 19$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "12.3"
+      ],
+      "explanation": "$\\frac{74}{6} \\approx 12.3$."
+    }
+  ]
+}

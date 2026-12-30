@@ -1,0 +1,17 @@
+{
+  "title": "Phần 2: Định nghĩa tích vô hướng của hai vectơ",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa tích vô hướng",
+      "content": "Tích vô hướng của hai vectơ $\\vec{a}, \\vec{b}$ (khác $\\vec{0}$) là một <strong>SỐ THỰC</strong> (không phải vectơ!), kí hiệu $\\vec{a}\\cdot\\vec{b}$:$$\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cdot\\cos(\\vec{a}, \\vec{b})$$Nếu một trong hai vectơ bằng $\\vec{0}$ thì quy ước $\\vec{a}\\cdot\\vec{b} = 0$.",
+      "example": "Trong $\\triangle ABC$ đều cạnh $4$: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 4\\cdot\\cos 60^\\circ = 8$, còn $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = 4\\cdot 4\\cdot\\cos 120^\\circ = -8$."
+    },
+    {
+      "heading": "2. Điều kiện vuông góc & Bình phương vô hướng",
+      "content": "• <strong>Vuông góc:</strong> $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a}\\cdot\\vec{b} = 0$.<br/>• <strong>Bình phương vô hướng:</strong> $\\vec{a}^2 = \\vec{a}\\cdot\\vec{a} = |\\vec{a}|^2$.<br/>• <strong>Ứng dụng Vật lí:</strong> Công sinh ra bởi lực $\\vec{F}$ làm vật dịch chuyển theo vectơ $\\vec{d}$ là $A = \\vec{F}\\cdot\\vec{d} = |\\vec{F}|\\cdot|\\vec{d}|\\cdot\\cos(\\vec{F}, \\vec{d})$."
+    }
+  ]
+}

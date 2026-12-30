@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio thống kê 1 biến (MENU 6 → 1)",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bật chế độ thống kê 1 biến trên Casio fx-580VN X (1 lần tính ra TẤT CẢ!)",
+      "content": "Chỉ cần nhập dãy số 1 lần, máy tính nhả luôn $\\overline{x}$, $Q_1$, $M_e$, $Q_3$, $s^2$, $s$ không cần bấm tay:",
+      "casio": "Bật cột tần số (nếu cần): SHIFT MENU ↓ 3 (Statistics) → 1 (On). Vào tính: MENU 6 → 1 (1-Variable) → Nhập số liệu → AC → OPTN → 2 (1-Variable Calc) ⇒ Đọc ngay x̄, σ²x (phương sai s²), σx (độ lệch chuẩn s), Q1, Med, Q3!"
+    }
+  ]
+}

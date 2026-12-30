@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 7: Các khái niệm mở đầu về vectơ",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $4$ điểm phân biệt $A, B, C, D$. Số vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là $2$ trong $4$ điểm đó là:",
+      "options": [
+        "A. 6",
+        "B. 8",
+        "C. 12",
+        "D. 16"
+      ],
+      "answer": 2,
+      "explanation": "$4 \\times 3 = 12$ vectơ."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$. Khẳng định nào <strong>SAI</strong>?",
+      "options": [
+        "A. $\\overrightarrow{AB} = \\overrightarrow{DC}$",
+        "B. $\\overrightarrow{OA} = \\overrightarrow{CO}$",
+        "C. $\\overrightarrow{AD} = \\overrightarrow{CB}$",
+        "D. $|\\overrightarrow{OB}| = |\\overrightarrow{OD}|$"
+      ],
+      "answer": 2,
+      "explanation": "$\\overrightarrow{AD}$ và $\\overrightarrow{CB}$ ngược hướng nhau nên không bằng nhau ($\\overrightarrow{AD} = \\overrightarrow{BC}$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Nếu $\\overrightarrow{AB} = \\overrightarrow{CD}$ (với $4$ điểm không thẳng hàng) thì tứ giác nào là hình bình hành?",
+      "options": [
+        "A. $ABCD$",
+        "B. $ABDC$",
+        "C. $ACBD$",
+        "D. $ADBC$"
+      ],
+      "answer": 1,
+      "explanation": "Cẩn thận thứ tự đỉnh: $\\overrightarrow{AB} = \\overrightarrow{CD}$ nghĩa là $A \\to B$ song song cùng chiều $C \\to D$, nên đọc vòng quanh tứ giác là $ABDC$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hai vectơ $\\vec{a}$ và $\\vec{b}$ khác $\\vec{0}$ cùng phương khi giá của chúng:",
+      "options": [
+        "A. Vuông góc với nhau.",
+        "B. Cắt nhau tại một điểm.",
+        "C. Song song hoặc trùng nhau.",
+        "D. Tạo góc $60^\\circ$."
+      ],
+      "answer": 2,
+      "explanation": "Định nghĩa hai vectơ cùng phương."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $a = 4$. Độ dài $|\\overrightarrow{AC}|$ bằng:",
+      "options": [
+        "A. $4$",
+        "B. $4\\sqrt{2}$",
+        "C. $8$",
+        "D. $2\\sqrt{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Đường chéo hình vuông cạnh $4$ là $4\\sqrt{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ tâm $O$ có $AB = 6, AD = 8$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = \\overrightarrow{DC}$ và $|\\overrightarrow{AB}| = 6$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{OA}| = |\\overrightarrow{OB}| = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{OA} = \\overrightarrow{OB}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\overrightarrow{OA}$ và $\\overrightarrow{OC}$ ngược hướng.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai vì $OA$ và $OB$ có độ dài bằng nhau nhưng không cùng phương."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho tam giác $ABC$ có $D, E, F$ lần lượt là trung điểm của $BC, CA, AB$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{FE} = \\overrightarrow{BD} = \\overrightarrow{DC}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{DF}$ và $\\overrightarrow{CA}$ cùng hướng.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\overrightarrow{DE}| = \\frac{1}{2}AB$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AE} = \\overrightarrow{CE}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\overrightarrow{AE}$ và $\\overrightarrow{CE}$ ngược hướng nhau ($\\overrightarrow{AE} = \\overrightarrow{EC}$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $6$ điểm phân biệt. Số vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối thuộc $6$ điểm đó bằng bao nhiêu?",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$6 \\times 5 = 30$ vectơ."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho hình thoi $ABCD$ có cạnh bằng $10$ và đường chéo $BD = 12$. Tính độ dài $|\\overrightarrow{AC}|$.",
+      "answer": [
+        "16"
+      ],
+      "explanation": "Nửa $BD$ là $6 \\Rightarrow$ nửa $AC = \\sqrt{10^2 - 6^2} = 8 \\Rightarrow AC = 16$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$. Có bao nhiêu vectơ khác $\\vec{0}$ (điểm đầu, điểm cuối là $7$ điểm $A,B,C,D,E,F,O$) <strong>cùng hướng</strong> với $\\overrightarrow{AB}$ (không tính chính $\\overrightarrow{AB}$)?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Gồm $\\overrightarrow{FO}, \\overrightarrow{OC}, \\overrightarrow{ED}$ (độ dài $a$) và đường chéo chính $\\overrightarrow{FC}$ (độ dài $2a$). Tổng cộng $4$ vectơ!"
+    }
+  ]
+}

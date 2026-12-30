@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khoảng biến thiên, ΔQ & Ngoại lệ",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khoảng biến thiên $R$ của mẫu số liệu $12, 5, 19, 8, 25, 14$ là:",
+      "options": [
+        "A. $20$",
+        "B. $14$",
+        "C. $17$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$R = x_{\\max} - x_{\\min} = 25 - 5 = 20$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho mẫu số liệu có $Q_1 = 14, Q_2 = 18, Q_3 = 22$. Khoảng tứ phân vị $\\Delta_Q$ bằng:",
+      "options": [
+        "A. $4$",
+        "B. $8$",
+        "C. $18$",
+        "D. $36$"
+      ],
+      "answer": 1,
+      "explanation": "$\\Delta_Q = Q_3 - Q_1 = 22 - 14 = 8$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $2, 10, 12, 14, 15, 16, 35$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Khoảng biến thiên $R = 33$.",
+          "answer": true
+        },
+        {
+          "text": "b) $Q_1 = 10$, $Q_3 = 16$ nên $\\Delta_Q = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $35$ là giá trị bất thường (ngoại lệ).",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị $2$ là giá trị bất thường (ngoại lệ).",
+          "answer": false
+        }
+      ],
+      "explanation": "Hàng rào: $[10 - 9;\\; 16 + 9] = [1;\\; 25]$. Số $35 > 25$ (ngoại lệ), còn $2 \\in [1; 25]$ (không phải ngoại lệ!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu có $Q_1 = 20, Q_3 = 28$. Giá trị ngưỡng trên $Q_3 + 1{,}5\\Delta_Q$ để xét ngoại lệ bằng bao nhiêu?",
+      "answer": [
+        "40"
+      ],
+      "explanation": "$\\Delta_Q = 8 \\Rightarrow 28 + 1{,}5\\cdot 8 = 28 + 12 = 40$."
+    }
+  ]
+}

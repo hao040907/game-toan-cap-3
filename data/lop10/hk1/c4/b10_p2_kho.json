@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Thẳng hàng, phân tích tọa độ & điểm trên trục",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A(1; 2)$, $B(3; 5)$ và $C(5; m)$. Tìm $m$ để ba điểm $A, B, C$ thẳng hàng.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$\\overrightarrow{AB} = (2; 3)$, $\\overrightarrow{AC} = (4; m-2)$. Cùng phương $\\Leftrightarrow 2(m-2) = 12 \\Leftrightarrow m = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\vec{a} = (2; 1)$, $\\vec{b} = (1; -3)$ và $\\vec{c} = (5; -1)$. Biết $\\vec{c} = h\\vec{a} + k\\vec{b}$. Tính $h + k$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Hệ $\\begin{cases} 2h + k = 5 \\\\ h - 3k = -1 \\end{cases} \\Leftrightarrow h = 2, k = 1 \\Rightarrow h + k = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm hoành độ điểm $M$ nằm trên trục $Ox$ sao cho $M$ cách đều hai điểm $A(1; 2)$ và $B(5; 4)$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "4.5"
+      ],
+      "explanation": "$M(x; 0)$. $MA^2 = MB^2 \\Leftrightarrow (x-1)^2 + 4 = (x-5)^2 + 16 \\Leftrightarrow -2x+5 = -10x+41 \\Leftrightarrow 8x = 36 \\Leftrightarrow x = 4{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A(1; -1), B(5; 3)$ và trọng tâm $\\triangle ABC$ là $G(3; 2)$. Biết $C(x_C; y_C)$, tính $x_C + y_C$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$C = 3G - A - B = (9-1-5; 6+1-3) = (3; 4) \\Rightarrow x_C + y_C = 7$."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Phần 2: Ứng dụng hình học (Trung điểm, Trọng tâm, Thẳng hàng)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Hệ thức trung điểm và trọng tâm",
+      "content": "• <strong>$I$ là trung điểm đoạn $AB$:</strong>$$\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0} \\quad \\Leftrightarrow \\quad \\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI} \\;(\\forall M)$$• <strong>$G$ là trọng tâm $\\triangle ABC$:</strong>$$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0} \\quad \\Leftrightarrow \\quad \\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG} \\;(\\forall M)$$"
+    },
+    {
+      "heading": "2. Điều kiện cùng phương và 3 điểm thẳng hàng",
+      "content": "• Hai vectơ $\\vec{a}, \\vec{b}$ ($\\vec{a} \\ne \\vec{0}$) cùng phương $\\Leftrightarrow \\exists k \\in \\mathbb{R}: \\vec{b} = k\\vec{a}$.<br/>• Ba điểm phân biệt $A, B, C$ <strong>thẳng hàng</strong> $\\Leftrightarrow \\exists k \\in \\mathbb{R}: \\overrightarrow{AB} = k\\overrightarrow{AC}$.",
+      "example": "Nếu $\\overrightarrow{AB} = -3\\overrightarrow{AC}$ thì ba điểm $A, B, C$ thẳng hàng và $A$ nằm giữa $B, C$."
+    }
+  ]
+}

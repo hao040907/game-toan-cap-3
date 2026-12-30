@@ -1,0 +1,19 @@
+{
+  "title": "Phần 2: Quy tắc quy tròn số gần đúng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy tròn số đến một hàng cho trước",
+      "content": "Để quy tròn một số đến một hàng xác định, ta nhìn chữ số đứng <strong>ngay bên phải</strong> hàng quy tròn:<br/>• Nếu chữ số đó <strong>nhỏ hơn $5$</strong> ($0,1,2,3,4$): giữ nguyên chữ số hàng quy tròn.<br/>• Nếu chữ số đó <strong>từ $5$ trở lên</strong> ($5,6,7,8,9$): cộng thêm $1$ vào chữ số hàng quy tròn.<br/>• Sau đó bỏ hết các chữ số phần thập phân đứng sau hàng quy tròn; nếu ở phần nguyên thì thay chúng bằng chữ số $0$.",
+      "example": "Quy tròn $12{,}346$ đến hàng phần trăm được $12{,}35$; quy tròn $2478$ đến hàng trăm được $2500$."
+    },
+    {
+      "heading": "2. Quy tròn số gần đúng $a$ theo độ chính xác $d$ cho trước",
+      "content": "Khi viết $\\bar{a} = a \\pm d$, ta làm đúng 2 bước:<br/>• <strong>Bước 1:</strong> Xác định hàng của <strong>chữ số khác $0$ đầu tiên bên trái</strong> của độ chính xác $d$.<br/>• <strong>Bước 2:</strong> Quy tròn số $a$ đến <strong>hàng lớn hơn hàng đó MỘT BẬC</strong>!",
+      "example": "• $\\bar{a} = 3{,}14159 \\pm 0{,}002$: chữ số khác $0$ đầu tiên của $d$ ở hàng phần nghìn ($0{,}002$) $\\Rightarrow$ quy tròn $a$ đến <strong>hàng phần trăm</strong> được $3{,}14$.<br/>• $\\bar{a} = 15247 \\pm 30$: chữ số $3$ ở hàng chục $\\Rightarrow$ quy tròn $a$ đến <strong>hàng trăm</strong> được $15200$.",
+      "note": "Đây là quy tắc ra thi nhiều nhất Bài 12 — luôn nhớ <strong>LÊN MỘT BẬC</strong> so với hàng đầu tiên khác $0$ của $d$!"
+    }
+  ]
+}

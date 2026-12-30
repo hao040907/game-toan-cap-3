@@ -1,0 +1,316 @@
+{
+  "id": "l10_c5_de10",
+  "title": "Chương 5 — Đề số 10 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phép đo $500 \\pm 1$ có sai số tương đối không vượt quá:",
+      "options": [
+        "A. $0{,}2\\%$",
+        "B. $0{,}4\\%$",
+        "C. $1\\%$",
+        "D. $2\\%$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{1}{500}\\times 100\\% = 0{,}2\\%$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của $a = 48573$ với độ chính xác $d = 55$ là:",
+      "options": [
+        "A. $48600$",
+        "B. $48570$",
+        "C. $49000$",
+        "D. $48700$"
+      ],
+      "answer": 0,
+      "explanation": "$d=55$ hàng chục $\\Rightarrow$ quy tròn hàng trăm: $48600$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của $a = 85{,}364$ với độ chính xác $d = 0{,}003$ là:",
+      "options": [
+        "A. $85{,}36$",
+        "B. $85{,}4$",
+        "C. $85{,}364$",
+        "D. $85$"
+      ],
+      "answer": 0,
+      "explanation": "$d=0{,}003$ hàng phần nghìn $\\Rightarrow$ quy tròn hàng phần trăm: $85{,}36$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số trung bình cộng của mẫu số liệu $4, 5, 8, 10, 13$ là:",
+      "options": [
+        "A. $8$",
+        "B. $9$",
+        "C. $7$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = \\frac{40}{5} = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trung vị $Q_2$ của mẫu số liệu $2, 20, 22, 23, 24, 26, 52$ là:",
+      "options": [
+        "A. $23$",
+        "B. $20$",
+        "C. $26$",
+        "D. $52$"
+      ],
+      "answer": 0,
+      "explanation": "Phần tử đứng thứ 4 (chính giữa) là $23$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng biến thiên $R$ của mẫu số liệu $2, 20, 22, 23, 24, 26, 52$ là:",
+      "options": [
+        "A. $50$",
+        "B. $6$",
+        "C. $52$",
+        "D. $46$"
+      ],
+      "answer": 0,
+      "explanation": "$R = 52 - 2 = 50$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu $2, 20, 22, 23, 24, 26, 52$ là:",
+      "options": [
+        "A. $6$",
+        "B. $50$",
+        "C. $26$",
+        "D. $20$"
+      ],
+      "answer": 0,
+      "explanation": "$Q_3 - Q_1 = 26 - 20 = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mốt của mẫu số liệu $14, 15, 16, 15, 17, 15, 16$ là:",
+      "options": [
+        "A. $15$",
+        "B. $3$",
+        "C. $16$",
+        "D. $17$"
+      ],
+      "answer": 0,
+      "explanation": "Giá trị $15$ xuất hiện nhiều nhất ($3$ lần)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương sai $s^2$ của mẫu số liệu $4, 5, 8, 10, 13$ là:",
+      "options": [
+        "A. $10{,}8$",
+        "B. $11{,}8$",
+        "C. $8$",
+        "D. $21{,}6$"
+      ],
+      "answer": 0,
+      "explanation": "$s^2 = 10{,}8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu nhân mọi phần tử của mẫu có phương sai $s^2 = 6$ với $3$ rồi trừ $5$ thì phương sai mới bằng:",
+      "options": [
+        "A. $54$",
+        "B. $18$",
+        "C. $49$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "$3^2 \\cdot 6 = 54$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi mẫu có giá trị ngoại lệ cực lớn, cặp số đặc trưng nào phản ánh trung tâm và độ phân tán ít bị ảnh hưởng nhất?",
+      "options": [
+        "A. Trung vị và Khoảng tứ phân vị",
+        "B. Số trung bình và Phương sai",
+        "C. Số trung bình và Khoảng biến thiên",
+        "D. Mốt và Độ lệch chuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Trung vị và $\\Delta_Q$ miễn nhiễm với các giá trị ngoại lệ ở hai đầu."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hai nhóm có cùng điểm trung bình, nhóm nào có độ lệch chuẩn nhỏ hơn thì:",
+      "options": [
+        "A. Điểm của nhóm đó đồng đều hơn.",
+        "B. Điểm của nhóm đó chênh lệch lớn hơn.",
+        "C. Nhóm đó có nhiều điểm 10 hơn.",
+        "D. Nhóm đó có cỡ mẫu lớn hơn."
+      ],
+      "answer": 0,
+      "explanation": "Độ lệch chuẩn nhỏ hơn $\\Rightarrow$ đồng đều hơn."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu đã sắp xếp: $2, 20, 22, 23, 24, 26, 52$.",
+      "statements": [
+        {
+          "text": "a) $Q_1 = 20, Q_2 = 23, Q_3 = 26$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng tứ phân vị $\\Delta_Q = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ngưỡng trên xét ngoại lệ là $35$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mẫu số liệu có đúng $2$ giá trị ngoại lệ.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hàng rào $[11; 35]$ xác định đúng $2$ ngoại lệ: [2, 52]."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $4, 5, 8, 10, 13$.",
+      "statements": [
+        {
+          "text": "a) Số trung bình cộng là $\\overline{x} = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trung vị là $M_e = 8$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương sai $s^2 = 10{,}8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu cộng thêm $4$ vào mỗi số thì phương sai tăng thêm $4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng hằng số vào mọi phần tử không làm đổi phương sai."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho số gần đúng $a = 48573$ với độ chính xác $d = 55$ và $b = 85{,}364 \\pm 0{,}003$.",
+      "statements": [
+        {
+          "text": "a) Số quy tròn của $a$ là $48600$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số đúng $\\bar{a}$ nằm trong đoạn $[48518; 48628]$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số quy tròn của $b$ là $85{,}36$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chữ số khác $0$ đầu tiên của $d = 55$ ở hàng đơn vị.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Ở hàng chục nên mới quy tròn lên hàng trăm."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Nhóm 1 có $15$ bạn điểm TB $7{,}6$; Nhóm 2 có $5$ bạn điểm TB $8{,}4$.",
+      "statements": [
+        {
+          "text": "a) Tổng cỡ mẫu là $n = 20$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm trung bình chung là $7{,}8$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số trung bình chung luôn nằm giữa hai số trung bình thành phần.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu mọi bạn đều được cộng $0{,}5$ điểm thì điểm TB chung tăng thêm $1$ điểm.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng $0{,}5$ cho mọi bạn thì điểm TB chung chỉ tăng đúng $0{,}5$ điểm."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 48573$ biết $\\bar{a} = 48573 \\pm 55$.",
+      "answer": [
+        "48600"
+      ],
+      "explanation": "Quy tròn lên hàng trăm được $48600$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính điểm trung bình chung của hai nhóm: Nhóm 1 ($15$ bạn, TB $7{,}6$) và Nhóm 2 ($5$ bạn, TB $8{,}4$) (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "7.8"
+      ],
+      "explanation": "$\\overline{x} = 7.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $4, 5, 8, 10, 13$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.29"
+      ],
+      "explanation": "$s = \\sqrt{10.8} \\approx 3.29$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu $2, 20, 22, 23, 24, 26, 52$. Tìm số giá trị bất thường (ngoại lệ) của mẫu.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Có $2$ giá trị ngoại lệ: [2, 52]."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $2, 20, 22, 23, 24, 26, 52$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "13.6"
+      ],
+      "explanation": "$s \\approx 13.6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu có phương sai $s^2 = 6$. Nếu nhân mỗi số liệu với $2$ rồi cộng thêm $7$ thì phương sai mới bằng bao nhiêu?",
+      "answer": [
+        "24"
+      ],
+      "explanation": "$2^2\\cdot 6 = 24$."
+    }
+  ]
+}

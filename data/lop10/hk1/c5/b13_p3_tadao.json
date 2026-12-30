@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 3: Bẫy 'Giá trị Mốt' vs 'Tần số của Mốt'",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy mất điểm lãng xẹt nhất về Mốt!",
+      "content": "Trong bảng tần số, hàng trên là <strong>Giá trị ($x_i$)</strong>, hàng dưới là <strong>Tần số ($n_i$)</strong>. Khi tìm Mốt, ta tìm số to nhất ở <em>hàng dưới</em>, rồi gióng thẳng lên lấy đáp án ở <strong>HÀNG TRÊN</strong>!"
+    }
+  ]
+}

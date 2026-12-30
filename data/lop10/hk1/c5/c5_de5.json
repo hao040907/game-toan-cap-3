@@ -1,0 +1,316 @@
+{
+  "id": "l10_c5_de5",
+  "title": "Chương 5 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phép đo $800 \\pm 2$ có sai số tương đối không vượt quá:",
+      "options": [
+        "A. $0{,}25\\%$",
+        "B. $0{,}5\\%$",
+        "C. $2\\%$",
+        "D. $2{,}5\\%$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{2}{800}\\times 100\\% = 0{,}25\\%$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của $a = 59372$ với độ chính xác $d = 60$ là:",
+      "options": [
+        "A. $59400$",
+        "B. $59370$",
+        "C. $59000$",
+        "D. $59500$"
+      ],
+      "answer": 0,
+      "explanation": "$d=60$ hàng chục $\\Rightarrow$ quy tròn hàng trăm: $59400$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của $a = 34{,}817$ với độ chính xác $d = 0{,}004$ là:",
+      "options": [
+        "A. $34{,}82$",
+        "B. $34{,}8$",
+        "C. $34{,}817$",
+        "D. $35$"
+      ],
+      "answer": 0,
+      "explanation": "$d=0{,}004$ hàng phần nghìn $\\Rightarrow$ quy tròn hàng phần trăm: $34{,}82$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số trung bình cộng của mẫu số liệu $2, 4, 7, 8, 9$ là:",
+      "options": [
+        "A. $6$",
+        "B. $7$",
+        "C. $5$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = \\frac{30}{5} = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trung vị $Q_2$ của mẫu số liệu $1, 12, 14, 15, 16, 18, 36$ là:",
+      "options": [
+        "A. $15$",
+        "B. $12$",
+        "C. $18$",
+        "D. $36$"
+      ],
+      "answer": 0,
+      "explanation": "Phần tử đứng thứ 4 (chính giữa) là $15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng biến thiên $R$ của mẫu số liệu $1, 12, 14, 15, 16, 18, 36$ là:",
+      "options": [
+        "A. $35$",
+        "B. $6$",
+        "C. $36$",
+        "D. $31$"
+      ],
+      "answer": 0,
+      "explanation": "$R = 36 - 1 = 35$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu $1, 12, 14, 15, 16, 18, 36$ là:",
+      "options": [
+        "A. $6$",
+        "B. $35$",
+        "C. $18$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$Q_3 - Q_1 = 18 - 12 = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mốt của mẫu số liệu $9, 10, 11, 10, 12, 10, 11$ là:",
+      "options": [
+        "A. $10$",
+        "B. $3$",
+        "C. $11$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "Giá trị $10$ xuất hiện nhiều nhất ($3$ lần)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương sai $s^2$ của mẫu số liệu $2, 4, 7, 8, 9$ là:",
+      "options": [
+        "A. $6{,}8$",
+        "B. $7{,}8$",
+        "C. $6$",
+        "D. $13{,}6$"
+      ],
+      "answer": 0,
+      "explanation": "$s^2 = 6{,}8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu nhân mọi phần tử của mẫu có phương sai $s^2 = 8$ với $3$ rồi trừ $5$ thì phương sai mới bằng:",
+      "options": [
+        "A. $72$",
+        "B. $24$",
+        "C. $67$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "$3^2 \\cdot 8 = 72$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi mẫu có giá trị ngoại lệ cực lớn, cặp số đặc trưng nào phản ánh trung tâm và độ phân tán ít bị ảnh hưởng nhất?",
+      "options": [
+        "A. Trung vị và Khoảng tứ phân vị",
+        "B. Số trung bình và Phương sai",
+        "C. Số trung bình và Khoảng biến thiên",
+        "D. Mốt và Độ lệch chuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Trung vị và $\\Delta_Q$ miễn nhiễm với các giá trị ngoại lệ ở hai đầu."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hai nhóm có cùng điểm trung bình, nhóm nào có độ lệch chuẩn nhỏ hơn thì:",
+      "options": [
+        "A. Điểm của nhóm đó đồng đều hơn.",
+        "B. Điểm của nhóm đó chênh lệch lớn hơn.",
+        "C. Nhóm đó có nhiều điểm 10 hơn.",
+        "D. Nhóm đó có cỡ mẫu lớn hơn."
+      ],
+      "answer": 0,
+      "explanation": "Độ lệch chuẩn nhỏ hơn $\\Rightarrow$ đồng đều hơn."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu đã sắp xếp: $1, 12, 14, 15, 16, 18, 36$.",
+      "statements": [
+        {
+          "text": "a) $Q_1 = 12, Q_2 = 15, Q_3 = 18$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng tứ phân vị $\\Delta_Q = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ngưỡng trên xét ngoại lệ là $27$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mẫu số liệu có đúng $2$ giá trị ngoại lệ.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hàng rào $[3; 27]$ xác định đúng $2$ ngoại lệ: [1, 36]."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $2, 4, 7, 8, 9$.",
+      "statements": [
+        {
+          "text": "a) Số trung bình cộng là $\\overline{x} = 6$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trung vị là $M_e = 7$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương sai $s^2 = 6{,}8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu cộng thêm $4$ vào mỗi số thì phương sai tăng thêm $4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng hằng số vào mọi phần tử không làm đổi phương sai."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho số gần đúng $a = 59372$ với độ chính xác $d = 60$ và $b = 34{,}817 \\pm 0{,}004$.",
+      "statements": [
+        {
+          "text": "a) Số quy tròn của $a$ là $59400$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số đúng $\\bar{a}$ nằm trong đoạn $[59312; 59432]$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số quy tròn của $b$ là $34{,}82$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chữ số khác $0$ đầu tiên của $d = 60$ ở hàng đơn vị.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Ở hàng chục nên mới quy tròn lên hàng trăm."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Nhóm 1 có $10$ bạn điểm TB $6{,}5$; Nhóm 2 có $15$ bạn điểm TB $8$.",
+      "statements": [
+        {
+          "text": "a) Tổng cỡ mẫu là $n = 25$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm trung bình chung là $7{,}4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số trung bình chung luôn nằm giữa hai số trung bình thành phần.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu mọi bạn đều được cộng $0{,}5$ điểm thì điểm TB chung tăng thêm $1$ điểm.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng $0{,}5$ cho mọi bạn thì điểm TB chung chỉ tăng đúng $0{,}5$ điểm."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Viết số quy tròn của số gần đúng $a = 59372$ biết $\\bar{a} = 59372 \\pm 60$.",
+      "answer": [
+        "59400"
+      ],
+      "explanation": "Quy tròn lên hàng trăm được $59400$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính điểm trung bình chung của hai nhóm: Nhóm 1 ($10$ bạn, TB $6{,}5$) và Nhóm 2 ($15$ bạn, TB $8$) (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "7.4"
+      ],
+      "explanation": "$\\overline{x} = 7.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $2, 4, 7, 8, 9$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.61"
+      ],
+      "explanation": "$s = \\sqrt{6.8} \\approx 2.61$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu $1, 12, 14, 15, 16, 18, 36$. Tìm số giá trị bất thường (ngoại lệ) của mẫu.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Có $2$ giá trị ngoại lệ: [1, 36]."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $1, 12, 14, 15, 16, 18, 36$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "9.6"
+      ],
+      "explanation": "$s \\approx 9.6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu có phương sai $s^2 = 8$. Nếu nhân mỗi số liệu với $2$ rồi cộng thêm $7$ thì phương sai mới bằng bao nhiêu?",
+      "answer": [
+        "32"
+      ],
+      "explanation": "$2^2\\cdot 8 = 32$."
+    }
+  ]
+}

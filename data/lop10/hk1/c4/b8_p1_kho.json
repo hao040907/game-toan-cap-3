@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Tính độ dài tổng vectơ",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $6$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "10.39"
+      ],
+      "explanation": "Dựng hình thoi $ABDC$: $|\\overrightarrow{AB}+\\overrightarrow{AC}| = AD = 2\\cdot \\frac{6\\sqrt{3}}{2} = 6\\sqrt{3} \\approx 10{,}3923... \\approx 10{,}39$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hai lực $\\vec{F_1}, \\vec{F_2}$ cùng tác động vào một vật với $|\\vec{F_1}| = 30\\text{ N}$, $|\\vec{F_2}| = 50\\text{ N}$ và góc giữa hai lực là $60^\\circ$. Tính độ lớn hợp lực $|\\vec{F_1} + \\vec{F_2}|$ (đơn vị N).",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Trong hình bình hành hợp lực, góc đối diện đường chéo là $180^\\circ - 60^\\circ = 120^\\circ$. Dùng định lí côsin: $F = \\sqrt{30^2+50^2+30\\cdot 50} = 70$ N."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$. Tổng $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}$ bằng:",
+      "options": [
+        "A. $\\vec{0}$",
+        "B. $2\\overrightarrow{AC}$",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{AD}$",
+        "D. $4\\overrightarrow{OA}$"
+      ],
+      "answer": 0,
+      "explanation": "$(\\overrightarrow{OA} + \\overrightarrow{OC}) + (\\overrightarrow{OB} + \\overrightarrow{OD}) = \\vec{0} + \\vec{0} = \\vec{0}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 6, AC = 8$. Gọi $M$ là trung điểm $BC$. Tính $|\\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{AM}|$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\overrightarrow{MB} + \\overrightarrow{MC} = \\vec{0} \\Rightarrow |\\overrightarrow{AM}| = \\frac{BC}{2} = \\frac{10}{2} = 5$."
+    }
+  ]
+}

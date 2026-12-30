@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Tính chất bất biến của $R$ và $\\Delta_Q$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Biến đổi $y_i = a x_i + b$: $R$ và $\\Delta_Q$ chỉ phụ thuộc $|a|$!",
+      "content": "• Cộng thêm $b$ vào mọi số liệu $\\Rightarrow R$ và $\\Delta_Q$ <strong>GIỮ NGUYÊN</strong>.<br/>• Nhân mỗi số liệu với $a \\Rightarrow R$ và $\\Delta_Q$ nhân lên <strong>$|a|$ lần</strong>."
+    }
+  ]
+}

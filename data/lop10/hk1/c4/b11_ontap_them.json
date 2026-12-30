@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 11 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c4_b11_de1",
+      "title": "Đề số 1 — Góc giữa hai vectơ & Công thức hình học",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c4/b11_de1.json"
+    },
+    {
+      "id": "l10_c4_b11_de2",
+      "title": "Đề số 2 — Biểu thức tọa độ tích vô hướng",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c4/b11_de2.json"
+    },
+    {
+      "id": "l10_c4_b11_de3",
+      "title": "Đề số 3 — Điều kiện vuông góc & Tam giác vuông",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c4/b11_de3.json"
+    },
+    {
+      "id": "l10_c4_b11_de4",
+      "title": "Đề số 4 — Bình phương vô hướng & Công Vật lí",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c4/b11_de4.json"
+    },
+    {
+      "id": "l10_c4_b11_de5",
+      "title": "Đề số 5 — Tổng lực Bài 11 & Bẫy góc nối đuôi",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c4/b11_de5.json"
+    }
+  ]
+}

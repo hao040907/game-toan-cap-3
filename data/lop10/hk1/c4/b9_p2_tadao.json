@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Tỉ lệ đồng dạng kiểm tra thẳng hàng 2 giây",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Kiểm tra nhanh 2 tổ hợp $x_1\\vec{a}+y_1\\vec{b}$ và $x_2\\vec{a}+y_2\\vec{b}$ cùng phương",
+      "content": "Khi $\\vec{a}, \\vec{b}$ không cùng phương, chỉ cần lập tỉ số chéo hệt như tọa độ:$$\\frac{x_1}{x_2} = \\frac{y_1}{y_2} \\quad \\Leftrightarrow \\quad x_1 y_2 - x_2 y_1 = 0$$",
+      "example": "$2\\vec{a} + 3\\vec{b}$ cùng phương $m\\vec{a} - 6\\vec{b} \\Leftrightarrow 2(-6) - 3m = 0 \\Rightarrow m = -4$."
+    },
+    {
+      "heading": "⚡ Hệ thức trọng tâm rút gọn cực đẹp",
+      "content": "Thấy $\\overrightarrow{GB} + \\overrightarrow{GC}$ thay ngay bằng $-\\overrightarrow{GA}$; thấy $\\overrightarrow{AB} + \\overrightarrow{AC}$ thay ngay bằng $2\\overrightarrow{AM} = 3\\overrightarrow{AG}$!"
+    }
+  ]
+}

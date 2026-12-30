@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 14: Các số đặc trưng đo độ phân tán",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Khoảng biến thiên $R$ của mẫu số liệu $15, 8, 22, 11, 30, 17$ là:",
+      "options": [
+        "A. $22$",
+        "B. $15$",
+        "C. $19$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "$R = 30 - 8 = 22$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $Q_1 = 12, Q_3 = 20$. Khoảng tứ phân vị $\\Delta_Q$ bằng:",
+      "options": [
+        "A. $8$",
+        "B. $16$",
+        "C. $32$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta_Q = 20 - 12 = 8$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Phương sai của mẫu số liệu $2, 4, 6, 8, 10$ là:",
+      "options": [
+        "A. $8$",
+        "B. $4$",
+        "C. $6$",
+        "D. $2\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = 6 \\Rightarrow s^2 = \\frac{16+4+0+4+16}{5} = 8$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Một mẫu có phương sai $s^2 = 9$. Độ lệch chuẩn $s$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $81$",
+        "C. $4{,}5$",
+        "D. $\\pm 3$"
+      ],
+      "answer": 0,
+      "explanation": "Độ lệch chuẩn luôn không âm: $s = \\sqrt{9} = 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $Q_1 = 10, Q_3 = 18$. Giá trị nào sau đây là <strong>giá trị ngoại lệ</strong>?",
+      "options": [
+        "A. $31$",
+        "B. $30$",
+        "C. $0$",
+        "D. $28$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta_Q = 8$, hàng rào $[10-12;\\; 18+12] = [-2;\\; 30]$. Chỉ có $31 > 30$ (chú ý $30$ nằm đúng biên chưa phải ngoại lệ!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $5, 7, 9, 11, 13$.",
+      "statements": [
+        {
+          "text": "a) Khoảng biến thiên $R = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số trung bình $\\overline{x} = 9$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương sai $s^2 = 8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu cộng thêm $5$ vào mỗi số thì phương sai mới là $13$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng hằng số vào mỗi phần tử không làm đổi phương sai ($s^2$ vẫn bằng $8$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $10, 12, 13, 14, 15, 16, 30$.",
+      "statements": [
+        {
+          "text": "a) $Q_1 = 12$ và $Q_3 = 16$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\Delta_Q = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ngưỡng trên xét ngoại lệ là $22$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mẫu số liệu có đúng $1$ giá trị ngoại lệ là $30$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hàng rào $[12-6;\\; 16+6] = [6;\\; 22]$. Chỉ $30 > 22$ là ngoại lệ."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu $4, 4, 8, 8$. Tính độ lệch chuẩn $s$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\overline{x} = 6 \\Rightarrow s^2 = \\frac{4+4+4+4}{4} = 4 \\Rightarrow s = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Một mẫu có phương sai $s^2 = 5$. Nếu nhân mỗi số liệu với $2$ rồi trừ $3$ thì phương sai mới bằng bao nhiêu?",
+      "answer": [
+        "20"
+      ],
+      "explanation": "$2^2 \\cdot 5 = 20$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $1, 4, 5, 6, 9$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.61"
+      ],
+      "explanation": "$\\overline{x} = 5 \\Rightarrow s^2 = \\frac{16+1+0+1+16}{5} = 6{,}8 \\Rightarrow s = \\sqrt{6{,}8} \\approx 2{,}61$."
+    }
+  ]
+}

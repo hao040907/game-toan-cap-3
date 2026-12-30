@@ -1,0 +1,18 @@
+{
+  "title": "Phần 1: Định nghĩa & tính chất tích vectơ với một số",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa $k\\vec{a}$",
+      "content": "Cho số thực $k \\ne 0$ và vectơ $\\vec{a} \\ne \\vec{0}$. Tích của số $k$ với vectơ $\\vec{a}$ là một vectơ kí hiệu $k\\vec{a}$ thỏa mãn:<br/>• <strong>Cùng hướng</strong> với $\\vec{a}$ nếu $k > 0$; <strong>ngược hướng</strong> với $\\vec{a}$ nếu $k < 0$.<br/>• Có độ dài $|k\\vec{a}| = |k|\\cdot |\\vec{a}|$.<br/>• Quy ước $0\\vec{a} = \\vec{0}$ và $k\\vec{0} = \\vec{0}$.",
+      "example": "Nếu $|\\vec{a}| = 4$ thì $|-3\\vec{a}| = |-3|\\cdot 4 = 12$ và $-3\\vec{a}$ ngược hướng với $\\vec{a}$."
+    },
+    {
+      "heading": "2. Tính chất",
+      "content": "Với mọi vectơ $\\vec{a}, \\vec{b}$ và hai số thực $h, k$:$$k(\\vec{a} \\pm \\vec{b}) = k\\vec{a} \\pm k\\vec{b}$$$$(h + k)\\vec{a} = h\\vec{a} + k\\vec{a}, \\quad h(k\\vec{a}) = (hk)\\vec{a}$$",
+      "note": "Ta nhân phân phối và thu gọn biểu thức vectơ hệt như đa thức đại số!"
+    }
+  ]
+}

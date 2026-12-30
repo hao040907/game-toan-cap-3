@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Chế độ VECTOR trên Casio fx-580VN X",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm Casio tính tổng, hiệu, độ dài vectơ không sợ nhầm dấu",
+      "content": "Máy Casio fx-580VN X có hẳn chế độ <strong>VECTOR</strong> giúp nhập tọa độ và tính liền nhiều phép toán:",
+      "casio": "MENU 5 → 1 (VctA) → 2 (2 chiều) → Nhập tọa độ → OPTN → 1 → 2 (VctB) → AC → Gõ 2VctA + 3VctB hoặc Abs(VctA) để ra ngay độ dài!"
+    },
+    {
+      "heading": "⚡ Mẹo tìm đỉnh thứ 3 khi biết trọng tâm $G$",
+      "content": "Không cần viết phân số chia 3: nhớ thẳng công thức $C = 3G - A - B$ (tương tự trung điểm $I$: $B = 2I - A$)."
+    }
+  ]
+}

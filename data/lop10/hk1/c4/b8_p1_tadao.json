@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Công thức hợp lực & Đếm vòng khép kín",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức tính nhanh độ dài tổng $|\\vec{a} + \\vec{b}|$",
+      "content": "Khi biết $|\\vec{a}| = a, |\\vec{b}| = b$ và góc $(\\vec{a}, \\vec{b}) = \\alpha$, nhớ ngay dấu <strong>CỘNG</strong> (ngược dấu định lí côsin tam giác!):$$|\\vec{a} + \\vec{b}| = \\sqrt{a^2 + b^2 + 2ab\\cos\\alpha}$$",
+      "example": "Tam giác đều cạnh $a$: $|\\overrightarrow{AB} + \\overrightarrow{AC}| = \\sqrt{a^2 + a^2 + 2a^2\\cdot 0{,}5} = a\\sqrt{3}$."
+    },
+    {
+      "heading": "⚡ Mẹo rút gọn chuỗi tổng dài trong 2 giây",
+      "content": "Gạch bỏ từng cặp <strong>chữ cuối nối chữ đầu</strong> giống nhau: $\\overrightarrow{A\\cancel{B}} + \\overrightarrow{\\cancel{B}\\cancel{C}} + \\overrightarrow{\\cancel{C}D} = \\overrightarrow{AD}$. Nếu vòng khép kín về đúng chữ đầu tiên thì kết quả là $\\vec{0}$!"
+    }
+  ]
+}

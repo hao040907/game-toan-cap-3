@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Chứng minh thẳng hàng & Tính độ dài qua trung điểm/trọng tâm",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 6, AC = 8$. Tính độ dài $|\\overrightarrow{AB} + \\overrightarrow{AC}|$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$|\\overrightarrow{AB} + \\overrightarrow{AC}| = 2|\\overrightarrow{AM}| = BC = \\sqrt{6^2+8^2} = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hai vectơ $\\vec{a}, \\vec{b}$ không cùng phương. Tìm số thực $m$ để hai vectơ $\\vec{u} = 2\\vec{a} + 3\\vec{b}$ và $\\vec{v} = m\\vec{a} - 6\\vec{b}$ cùng phương.",
+      "answer": [
+        "-4"
+      ],
+      "explanation": "Cùng phương $\\Leftrightarrow \\frac{m}{2} = \\frac{-6}{3} = -2 \\Rightarrow m = -4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tứ giác $ABCD$ có $I, J$ lần lượt là trung điểm của $AB$ và $CD$. Biết $\\overrightarrow{AC} + \\overrightarrow{BD} = k\\overrightarrow{IJ}$. Tìm $k$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\overrightarrow{AC}+\\overrightarrow{BD} = (\\overrightarrow{AI}+\\overrightarrow{IJ}+\\overrightarrow{JC}) + (\\overrightarrow{BI}+\\overrightarrow{IJ}+\\overrightarrow{JD}) = 2\\overrightarrow{IJ}$ (vì $\\overrightarrow{AI}+\\overrightarrow{BI}=\\vec{0}$ và $\\overrightarrow{JC}+\\overrightarrow{JD}=\\vec{0}$). Vậy $k = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 6, AC = 8$ và trọng tâm $G$. Tính độ dài $|\\overrightarrow{GB} + \\overrightarrow{GC}|$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.33"
+      ],
+      "explanation": "$\\overrightarrow{GB} + \\overrightarrow{GC} = -\\overrightarrow{GA}$. Vì $\\triangle ABC$ vuông tại $A$ nên $BC = 10 \\Rightarrow m_a = 5 \\Rightarrow GA = \\frac{2}{3}\\cdot 5 = \\frac{10}{3} \\approx 3{,}33$."
+    }
+  ]
+}

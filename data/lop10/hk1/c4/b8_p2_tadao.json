@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo khử dấu trừ & Tách điểm chèn $O$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Gặp dấu trừ rối mắt? Đổi hết thành dấu CỘNG bằng cách đảo chữ!",
+      "content": "Cứ thấy $-\\overrightarrow{XY}$ thì lập tức biến thành $+\\overrightarrow{YX}$! Khi toàn bộ biểu thức chỉ còn dấu cộng, gom các cặp nối đuôi lại là xong trong 3 giây.",
+      "example": "$\\overrightarrow{AB} - \\overrightarrow{CB} - \\overrightarrow{DC} = \\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$."
+    },
+    {
+      "heading": "⚡ Mẹo tách ngược chèn gốc $O$ để chứng minh đẳng thức",
+      "content": "Muốn chứng minh $\\overrightarrow{AB} + \\overrightarrow{CD} = \\overrightarrow{AD} + \\overrightarrow{CB}$: thay mọi $\\overrightarrow{XY}$ thành $\\overrightarrow{OY} - \\overrightarrow{OX}$, hai vế tự triệt tiêu giống hệt nhau!"
+    }
+  ]
+}

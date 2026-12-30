@@ -1,0 +1,53 @@
+{
+  "title": "Bài khó Phần 1: So sánh chất lượng hai phép đo & Sai số chu vi",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Phép đo $A$ cho kết quả $50 \\pm 0{,}2$ (m); phép đo $B$ cho kết quả $200 \\pm 0{,}6$ (m). Phép đo nào có chất lượng (độ chính xác tương đối) tốt hơn?",
+      "options": [
+        "A. Phép đo $B$ tốt hơn.",
+        "B. Phép đo $A$ tốt hơn.",
+        "C. Hai phép đo như nhau.",
+        "D. Không so sánh được."
+      ],
+      "answer": 0,
+      "explanation": "$\\delta_A \\le \\frac{0{,}2}{50} = 0{,}4\\%$; $\\delta_B \\le \\frac{0{,}6}{200} = 0{,}3\\% < 0{,}4\\% \\Rightarrow B$ chính xác hơn!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đo hai cạnh hình chữ nhật được $a = 10 \\pm 0{,}1$ (m) và $b = 6 \\pm 0{,}05$ (m). Chu vi hình chữ nhật có dạng $P = 32 \\pm d$ (m). Tìm giá trị nhỏ nhất của độ chính xác $d$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.3"
+      ],
+      "explanation": "$P = 2(a+b) \\Rightarrow \\Delta_P \\le 2(0{,}1 + 0{,}05) = 0{,}3$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một phép đo có kết quả $250 \\pm d$ và sai số tương đối không vượt quá $0{,}6\\%$. Tìm giá trị lớn nhất của $d$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "1.5"
+      ],
+      "explanation": "$\\frac{d}{250} \\le 0{,}006 \\Rightarrow d \\le 250 \\times 0{,}006 = 1{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\bar{a} = \\sqrt{2}$ và lấy số gần đúng $a = 1{,}41$. Tính sai số tương đối $\\delta_a$ theo phần trăm (%) (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "0.30",
+        "0.3"
+      ],
+      "explanation": "$\\delta_a = \\frac{|\\sqrt{2} - 1{,}41|}{1{,}41} \\times 100\\% \\approx \\frac{0{,}00421356}{1{,}41}\\times 100\\% \\approx 0{,}2988\\% \\approx 0{,}30\\%$."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 2: Cảnh báo BẪY Casio $\\sigma x$ vs $sx$!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy chí tử khi bấm Casio tính Phương sai & Độ lệch chuẩn!",
+      "content": "Trong màn hình kết quả <code>1-Variable Calc</code> của Casio fx-580VN X có tới 2 dòng rất dễ nhầm:<br/>• <strong>ĐỌC ĐÚNG (SGK Toán 10 — chia cho $n$):</strong> <code>σ²x</code> là Phương sai $s^2$, <code>σx</code> là Độ lệch chuẩn $s$.<br/>• <strong>KHÔNG ĐỌC (chia cho $n - 1$):</strong> <code>s²x</code> và <code>sx</code> — chỉ dùng cho ước lượng mẫu ở đại học!",
+      "casio": "Nhớ câu thần chú: Toán 10 lấy chữ <strong>σ (sigma)</strong> — bỏ chữ s trên màn hình Casio!"
+    }
+  ]
+}

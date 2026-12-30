@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Số trung bình cộng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Số trung bình của mẫu số liệu $4, 6, 8, 10, 12$ là:",
+      "options": [
+        "A. $7$",
+        "B. $8$",
+        "C. $9$",
+        "D. $10$"
+      ],
+      "answer": 1,
+      "explanation": "$\\overline{x} = \\frac{4+6+8+10+12}{5} = 8$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Điểm kiểm tra của một nhóm gồm: $2$ bạn được $7$, $3$ bạn được $8$, $5$ bạn được $9$. Điểm trung bình của nhóm là:",
+      "options": [
+        "A. $8{,}3$",
+        "B. $8{,}0$",
+        "C. $8{,}5$",
+        "D. $8{,}2$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = \\frac{2\\cdot 7 + 3\\cdot 8 + 5\\cdot 9}{10} = \\frac{14 + 24 + 45}{10} = 8{,}3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $5, 7, 7, 9, 12$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Cỡ mẫu là $n = 5$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tổng các giá trị của mẫu bằng $40$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số trung bình cộng bằng $8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu cộng thêm $2$ vào mỗi giá trị thì số trung bình mới bằng $18$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng thêm $2$ vào mỗi giá trị thì số trung bình chỉ tăng thêm $2$: $\\overline{x}_{\\text{mới}} = 8 + 2 = 10$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Biết số trung bình của mẫu $5, 8, x, 11, 14$ bằng $9$. Tìm giá trị của $x$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$5 + 8 + x + 11 + 14 = 5\\cdot 9 = 45 \\Rightarrow 38 + x = 45 \\Rightarrow x = 7$."
+    }
+  ]
+}

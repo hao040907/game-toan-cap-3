@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 3: Casio bấm thẳng Tích vô hướng & Góc giữa 2 vectơ",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm Casio ra ngay Tích vô hướng & Góc không cần thuộc công thức!",
+      "content": "Trong chế độ <strong>MENU 5 (VECTOR)</strong> của Casio fx-580VN X có sẵn 2 hàm <strong>Dot Product</strong> (Tích vô hướng) và <strong>Angle</strong> (Góc):",
+      "casio": "Nhập VctA, VctB (2 chiều) → AC → Bấm OPTN → Mũi tên xuống ↓ → Chọn 2 (Dot Product) gõ VctA • VctB =; hoặc chọn 3 (Angle) gõ Angle(VctA, VctB) = ⇒ Ra thẳng số độ!"
+    },
+    {
+      "heading": "⚡ Phân biệt 1 giây: Cùng phương vs Vuông góc",
+      "content": "• <strong>Cùng phương:</strong> Nhân <strong>CHÉO</strong> trừ nhau bằng $0$ ($x_1 y_2 - x_2 y_1 = 0$).<br/>• <strong>Vuông góc:</strong> Nhân <strong>THẲNG</strong> cộng nhau bằng $0$ ($x_1 x_2 + y_1 y_2 = 0$)."
+    }
+  ]
+}

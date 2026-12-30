@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 3: Lựa chọn số đặc trưng đại diện phù hợp",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Thu nhập hàng tháng (triệu đồng) của 7 nhân viên một nhóm là: $7, 8, 8, 9, 10, 10, 88$. Số đặc trưng nào đại diện <strong>tốt nhất</strong> cho mức thu nhập chung của nhóm?",
+      "options": [
+        "A. Trung vị ($M_e = 9$)",
+        "B. Số trung bình ($\\overline{x} = 20$)",
+        "C. Giá trị lớn nhất ($88$)",
+        "D. Tổng thu nhập"
+      ],
+      "answer": 0,
+      "explanation": "Do có giá trị ngoại lệ $88$ kéo lệch số trung bình lên $20$, nên Trung vị ($9$) đại diện chính xác hơn."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $4, 5, 5, 6, 7, 7, x, 8$. Biết mẫu số liệu có <strong>duy nhất một mốt</strong> là $M_o = 7$. Tìm $x$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Hiện $5$ và $7$ đều có tần số $2$. Để chỉ có duy nhất $M_o = 7$ thì $x$ bắt buộc phải bằng $7$ (lúc đó tần số của $7$ lên $3$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu có các giá trị $2, 4, 6, 8$ với tần số lần lượt là $3, m, 5, 2$. Tìm số nguyên dương $m$ <strong>nhỏ nhất</strong> để mốt của mẫu là $M_o = 4$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Để $M_o = 4$ là mốt duy nhất thì tần số $m > 5 \\Rightarrow m_{\\min} = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Mẫu số liệu $3, 5, 5, 7, 7, 7, 9, 11$ có hiệu $M_e - M_o$ bằng bao nhiêu?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "$M_o = 7$ (3 lần); $M_e = \\frac{7 + 7}{2} = 7 \\Rightarrow M_e - M_o = 0$."
+    }
+  ]
+}

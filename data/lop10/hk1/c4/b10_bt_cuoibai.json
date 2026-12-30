@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 10: Vectơ trong mặt phẳng tọa độ",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = -4\\vec{i} + 3\\vec{j}$. Độ dài $|\\vec{u}|$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $7$",
+        "C. $1$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\vec{u}| = \\sqrt{(-4)^2 + 3^2} = 5$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $A(2; 3)$, $B(-2; 5)$, $C(6; 1)$. Tọa độ trọng tâm $G$ của $\\triangle ABC$ là:",
+      "options": [
+        "A. $(2; 3)$",
+        "B. $(3; 3)$",
+        "C. $(6; 9)$",
+        "D. $(2; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "$G\\left(\\frac{2-2+6}{3}; \\frac{3+5+1}{3}\\right) = (2; 3)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{a} = (3; -2)$ và $\\vec{b} = (-1; 4)$. Tọa độ của $2\\vec{a} - 3\\vec{b}$ là:",
+      "options": [
+        "A. $(9; -16)$",
+        "B. $(3; 8)$",
+        "C. $(9; 8)$",
+        "D. $(3; -16)$"
+      ],
+      "answer": 0,
+      "explanation": "$(6 - (-3); -4 - 12) = (9; -16)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hai vectơ $\\vec{u} = (3; m)$ và $\\vec{v} = (6; -4)$ cùng phương khi:",
+      "options": [
+        "A. $m = -2$",
+        "B. $m = 2$",
+        "C. $m = -8$",
+        "D. $m = 8$"
+      ],
+      "answer": 0,
+      "explanation": "$3(-4) - 6m = 0 \\Leftrightarrow m = -2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Khoảng cách giữa hai điểm $M(-1; 2)$ và $N(5; 10)$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $14$",
+        "C. $8$",
+        "D. $6\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$MN = \\sqrt{(5+1)^2 + (10-2)^2} = \\sqrt{36 + 64} = 10$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $A(0; 1)$, $B(2; 5)$, $C(4; 3)$ trong mặt phẳng $Oxy$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = (2; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trung điểm $I$ của $AC$ là $(2; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Trọng tâm $G$ của $\\triangle ABC$ là $(2; 3)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đỉnh $D$ để $ABCD$ là hình bình hành có tọa độ $(2; 1)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $D = A + C - B = (0+4-2; 1+3-5) = (2; -1) \\ne (2; 1)$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $\\vec{u} = (1; 2)$, $\\vec{v} = (-3; 1)$ và $\\vec{w} = (-4; 6)$.",
+      "statements": [
+        {
+          "text": "a) $|\\vec{u}| = \\sqrt{5}$ và $|\\vec{v}| = \\sqrt{10}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\vec{u}$ và $\\vec{v}$ không cùng phương.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\vec{w} = 2\\vec{u} + 2\\vec{v}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $|\\vec{u} + \\vec{v}| = \\sqrt{13}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$2\\vec{u}+2\\vec{v} = (2-6; 4+2) = (-4; 6) = \\vec{w}$; $\\vec{u}+\\vec{v} = (-2; 3) \\Rightarrow |\\vec{u}+\\vec{v}| = \\sqrt{13}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $A(1; -2)$ và trung điểm $I(4; 3)$ của đoạn $AB$. Biết $B(x_B; y_B)$, tính $x_B + y_B$.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "$B = 2I - A = (8-1; 6+2) = (7; 8) \\Rightarrow x_B + y_B = 15$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $A(-1; 3)$, $B(2; 5)$, $C(5; m)$. Tìm $m$ để $A, B, C$ thẳng hàng.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$\\overrightarrow{AB}=(3; 2)$, $\\overrightarrow{AC}=(6; m-3) \\Rightarrow 3(m-3)=12 \\Rightarrow m = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $A(1; 1)$, $B(4; 3)$. Tính độ dài đoạn $AB$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.61"
+      ],
+      "explanation": "$AB = \\sqrt{3^2 + 2^2} = \\sqrt{13} \\approx 3{,}6055... \\approx 3{,}61$."
+    }
+  ]
+}

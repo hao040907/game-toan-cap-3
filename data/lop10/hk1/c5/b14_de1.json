@@ -1,0 +1,317 @@
+{
+  "id": "l10_c5_b14_de1",
+  "title": "Bài 14 — Đề số 1 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng biến thiên $R$ của mẫu số liệu $10, 12, 14, 15, 16, 18, 36$ là:",
+      "options": [
+        "A. $26$",
+        "B. $36$",
+        "C. $6$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "$R = 36 - 10 = 26$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu $10, 12, 14, 15, 16, 18, 36$ là:",
+      "options": [
+        "A. $6$",
+        "B. $26$",
+        "C. $18$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$Q_1 = 12, Q_3 = 18 \\Rightarrow \\Delta_Q = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Ngưỡng trên $Q_3 + 1{,}5\\Delta_Q$ của mẫu $10, 12, 14, 15, 16, 18, 36$ bằng:",
+      "options": [
+        "A. $27$",
+        "B. $24$",
+        "C. $30$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "$18 + 1{,}5\\cdot 6 = 27$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương sai $s^2$ của mẫu số liệu $2, 4, 6, 8, 10$ là:",
+      "options": [
+        "A. $8$",
+        "B. $4$",
+        "C. $6$",
+        "D. $2\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = 6 \\Rightarrow s^2 = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mẫu số liệu có phương sai $s^2 = 25$. Độ lệch chuẩn $s$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $625$",
+        "C. $\\pm 5$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$s = \\sqrt{25} = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Độ lệch chuẩn càng nhỏ chứng tỏ mẫu số liệu:",
+      "options": [
+        "A. Càng đồng đều, ít phân tán.",
+        "B. Càng phân tán rộng.",
+        "C. Có số trung bình càng nhỏ.",
+        "D. Có nhiều giá trị ngoại lệ."
+      ],
+      "answer": 0,
+      "explanation": "Độ lệch chuẩn nhỏ nghĩa là các số liệu tập trung sát số trung bình."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu cộng thêm $10$ vào mọi phần tử của mẫu có phương sai $s^2 = 3$ thì phương sai mới bằng:",
+      "options": [
+        "A. $3$",
+        "B. $13$",
+        "C. $103$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "Cộng hằng số không làm đổi phương sai."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu nhân mọi phần tử của mẫu có phương sai $s^2 = 3$ với $5$ thì phương sai mới bằng:",
+      "options": [
+        "A. $75$",
+        "B. $15$",
+        "C. $3$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "Nhân với $k$ thì phương sai nhân $k^2$: $5^2\\cdot 3 = 75$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trên máy tính Casio fx-580VN X (chế độ thống kê 1 biến), phương sai và độ lệch chuẩn theo SGK Toán 10 đọc ở hai dòng nào?",
+      "options": [
+        "A. $\\sigma^2 x$ và $\\sigma x$",
+        "B. $s^2 x$ và $sx$",
+        "C. $\\sum x^2$ và $\\sum x$",
+        "D. $Q_1$ và $Q_3$"
+      ],
+      "answer": 0,
+      "explanation": "SGK Toán 10 chia cho $n$, tương ứng $\\sigma^2 x$ và $\\sigma x$ trên Casio."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số đặc trưng đo độ phân tán nào KHÔNG bị ảnh hưởng bởi giá trị ngoại lệ?",
+      "options": [
+        "A. Khoảng tứ phân vị $\\Delta_Q$",
+        "B. Khoảng biến thiên $R$",
+        "C. Phương sai $s^2$",
+        "D. Độ lệch chuẩn $s$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta_Q$ chỉ đo độ trải của $50\\%$ dữ liệu vùng giữa."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mẫu số liệu gồm $5$ giá trị có $\\sum x_i = 30$ và $\\sum x_i^2 = 195$. Phương sai $s^2$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $15$",
+        "C. $6$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$s^2 = \\frac{\\sum x_i^2}{5} - \\overline{x}^2 = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu mọi số liệu trong mẫu đều bằng nhau ($x_1 = x_2 = \\dots = x_n$) thì độ lệch chuẩn $s$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $x_1$",
+        "D. $n$"
+      ],
+      "answer": 0,
+      "explanation": "Mọi độ lệch $x_i - \\overline{x} = 0 \\Rightarrow s = 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $10, 12, 14, 15, 16, 18, 36$.",
+      "statements": [
+        {
+          "text": "a) $Q_1 = 12$ và $Q_3 = 18$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng tứ phân vị $\\Delta_Q = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ngưỡng trên là $27$ và ngưỡng dưới là $3$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mẫu số liệu có đúng $1$ giá trị ngoại lệ.",
+          "answer": true
+        }
+      ],
+      "explanation": "So sánh với hàng rào $[3; 27]$ thấy có $1$ ngoại lệ: [36]."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $2, 4, 6, 8, 10$.",
+      "statements": [
+        {
+          "text": "a) Khoảng biến thiên $R = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số trung bình cộng $\\overline{x} = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương sai $s^2 = 8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Độ lệch chuẩn $s = 4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $s = \\sqrt{8} = 2\\sqrt{2} \\approx 2{,}83 \\ne 4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Hai máy đóng gói A và B có cùng khối lượng TB $500$ g. Độ lệch chuẩn máy A là $1{,}2$ g, máy B là $2{,}0$ g.",
+      "statements": [
+        {
+          "text": "a) Phương sai của máy A là $1{,}44$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương sai của máy B là $4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Máy A hoạt động ổn định, đồng đều hơn máy B.",
+          "answer": true
+        },
+        {
+          "text": "d) Máy B có độ phân tán nhỏ hơn máy A.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $2{,}0 > 1{,}2$ nên máy B phân tán rộng hơn."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu $X$ có $\\Delta_Q = 3$ và độ lệch chuẩn $s = 5$. Xét mẫu mới $Y = 2X + 5$:",
+      "statements": [
+        {
+          "text": "a) Khoảng tứ phân vị của $Y$ là $6$.",
+          "answer": true
+        },
+        {
+          "text": "b) Độ lệch chuẩn của $Y$ là $10$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương sai của $Y$ là $100$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương sai của $Y$ tăng thêm $5$ đơn vị.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Cộng hằng số $+5$ không ảnh hưởng tới phương sai và độ lệch chuẩn!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính phương sai $s^2$ của mẫu số liệu $1, 4, 5, 6, 9$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "6.8"
+      ],
+      "explanation": "$\\overline{x} = 5 \\Rightarrow s^2 = 6.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $1, 4, 5, 6, 9$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.61"
+      ],
+      "explanation": "$s = \\sqrt{6.8} \\approx 2.61$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu $10, 12, 14, 15, 16, 18, 36$. Có bao nhiêu <strong>giá trị ngoại lệ</strong> trong mẫu?",
+      "answer": [
+        "1"
+      ],
+      "explanation": "Hàng rào $[3; 27]$, có $1$ giá trị ngoại lệ: [36]."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu có $Q_1 = 12, Q_3 = 20$ và giá trị lớn nhất $x \\ge 20$. Tìm số nguyên <strong>nhỏ nhất</strong> của $x$ để $x$ trở thành giá trị ngoại lệ.",
+      "answer": [
+        "33"
+      ],
+      "explanation": "$\\Delta_Q = 8 \\Rightarrow$ ngưỡng trên $= 32$. Số nguyên nhỏ nhất lớn hơn là $33$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một mẫu có phương sai $s^2 = 3$. Nếu nhân mỗi số liệu với $-5$ rồi cộng thêm $12$ thì phương sai mới bằng bao nhiêu?",
+      "answer": [
+        "75"
+      ],
+      "explanation": "$(-5)^2\\cdot 3 = 75$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ lệch chuẩn $s$ của mẫu số liệu $10, 12, 14, 15, 16, 18, 36$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "8.0",
+        "8"
+      ],
+      "explanation": "$s \\approx 8.0$."
+    }
+  ]
+}

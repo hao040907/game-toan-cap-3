@@ -1,0 +1,18 @@
+{
+  "title": "Phần 1: Sai số tuyệt đối, độ chính xác & sai số tương đối",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Sai số tuyệt đối và Độ chính xác",
+      "content": "Nếu $a$ là số gần đúng của số đúng $\\bar{a}$ thì:<br/>• <strong>Sai số tuyệt đối:</strong> $\\Delta_a = |\\bar{a} - a|$.<br/>• Nếu $\\Delta_a \\le d$ thì $d$ gọi là <strong>độ chính xác</strong> của số gần đúng $a$, và ta viết $\\bar{a} = a \\pm d$ (nghĩa là $a - d \\le \\bar{a} \\le a + d$).",
+      "example": "Chiều dài một cây cầu đo được $\\bar{l} = 152{,}4\\text{ m} \\pm 0{,}2\\text{ m}$ nghĩa là chiều dài thật nằm trong đoạn $[152{,}2;\\; 152{,}6]$ m."
+    },
+    {
+      "heading": "2. Sai số tương đối",
+      "content": "Sai số tương đối của số gần đúng $a$ (với $a \\ne 0$) đánh giá mức độ chính xác của phép đo:$$\\delta_a = \\frac{\\Delta_a}{|a|} \\le \\frac{d}{|a|}$$Người ta thường viết sai số tương đối dưới dạng <strong>phần trăm (%)</strong>. Sai số tương đối càng nhỏ thì phép đo càng chính xác!",
+      "example": "Phép đo $a = 100 \\pm 0{,}5$ có sai số tương đối không vượt quá $\\frac{0{,}5}{100} = 0{,}005 = 0{,}5\\%$."
+    }
+  ]
+}

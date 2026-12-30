@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Công thức 3 cạnh & Bình phương phá dấu trị tuyệt đối",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức tính ngay $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ khi biết 3 cạnh tam giác",
+      "content": "Không cần tìm góc $A$:$$\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = \\frac{AB^2 + AC^2 - BC^2}{2}$$",
+      "example": "Với $AB=4, AC=5, BC=6$: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = \\frac{16+25-36}{2} = 2{,}5$."
+    },
+    {
+      "heading": "⚡ Mẹo bình phương vô hướng phá $|k\\vec{a} + h\\vec{b}|$",
+      "content": "Gặp bài cho độ dài tổng/hiệu hoặc hỏi $|2\\vec{a} - 3\\vec{b}|$, cứ <strong>bình phương hai vế</strong> dùng hằng đẳng thức $(A \\pm B)^2 = A^2 \\pm 2AB + B^2$ rồi thay $\\vec{a}^2 = |\\vec{a}|^2$!"
+    }
+  ]
+}

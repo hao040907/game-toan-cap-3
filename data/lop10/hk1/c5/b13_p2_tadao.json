@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Chia đôi cỡ mẫu theo 4 trường hợp $n$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo chia nửa trái / phải không bao giờ nhầm khi tìm $Q_1, Q_3$",
+      "content": "• Nếu $n$ <strong>chẵn</strong> ($n = 2k$): cắt đôi thẳng giữa thành $k$ số trái và $k$ số phải.<br/>• Nếu $n$ <strong>lẻ</strong> ($n = 2k + 1$): <strong>GẠCH BỎ</strong> số đứng chính giữa ($Q_2$), còn lại $k$ số bên trái và $k$ số bên phải.<br/>• Bấm Casio <code>MENU 6 → 1</code> rồi xem dòng <code>Q1, Med, Q3</code> là khớp 100% chuẩn sách KNTT!"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Tứ phân vị cỡ mẫu chẵn/lẻ & Bảng tần số",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu: $5, 2, 9, 4, 11, 7, 15, 8, 6$. Tính tổng $Q_1 + Q_3$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "14.5"
+      ],
+      "explanation": "Xếp: $2, 4, 5, 6, 7, 8, 9, 11, 15$ ($n=9$). $Q_2 = 7$. Trái $\\{2,4,5,6\\} \\Rightarrow Q_1 = 4{,}5$; Phải $\\{8,9,11,15\\} \\Rightarrow Q_3 = 10$. Tổng $4{,}5 + 10 = 14{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một lớp có $20$ học sinh với bảng điểm: điểm $6$ (4 em), điểm $7$ (5 em), điểm $8$ (6 em), điểm $9$ (5 em). Tìm trung vị $M_e$ của bảng điểm (<em>nhập chính xác</em>).",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Cỡ mẫu $n = 20$ chẵn: vị trí thứ $10$ và $11$ đều rơi vào nhóm điểm $8$ (vì $4+5=9$ em đầu là điểm $6, 7$; em thứ $10$ đến $15$ đều điểm $8$). Vậy $M_e = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ bảng điểm câu trên ($4$ số $6$; $5$ số $7$; $6$ số $8$; $5$ số $9$), tìm tứ phân vị thứ nhất $Q_1$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Nửa trái gồm $10$ số đầu (4 số $6$ và 6 số $7$? Khoan: 4 số $6$, 5 số $7$, 1 số $8$!). Vị trí thứ $5$ và $6$ đều là số $7 \\Rightarrow Q_1 = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu gồm $5$ số đã sắp xếp tăng dần: $3, 5, x, 11, 15$. Biết trung vị bằng số trung bình cộng của mẫu. Tìm $x$.",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "Trung vị là $x$. Số trung bình $\\frac{3+5+x+11+15}{5} = x \\Leftrightarrow 34 + x = 5x \\Leftrightarrow 4x = 34 \\Leftrightarrow x = 8{,}5$."
+    }
+  ]
+}

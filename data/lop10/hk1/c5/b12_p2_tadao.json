@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo đếm bậc số $0$ trong 2 giây",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo quy tròn không bao giờ nhầm hàng!",
+      "content": "• Nếu $d = 0{,}003$ (có <strong>3</strong> chữ số sau dấu phẩy) $\\Rightarrow$ lấy $3 - 1 =$ <strong>2</strong> chữ số sau dấu phẩy!<br/>• Nếu $d = 350$ (có <strong>3</strong> chữ số nguyên) $\\Rightarrow$ biến <strong>3</strong> chữ số cuối của $a$ thành số $0$ (quy tròn hàng nghìn)!<br/>Cứ <strong>đếm số chữ số của $d$ rồi lùi 1 bậc (thập phân) hoặc giữ đúng bấy nhiêu số $0$ (nguyên)</strong>!"
+    }
+  ]
+}

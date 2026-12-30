@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Gộp hai nhóm mẫu & Biến đổi tuyến tính",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tổ 1 có $10$ học sinh với điểm trung bình là $7{,}5$. Tổ 2 có $15$ học sinh với điểm trung bình là $8{,}5$. Tính điểm trung bình chung của cả hai tổ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "8.1"
+      ],
+      "explanation": "$\\overline{x} = \\frac{10\\cdot 7{,}5 + 15\\cdot 8{,}5}{25} = \\frac{75 + 127{,}5}{25} = \\frac{202{,}5}{25} = 8{,}1$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một mẫu có $8$ số liệu với số trung bình là $12$. Khi bỏ đi một số liệu có giá trị $26$, số trung bình của $7$ số còn lại là bao nhiêu?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Tổng $8$ số là $96$; bỏ $26$ còn $70 \\Rightarrow \\overline{x} = \\frac{70}{7} = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho mẫu số liệu có số trung bình $\\overline{x} = 15$. Nếu nhân mỗi số liệu với $2$ rồi trừ đi $5$ thì số trung bình mới bằng bao nhiêu?",
+      "answer": [
+        "25"
+      ],
+      "explanation": "$\\overline{y} = 2\\overline{x} - 5 = 2(15) - 5 = 25$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm trung bình cộng của mẫu số liệu có bảng tần số: giá trị $4, 6, 8, 10$ với tần số lần lượt là $3, 5, 4, 3$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "6.93"
+      ],
+      "explanation": "$\\overline{x} = \\frac{12 + 30 + 32 + 30}{15} = \\frac{104}{15} \\approx 6{,}933... \\approx 6{,}93$."
+    }
+  ]
+}

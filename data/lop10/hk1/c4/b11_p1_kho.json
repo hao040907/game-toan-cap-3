@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Góc vectơ trong hình đa giác",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình thoi $ABCD$ có $\\widehat{BAD} = 60^\\circ$. Tính tổng số đo hai góc $(\\overrightarrow{AB}, \\overrightarrow{AD}) + (\\overrightarrow{AB}, \\overrightarrow{BD})$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "180"
+      ],
+      "explanation": "$(\\overrightarrow{AB}, \\overrightarrow{AD}) = 60^\\circ$. Vì $\\triangle ABD$ đều nên $\\widehat{ABD} = 60^\\circ \\Rightarrow (\\overrightarrow{AB}, \\overrightarrow{BD}) = 120^\\circ$. Tổng $= 180^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$. Tính số đo góc $(\\overrightarrow{AB}, \\overrightarrow{DE})$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "180"
+      ],
+      "explanation": "$\\overrightarrow{AB}$ và $\\overrightarrow{DE}$ ngược hướng nhau ($\\overrightarrow{AB} = \\overrightarrow{ED} = -\\overrightarrow{DE}$) nên góc bằng $180^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình vuông $ABCD$ tâm $O$. Tính số đo góc $(\\overrightarrow{OA}, \\overrightarrow{BD})$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "90"
+      ],
+      "explanation": "Hai đường chéo hình vuông vuông góc với nhau nên $OA \\perp BD \\Rightarrow 90^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 7, b = 5, c = 3$. Tính số đo góc $(\\overrightarrow{AB}, \\overrightarrow{AC})$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "120"
+      ],
+      "explanation": "$\\cos A = \\frac{25+9-49}{30} = -\\frac{1}{2} \\Rightarrow (\\overrightarrow{AB}, \\overrightarrow{AC}) = \\widehat{A} = 120^\\circ$."
+    }
+  ]
+}

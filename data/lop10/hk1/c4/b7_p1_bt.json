@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khái niệm vectơ",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Vectơ là một đoạn thẳng:",
+      "options": [
+        "A. Có độ dài bằng $1$.",
+        "B. Có hướng.",
+        "C. Song song với trục $Ox$.",
+        "D. Đi qua gốc tọa độ."
+      ],
+      "answer": 1,
+      "explanation": "Theo định nghĩa, vectơ là một đoạn thẳng có hướng (phân biệt điểm đầu và điểm cuối)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Từ $3$ điểm phân biệt $A, B, C$ có thể lập được bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là các điểm đã cho?",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 6",
+        "D. 9"
+      ],
+      "answer": 2,
+      "explanation": "$n(n-1) = 3\\cdot 2 = 6$ vectơ: $\\overrightarrow{AB}, \\overrightarrow{BA}, \\overrightarrow{AC}, \\overrightarrow{CA}, \\overrightarrow{BC}, \\overrightarrow{CB}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 3, BC = 4$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $|\\overrightarrow{AB}| = 3$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{BD}| = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá của vectơ $\\overrightarrow{AB}$ là đường thẳng $AB$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BA}$ có độ dài khác nhau.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $|\\overrightarrow{AB}| = |\\overrightarrow{BA}| = AB = 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $5$ điểm phân biệt trên mặt phẳng. Hỏi có thể tạo được bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là $2$ trong $5$ điểm đó?",
+      "answer": [
+        "20"
+      ],
+      "explanation": "$5 \\times 4 = 20$ vectơ."
+    }
+  ]
+}

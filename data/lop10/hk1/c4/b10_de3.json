@@ -1,0 +1,316 @@
+{
+  "id": "l10_c4_b10_de3",
+  "title": "Bài 10 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ của vectơ $\\vec{u} = -2\\vec{i} + 5\\vec{j}$ là:",
+      "options": [
+        "A. $(-2; 5)$",
+        "B. $(5; -2)$",
+        "C. $(2; 5)$",
+        "D. $(-2; -5)$"
+      ],
+      "answer": 0,
+      "explanation": "Hoành độ đi với $\\vec{i}$, tung độ đi với $\\vec{j}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A(2; -3)$ và $B(7; 9)$. Tọa độ vectơ $\\overrightarrow{AB}$ là:",
+      "options": [
+        "A. $(5; 12)$",
+        "B. $(-5; -12)$",
+        "C. $(9; 6)$",
+        "D. $(12; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy $B - A = (5; 12)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{u} = (-2; 5)$ và $\\vec{v} = (3; -1)$. Tọa độ $2\\vec{u} + \\vec{v}$ là:",
+      "options": [
+        "A. $(-1; 9)$",
+        "B. $(1; 4)$",
+        "C. $(-7; 11)$",
+        "D. $(9; -1)$"
+      ],
+      "answer": 0,
+      "explanation": "$(2\\cdot -2+3; 2\\cdot 5+-1) = (-1; 9)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách giữa hai điểm $A(2; -3)$ và $B(7; 9)$ bằng:",
+      "options": [
+        "A. $13$",
+        "B. $17$",
+        "C. $26$",
+        "D. $\\sqrt{13}$"
+      ],
+      "answer": 0,
+      "explanation": "$AB = \\sqrt{5^2 + 12^2} = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A(2; -3)$, $B(7; 9)$, $C(0; 6)$. Tọa độ trọng tâm $G$ của $\\triangle ABC$ là:",
+      "options": [
+        "A. $(3; 4)$",
+        "B. $(9; 12)$",
+        "C. $(4; 3)$",
+        "D. $(4; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "$G(3; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $\\vec{u} = (-2; 5)$ và $\\vec{w} = (m; -10)$ cùng phương:",
+      "options": [
+        "A. $m = 4$",
+        "B. $m = -4$",
+        "C. $m = -2$",
+        "D. $m = 2$"
+      ],
+      "answer": 0,
+      "explanation": "Tỉ lệ chéo cho $m = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đỉnh $D$ để $ABCD$ là hình bình hành với $A(2; -3)$, $B(7; 9)$, $C(0; 6)$ là:",
+      "options": [
+        "A. $(-5; -6)$",
+        "B. $(9; 0)$",
+        "C. $(5; 18)$",
+        "D. $(-6; -5)$"
+      ],
+      "answer": 0,
+      "explanation": "$D = A + C - B = (-5; -6)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ điểm đối xứng của $A(2; -3)$ qua gốc tọa độ $O$ là:",
+      "options": [
+        "A. $(-2; 3)$",
+        "B. $(2; 3)$",
+        "C. $(-2; -3)$",
+        "D. $(-3; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Đối xứng qua $O$ đổi dấu cả hoành độ và tung độ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hình chiếu vuông góc của $C(0; 6)$ lên trục hoành $Ox$ có tọa độ:",
+      "options": [
+        "A. $(0; 0)$",
+        "B. $(0; 6)$",
+        "C. $(0; 0)$",
+        "D. $(0; 6)$"
+      ],
+      "answer": 0,
+      "explanation": "Điểm trên $Ox$ có tung độ bằng $0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\vec{v} = (3; -1)$. Độ dài $|\\vec{v}|$ bằng:",
+      "options": [
+        "A. $\\sqrt{10}$",
+        "B. $10$",
+        "C. $4$",
+        "D. $\\sqrt{8}$"
+      ],
+      "answer": 0,
+      "explanation": "$|\\vec{v}| = \\sqrt{10}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A(2; -3)$ và $I(0; 6)$ là trung điểm $AM$. Tọa độ điểm $M$ là:",
+      "options": [
+        "A. $(-2; 15)$",
+        "B. $(-2; 9)$",
+        "C. $(4; -12)$",
+        "D. $(2; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "$M = 2I - A = (-2; 15)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ vectơ $\\vec{a} = 5\\vec{j} - 2\\vec{i}$ là (cẩn thận thứ tự!):",
+      "options": [
+        "A. $(-2; 5)$",
+        "B. $(5; -2)$",
+        "C. $(2; 5)$",
+        "D. $(5; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Đảo lại chuẩn $x\\vec{i} + y\\vec{j}$ được $(-2; 5)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A(2; -3)$, $B(7; 9)$, $C(0; 6)$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = (5; 12)$ và $AB = 13$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trọng tâm $G$ của $\\triangle ABC$ là $(3; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $D(-5; -6)$ làm $ABCD$ thành hình bình hành.",
+          "answer": true
+        },
+        {
+          "text": "d) Ba điểm $A, B, C$ thẳng hàng.",
+          "answer": false
+        }
+      ],
+      "explanation": "Kiểm tra thẳng hàng bằng tích chéo: $\\overrightarrow{AB} = (5; 12)$, $\\overrightarrow{AC} = (-2; 9)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\vec{u} = (-2; 5)$ và $\\vec{v} = (3; -1)$.",
+      "statements": [
+        {
+          "text": "a) $\\vec{u} + \\vec{v} = (1; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\vec{u} - \\vec{v} = (-5; 6)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\vec{u}| = \\sqrt{29}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\vec{u}$ và $\\vec{v}$ cùng phương.",
+          "answer": false
+        }
+      ],
+      "explanation": "Tích chéo $= -13 \\ne 0$ nên không cùng phương."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A(2; -3)$, $B(7; 9)$ và $E(12; 21)$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AE} = 2\\overrightarrow{AB}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $B$ là trung điểm của đoạn thẳng $AE$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ba điểm $A, B, E$ thẳng hàng.",
+          "answer": true
+        },
+        {
+          "text": "d) Độ dài $AE = 13$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $AE = 2AB = 26$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho điểm $M(-2; 5)$ trong hệ trục $Oxy$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{OM} = (-2; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hình chiếu của $M$ lên $Oy$ là $(0; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm đối xứng của $M$ qua $Ox$ là $(-2; -5)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm đối xứng của $M$ qua $Oy$ là $(-2; -5)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Đối xứng qua $Oy$ phải đổi dấu hoành độ: $(2; 5)$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; -3)$, $B(7; 9)$, $E(12; m)$. Tìm $m$ để $A, B, E$ thẳng hàng.",
+      "answer": [
+        "21"
+      ],
+      "explanation": "$\\overrightarrow{AE} = 2\\overrightarrow{AB} \\Rightarrow m = 21$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\vec{u} = (-2; 5)$, $\\vec{v} = (3; -1)$ và $\\vec{c} = (-7; 11)$. Biết $\\vec{c} = h\\vec{u} + k\\vec{v}$. Tính $h - k$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Giải hệ được $h = 2, k = -1 \\Rightarrow h - k = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm hoành độ điểm $M$ nằm trên trục $Ox$ sao cho $M$ cách đều $P(1; 2)$ và $Q(5; 8)$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "10.5"
+      ],
+      "explanation": "$MP^2 = MQ^2 \\Rightarrow 8x = 84 \\Rightarrow x = 10.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; -3)$ và $C(0; 6)$. Tính độ dài đoạn $AC$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "9.22"
+      ],
+      "explanation": "$AC = \\sqrt{(-2)^2 + (9)^2} \\approx 9.22$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính độ dài vectơ $\\vec{w} = 2\\vec{u} + \\vec{v}$ với $\\vec{u} = (-2; 5)$, $\\vec{v} = (3; -1)$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "9.1"
+      ],
+      "explanation": "$|\\vec{w}| = \\sqrt{-1^2 + 9^2} \\approx 9.1$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình bình hành $ABCD$ có $A(2; -3)$, $B(7; 9)$, $C(0; 6)$. Tính tổng hoành độ và tung độ của đỉnh $D$.",
+      "answer": [
+        "-11"
+      ],
+      "explanation": "$D = (-5; -6) \\Rightarrow -5 + (-6) = -11$."
+    }
+  ]
+}

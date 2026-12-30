@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Đỉnh thứ 4 của hình bình hành",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình bình hành $ABCD$ có $A(1; 2)$, $B(4; 3)$, $C(5; 7)$. Biết tọa độ đỉnh $D(x_D; y_D)$, tính $x_D + y_D$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow (3; 1) = (5 - x_D; 7 - y_D) \\Rightarrow D(2; 6) \\Rightarrow x_D + y_D = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A(-2; 3)$, $B(1; 5)$, $C(4; -1)$. Tìm hoành độ điểm $E$ sao cho $ABCE$ là hình bình hành.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$\\overrightarrow{AB} = \\overrightarrow{EC} \\Rightarrow x_E = x_A + x_C - x_B = -2 + 4 - 1 = 1$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho điểm $M(3; -4)$. Hình chiếu vuông góc của $M$ lên trục $Ox$ và trục $Oy$ lần lượt là:",
+      "options": [
+        "A. $(3; 0)$ và $(0; -4)$",
+        "B. $(0; -4)$ và $(3; 0)$",
+        "C. $(-3; 0)$ và $(0; 4)$",
+        "D. $(3; 0)$ và $(0; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "Chiếu lên $Ox$ giữ $x$, cho $y=0$; chiếu lên $Oy$ giữ $y$, cho $x=0$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A(2; 5)$. Điểm đối xứng của $A$ qua gốc tọa độ $O$ là $A'(x'; y')$. Tính $2x' - y'$.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "Đối xứng qua $O$ đổi dấu cả hai tọa độ: $A'(-2; -5) \\Rightarrow 2(-2) - (-5) = 1$."
+    }
+  ]
+}

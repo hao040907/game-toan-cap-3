@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 2: Lục giác đều & Điều kiện cùng phương",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho lục giác đều $ABCDEF$ tâm $O$. Có tất cả bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu, điểm cuối là các đỉnh $A, B, C, D, E, F$ và <strong>cùng phương</strong> với $\\overrightarrow{OC}$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Các đường thẳng song song hoặc trùng với $OC$ đi qua các đỉnh là $AB$ (2 vectơ $\\overrightarrow{AB}, \\overrightarrow{BA}$), $ED$ (2 vectơ), và đường chéo $FC$ (2 vectơ $\\overrightarrow{FC}, \\overrightarrow{CF}$). Tổng cộng $6$ vectơ!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. Nếu $\\vec{a}$ và $\\vec{b}$ cùng phương với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ luôn cùng phương.",
+        "B. Nếu $\\vec{a}$ và $\\vec{b}$ cùng phương với $\\vec{c}$ ($\\vec{c} \\ne \\vec{0}$) thì $\\vec{a}$ và $\\vec{b}$ cùng phương.",
+        "C. Hai vectơ có độ dài bằng nhau thì bằng nhau.",
+        "D. Vectơ $\\vec{0}$ không cùng phương với bất kì vectơ nào."
+      ],
+      "answer": 1,
+      "explanation": "A thiếu điều kiện $\\vec{c} \\ne \\vec{0}$ (vì $\\vec{0}$ cùng phương với mọi vectơ nên không có tính bắc cầu qua $\\vec{0}$!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $M, N, P$ lần lượt là trung điểm của $BC, CA, AB$. Có bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu, điểm cuối lấy từ $6$ điểm $A, B, C, M, N, P$ sao cho <strong>bằng</strong> vectơ $\\overrightarrow{PN}$ (không tính $\\overrightarrow{PN}$)?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$PN$ là đường trung bình ứng với cạnh $BC$ nên $\\overrightarrow{PN} = \\overrightarrow{BM} = \\overrightarrow{MC}$ (2 vectơ)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $3$ điểm $A, B, C$ không thẳng hàng. Có bao nhiêu điểm $D$ trên mặt phẳng thỏa mãn $\\overrightarrow{AB} = \\overrightarrow{CD}$?",
+      "answer": [
+        "1"
+      ],
+      "explanation": "Tồn tại duy nhất $1$ điểm $D$ sao cho $ABDC$ là hình bình hành."
+    }
+  ]
+}

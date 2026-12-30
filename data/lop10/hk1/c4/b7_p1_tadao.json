@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Công thức đếm nhanh $n(n-1)$ & Phím $nPr$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Phân biệt số đoạn thẳng và số vectơ từ $n$ điểm",
+      "content": "• Số <strong>đoạn thẳng</strong> (không phân biệt thứ tự $AB = BA$): $\\frac{n(n-1)}{2} = C_n^2$.<br/>• Số <strong>vectơ khác $\\vec{0}$</strong> (phân biệt điểm đầu – cuối): <strong>$n(n - 1) = A_n^2$</strong> (gấp đôi số đoạn thẳng!).",
+      "casio": "fx-580VN X: Gõ n → SHIFT × (hiện chữ P) → gõ 2 → =. VD: 8P2 = 56."
+    },
+    {
+      "heading": "⚡ Mẹo kiểm tra câu hỏi \"có bao nhiêu vectơ\" (có tính $\\vec{0}$ không?)",
+      "content": "Đọc kỹ 3 chữ <strong>\"khác vectơ-không\"</strong>! Nếu đề nói khác $\\vec{0}$ thì đáp án là $n(n-1)$, còn nếu tính cả $\\vec{0}$ thì chỉ cộng thêm <strong>đúng $1$</strong> (vì mọi vectơ $\\overrightarrow{AA}, \\overrightarrow{BB}$ đều bằng nhau là $\\vec{0}$)."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Phương sai & Độ lệch chuẩn",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Phương sai của mẫu số liệu $1, 3, 5, 7, 9$ là:",
+      "options": [
+        "A. $8$",
+        "B. $4$",
+        "C. $10$",
+        "D. $2\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = 5 \\Rightarrow s^2 = \\frac{16+4+0+4+16}{5} = \\frac{40}{5} = 8$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hai xạ thủ $A$ và $B$ có cùng điểm trung bình. Độ lệch chuẩn của $A$ là $0{,}8$, của $B$ là $1{,}4$. Ai bắn <strong>ổn định</strong> hơn?",
+      "options": [
+        "A. Xạ thủ $A$ ổn định hơn.",
+        "B. Xạ thủ $B$ ổn định hơn.",
+        "C. Hai người ổn định như nhau.",
+        "D. Không đủ dữ kiện."
+      ],
+      "answer": 0,
+      "explanation": "Độ lệch chuẩn càng nhỏ thì kết quả càng đồng đều, ổn định hơn ($0{,}8 < 1{,}4$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho mẫu số liệu: $4, 6, 8, 10, 12$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Số trung bình cộng là $\\overline{x} = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương sai $s^2 = 8$.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ lệch chuẩn $s = 2\\sqrt{2}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương sai luôn lớn hơn độ lệch chuẩn.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai! Nếu $0 < s^2 < 1$ (VD $s^2 = 0{,}25$) thì $s = 0{,}5 > s^2$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính phương sai $s^2$ của mẫu số liệu: $3, 5, 5, 7$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\overline{x} = 5 \\Rightarrow s^2 = \\frac{4 + 0 + 0 + 4}{4} = 2$."
+    }
+  ]
+}

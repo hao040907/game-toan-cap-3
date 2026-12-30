@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Phương sai và Độ lệch chuẩn",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức Phương sai ($s^2$) và Độ lệch chuẩn ($s$)",
+      "content": "Cho mẫu số liệu $x_1, x_2, \\dots, x_n$ có số trung bình $\\overline{x}$:$$s^2 = \\frac{1}{n}\\sum_{i=1}^n (x_i - \\overline{x})^2 = \\frac{1}{n}\\sum_{i=1}^n x_i^2 - \\overline{x}^2$$$$s = \\sqrt{s^2}$$",
+      "example": "Mẫu $2, 4, 6, 8$ có $\\overline{x} = 5$.<br/>$s^2 = \\frac{(2-5)^2 + (4-5)^2 + (6-5)^2 + (8-5)^2}{4} = \\frac{9+1+1+9}{4} = 5 \\Rightarrow s = \\sqrt{5} \\approx 2{,}24$."
+    },
+    {
+      "heading": "2. Ý nghĩa của Phương sai và Độ lệch chuẩn",
+      "content": "• Độ lệch chuẩn $s$ có <strong>cùng đơn vị đo</strong> với số liệu ban đầu.<br/>• Phương sai và độ lệch chuẩn càng <strong>NHỎ</strong> thì số liệu càng tập trung quanh số trung bình $\\Rightarrow$ mức độ <strong>đồng đều / ổn định càng CAO</strong>!",
+      "note": "Trên Casio fx-580VN X (<code>MENU 6 → 1</code>), phương sai theo SGK Toán 10 là <strong>$\\sigma^2 x$</strong> (chia cho $n$) và độ lệch chuẩn là <strong>$\\sigma x$</strong> — TUYỆT ĐỐI KHÔNG đọc nhầm sang $s^2 x$ hay $sx$ (vì máy Casio kí hiệu $sx$ là công thức mẫu hiệu chỉnh chia $n - 1$)!"
+    }
+  ]
+}

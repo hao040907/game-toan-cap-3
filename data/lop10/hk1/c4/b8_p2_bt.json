@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Hiệu hai vectơ",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Với $3$ điểm bất kì $O, A, B$, hiệu $\\overrightarrow{OA} - \\overrightarrow{OB}$ bằng:",
+      "options": [
+        "A. $\\overrightarrow{AB}$",
+        "B. $\\overrightarrow{BA}$",
+        "C. $\\overrightarrow{OB}$",
+        "D. $\\overrightarrow{OA}$"
+      ],
+      "answer": 1,
+      "explanation": "Chung gốc $O$, đọc ngược từ cuối về đầu: $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho hình vuông $ABCD$ cạnh $5$. Độ dài $|\\overrightarrow{AB} - \\overrightarrow{AD}|$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $5$",
+        "C. $5\\sqrt{2}$",
+        "D. $10$"
+      ],
+      "answer": 2,
+      "explanation": "$\\overrightarrow{AB} - \\overrightarrow{AD} = \\overrightarrow{DB} \\Rightarrow |\\overrightarrow{DB}| = 5\\sqrt{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $4$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\overrightarrow{AB} - \\overrightarrow{AC}| = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\overrightarrow{AB} - \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\overrightarrow{BA} - \\overrightarrow{CA} = \\overrightarrow{BC}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai vì dấu trừ không dùng quy tắc 3 điểm nối đuôi. d) $\\overrightarrow{BA} - \\overrightarrow{CA} = \\overrightarrow{BA} + \\overrightarrow{AC} = \\overrightarrow{BC}$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 9, AC = 12$. Tính độ dài $|\\overrightarrow{AB} - \\overrightarrow{AC}|$.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "$|\\overrightarrow{AB} - \\overrightarrow{AC}| = |\\overrightarrow{CB}| = BC = \\sqrt{9^2 + 12^2} = 15$."
+    }
+  ]
+}
