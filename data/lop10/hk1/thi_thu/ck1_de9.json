@@ -1,0 +1,317 @@
+{
+  "id": "l10_ck1_de9",
+  "title": "Thi thử Cuối HK1 — Đề số 9 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "final",
+  "maxCoin": 300,
+  "rewardXp": 120,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-9; 11]$ và $B = [1; 14)$. Tập hợp $A \\setminus B$ là:",
+      "options": [
+        "A. $(-9; 1)$",
+        "B. $(-9; 1]$",
+        "C. $[1; 11]$",
+        "D. $(11; 14)$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $1 \\in B$ nên khi bỏ $B$ chỉ còn $(-9; 1)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 9x + 1 \\le 0$\" là:",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 - 9x + 1 > 0$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 - 9x + 1 \\ge 0$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 - 9x + 1 > 0$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 - 9x + 1 < 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$ và $\\le \\to >$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $F(x; y) = 7x + 6y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 22 \\\\ 2x + y \\le 14 \\end{cases}$ bằng:",
+      "options": [
+        "A. $59$",
+        "B. $62$",
+        "C. $56$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "Tính tại 4 đỉnh được $F_{\\max} = 59$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 12, c = 20$ và $\\widehat{A} = 120^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $28$",
+        "B. $30$",
+        "C. $32$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "Định lí côsin cho $a = 28$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 11, b = 13, c = 20$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $4$",
+        "C. $66$",
+        "D. $22$"
+      ],
+      "answer": 0,
+      "explanation": "$r = \\frac{S}{p} = \\frac{66}{22} = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A(2; 4)$, $B(7; 16)$, $C(-3; 1)$. Tọa độ trọng tâm $G$ của $\\triangle ABC$ là:",
+      "options": [
+        "A. $(2; 7)$",
+        "B. $(7; 2)$",
+        "C. $(6; 21)$",
+        "D. $(-8; -11)$"
+      ],
+      "answer": 0,
+      "explanation": "$G\\left(\\frac{x_A+x_B+x_C}{3}; \\frac{y_A+y_B+y_C}{3}\\right) = (2; 7)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đỉnh $D$ để $ABCD$ là hình bình hành với $A, B, C$ ở câu trên có tọa độ:",
+      "options": [
+        "A. $(-8; -11)$",
+        "B. $(-11; -8)$",
+        "C. $(12; 19)$",
+        "D. $(2; 13)$"
+      ],
+      "answer": 0,
+      "explanation": "$D = A + C - B = (-8; -11)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để hai vectơ $\\vec{a} = (m; 4)$ và $\\vec{b} = (2; -4)$ vuông góc với nhau:",
+      "options": [
+        "A. $m = 8$",
+        "B. $m = -8$",
+        "C. $m = 4$",
+        "D. $m = 16$"
+      ],
+      "answer": 0,
+      "explanation": "$2m - 4(4) = 0 \\Leftrightarrow m = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tam giác đều $ABC$ cạnh $12$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ bằng (chú ý góc nối đuôi!):",
+      "options": [
+        "A. $-72$",
+        "B. $72$",
+        "C. $-144$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "$(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ \\Rightarrow 12^2\\cdot(-0{,}5) = -72$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số quy tròn của số gần đúng $a = 36213$ với độ chính xác $d = 75$ là:",
+      "options": [
+        "A. $36200$",
+        "B. $36210$",
+        "C. $36000$",
+        "D. $36300$"
+      ],
+      "answer": 0,
+      "explanation": "$d = 75$ ở hàng chục $\\Rightarrow$ quy tròn lên hàng trăm: $36200$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu $4, 16, 18, 19, 20, 22, 45$ là:",
+      "options": [
+        "A. $6$",
+        "B. $41$",
+        "C. $22$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$Q_1 = 16, Q_3 = 22 \\Rightarrow \\Delta_Q = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương sai $s^2$ của mẫu số liệu $3, 4, 7, 9, 12$ là:",
+      "options": [
+        "A. $10{,}8$",
+        "B. $7$",
+        "C. $11{,}8$",
+        "D. $21{,}6$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overline{x} = 7 \\Rightarrow s^2 = 10{,}8$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương I & II] Cho $P$: \"$x^2 = 100$\" và $Q$: \"$x = 10$\" ($x \\in \\mathbb{R}$), cùng BPT $2x - y \\le 11$.",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $Q \\Rightarrow P$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề $P \\Rightarrow Q$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) Gốc tọa độ $O(0; 0)$ thuộc miền nghiệm của bất phương trình $2x - y \\le 11$.",
+          "answer": true
+        },
+        {
+          "text": "d) Cặp số $(12; 0)$ thuộc miền nghiệm của bất phương trình $2x - y \\le 11$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) Sai khi $x = -10$. d) $2(12) = 24 > 11$ (S)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương IV] Trong mặt phẳng $Oxy$, cho $A(2; 4)$, $B(7; 16)$, $C(-3; 1)$.",
+      "statements": [
+        {
+          "text": "a) $\\overrightarrow{AB} = (5; 12)$ và $AB = 13$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trọng tâm $G$ của $\\triangle ABC$ là $(2; 7)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đỉnh $D$ để $ABCD$ là hình bình hành là $(-8; -11)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = 2\\overrightarrow{AC}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng 3 vectơ khép kín bằng $\\vec{0}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương IV] Cho $|\\vec{a}| = 7, |\\vec{b}| = 8$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$.",
+      "statements": [
+        {
+          "text": "a) $\\vec{a}\\cdot\\vec{b} = 28$.",
+          "answer": true
+        },
+        {
+          "text": "b) $|\\vec{a} + \\vec{b}|^2 = 169$.",
+          "answer": true
+        },
+        {
+          "text": "c) $|\\vec{a} - \\vec{b}|^2 = 57$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\vec{a} \\perp \\vec{b}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\vec{a}\\cdot\\vec{b} = 28 \\ne 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương V] Cho mẫu số liệu đã sắp xếp: $4, 16, 18, 19, 20, 22, 45$.",
+      "statements": [
+        {
+          "text": "a) $Q_1 = 16, Q_2 = 19, Q_3 = 22$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng tứ phân vị $\\Delta_Q = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) Ngưỡng trên xét ngoại lệ là $31$.",
+          "answer": true
+        },
+        {
+          "text": "d) Mẫu số liệu có đúng $2$ giá trị ngoại lệ.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hàng rào $[7; 31]$ xác định đúng $2$ ngoại lệ: [4, 45]."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương II] Tính diện tích miền nghiệm tứ giác $OABC$ của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 22 \\\\ 2x + y \\le 14 \\end{cases}$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "32.3333333333"
+      ],
+      "explanation": "$S = 32.3333333333$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương III] Đi dọc bờ sông đoạn $AB = 104$ m ngắm sang cây $C$ bên kia sông đo được $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBA} = 45^\\circ$. Tính bề rộng khúc sông theo mét (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "65.93"
+      ],
+      "explanation": "$h = 104\\cdot\\frac{\\sin 60^\\circ\\sin 45^\\circ}{\\sin 75^\\circ} \\approx 65.93$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương IV] Cho $\\vec{u} = (3; 4)$ và $\\vec{v} = (-1; 2)$. Tính $\\cos(\\vec{u}, \\vec{v})$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.45"
+      ],
+      "explanation": "$\\cos = \\frac{5}{\\sqrt{25}\\cdot\\sqrt{5}} \\approx 0.45$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương IV] Cho $|\\vec{a}| = 7, |\\vec{b}| = 8$ và $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tính độ dài $|\\vec{a} + \\vec{b}|$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "13.0",
+        "13"
+      ],
+      "explanation": "$|\\vec{a}+\\vec{b}| = \\sqrt{169} \\approx 13.0$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương V] Tính độ lệch chuẩn $s$ của mẫu số liệu $3, 4, 7, 9, 12$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.29"
+      ],
+      "explanation": "$s = \\sqrt{10.8} \\approx 3.29$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương V] Viết số quy tròn của số gần đúng $a = 36213$ với độ chính xác $d = 75$.",
+      "answer": [
+        "36200"
+      ],
+      "explanation": "$d = 75$ hàng chục $\\Rightarrow$ quy tròn hàng trăm: $36200$."
+    }
+  ]
+}

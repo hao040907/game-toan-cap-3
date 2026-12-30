@@ -1,0 +1,318 @@
+{
+  "id": "l10_gk1_de10",
+  "title": "Thi thử Giữa HK1 — Đề số 10 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "midterm",
+  "maxCoin": 250,
+  "rewardXp": 100,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 + 11 > 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 + 11 \\le 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 + 11 < 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 + 11 \\le 0$",
+        "D. $\\exists x \\notin \\mathbb{R}, x^2 + 11 \\le 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\forall \\to \\exists$, giữ nguyên $x \\in \\mathbb{R}$, đổi $> \\to \\le$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong định lí \"$P \\Rightarrow Q$\", phát biểu nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P$ là điều kiện đủ để có $Q$.",
+        "B. $P$ là điều kiện cần để có $Q$.",
+        "C. $Q$ là điều kiện đủ để có $P$.",
+        "D. $P$ luôn là điều kiện cần và đủ để có $Q$."
+      ],
+      "answer": 0,
+      "explanation": "Đứng trước mũi tên ($P$) là điều kiện đủ, đứng sau ($Q$) là điều kiện cần."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hai tập hợp $A = (-11; 13]$ và $B = [9; 16)$. Tập hợp $A \\cap B$ là:",
+      "options": [
+        "A. $[9; 13]$",
+        "B. $(-11; 16)$",
+        "C. $(9; 13)$",
+        "D. $(-11; 9)$"
+      ],
+      "answer": 0,
+      "explanation": "Phần chung của $(-11; 13]$ và $[9; 16)$ là $[9; 13]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $C_{\\mathbb{R}} [-10; 12)$ là:",
+      "options": [
+        "A. $(-\\infty; -10) \\cup [12; +\\infty)$",
+        "B. $(-\\infty; -10] \\cup (12; +\\infty)$",
+        "C. $(-\\infty; -10) \\cup (12; +\\infty)$",
+        "D. $(-10; 12]$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi loại ngoặc tại cả hai đầu biên."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "A. $11x - 3y \\le 5$",
+        "B. $2x^2 + y > 1$",
+        "C. $xy + 2x \\ge 3$",
+        "D. $x + y - z < 0$"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ A có bậc nhất theo đúng hai ẩn $x, y$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $2x + 3y > 15$ là nửa mặt phẳng:",
+      "options": [
+        "A. Không chứa $O(0; 0)$, không kể bờ $2x + 3y = 15$.",
+        "B. Không chứa $O(0; 0)$, kể cả bờ.",
+        "C. Chứa $O(0; 0)$, không kể bờ.",
+        "D. Chứa $O(0; 0)$, kể cả bờ."
+      ],
+      "answer": 0,
+      "explanation": "Thay $O(0;0)$ ra $0 > 15$ (Sai) và dấu $>$ ngặt không lấy bờ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giao điểm $B$ của hai đường thẳng biên $3x + y = 19$ và $x + 3y = 17$ là:",
+      "options": [
+        "A. $(5; 4)$",
+        "B. $(4; 5)$",
+        "C. $(6; 4)$",
+        "D. $(5; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "Giải hệ hai phương trình biên được $B(5; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $F(x; y) = 8x + 7y$ trên miền nghiệm hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 3x + y \\le 19 \\\\ x + 3y \\le 17 \\end{cases}$ bằng:",
+      "options": [
+        "A. $68$",
+        "B. $66$",
+        "C. $72$",
+        "D. $39{,}6666666667$"
+      ],
+      "answer": 0,
+      "explanation": "So sánh $F$ tại 4 đỉnh $O, A, B, C$ được $F_{\\max} = 68$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc tù $\\alpha$ thỏa mãn $\\sin\\alpha = \\frac{5}{13}$. Giá trị của $\\cos\\alpha$ bằng:",
+      "options": [
+        "A. $-\\frac{12}{13}$",
+        "B. $\\frac{12}{13}$",
+        "C. $-\\frac{5}{12}$",
+        "D. $-\\frac{5}{13}$"
+      ],
+      "answer": 0,
+      "explanation": "Góc tù nên $\\cos\\alpha < 0 \\Rightarrow \\cos\\alpha = -\\frac{12}{13}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 15, c = 24$ và $\\widehat{A} = 60^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $21$",
+        "B. $23$",
+        "C. $19$",
+        "D. $\\sqrt{801}$"
+      ],
+      "answer": 0,
+      "explanation": "Định lí côsin: $a = \\sqrt{15^2+24^2 - 2\\cdot 15\\cdot 24\\cos 60^\\circ} = 21$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có cạnh $a = 26$ và góc $\\widehat{A} = 30^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $26$",
+        "B. $13$",
+        "C. $52$",
+        "D. $13\\sqrt{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$R = \\frac{a}{2\\sin 30^\\circ} = 26$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 9, b = 10, c = 17$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $36$",
+        "B. $42$",
+        "C. $30$",
+        "D. $18$"
+      ],
+      "answer": 0,
+      "explanation": "Công thức Heron với $p = 18$ cho $S = 36$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương I] Lớp 10A có $50$ học sinh, gồm $34$ em thích Toán, $22$ em thích Văn và $9$ em thích cả hai môn.",
+      "statements": [
+        {
+          "text": "a) Số em thích ít nhất một trong hai môn là $47$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số em không thích môn nào trong hai môn trên là $3$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số em chỉ thích Toán (không thích Văn) là $25$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số em chỉ thích đúng một môn là $56$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Số em thích đúng 1 môn là $(34-9) + (22-9) = 38$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương II] Cho hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 3x + y \\le 19 \\\\ x + 3y \\le 17 \\end{cases}$ có miền nghiệm $OABC$ và $F(x; y) = 8x + 7y$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh $A$ trên $Oy$ là $(0; 5{,}6666666667)$ và đỉnh $C$ trên $Ox$ là $(6{,}3333333333; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Giao điểm hai đường biên là $B(5; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích tứ giác $OABC$ bằng $26{,}8333333333$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $(8{,}3333333333; 1)$ thuộc miền nghiệm của hệ.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Hoành độ vượt quá $x_C$ nên vi phạm ràng buộc."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương III] Cho góc tù $\\alpha$ thỏa mãn $\\cos\\alpha = -\\frac{12}{13}$.",
+      "statements": [
+        {
+          "text": "a) $\\sin\\alpha = \\frac{5}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\tan\\alpha = -\\frac{5}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\sin(180^\\circ - \\alpha) = \\frac{5}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\cos(180^\\circ - \\alpha) = -\\frac{12}{13}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha = \\frac{12}{13}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương III] Cho $\\triangle ABC$ có độ dài ba cạnh $a = 9, b = 10, c = 17$.",
+      "statements": [
+        {
+          "text": "a) Nửa chu vi tam giác là $p = 18$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích tam giác là $S = 36$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn nội tiếp $r = 2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chu vi tam giác bằng $18$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chu vi phải là $2p = 36$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương I] Cho $A = [m; m + 2]$ và $B = [-10; 13]$. Có bao nhiêu số nguyên $m$ sao cho $A \\subset B$?",
+      "answer": [
+        "22"
+      ],
+      "explanation": "$-10 \\le m \\le 11 \\Rightarrow$ có $22$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương II] Tính diện tích miền nghiệm tứ giác $OABC$ của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 3x + y \\le 19 \\\\ x + 3y \\le 17 \\end{cases}$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "26.8333333333"
+      ],
+      "explanation": "$S = \\frac{1}{2}(y_A x_B + x_C y_B) = 26.8333333333$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương II] Tìm giá trị lớn nhất của $F(x; y) = 5x + 4y$ trên miền nghiệm hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 23 \\\\ 3x + y \\le 21 \\end{cases}$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "44.00",
+        "44"
+      ],
+      "explanation": "$F_{\\max} = \\frac{44}{1} \\approx 44.00$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương III] Cho $\\triangle ABC$ có $a = 7, b = 8$ và $\\widehat{C} = 60^\\circ$. Tính độ dài cạnh $c$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "7.55"
+      ],
+      "explanation": "$c = \\sqrt{7^2+8^2 - 2\\cdot 7\\cdot 8\\cos 60^\\circ} \\approx 7.55$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương III] Đặt giác kế cao $1{,}5$ m tại hai điểm $D, C$ cách nhau $75$ m thẳng hàng với chân tháp, đo được góc nâng là $30^\\circ$ và $45^\\circ$. Tính chiều cao tháp theo mét (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "104.0",
+        "104"
+      ],
+      "explanation": "$h = 1{,}5 + 75\\cdot\\frac{\\sin 30^\\circ\\sin 45^\\circ}{\\sin 15^\\circ} \\approx 104.0$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương III] Đi dọc bờ sông đoạn $AB = 95$ m ngắm sang cây $C$ bên kia sông đo được $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBA} = 45^\\circ$. Tính bề rộng khúc sông theo mét (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "60.23"
+      ],
+      "explanation": "$h = 95\\cdot\\frac{\\sin 60^\\circ\\sin 45^\\circ}{\\sin 75^\\circ} \\approx 60.23$ m."
+    }
+  ]
+}

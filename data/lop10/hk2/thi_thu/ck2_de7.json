@@ -1,0 +1,316 @@
+{
+  "id": "l10_ck2_de7",
+  "title": "Thi thử Cuối HK2 — Đề số 7 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "final",
+  "maxCoin": 300,
+  "rewardXp": 120,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của hàm số $y = -x^2 +16x -53$ bằng:",
+      "options": [
+        "A. $11$",
+        "B. $8$",
+        "C. $-53$",
+        "D. $14$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0 \\Rightarrow y_{\\max} = y_I = 11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để tam thức $x^2 - 2mx + 64$ luôn dương với mọi $x \\in \\mathbb{R}$:",
+      "options": [
+        "A. $-8 < m < 8$",
+        "B. $-8 \\le m \\le 8$",
+        "C. $m > 8$",
+        "D. $m < -8$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 64 < 0 \\Leftrightarrow -8 < m < 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 -14x +4y +28 = 0$ có tâm và bán kính là:",
+      "options": [
+        "A. $I(7; -2), R = 5$",
+        "B. $I(-7; 2), R = 5$",
+        "C. $I(7; -2), R = 25$",
+        "D. $I(14; -4), R = 5$"
+      ],
+      "answer": 0,
+      "explanation": "Chia hệ số $x, y$ cho $-2$ được $I(7; -2), R = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tiếp tuyến của $(C): (x -7)^2 + (y +2)^2 = 25$ tại $M_0(10; 2)$ là:",
+      "options": [
+        "A. $3x + 4y -38 = 0$",
+        "B. $4x - 3y -38 = 0$",
+        "C. $3x + 4y +38 = 0$",
+        "D. $3x - 4y -38 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{IM_0} = (3; 4) \\Rightarrow 3x + 4y -38 = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Elip $(E): \\frac{x^2}{289} + \\frac{y^2}{64} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $30$",
+        "B. $15$",
+        "C. $34$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$c = 15 \\Rightarrow 2c = 30$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol $(P): y^2 = 36x$ có tọa độ tiêu điểm $F$ và đường chuẩn $\\Delta$ là:",
+      "options": [
+        "A. $F(9; 0),\\; x = -9$",
+        "B. $F(18; 0),\\; x = -18$",
+        "C. $F(9; 0),\\; x = 9$",
+        "D. $F(0; 9),\\; y = -9$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{36}{4} = 9 \\Rightarrow F(9; 0)$ và $x = -9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đa giác lồi có $14$ cạnh có bao nhiêu đường chéo?",
+      "options": [
+        "A. $77$",
+        "B. $91$",
+        "C. $182$",
+        "D. $28$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{14}^2 - 14 = 77$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ số của $x^2$ trong khai triển $(x - 2)^5$ là:",
+      "options": [
+        "A. $-80$",
+        "B. $80$",
+        "C. $40$",
+        "D. $-40$"
+      ],
+      "answer": 0,
+      "explanation": "$C_5^3 (-2)^3 = -80$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tổng tất cả các hệ số trong khai triển $(2x + 2)^4$ bằng:",
+      "options": [
+        "A. $256$",
+        "B. $32$",
+        "C. $0$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1$: $(2+2)^4 = 256$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hộp có $8$ bi đỏ và $4$ bi xanh. Lấy ngẫu nhiên $3$ bi. Xác suất có <strong>ít nhất $1$ bi đỏ</strong> là:",
+      "options": [
+        "A. $\\frac{54}{55}$",
+        "B. $\\frac{1}{55}$",
+        "C. $\\frac{28}{55}$",
+        "D. $\\frac{3}{11}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{C_{4}^3}{C_{12}^3} = \\frac{54}{55}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $8$ bạn thành hàng ngang. Xác suất để hai bạn $A, B$ đứng cạnh nhau là:",
+      "options": [
+        "A. $\\frac{1}{4}$",
+        "B. $\\frac{3}{4}$",
+        "C. $\\frac{1}{8}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{2}{8} = \\frac{1}{4}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $1$ đồng xu cân đối $4$ lần. Xác suất có ít nhất $1$ lần ra mặt Ngửa là:",
+      "options": [
+        "A. $\\frac{15}{16}$",
+        "B. $\\frac{1}{16}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{1}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{1}{2^{4}} = \\frac{15}{16}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VII] Cho đường tròn $(C): (x -7)^2 + (y +2)^2 = 25$ và tiếp tuyến $\\Delta: 3x + 4y -38 = 0$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I(7; -2)$ và bán kính $R = 5$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $M_0(10; 2)$ là tiếp điểm của $\\Delta$ và $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khoảng cách từ tâm $I$ đến $\\Delta$ bằng $5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Vectơ chỉ phương của $\\Delta$ là $(3; 4)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(3; 4)$ là VTPT, không phải VTCP!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VIII] Xếp $4$ bạn nam và $3$ bạn nữ thành hàng ngang.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách xếp tùy ý là $7! = 5040$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách xếp để $3$ bạn nữ đứng cạnh nhau là $720$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách xếp để không có $2$ bạn nữ nào đứng cạnh nhau là $1440$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách xếp $7$ bạn ngồi quanh một bàn tròn là $5040$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Bàn tròn phải là $(7 - 1)! = 720$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VIII] Xét khai triển $\\left(x^2 + \\frac{2}{x}\\right)^6$ ($x \\ne 0$).",
+      "statements": [
+        {
+          "text": "a) Số hạng tổng quát là $C_6^k \\cdot 2^k \\cdot x^{12 - 3k}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số hạng không chứa $x$ ứng với $k = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số hạng không chứa $x$ bằng $240$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng số số hạng của khai triển là $6$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khai triển bậc $6$ có $7$ số hạng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương IX] Một hộp có $8$ bi đỏ và $4$ bi xanh. Lấy ngẫu nhiên cùng lúc $3$ bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = C_{12}^3 = 220$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy được $2$ đỏ và $1$ xanh là $\\frac{28}{55}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất lấy được $3$ bi cùng màu là $\\frac{3}{11}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất lấy được ít nhất $1$ bi đỏ là $\\frac{1}{55}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $1 - \\frac{C_{4}^3}{220} = \\frac{54}{55}$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VI] Một cổng parabol rộng $20$ m, cao $11$ m. Tính chiều cao cổng tại điểm cách tâm cổng $8$ m (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.96"
+      ],
+      "explanation": "$y = 11 - \\frac{44}{400}\\cdot 8^2 \\approx 3.96$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VII] Từ điểm $Q(13; 5)$ kẻ tiếp tuyến $QT$ tới $(C): (x -7)^2 + (y +2)^2 = 25$. Tính độ dài $QT$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "7.75"
+      ],
+      "explanation": "$QT = \\sqrt{60} \\approx 7.75$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VII] Elip có $a = 13, c = 9$. Tính độ dài trục nhỏ $2b$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "18.8"
+      ],
+      "explanation": "$2b = 2\\sqrt{88} \\approx 18.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VIII] Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 + \\frac{2}{x}\\right)^6$.",
+      "answer": [
+        "240"
+      ],
+      "explanation": "$k = 4 \\Rightarrow C_6^4 \\cdot 2^4 = 240$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VIII] Xếp $4$ bạn nam và $3$ bạn nữ thành hàng ngang sao cho không có $2$ bạn nữ nào đứng cạnh nhau. Có bao nhiêu cách xếp?",
+      "answer": [
+        "1440"
+      ],
+      "explanation": "$4!\\cdot A_{5}^{3} = 1440$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương IX] Hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất lấy được $3$ bi đủ cả $3$ màu (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.27"
+      ],
+      "explanation": "$P = \\frac{5\\cdot 4\\cdot 3}{C_{12}^3} \\approx 0.27$."
+    }
+  ]
+}

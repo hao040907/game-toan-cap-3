@@ -1,0 +1,68 @@
+{
+  "title": "Thi thử Cuối HK1 — Toán 10 (10 Đề)",
+  "mode": "exam_pack",
+  "scope": "final",
+  "maxCoin": 300,
+  "exams": [
+    {
+      "id": "l10_ck1_de1",
+      "title": "Đề Cuối HK1 số 1 — Chuẩn Sở GD (C1–C5)",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de1.json"
+    },
+    {
+      "id": "l10_ck1_de2",
+      "title": "Đề Cuối HK1 số 2 — Trọng tâm Vectơ & Thống kê",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de2.json"
+    },
+    {
+      "id": "l10_ck1_de3",
+      "title": "Đề Cuối HK1 số 3 — Tích vô hướng & Tứ phân vị",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de3.json"
+    },
+    {
+      "id": "l10_ck1_de4",
+      "title": "Đề Cuối HK1 số 4 — Chuẩn THPT phân hóa vừa",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de4.json"
+    },
+    {
+      "id": "l10_ck1_de5",
+      "title": "Đề Cuối HK1 số 5 — Bẫy góc nối đuôi & Ngoại lệ",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de5.json"
+    },
+    {
+      "id": "l10_ck1_de6",
+      "title": "Đề Cuối HK1 số 6 — Ứng dụng Vật lí & Thực tế",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de6.json"
+    },
+    {
+      "id": "l10_ck1_de7",
+      "title": "Đề Cuối HK1 số 7 — Tọa độ Oxy & Độ lệch chuẩn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de7.json"
+    },
+    {
+      "id": "l10_ck1_de8",
+      "title": "Đề Cuối HK1 số 8 — Rèn tốc độ Casio Form 3–4–3",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de8.json"
+    },
+    {
+      "id": "l10_ck1_de9",
+      "title": "Đề Cuối HK1 số 9 — Vận dụng cao Cuối HK1",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de9.json"
+    },
+    {
+      "id": "l10_ck1_de10",
+      "title": "Đề Cuối HK1 số 10 — Đề Boss Tổng Lực Cuối HK1",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 300 🪙",
+      "file": "data/lop10/hk1/thi_thu/ck1_de10.json"
+    }
+  ]
+}

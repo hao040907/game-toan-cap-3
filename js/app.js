@@ -1162,7 +1162,7 @@ function renderWardrobe() {
 // ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=11`);
+    const res = await fetch(`data/map_${grade}.json?v=12`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -1477,7 +1477,7 @@ function saveCurrentNode(nodeId) {
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=11`);
+    const res = await fetch(`${node.file}?v=12`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -1934,6 +1934,14 @@ function startQuizView(node, data) {
 }
 
 // ===== BỘ ĐỀ ÔN TẬP THÊM (FORM 3-4-3: BÀI 100 COIN / CHƯƠNG 200 COIN) =====
+function getExamMaxCoin(scope, explicitMax) {
+  if (typeof explicitMax === "number" && explicitMax > 0) return explicitMax;
+  if (scope === "final") return 300;
+  if (scope === "midterm") return 250;
+  if (scope === "chapter") return 200;
+  return 100;
+}
+
 function renderExamPackMenu(node, packData) {
   $("content-title").textContent = packData.title || node.title;
   const scores = state.profile.examScores || {};
@@ -1941,16 +1949,15 @@ function renderExamPackMenu(node, packData) {
 
   const exams = packData.exams || [];
   const passedCount = exams.filter((ex) => (scores[ex.id] || 0) >= 6).length;
-  const isChapter = packData.scope === "chapter";
-  const maxCoin = isChapter ? 200 : 100;
+  const maxCoin = getExamMaxCoin(packData.scope, packData.maxCoin);
+  const perPt = maxCoin / 10;
+  const exSample = formatCoin(round2(5.25 * perPt));
 
   let html = `
     <div class="exam-pack-intro">
       <strong>Cấu trúc chuẩn 3 – 4 – 3 (Thang 10 điểm • Tối đa ${maxCoin} 🪙/đề):</strong><br/>
       • Phần I: 12 TN (3,0 đ) • Phần II: 4 Đ/S (4,0 đ) • Phần III: 6 TLN (3,0 đ)<br/>
-      • <strong>Quy đổi Coin:</strong> ${
-        isChapter ? "1 điểm = 20 🪙 (VD: 5,25 đ = 105 🪙)" : "1 điểm = 10 🪙 (VD: 5,25 đ = 52,5 🪙)"
-      }. Câu đã đúng & nhận Coin rồi sẽ không cộng lại khi làm lại!<br/>
+      • <strong>Quy đổi Coin:</strong> 1 điểm = ${formatCoin(perPt)} 🪙 (VD: 5,25 đ = ${exSample} 🪙). Câu đã đúng & nhận Coin rồi sẽ không cộng lại khi làm lại!<br/>
       • <strong>Chuỗi ngày học:</strong> Làm đạt <strong>trên 5,0 điểm</strong> sẽ được tính tăng 🔥 Chuỗi.<br/>
       <strong>Tiến độ:</strong> ${passedCount} / ${exams.length} đề đạt (≥ 6,0 điểm)
     </div>
@@ -1984,7 +1991,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=11`);
+        const res = await fetch(`${exMeta.file}?v=12`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);
@@ -1997,8 +2004,8 @@ function renderExamPackMenu(node, packData) {
 
 function startExam343View(packNode, examData, packData) {
   const questions = examData.questions || [];
-  const isChapter = examData.scope === "chapter" || (packData && packData.scope === "chapter");
-  const coinMultiplier = isChapter ? 20 : 10; // 10đ = 100 coin (bài) hoặc 200 coin (chương)
+  const maxCoin = getExamMaxCoin(examData.scope || (packData && packData.scope), examData.maxCoin || (packData && packData.maxCoin));
+  const coinMultiplier = maxCoin / 10; // 10đ = 100 (bài) | 200 (chương) | 250 (giữa kỳ) | 300 (cuối kỳ)
 
   let idx = 0;
   let submitted = false;

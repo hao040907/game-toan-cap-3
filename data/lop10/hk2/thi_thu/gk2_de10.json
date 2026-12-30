@@ -1,0 +1,316 @@
+{
+  "id": "l10_gk2_de10",
+  "title": "Thi thử Giữa HK2 — Đề số 10 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "midterm",
+  "maxCoin": 250,
+  "rewardXp": 100,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{2x - 1}{x - 12}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{12\\}$",
+        "B. $(12; +\\infty)$",
+        "C. $[12; +\\infty)$",
+        "D. $\\mathbb{R} \\setminus \\{-12\\}$"
+      ],
+      "answer": 0,
+      "explanation": "$x - 12 \\ne 0 \\Leftrightarrow x \\ne 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{15 - x}}$ là:",
+      "options": [
+        "A. $(-\\infty; 15)$",
+        "B. $(-\\infty; 15]$",
+        "C. $(15; +\\infty)$",
+        "D. $[15; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Căn ở mẫu nên $15 - x > 0 \\Leftrightarrow x < 15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh của parabol $y = x^2 -22x +110$ là:",
+      "options": [
+        "A. $(11; -11)$",
+        "B. $(-11; -11)$",
+        "C. $(11; 11)$",
+        "D. $(22; 110)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = 11, y_I = -11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -x^2 +20x -85$ đạt giá trị lớn nhất trên $\\mathbb{R}$ bằng:",
+      "options": [
+        "A. $15$",
+        "B. $10$",
+        "C. $-85$",
+        "D. $17$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0 \\Rightarrow y_{\\max} = y_I = 15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -20x +96 \\le 0$ là:",
+      "options": [
+        "A. $[8; 12]$",
+        "B. $(8; 12)$",
+        "C. $(-\\infty; 8] \\cup [12; +\\infty)$",
+        "D. $[-12; -8]$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $8, 12$, $a > 0 \\Rightarrow [8; 12]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để tam thức $x^2 - 2mx + 144$ luôn dương với mọi $x \\in \\mathbb{R}$:",
+      "options": [
+        "A. $-12 < m < 12$",
+        "B. $-12 \\le m \\le 12$",
+        "C. $m > 12$",
+        "D. $m < -12$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 144 < 0 \\Leftrightarrow -12 < m < 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của phương trình $\\sqrt{2x^2 -46x +261} = x - 11$ là:",
+      "options": [
+        "A. $\\{14\\}$",
+        "B. $\\{10; 14\\}$",
+        "C. $\\{10\\}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện $x \\ge 11$ loại nghiệm ngoại lai $x = 10$, chỉ nhận $x = 14$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta: 3x + 4y -28 = 0$ có một <strong>vectơ chỉ phương</strong> là:",
+      "options": [
+        "A. $(-4; 3)$",
+        "B. $(3; 4)$",
+        "C. $(4; 3)$",
+        "D. $(3; -4)$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $(3; 4) \\Rightarrow$ VTCP $(-4; 3)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình đường thẳng đi qua $M(10; 2)$ và vuông góc với $3x + 4y -28 = 0$ là:",
+      "options": [
+        "A. $4x - 3y -34 = 0$",
+        "B. $4x - 3y +34 = 0$",
+        "C. $3x + 4y -28 = 0$",
+        "D. $4x + 3y -34 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi VTPT sang $(4; -3)$ và thay $M(10; 2)$ được $c = -34$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ điểm $M(10; 2)$ đến đường thẳng $3x + 4y -28 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $10$",
+        "C. $4$",
+        "D. $1$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|3(10) + 4(2) + (-28)|}{5} = \\frac{10}{5} = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách giữa hai đường thẳng song song $3x + 4y -28 = 0$ và $6x + 8y -86 = 0$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $6$",
+        "C. $15$",
+        "D. $1{,}5$"
+      ],
+      "answer": 0,
+      "explanation": "Chia đường thứ 2 cho $2$ được $3x + 4y -43 = 0 \\Rightarrow d = \\frac{15}{5} = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $x + 2y -12 = 0$ và $3x + y -31 = 0$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $30^\\circ$",
+        "C. $60^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{5}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow 45^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VI] Cho parabol $(P): y = x^2 -22x +110$ và biểu thức $g(x) = mx^2 - 2mx + 13$.",
+      "statements": [
+        {
+          "text": "a) Parabol $(P)$ có đỉnh $I(11; -11)$ và đồng biến trên $(11; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập giá trị của hàm số $(P)$ là $[-11; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khi $m = 0$, bất đẳng thức $g(x) > 0$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $12$ số nguyên $m$ để $g(x) > 0$ với mọi $x \\in \\mathbb{R}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tính cả $m = 0$: $\\{0; 1; \\dots; 12\\}$ gồm $13$ giá trị nguyên!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VI] Cho phương trình $\\sqrt{2x^2 -46x +261} = x - 11$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện của vế phải là $x \\ge 11$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bình phương hai vế ta được $x^2 - 24x + 140 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $x = 10$ là nghiệm của phương trình.",
+          "answer": false
+        },
+        {
+          "text": "d) Tập nghiệm của phương trình là $\\{14\\}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $x = 10 < 11$ làm vế phải âm nên bị loại."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VII] Cho hai đường thẳng $d_1: x + 2y -12 = 0$ và $d_2: 3x + y -31 = 0$.",
+      "statements": [
+        {
+          "text": "a) Tọa độ giao điểm của $d_1$ và $d_2$ là $(10; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hai đường thẳng cắt nhau tạo góc $45^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hai đường thẳng vuông góc với nhau.",
+          "answer": false
+        },
+        {
+          "text": "d) Một VTCP của $d_1$ là $(-2; 1)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Góc giữa chúng bằng $45^\\circ \\ne 90^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "[Chương VII] Cho đường thẳng $\\Delta: 3x + 4y -28 = 0$ và điểm $M(10; 2)$.",
+      "statements": [
+        {
+          "text": "a) Một VTPT của $\\Delta$ là $(3; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng cách từ $M$ đến $\\Delta$ bằng $2$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường thẳng song song $\\Delta$ đi qua $M$ có phương trình $3x + 4y -38 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách giữa $\\Delta$ và $d_2: 3x + 4y -43 = 0$ bằng $5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $d(\\Delta, d_2) = \\frac{15}{5} = 3 \\ne 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VI] Có bao nhiêu số nguyên $m$ để $mx^2 - 2mx + 13 > 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "13"
+      ],
+      "explanation": "$0 \\le m < 13 \\Rightarrow 13$ giá trị (nhớ số $0$!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VI] Tìm giá trị thực nhỏ nhất của $m$ để $x^2 - 23x + m \\ge 0$ với mọi $x \\in \\mathbb{R}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "132.25"
+      ],
+      "explanation": "$\\Delta \\le 0 \\Leftrightarrow m \\ge \\frac{529}{4} = 132.25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VI] Một cổng parabol rộng $28$ m, cao $15$ m. Tính chiều cao cổng tại điểm cách tâm cổng $12$ m (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.98"
+      ],
+      "explanation": "$y = 15 - \\frac{60}{784}\\cdot 12^2 \\approx 3.98$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VI] Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 4x + 2} = x + 13$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "27.97"
+      ],
+      "explanation": "$x = 11 + 12\\sqrt{2} \\approx 27.97$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VII] Tính khoảng cách từ $M(10; 2)$ đến đường thẳng $x + 2y - 26 = 0$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.37"
+      ],
+      "explanation": "$d = \\frac{12}{\\sqrt{5}} \\approx 5.37$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "[Chương VII] Tính số đo góc giữa hai đường thẳng $3x + 4y - 1 = 0$ và $10x -12y + 2 = 0$ (đơn vị độ, <em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "76.7"
+      ],
+      "explanation": "$\\cos\\varphi \\approx 0.2305 \\Rightarrow \\varphi \\approx 76.7^\\circ$."
+    }
+  ]
+}

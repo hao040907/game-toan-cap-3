@@ -2119,6 +2119,35 @@
                 "file": "data/lop10/hk1/c5/c5_ontap_chuong.json"
               }
             ]
+          },
+          {
+            "id": "l10_hk1_gk1",
+            "type": "exam_pack",
+            "title": "Thi thử Giữa HK1 (10 đề)",
+            "shortTitle": "Giữa HK1",
+            "tier": 2,
+            "requires": [
+              "l10_c1_bt_cuoichuong",
+              "l10_c2_bt_cuoichuong",
+              "l10_c3_bt_cuoichuong"
+            ],
+            "file": "data/lop10/hk1/thi_thu/gk1_pack.json"
+          },
+          {
+            "id": "l10_hk1_ck1",
+            "type": "exam_pack",
+            "title": "Thi thử Cuối HK1 (10 đề)",
+            "shortTitle": "Cuối HK1",
+            "tier": 3,
+            "afterNode": "l10_hk1_gk1",
+            "requires": [
+              "l10_c1_bt_cuoichuong",
+              "l10_c2_bt_cuoichuong",
+              "l10_c3_bt_cuoichuong",
+              "l10_c4_bt_cuoichuong",
+              "l10_c5_bt_cuoichuong"
+            ],
+            "file": "data/lop10/hk1/thi_thu/ck1_pack.json"
           }
         ]
       },
@@ -3919,6 +3948,33 @@
                 "file": "data/lop10/hk2/c9/c9_ontap_chuong.json"
               }
             ]
+          },
+          {
+            "id": "l10_hk2_gk2",
+            "type": "exam_pack",
+            "title": "Thi thử Giữa HK2 (10 đề)",
+            "shortTitle": "Giữa HK2",
+            "tier": 2,
+            "requires": [
+              "l10_c6_bt_cuoichuong",
+              "l10_c7_b20_bt_cuoibai"
+            ],
+            "file": "data/lop10/hk2/thi_thu/gk2_pack.json"
+          },
+          {
+            "id": "l10_hk2_ck2",
+            "type": "exam_pack",
+            "title": "Thi thử Cuối HK2 (10 đề)",
+            "shortTitle": "Cuối HK2",
+            "tier": 3,
+            "afterNode": "l10_hk2_gk2",
+            "requires": [
+              "l10_c6_bt_cuoichuong",
+              "l10_c7_bt_cuoichuong",
+              "l10_c8_bt_cuoichuong",
+              "l10_c9_bt_cuoichuong"
+            ],
+            "file": "data/lop10/hk2/thi_thu/ck2_pack.json"
           }
         ]
       }
