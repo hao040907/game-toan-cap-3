@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Phép thử ngẫu nhiên, Không gian mẫu & Biến cố",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Không gian mẫu ($\\Omega$) và Biến cố ($A$)",
+      "content": "• <strong>Phép thử ngẫu nhiên:</strong> là thí nghiệm/hành động không đoán trước được kết quả cụ thể, nhưng biết tập hợp tất cả kết quả có thể xảy ra.<br/>• <strong>Không gian mẫu ($\\Omega$):</strong> tập hợp tất cả các kết quả có thể xảy ra của phép thử. Số phần tử kí hiệu $n(\\Omega)$.<br/>• <strong>Biến cố ($A$):</strong> là một <strong>tập con của $\\Omega$</strong> ($A \\subset \\Omega$). Biến cố không thể là $\\varnothing$; biến cố chắc chắn là $\\Omega$.",
+      "example": "• Gieo $1$ đồng xu $2$ lần: $\\Omega = \\{SS, SN, NS, NN\\} \\Rightarrow n(\\Omega) = 4$.<br/>• Gieo $1$ con xúc xắc $2$ lần: $n(\\Omega) = 6 \\times 6 = 36$."
+    },
+    {
+      "heading": "2. Biến cố đối ($\\overline{A}$)",
+      "content": "Biến cố đối của $A$, kí hiệu $\\overline{A} = \\Omega \\setminus A$, là biến cố \"<strong>không xảy ra $A$</strong>\".<br/>Ta luôn có: $n(A) + n(\\overline{A}) = n(\\Omega)$.",
+      "diagram": "<svg viewBox=\"0 0 340 138\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"138\" fill=\"#ffffff\"/>\n  <rect x=\"20\" y=\"14\" width=\"300\" height=\"96\" rx=\"14\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"34\" y=\"34\" fill=\"#334155\">Không gian mẫu Ω</text>\n  <ellipse cx=\"130\" cy=\"68\" rx=\"68\" ry=\"30\" fill=\"#93c5fd\" opacity=\"0.7\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/>\n  <text x=\"130\" y=\"65\" text-anchor=\"middle\" fill=\"#1e3a8a\">Biến cố A</text>\n  <text x=\"130\" y=\"81\" text-anchor=\"middle\" fill=\"#1d4ed8\">P(A) = n(A)/n(Ω)</text>\n  <text x=\"256\" y=\"62\" text-anchor=\"middle\" fill=\"#dc2626\">Biến cố đối Ā</text>\n  <text x=\"256\" y=\"78\" text-anchor=\"middle\" fill=\"#b91c1c\">P(Ā) = 1 − P(A)</text>\n  <text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#475569\">0 ≤ P(A) ≤ 1  •  P(A) + P(Ā) = 1</text>\n</svg>",
+      "diagramCaption": "Quan hệ giữa không gian mẫu Ω, biến cố A và biến cố đối Ā"
+    }
+  ]
+}

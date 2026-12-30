@@ -1,0 +1,317 @@
+{
+  "id": "l10_c9_b27_de4",
+  "title": "Bài 27 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một hộp có $8$ bi đỏ và $4$ bi xanh. Lấy ngẫu nhiên $3$ bi. Xác suất lấy được $3$ bi đều đỏ là:",
+      "options": [
+        "A. $\\frac{14}{55}$",
+        "B. $\\frac{41}{55}$",
+        "C. $\\frac{28}{55}$",
+        "D. $\\frac{3}{11}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{C_{8}^3}{C_{12}^3} = \\frac{14}{55}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp ở câu trên ($8$ đỏ, $4$ xanh), lấy ngẫu nhiên $3$ bi. Xác suất lấy được $2$ bi đỏ và $1$ bi xanh là:",
+      "options": [
+        "A. $\\frac{28}{55}$",
+        "B. $\\frac{14}{55}$",
+        "C. $\\frac{54}{55}$",
+        "D. $\\frac{3}{11}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{C_{8}^2 \\cdot C_{4}^1}{C_{12}^3} = \\frac{28}{55}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp ở câu trên ($8$ đỏ, $4$ xanh), lấy ngẫu nhiên $3$ bi. Xác suất lấy được <strong>ít nhất $1$ bi đỏ</strong> là:",
+      "options": [
+        "A. $\\frac{54}{55}$",
+        "B. $\\frac{1}{55}$",
+        "C. $\\frac{14}{55}$",
+        "D. $\\frac{28}{55}$"
+      ],
+      "answer": 0,
+      "explanation": "Biến cố đối: cả $3$ bi xanh $\\Rightarrow P = 1 - \\frac{C_{4}^3}{C_{12}^3} = \\frac{54}{55}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp ở câu trên ($8$ đỏ, $4$ xanh), lấy ngẫu nhiên $2$ bi. Xác suất lấy được $2$ bi <strong>khác màu</strong> là:",
+      "options": [
+        "A. $\\frac{16}{33}$",
+        "B. $\\frac{17}{33}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{2}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{8\\cdot 4}{C_{12}^2} = \\frac{16}{33}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên $3$ bi. Xác suất lấy được $3$ bi đủ $3$ màu là:",
+      "options": [
+        "A. $\\frac{3}{11}$",
+        "B. $\\frac{8}{11}$",
+        "C. $\\frac{41}{44}$",
+        "D. $\\frac{3}{55}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{5\\cdot 4\\cdot 3}{C_{12}^3} = \\frac{3}{11}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $5$ học sinh (trong đó có An và Bình) thành hàng ngang. Xác suất để An và Bình đứng cạnh nhau là:",
+      "options": [
+        "A. $\\frac{2}{5}$",
+        "B. $\\frac{1}{5}$",
+        "C. $\\frac{3}{5}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{(5-1)!\\cdot 2!}{5!} = \\frac{2}{5} = \\frac{2}{5}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $5$ học sinh thành hàng ngang. Xác suất để An và Bình <strong>KHÔNG</strong> đứng cạnh nhau là:",
+      "options": [
+        "A. $\\frac{3}{5}$",
+        "B. $\\frac{2}{5}$",
+        "C. $\\frac{1}{5}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = 1 - \\frac{2}{5} = \\frac{3}{5}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ đoạn thẳng nối $2$ đỉnh của đa giác đều $12$ cạnh. Xác suất đoạn đó là <strong>đường chéo</strong> là:",
+      "options": [
+        "A. $\\frac{9}{11}$",
+        "B. $\\frac{2}{11}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{5}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{C_{12}^2 - 12}{C_{12}^2} = \\frac{9}{11}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ tập $\\{1; 2; \\dots; 14\\}$, chọn ngẫu nhiên $2$ số. Xác suất để tích $2$ số là <strong>số chẵn</strong> là:",
+      "options": [
+        "A. $\\frac{10}{13}$",
+        "B. $\\frac{3}{13}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{1}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "Biến cố đối: cả $2$ số lẻ $\\Rightarrow P = 1 - \\frac{C_{7}^2}{C_{14}^2} = \\frac{10}{13}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $1$ đồng xu cân đối $7$ lần. Xác suất có <strong>ít nhất $1$ lần</strong> ra mặt Ngửa là:",
+      "options": [
+        "A. $\\frac{127}{128}$",
+        "B. $\\frac{1}{128}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{6}{7}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{1}{2^{7}} = \\frac{127}{128}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $6$ người (có An và Bình) ngồi quanh một bàn tròn. Xác suất để An và Bình ngồi cạnh nhau là:",
+      "options": [
+        "A. $\\frac{2}{5}$",
+        "B. $\\frac{1}{3}$",
+        "C. $\\frac{1}{5}$",
+        "D. $\\frac{3}{5}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{(5-1)!\\cdot 2!}{5!} = \\frac{2}{5} = \\frac{2}{5}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi gặp bài toán tính xác suất biến cố \"có ít nhất $1$ sản phẩm hỏng\", cách giải gọn nhất là:",
+      "options": [
+        "A. Tính $1 - P(\\text{tất cả sản phẩm đều tốt})$.",
+        "B. Tính $P(\\text{tất cả sản phẩm đều hỏng})$.",
+        "C. Nhân xác suất từng sản phẩm.",
+        "D. Cộng tất cả các xác suất lại."
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng quy tắc biến cố đối $P(A) = 1 - P(\\overline{A})$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một hộp có $8$ bi đỏ và $4$ bi xanh. Lấy ngẫu nhiên cùng lúc $3$ bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = C_{12}^3 = 220$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy được $3$ bi cùng màu là $\\frac{3}{11}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất lấy được ít nhất $1$ bi đỏ là $\\frac{54}{55}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất lấy được cả $3$ bi đều xanh là $\\frac{14}{55}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Xác suất $3$ bi xanh là $\\frac{C_{4}^3}{220} = \\frac{1}{55}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên cùng lúc $3$ bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = C_{12}^3 = 220$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy được $3$ bi đủ cả $3$ màu là $\\frac{3}{11}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất lấy được $3$ bi cùng màu là $\\frac{3}{44}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất lấy được $3$ bi không cùng màu là $\\frac{41}{44}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Áp dụng trực tiếp tổ hợp và biến cố đối."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xếp ngẫu nhiên $5$ học sinh (gồm An, Bình và $3$ bạn khác) thành hàng ngang.",
+      "statements": [
+        {
+          "text": "a) Số phần tử không gian mẫu là $5!$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất An và Bình đứng cạnh nhau là $\\frac{2}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất An và Bình không đứng cạnh nhau là $\\frac{3}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất An đứng đầu hàng và Bình đứng cuối hàng là $\\frac{1}{5}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Xác suất đó là $\\frac{(5-2)!}{5!} = \\frac{1}{20}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ $12$ đỉnh của đa giác đều $12$ cạnh, chọn ngẫu nhiên $2$ đỉnh nối thành đoạn thẳng.",
+      "statements": [
+        {
+          "text": "a) Tổng số đoạn thẳng là $C_{12}^2 = 66$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất chọn được một cạnh đa giác là $\\frac{2}{11}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất chọn được một đường chéo là $\\frac{9}{11}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai biến cố \"chọn được cạnh\" và \"chọn được đường chéo\" không phải hai biến cố đối nhau.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Đoạn nối $2$ đỉnh chỉ có thể là cạnh hoặc đường chéo nên đây là hai biến cố đối nhau!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $8$ bi đỏ, $4$ bi xanh. Lấy ngẫu nhiên $3$ bi. Tính xác suất có ít nhất $1$ bi đỏ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.98"
+      ],
+      "explanation": "$P = \\frac{54}{55} \\approx 0.98$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất lấy được $3$ bi đủ $3$ màu (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.27"
+      ],
+      "explanation": "$P = \\frac{3}{11} \\approx 0.27$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $5$ đỏ, $4$ xanh, $3$ vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất để $3$ bi <strong>không cùng một màu</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.93"
+      ],
+      "explanation": "$P = 1 - \\frac{15}{220} \\approx 0.93$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ $\\{1; 2; \\dots; 14\\}$, chọn ngẫu nhiên $2$ số. Tính xác suất để tích $2$ số là số chẵn (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.77"
+      ],
+      "explanation": "$P = \\frac{10}{13} \\approx 0.77$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $1$ đoạn nối $2$ đỉnh của đa giác đều $12$ cạnh. Tính xác suất đoạn đó là đường chéo (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "0.8"
+      ],
+      "explanation": "$P = \\frac{9}{11} \\approx 0.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Xếp ngẫu nhiên $5$ người thành hàng ngang. Tính xác suất để $2$ người $A, B$ đứng cạnh nhau (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.40",
+        "0.4"
+      ],
+      "explanation": "$P = \\frac{2}{5} \\approx 0.40$."
+    }
+  ]
+}

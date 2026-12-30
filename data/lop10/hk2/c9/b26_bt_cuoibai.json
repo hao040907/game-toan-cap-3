@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 26: Biến cố & Xác suất cổ điển",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Gieo một con xúc xắc cân đối $1$ lần. Xác suất xuất hiện mặt có số chấm lớn hơn $4$ là:",
+      "options": [
+        "A. $\\frac{1}{3}$",
+        "B. $\\frac{1}{2}$",
+        "C. $\\frac{2}{3}$",
+        "D. $\\frac{1}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\{5; 6\\} \\Rightarrow \\frac{2}{6} = \\frac{1}{3}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Gieo đồng xu cân đối $2$ lần. Xác suất để $2$ lần ra cùng một mặt là:",
+      "options": [
+        "A. $\\frac{1}{2}$",
+        "B. $\\frac{1}{4}$",
+        "C. $\\frac{3}{4}$",
+        "D. $\\frac{1}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\{SS, NN\\} \\Rightarrow \\frac{2}{4} = \\frac{1}{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tổng số chấm bằng $9$ là:",
+      "options": [
+        "A. $\\frac{1}{9}$",
+        "B. $\\frac{1}{6}$",
+        "C. $\\frac{1}{12}$",
+        "D. $\\frac{5}{36}$"
+      ],
+      "answer": 0,
+      "explanation": "Tổng $= 9$ có $4$ cách $\\Rightarrow \\frac{4}{36} = \\frac{1}{9}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Rút ngẫu nhiên $1$ lá bài từ bộ bài $52$ lá. Xác suất rút được lá Át (A) là:",
+      "options": [
+        "A. $\\frac{1}{13}$",
+        "B. $\\frac{1}{4}$",
+        "C. $\\frac{1}{52}$",
+        "D. $\\frac{4}{13}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $4$ lá Át $\\Rightarrow \\frac{4}{52} = \\frac{1}{13}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ số từ $1$ đến $15$. Xác suất chọn được số chia hết cho $4$ là:",
+      "options": [
+        "A. $\\frac{1}{5}$",
+        "B. $\\frac{4}{15}$",
+        "C. $\\frac{1}{3}$",
+        "D. $\\frac{2}{15}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\{4; 8; 12\\}$ (3 số) $\\Rightarrow \\frac{3}{15} = \\frac{1}{5}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần liên tiếp.",
+      "statements": [
+        {
+          "text": "a) Số phần tử không gian mẫu là $n(\\Omega) = 36$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất để tổng số chấm bằng $8$ là $\\frac{5}{36}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất để hai lần ra cùng số chấm là $\\frac{1}{6}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất để tổng số chấm bằng $1$ là $\\frac{1}{36}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng nhỏ nhất của 2 xúc xắc là $2$, nên tổng $= 1$ là biến cố không thể ($P = 0$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Một hộp có $12$ thẻ đánh số từ $1$ đến $12$. Rút ngẫu nhiên $1$ thẻ.",
+      "statements": [
+        {
+          "text": "a) Xác suất rút được thẻ số chẵn là $0{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất rút được thẻ là số nguyên tố là $\\frac{5}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất rút được thẻ chia hết cho $3$ là $\\frac{1}{3}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất rút được thẻ là số chính phương là $\\frac{1}{3}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) $\\{2,3,5,7,11\\}$ (5 số). d) Số chính phương là $\\{1, 4, 9\\}$ (3 số) $\\Rightarrow \\frac{3}{12} = \\frac{1}{4} \\ne \\frac{1}{3}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Gieo đồng xu cân đối $3$ lần. Tính xác suất để xuất hiện đúng $1$ mặt Sấp (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.375"
+      ],
+      "explanation": "$\\frac{C_3^1}{8} = \\frac{3}{8} = 0{,}375$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để tổng số chấm lớn hơn $8$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.28"
+      ],
+      "explanation": "Tổng $9 (4) + 10 (3) + 11 (2) + 12 (1) = 10 \\Rightarrow \\frac{10}{36} \\approx 0{,}2777... \\approx 0{,}28$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $1$ số từ $1$ đến $25$. Tính xác suất để số chọn được chia hết cho $2$ hoặc $5$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.6"
+      ],
+      "explanation": "Chia hết $2$: $12$; chia hết $5$: $5$; chia hết $10$: $2 \\Rightarrow 12+5-2 = 15$ số $\\Rightarrow \\frac{15}{25} = 0{,}6$."
+    }
+  ]
+}

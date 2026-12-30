@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Định nghĩa cổ điển xác suất",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Gieo một con xúc xắc cân đối $1$ lần. Xác suất để xuất hiện mặt có số chấm chia hết cho $3$ là:",
+      "options": [
+        "A. $\\frac{1}{3}$",
+        "B. $\\frac{1}{2}$",
+        "C. $\\frac{1}{6}$",
+        "D. $\\frac{2}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$A = \\{3; 6\\} \\Rightarrow P(A) = \\frac{2}{6} = \\frac{1}{3}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ số từ tập $\\{1; 2; 3; \\dots; 10\\}$. Xác suất để chọn được số nguyên tố là:",
+      "options": [
+        "A. $\\frac{2}{5}$",
+        "B. $\\frac{1}{2}$",
+        "C. $\\frac{3}{10}$",
+        "D. $\\frac{3}{5}$"
+      ],
+      "answer": 0,
+      "explanation": "Các số nguyên tố là $2, 3, 5, 7$ (4 số) $\\Rightarrow P = \\frac{4}{10} = \\frac{2}{5}$ (chú ý $1$ KHÔNG phải số nguyên tố!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Gieo một đồng xu cân đối $3$ lần liên tiếp.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất để cả $3$ lần đều ra mặt Sấp là $\\frac{1}{8}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất để có đúng $2$ lần ra mặt Ngửa là $\\frac{3}{8}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất để có ít nhất $1$ lần ra mặt Ngửa là $\\frac{5}{8}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $1 - \\frac{1}{8} = \\frac{7}{8}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính xác suất để số chấm ở hai lần gieo <strong>bằng nhau</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.17"
+      ],
+      "explanation": "$A = \\{(1;1),(2;2),(3;3),(4;4),(5;5),(6;6)\\} \\Rightarrow P = \\frac{6}{36} = \\frac{1}{6} \\approx 0{,}17$."
+    }
+  ]
+}

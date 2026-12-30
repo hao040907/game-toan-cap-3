@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Quy tắc nhân",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Bạn An có $5$ chiếc áo sơ mi và $4$ chiếc quần tây. Số cách chọn một bộ gồm $1$ áo và $1$ quần là:",
+      "options": [
+        "A. $20$",
+        "B. $9$",
+        "C. $10$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "Chọn áo (5 cách) VÀ chọn quần (4 cách) $\\Rightarrow 5 \\times 4 = 20$ bộ."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số (không nhất thiết khác nhau)?",
+      "options": [
+        "A. $125$",
+        "B. $60$",
+        "C. $15$",
+        "D. $100$"
+      ],
+      "answer": 0,
+      "explanation": "Mỗi vị trí có $5$ cách chọn $\\Rightarrow 5 \\times 5 \\times 5 = 125$ số."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Từ thành phố $A$ đến $B$ có $4$ con đường, từ $B$ đến $C$ có $5$ con đường.",
+      "statements": [
+        {
+          "text": "a) Có $20$ cách đi từ $A$ đến $C$ qua $B$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $9$ cách đi từ $A$ đến $C$ qua $B$.",
+          "answer": false
+        },
+        {
+          "text": "c) Có $400$ cách đi từ $A$ đến $C$ qua $B$ rồi quay về $A$ qua $B$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu lượt về không đi lại bất kì con đường nào đã đi ở lượt đi thì có $240$ cách đi và về.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $20 \\times 20 = 400$. d) Lượt đi $4\\cdot 5 = 20$, lượt về $4\\cdot 3 = 12 \\Rightarrow 20 \\times 12 = 240$ cách."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5; 6\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "120"
+      ],
+      "explanation": "$6 \\times 5 \\times 4 = 120$ số."
+    }
+  ]
+}

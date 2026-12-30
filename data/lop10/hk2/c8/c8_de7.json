@@ -1,0 +1,316 @@
+{
+  "id": "l10_c8_de7",
+  "title": "Chương 8 — Đề số 7 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Có $10$ áo và $11$ quần khác nhau. Số cách chọn $1$ bộ gồm $1$ áo và $1$ quần là:",
+      "options": [
+        "A. $110$",
+        "B. $21$",
+        "C. $220$",
+        "D. $100$"
+      ],
+      "answer": 0,
+      "explanation": "$10 \\times 11 = 110$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau?",
+      "options": [
+        "A. $294$",
+        "B. $336$",
+        "C. $343$",
+        "D. $150$"
+      ],
+      "answer": 0,
+      "explanation": "$7\\cdot 7\\cdot 6 = 294$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số cách xếp $7$ học sinh thành một hàng ngang là:",
+      "options": [
+        "A. $5040$",
+        "B. $720$",
+        "C. $49$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$7! = 5040$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số cách xếp $7$ người ngồi quanh một bàn tròn là:",
+      "options": [
+        "A. $720$",
+        "B. $5040$",
+        "C. $7$",
+        "D. $120$"
+      ],
+      "answer": 0,
+      "explanation": "$(7-1)! = 720$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $13$ học sinh, số cách chọn $3$ bạn làm lớp trưởng, lớp phó, thủ quỹ là:",
+      "options": [
+        "A. $1716$",
+        "B. $286$",
+        "C. $2197$",
+        "D. $39$"
+      ],
+      "answer": 0,
+      "explanation": "$A_{13}^3 = 1716$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $13$ học sinh, số cách chọn một tổ trực nhật gồm $3$ bạn là:",
+      "options": [
+        "A. $286$",
+        "B. $1716$",
+        "C. $39$",
+        "D. $65$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{13}^3 = 286$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đa giác lồi có $13$ cạnh có bao nhiêu đường chéo?",
+      "options": [
+        "A. $65$",
+        "B. $78$",
+        "C. $156$",
+        "D. $26$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{13}^2 - 13 = 65$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ số của $x^2$ trong khai triển $(2x + 1)^4$ là:",
+      "options": [
+        "A. $24$",
+        "B. $12$",
+        "C. $48$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$C_4^2 \\cdot 2^2 \\cdot 1^2 = 24$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ số của $x^2$ trong khai triển $(x - 2)^5$ là:",
+      "options": [
+        "A. $-80$",
+        "B. $80$",
+        "C. $40$",
+        "D. $-40$"
+      ],
+      "answer": 0,
+      "explanation": "$C_5^3 (-2)^3 = -80$ (chú ý dấu âm!)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tổng tất cả các hệ số trong khai triển $(2x + 1)^4$ bằng:",
+      "options": [
+        "A. $81$",
+        "B. $17$",
+        "C. $1$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1$: $(2+1)^4 = 81$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $C_n^2 = 55$:",
+      "options": [
+        "A. $n = 11$",
+        "B. $n = 10$",
+        "C. $n = 12$",
+        "D. $n = 13$"
+      ],
+      "answer": 0,
+      "explanation": "$n(n-1) = 110 \\Rightarrow n = 11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một hộp có $7$ bi đỏ và $4$ bi xanh. Số cách chọn $3$ bi có ít nhất $1$ bi đỏ là:",
+      "options": [
+        "A. $161$",
+        "B. $165$",
+        "C. $35$",
+        "D. $159$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{11}^3 - C_{4}^3 = 161$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7\\}$, xét các số tự nhiên có $3$ chữ số đôi một khác nhau:",
+      "statements": [
+        {
+          "text": "a) Có tất cả $294$ số.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $144$ số lẻ.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $150$ số chẵn.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $42$ số chẵn.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Mới chỉ tính đuôi $0$, còn thiếu các đuôi chẵn khác $0$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xếp $4$ bạn nam và $3$ bạn nữ thành hàng ngang.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách xếp là $5040$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách xếp để $3$ nữ đứng cạnh nhau là $720$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách xếp để không có $2$ nữ nào đứng cạnh nhau là $1440$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách xếp $4$ nam đứng cạnh nhau là $144$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $(3+1)!\\cdot 4!$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho khai triển $\\left(x^2 + \\frac{2}{x}\\right)^6$ ($x \\ne 0$).",
+      "statements": [
+        {
+          "text": "a) Số hạng tổng quát là $C_6^k \\cdot 2^k \\cdot x^{12 - 3k}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số hạng không chứa $x$ ứng với $k = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số hạng không chứa $x$ bằng $240$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khai triển có tất cả $6$ số hạng.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khai triển bậc $6$ có $7$ số hạng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Trên $d_1$ có $7$ điểm, trên $d_2 \\parallel d_1$ có $4$ điểm.",
+      "statements": [
+        {
+          "text": "a) Số tam giác có $3$ đỉnh từ $11$ điểm trên là $126$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số tứ giác có $4$ đỉnh từ các điểm trên là $126$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số đoạn thẳng nối $1$ điểm trên $d_1$ và $1$ điểm trên $d_2$ là $28$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số tam giác bằng $C_{11}^3$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải trừ đi các bộ $3$ điểm thẳng hàng trên $d_1$ và $d_2$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7\\}$, lập được bao nhiêu số tự nhiên chẵn có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "150"
+      ],
+      "explanation": "$150$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Xếp $4$ nam và $3$ nữ thành hàng ngang sao cho không có $2$ nữ nào đứng cạnh nhau. Có bao nhiêu cách xếp?",
+      "answer": [
+        "1440"
+      ],
+      "explanation": "$4! \\cdot A_{5}^{3} = 1440$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 + \\frac{2}{x}\\right)^6$.",
+      "answer": [
+        "240"
+      ],
+      "explanation": "$C_6^4 \\cdot 2^4 = 240$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $A_n^2 - C_n^2 = 55$.",
+      "answer": [
+        "11"
+      ],
+      "explanation": "$C_n^2 = 55 \\Rightarrow n = 11$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tỉ lệ phần trăm (%) số cách xếp $3$ nữ đứng cạnh nhau so với tổng số cách xếp $4$ nam và $3$ nữ thành hàng ngang (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "14.29"
+      ],
+      "explanation": "$\\frac{720}{5040}\\times 100 \\approx 14.29\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tỉ lệ phần trăm (%) số đường chéo so với tổng số đoạn thẳng nối $2$ đỉnh bất kì của đa giác $13$ cạnh (<em>làm tròn đến hàng phần mười, không ghi %</em>).",
+      "answer": [
+        "83.3"
+      ],
+      "explanation": "$\\frac{65}{78}\\times 100 \\approx 83.3\\%$."
+    }
+  ]
+}

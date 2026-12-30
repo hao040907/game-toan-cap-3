@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 27 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c9_b27_de1",
+      "title": "Đề số 1 — Xác suất chọn bi & tổ hợp cơ bản",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b27_de1.json"
+    },
+    {
+      "id": "l10_c9_b27_de2",
+      "title": "Đề số 2 — Quy tắc biến cố đối ('ít nhất 1')",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b27_de2.json"
+    },
+    {
+      "id": "l10_c9_b27_de3",
+      "title": "Đề số 3 — Xác suất sắp xếp hàng & bàn tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b27_de3.json"
+    },
+    {
+      "id": "l10_c9_b27_de4",
+      "title": "Đề số 4 — Xác suất chọn 3 màu & hình học",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b27_de4.json"
+    },
+    {
+      "id": "l10_c9_b27_de5",
+      "title": "Đề số 5 — Tổng lực Bài 27 & Bẫy làm tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b27_de5.json"
+    }
+  ]
+}

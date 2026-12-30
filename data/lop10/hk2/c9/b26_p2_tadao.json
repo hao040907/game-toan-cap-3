@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo kiểm tra $0 \\le P(A) \\le 1$ để phát hiện tính nhầm!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nguyên tắc đối xứng khi đếm $n(A)$ và $n(\\Omega)$",
+      "content": "Tử số $n(A)$ và mẫu số $n(\\Omega)$ PHẢI dùng <strong>CÙNG MỘT CÁCH ĐẾM</strong> (cùng có thứ tự bằng $A_n^k$, hoặc cùng không thứ tự bằng $C_n^k$). Nếu tính ra $P(A) > 1$ là chắc chắn bị lệch cách đếm!"
+    }
+  ]
+}

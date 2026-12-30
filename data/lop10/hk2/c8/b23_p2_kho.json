@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Đếm số tự nhiên có điều kiện & Ước nguyên dương",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4; 5\\}$, lập được bao nhiêu số tự nhiên <strong>lẻ</strong> có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "48"
+      ],
+      "explanation": "Chọn đuôi lẻ ($1, 3, 5$): $3$ cách. Chọn chữ số đầu ($\\ne 0$ và $\\ne$ đuôi): $4$ cách. Chọn chữ số giữa: $4$ cách. Tổng $3 \\times 4 \\times 4 = 48$ số!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Số $72 = 2^3 \\cdot 3^2$ có bao nhiêu ước số nguyên dương?",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Mỗi ước có dạng $2^a \\cdot 3^b$ với $a \\in \\{0;1;2;3\\}$ (4 cách) và $b \\in \\{0;1;2\\}$ (3 cách) $\\Rightarrow 4 \\times 3 = 12$ ước."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một bài trắc nghiệm gồm $4$ câu hỏi, mỗi câu có $4$ phương án $A, B, C, D$. Có bao nhiêu cách điền đủ đáp án cho cả $4$ câu?",
+      "answer": [
+        "256"
+      ],
+      "explanation": "$4^4 = 256$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số tự nhiên có $3$ chữ số mà chữ số hàng trăm là số lẻ và chữ số hàng đơn vị là số chẵn?",
+      "answer": [
+        "250"
+      ],
+      "explanation": "Hàng trăm ($1,3,5,7,9$): $5$ cách; hàng chục ($0..9$): $10$ cách; hàng đơn vị ($0,2,4,6,8$): $5$ cách $\\Rightarrow 5 \\times 10 \\times 5 = 250$ số."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Quy tắc cộng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong một lớp học có $18$ học sinh nam và $22$ học sinh nữ. Có bao nhiêu cách chọn ra <strong>$1$ học sinh</strong> làm lớp trưởng?",
+      "options": [
+        "A. $40$",
+        "B. $396$",
+        "C. $18$",
+        "D. $22$"
+      ],
+      "answer": 0,
+      "explanation": "Chọn $1$ nam ($18$ cách) HOẶC chọn $1$ nữ ($22$ cách) $\\Rightarrow 18 + 22 = 40$ cách."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trên kệ sách có $6$ cuốn Toán, $5$ cuốn Lý và $4$ cuốn Hóa (tất cả đều khác nhau). Số cách chọn ra <strong>$1$ cuốn sách</strong> để đọc là:",
+      "options": [
+        "A. $15$",
+        "B. $120$",
+        "C. $30$",
+        "D. $11$"
+      ],
+      "answer": 0,
+      "explanation": "Theo quy tắc cộng: $6 + 5 + 4 = 15$ cách."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Một quán nước có $4$ loại trà sữa, $3$ loại nước ép và $5$ loại cà phê.",
+      "statements": [
+        {
+          "text": "a) Số cách chọn $1$ ly nước bất kì là $12$ cách.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách chọn $1$ ly trà sữa hoặc $1$ ly nước ép là $7$ cách.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách chọn $1$ ly không phải cà phê là $7$ cách.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách chọn $1$ ly bất kì là $4 \\times 3 \\times 5 = 60$ cách.",
+          "answer": false
+        }
+      ],
+      "explanation": "Chọn 1 ly dùng quy tắc CỘNG ($4+3+5 = 12$), không dùng quy tắc nhân!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5\\}$, có thể lập được bao nhiêu số tự nhiên có $1$ chữ số hoặc $2$ chữ số khác nhau?",
+      "answer": [
+        "25"
+      ],
+      "explanation": "Số có 1 chữ số: $5$ số. Số có 2 chữ số khác nhau: $5 \\times 4 = 20$ số. Tổng theo quy tắc cộng: $5 + 20 = 25$ số."
+    }
+  ]
+}

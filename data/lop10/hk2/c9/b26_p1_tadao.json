@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bảng đếm siêu nhanh Tổng số chấm khi gieo 2 xúc xắc!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Quy luật đối xứng số cách ra tổng $S$ khi gieo 2 xúc xắc ($n(\\Omega) = 36$)",
+      "content": "Tổng $S$ chạy từ $2$ đến $12$, số kết quả thuận lợi tăng đều đến đỉnh $7$ rồi giảm đều:<br/>• $S = 2$ hoặc $12$: <strong>1</strong> cách.<br/>• $S = 3$ hoặc $11$: <strong>2</strong> cách.<br/>• $S = 4$ hoặc $10$: <strong>3</strong> cách.<br/>• $S = 5$ hoặc $9$: <strong>4</strong> cách.<br/>• $S = 6$ hoặc $8$: <strong>5</strong> cách.<br/>• $S = 7$: <strong>6</strong> cách (nhiều nhất!)."
+    }
+  ]
+}

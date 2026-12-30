@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio phân số tổ hợp $\\frac{C_a^k \\cdot C_b^m}{C_{a+b}^{k+m}}$ 1 phát ăn ngay!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nhập nguyên phân số tổ hợp vào máy tính khỏi cần tính nháp từng số!",
+      "content": "Trên Casio fx-580VN X, bạn bấm nút phân số rồi nhập trực tiếp tổ hợp trên tử và dưới mẫu — máy tự rút gọn tối giản và bấm phím <code>S⇔D</code> đổi ngay sang số thập phân!",
+      "casio": "Bấm phím phân số [□/□] → Tử: 5C2 × 4C1 → Mẫu: 9C3 → Bấm = ⇒ Hiện ngay 10/21!"
+    }
+  ]
+}

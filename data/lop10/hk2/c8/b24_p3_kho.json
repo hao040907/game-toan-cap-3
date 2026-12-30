@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 3: Chọn tổ hợp 'ít nhất' & Đếm hình học",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một hộp có $6$ bi đỏ và $4$ bi xanh. Có bao nhiêu cách lấy ra $3$ viên bi trong đó có <strong>ít nhất $1$ bi đỏ</strong>?",
+      "answer": [
+        "116"
+      ],
+      "explanation": "Dùng phần bù: Tổng $C_{10}^3 = 120$ trừ số cách không có bi đỏ nào ($C_4^3 = 4$) $= 116$ cách!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một đa giác lồi có $12$ cạnh. Hỏi đa giác đó có bao nhiêu đường chéo?",
+      "answer": [
+        "54"
+      ],
+      "explanation": "$C_{12}^2 - 12 = 66 - 12 = 54$ đường chéo."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hai đường thẳng song song $d_1, d_2$. Trên $d_1$ lấy $5$ điểm, trên $d_2$ lấy $4$ điểm. Hỏi tạo được bao nhiêu tam giác có $3$ đỉnh lấy từ $9$ điểm trên?",
+      "answer": [
+        "70"
+      ],
+      "explanation": "$C_5^2 \\cdot C_4^1 + C_5^1 \\cdot C_4^2 = 10\\cdot 4 + 5\\cdot 6 = 40 + 30 = 70$ tam giác (hoặc $C_9^3 - C_5^3 - C_4^3 = 84 - 10 - 4 = 70$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $C_n^2 = 28$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$\\frac{n(n-1)}{2} = 28 \\Leftrightarrow n(n-1) = 56 = 8 \\times 7 \\Rightarrow n = 8$."
+    }
+  ]
+}

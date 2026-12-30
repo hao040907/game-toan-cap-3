@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo Casio TABLE giải PT tìm $n$ trong 3 giây!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Không cần khai triển giai thừa — Bấm MENU 8 dò ngay nghiệm $n$!",
+      "content": "Gặp phương trình chứa $P_n, A_n^k, C_n^k$ (VD $A_n^2 + 3n = 48$), nhập thẳng vế trái vào Casio với biến $X$ rồi quét bảng $X$ từ $1$ đến $20$, dòng nào bằng $48$ chính là $n$!",
+      "casio": "MENU 8 → Nhập X P 2 + 3X → Start: 2, End: 15, Step: 1 → Thấy X = 6 cho f(x) = 48 ⇒ Chốt n = 6!"
+    }
+  ]
+}

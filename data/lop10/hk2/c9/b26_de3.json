@@ -1,0 +1,317 @@
+{
+  "id": "l10_c9_b26_de3",
+  "title": "Bài 26 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo một đồng xu cân đối $4$ lần liên tiếp. Số phần tử không gian mẫu $n(\\Omega)$ bằng:",
+      "options": [
+        "A. $16$",
+        "B. $8$",
+        "C. $16$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "$2^{4} = 16$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tổng số chấm bằng $6$ là:",
+      "options": [
+        "A. $\\frac{5}{36}$",
+        "B. $\\frac{1}{6}$",
+        "C. $\\frac{5}{12}$",
+        "D. $\\frac{1}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $5$ kết quả thuận lợi trên $36 \\Rightarrow P = \\frac{5}{36}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tổng số chấm bằng $10$ là:",
+      "options": [
+        "A. $\\frac{1}{12}$",
+        "B. $\\frac{5}{36}$",
+        "C. $\\frac{1}{36}$",
+        "D. $\\frac{1}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $3$ kết quả trên $36 \\Rightarrow P = \\frac{1}{12}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ thẻ từ $25$ thẻ đánh số từ $1$ đến $25$. Xác suất để rút được thẻ là <strong>số nguyên tố</strong> là:",
+      "options": [
+        "A. $\\frac{9}{25}$",
+        "B. $\\frac{2}{5}$",
+        "C. $\\frac{8}{25}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Từ $1$ đến $25$ có $9$ số nguyên tố $\\Rightarrow P = \\frac{9}{25}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ thẻ từ $1$ đến $25$. Xác suất để số trên thẻ chia hết cho $2$ là:",
+      "options": [
+        "A. $\\frac{12}{25}$",
+        "B. $\\frac{13}{25}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{3}{5}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $12$ số chia hết cho $2 \\Rightarrow P = \\frac{12}{25}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo đồng xu cân đối $4$ lần. Xác suất để xuất hiện đúng $3$ lần mặt Ngửa là:",
+      "options": [
+        "A. $\\frac{1}{4}$",
+        "B. $\\frac{3}{16}$",
+        "C. $\\frac{1}{16}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{C_{4}^{3}}{2^{4}} = \\frac{1}{4}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây về xác suất $P(A)$ của một biến cố $A$ là <strong>SAI</strong>?",
+      "options": [
+        "A. $P(A)$ có thể lớn hơn $1$.",
+        "B. $0 \\le P(A) \\le 1$.",
+        "C. $P(\\varnothing) = 0$.",
+        "D. $P(\\Omega) = 1$."
+      ],
+      "answer": 0,
+      "explanation": "Xác suất luôn nằm trong đoạn $[0; 1]$, không bao giờ vượt quá $1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo đồng thời $1$ đồng xu và $2$ con xúc xắc cân đối. Số phần tử không gian mẫu $n(\\Omega)$ bằng:",
+      "options": [
+        "A. $72$",
+        "B. $36$",
+        "C. $14$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$2 \\times 6 \\times 6 = 72$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Rút ngẫu nhiên $1$ lá bài từ bộ bài tây $52$ lá. Xác suất rút được lá bài chất Cơ là:",
+      "options": [
+        "A. $\\frac{1}{4}$",
+        "B. $\\frac{1}{13}$",
+        "C. $\\frac{1}{52}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $13$ lá Cơ $\\Rightarrow \\frac{13}{52} = \\frac{1}{4}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Biết xác suất của biến cố $A$ bằng $0{,}41$. Xác suất của biến cố đối $\\overline{A}$ bằng:",
+      "options": [
+        "A. $0{,}59$",
+        "B. $0{,}41$",
+        "C. $1{,}41$",
+        "D. $0{,}49$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - 0{,}41 = 0{,}59$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Biến cố nào sau đây là biến cố <strong>không thể</strong>?",
+      "options": [
+        "A. Tổng số chấm bằng $13$.",
+        "B. Tổng số chấm bằng $2$.",
+        "C. Tổng số chấm bằng $12$.",
+        "D. Hiệu hai số chấm bằng $0$."
+      ],
+      "answer": 0,
+      "explanation": "Tổng lớn nhất của 2 xúc xắc là $6 + 6 = 12 < 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để hiệu số chấm ở hai lần gieo có giá trị tuyệt đối bằng $3$ là:",
+      "options": [
+        "A. $\\frac{1}{6}$",
+        "B. $\\frac{1}{12}$",
+        "C. $\\frac{1}{9}$",
+        "D. $\\frac{1}{12}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $6$ cặp $(a; b)$ thỏa $|a - b| = 3 \\Rightarrow P = \\frac{1}{6}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Gieo $2$ con xúc xắc cân đối liên tiếp.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = 36$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất để tổng số chấm bằng $6$ là $\\frac{5}{36}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất để tổng số chấm lớn hơn $10$ là $\\frac{1}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất để tích hai số chấm là số lẻ là $\\frac{1}{2}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tích lẻ $\\Leftrightarrow$ cả $2$ lần lẻ: $\\frac{3\\cdot 3}{36} = \\frac{1}{4} \\ne \\frac{1}{2}$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Rút ngẫu nhiên $1$ thẻ từ hộp có $25$ thẻ đánh số $1$ đến $25$.",
+      "statements": [
+        {
+          "text": "a) Số phần tử không gian mẫu là $25$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất rút được số nguyên tố là $\\frac{9}{25}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất rút được số chia hết cho $2$ hoặc $5$ là $\\frac{3}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số $1$ được tính là một số nguyên tố.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Số $1$ KHÔNG phải số nguyên tố!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Gieo một đồng xu cân đối $4$ lần liên tiếp.",
+      "statements": [
+        {
+          "text": "a) Không gian mẫu có $16$ phần tử.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất có đúng $3$ lần Ngửa là $\\frac{1}{4}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất cả $4$ lần đều Sấp là $\\frac{1}{16}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất có ít nhất $1$ lần Ngửa là $\\frac{15}{16}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Kiểm tra bằng công thức đồng khả năng và biến cố đối."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các tính chất cơ bản của xác suất:",
+      "statements": [
+        {
+          "text": "a) $P(\\varnothing) = 0$ và $P(\\Omega) = 1$.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(A) + P(\\overline{A}) = 1$ với mọi biến cố $A$.",
+          "answer": true
+        },
+        {
+          "text": "c) $P(A) = \\frac{n(A)}{n(\\Omega)}$ áp dụng khi các kết quả đồng khả năng.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu $A \\subset B$ thì $P(A) > P(B)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Nếu $A \\subset B$ thì $P(A) \\le P(B)$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $1$ thẻ từ $1$ đến $25$. Tính xác suất rút được thẻ chia hết cho $2$ hoặc $5$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.60",
+        "0.6"
+      ],
+      "explanation": "$P = \\frac{15}{25} \\approx 0.60$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để tổng số chấm lớn hơn $10$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.08"
+      ],
+      "explanation": "$P = \\frac{3}{36} \\approx 0.08$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Gieo đồng xu cân đối $4$ lần. Tính xác suất xuất hiện đúng $3$ lần mặt Ngửa (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "0.25"
+      ],
+      "explanation": "$P = \\frac{4}{16} = 0.25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để tổng số chấm không vượt quá $6$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "0.4"
+      ],
+      "explanation": "$P = \\frac{15}{36} \\approx 0.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để hiệu hai số chấm có trị tuyệt đối bằng $3$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.17"
+      ],
+      "explanation": "$P = \\frac{6}{36} \\approx 0.17$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $1$ số từ $1$ đến $25$. Tính xác suất chọn được số nguyên tố (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.36"
+      ],
+      "explanation": "$P = \\frac{9}{25} \\approx 0.36$."
+    }
+  ]
+}

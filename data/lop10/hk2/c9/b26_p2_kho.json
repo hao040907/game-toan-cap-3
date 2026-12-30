@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Xác suất hai xúc xắc & Rút thẻ",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính xác suất để tích số chấm ở hai lần gieo là một <strong>số chẵn</strong> (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.75"
+      ],
+      "explanation": "Biến cố đối \"tích lẻ\" $\\Leftrightarrow$ cả $2$ lần đều lẻ: $3 \\times 3 = 9$ kết quả. Vậy $P = 1 - \\frac{9}{36} = \\frac{27}{36} = 0{,}75$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính xác suất để tổng số chấm chia hết cho $4$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.25"
+      ],
+      "explanation": "Tổng $= 4$ (3) + tổng $= 8$ (5) + tổng $= 12$ (1) $= 9$ kết quả $\\Rightarrow P = \\frac{9}{36} = 0{,}25$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Rút ngẫu nhiên $1$ thẻ từ hộp có $20$ thẻ đánh số $1$ đến $20$. Tính xác suất để số ghi trên thẻ chia hết cho $3$ hoặc $5$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.45"
+      ],
+      "explanation": "Chia hết $3$: $6$ số; chia hết $5$: $4$ số; chia hết $15$: $1$ số $\\Rightarrow 6+4-1 = 9$ số $\\Rightarrow P = \\frac{9}{20} = 0{,}45$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo đồng xu cân đối $4$ lần. Tính xác suất để có đúng $3$ lần ra mặt Ngửa (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.25"
+      ],
+      "explanation": "$P = \\frac{C_4^3}{2^4} = \\frac{4}{16} = 0{,}25$."
+    }
+  ]
+}

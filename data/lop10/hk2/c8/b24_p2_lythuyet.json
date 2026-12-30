@@ -1,0 +1,14 @@
+{
+  "title": "Phần 2: Chỉnh hợp ($A_n^k$)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa & Công thức Chỉnh hợp",
+      "content": "Một <strong>chỉnh hợp chập $k$ của $n$ phần tử</strong> ($1 \\le k \\le n$) là một kết quả lấy $k$ phần tử khác nhau từ $n$ phần tử và <strong>SẮP XẾP CHÚNG THEO MỘT THỨ TỰ</strong>.<br/>Số các chỉnh hợp chập $k$ của $n$ phần tử là:$$A_n^k = \\frac{n!}{(n - k)!} = n(n - 1)\\cdots(n - k + 1)$$",
+      "example": "Chọn $3$ bạn từ $10$ học sinh để phân công làm Lớp trưởng, Lớp phó, Bí thư (có phân biệt chức vụ/thứ tự): $A_{10}^3 = 10 \\cdot 9 \\cdot 8 = 720$ cách.",
+      "casio": "fx-580VN X: Gõ n → SHIFT × (chữ P) → gõ k → =. VD: 10P3 = 720."
+    }
+  ]
+}

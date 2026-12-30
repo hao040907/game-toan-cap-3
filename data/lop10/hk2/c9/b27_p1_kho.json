@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Xác suất sắp xếp, chọn 3 màu & hình học",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một hộp có $4$ bi đỏ, $3$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất lấy được $3$ bi đủ cả $3$ màu (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.3"
+      ],
+      "explanation": "$n(\\Omega) = C_{10}^3 = 120$; $n(A) = 4 \\cdot 3 \\cdot 3 = 36 \\Rightarrow P = \\frac{36}{120} = 0{,}3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5\\}$, chọn ngẫu nhiên $1$ số tự nhiên có $3$ chữ số đôi một khác nhau. Tính xác suất để số đó là số chẵn (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.4"
+      ],
+      "explanation": "$n(\\Omega) = 60$, số chẵn có $2 \\cdot 4 \\cdot 3 = 24$ số $\\Rightarrow P = \\frac{24}{60} = 0{,}4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $2$ đường thẳng trong $2$ đỉnh của đa giác đều $8$ cạnh (tức chọn $1$ đoạn nối $2$ đỉnh bất kì). Tính xác suất để đoạn được chọn là một <strong>đường chéo</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.71"
+      ],
+      "explanation": "$n(\\Omega) = C_8^2 = 28$; số đường chéo $= 28 - 8 = 20 \\Rightarrow P = \\frac{20}{28} = \\frac{5}{7} \\approx 0{,}714... \\approx 0{,}71$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Xếp ngẫu nhiên $5$ người (trong đó có An và Bình) ngồi quanh một bàn tròn. Tính xác suất để An và Bình ngồi cạnh nhau (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.5"
+      ],
+      "explanation": "$n(\\Omega) = 4! = 24$; buộc An–Bình thành 1 khối: $3! \\cdot 2! = 12 \\Rightarrow P = \\frac{12}{24} = 0{,}5$."
+    }
+  ]
+}

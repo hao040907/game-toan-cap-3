@@ -1,0 +1,316 @@
+{
+  "id": "l10_c9_de6",
+  "title": "Chương 9 — Đề số 6 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tổng số chấm bằng $10$ là:",
+      "options": [
+        "A. $\\frac{1}{12}$",
+        "B. $\\frac{1}{9}$",
+        "C. $\\frac{1}{36}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{3}{36} = \\frac{1}{12}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo đồng xu cân đối $3$ lần. Xác suất có <strong>ít nhất $1$ lần</strong> ra mặt Ngửa là:",
+      "options": [
+        "A. $\\frac{7}{8}$",
+        "B. $\\frac{1}{8}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{3}{8}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{1}{2^{3}} = \\frac{7}{8}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Rút ngẫu nhiên $1$ thẻ từ $1$ đến $15$. Xác suất rút được <strong>số nguyên tố</strong> là:",
+      "options": [
+        "A. $\\frac{2}{5}$",
+        "B. $\\frac{7}{15}$",
+        "C. $\\frac{1}{3}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Có $6$ số nguyên tố $\\Rightarrow P = \\frac{2}{5}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một hộp có $7$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên $3$ bi. Xác suất lấy được $2$ bi đỏ và $1$ bi xanh là:",
+      "options": [
+        "A. $\\frac{21}{40}$",
+        "B. $\\frac{3}{10}$",
+        "C. $\\frac{119}{120}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{C_{7}^2 \\cdot C_{3}^1}{C_{10}^3} = \\frac{21}{40}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp trên ($7$ đỏ, $3$ xanh), lấy ngẫu nhiên $3$ bi. Xác suất có <strong>ít nhất $1$ bi đỏ</strong> là:",
+      "options": [
+        "A. $\\frac{119}{120}$",
+        "B. $\\frac{1}{120}$",
+        "C. $\\frac{3}{10}$",
+        "D. $\\frac{21}{40}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{C_{3}^3}{C_{10}^3} = \\frac{119}{120}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hộp có $4$ đỏ, $3$ xanh, $2$ vàng. Lấy ngẫu nhiên $3$ bi. Xác suất lấy được $3$ bi đủ cả $3$ màu là:",
+      "options": [
+        "A. $\\frac{2}{7}$",
+        "B. $\\frac{5}{7}$",
+        "C. $\\frac{79}{84}$",
+        "D. $\\frac{1}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{4\\cdot 3\\cdot 2}{C_{9}^3} = \\frac{2}{7}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $6$ bạn thành hàng ngang. Xác suất để hai bạn $A, B$ đứng cạnh nhau là:",
+      "options": [
+        "A. $\\frac{1}{3}$",
+        "B. $\\frac{1}{6}$",
+        "C. $\\frac{2}{3}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{2}{6} = \\frac{1}{3}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $6$ bạn thành hàng ngang. Xác suất để $A, B$ <strong>KHÔNG</strong> đứng cạnh nhau là:",
+      "options": [
+        "A. $\\frac{2}{3}$",
+        "B. $\\frac{1}{3}$",
+        "C. $\\frac{1}{6}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{2}{6} = \\frac{2}{3}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Chọn ngẫu nhiên $1$ đoạn nối $2$ đỉnh của đa giác đều $13$ cạnh. Xác suất đoạn đó là <strong>đường chéo</strong> là:",
+      "options": [
+        "A. $\\frac{5}{6}$",
+        "B. $\\frac{1}{6}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{12}{13}$"
+      ],
+      "answer": 0,
+      "explanation": "$P = \\frac{5}{6}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $\\{1; 2; \\dots; 8\\}$, chọn ngẫu nhiên $2$ số. Xác suất tích $2$ số là <strong>số chẵn</strong> là:",
+      "options": [
+        "A. $\\frac{11}{14}$",
+        "B. $\\frac{3}{14}$",
+        "C. $\\frac{1}{2}$",
+        "D. $\\frac{1}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{C_{4}^2}{C_{8}^2} = \\frac{11}{14}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Biết $P(A) = 0{,}51$. Xác suất của biến cố đối $\\overline{A}$ là:",
+      "options": [
+        "A. $0{,}49$",
+        "B. $0{,}51$",
+        "C. $0{,}39$",
+        "D. $1{,}51$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - 0{,}51 = 0{,}49$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tích số chấm là <strong>số chẵn</strong> bằng:",
+      "options": [
+        "A. $0{,}75$",
+        "B. $0{,}5$",
+        "C. $0{,}25$",
+        "D. $0{,}6$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{9}{36} = 0{,}75$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Hộp có $7$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên $3$ bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = C_{10}^3 = 120$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy được $2$ đỏ và $1$ xanh là $\\frac{21}{40}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất lấy được $3$ bi cùng màu là $\\frac{3}{10}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất có ít nhất $1$ bi đỏ nhỏ hơn $0{,}5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $P = \\frac{119}{120} \\approx 0.99 > 0{,}5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Hộp có $4$ đỏ, $3$ xanh, $2$ vàng. Lấy ngẫu nhiên $3$ bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = 84$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy $3$ bi đủ $3$ màu là $\\frac{2}{7}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất $3$ bi không cùng màu là $\\frac{79}{84}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất lấy $3$ bi cùng màu luôn lớn hơn $0{,}5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Xác suất cùng màu là $\\frac{5}{84} < 0{,}5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Gieo $2$ con xúc xắc cân đối liên tiếp.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = 36$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất tổng số chấm bằng $10$ là $\\frac{1}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất hai lần ra số chấm giống nhau là $\\frac{1}{6}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất ít nhất một lần ra mặt $6$ chấm là $\\frac{1}{3}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $1 - \\frac{25}{36} = \\frac{11}{36} \\ne \\frac{12}{36} = \\frac{1}{3}$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xếp ngẫu nhiên $6$ người thành hàng ngang (trong đó có $A$ và $B$).",
+      "statements": [
+        {
+          "text": "a) Tổng số cách xếp là $6!$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất $A, B$ đứng cạnh nhau là $\\frac{1}{3}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất $A, B$ không đứng cạnh nhau là $\\frac{2}{3}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng hai xác suất ở ý b và ý c bằng $1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hai biến cố đối nhau nên tổng xác suất luôn bằng $1$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $7$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên $3$ bi. Tính xác suất có ít nhất $1$ bi đỏ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.99"
+      ],
+      "explanation": "$P = \\frac{119}{120} \\approx 0.99$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $4$ đỏ, $3$ xanh, $2$ vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất lấy được $3$ bi đủ cả $3$ màu (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.29"
+      ],
+      "explanation": "$P = \\frac{2}{7} \\approx 0.29$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hộp có $4$ đỏ, $3$ xanh, $2$ vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất $3$ bi <strong>không cùng màu</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.94"
+      ],
+      "explanation": "$P = \\frac{79}{84} \\approx 0.94$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ $\\{1; 2; \\dots; 8\\}$, chọn ngẫu nhiên $2$ số. Tính xác suất tích $2$ số là số chẵn (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.79"
+      ],
+      "explanation": "$P = \\frac{11}{14} \\approx 0.79$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Chọn ngẫu nhiên $1$ đoạn nối $2$ đỉnh đa giác đều $13$ cạnh. Tính xác suất đoạn đó là đường chéo (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "0.8"
+      ],
+      "explanation": "$P = \\frac{5}{6} \\approx 0.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Gieo đồng xu cân đối $3$ lần. Tính xác suất có ít nhất $1$ lần ra mặt Ngửa (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "0.875"
+      ],
+      "explanation": "$1 - \\frac{1}{8} = 0.875$."
+    }
+  ]
+}

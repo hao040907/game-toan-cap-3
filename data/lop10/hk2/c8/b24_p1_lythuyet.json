@@ -1,0 +1,14 @@
+{
+  "title": "Phần 1: Hoán vị ($P_n$)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa & Công thức Hoán vị",
+      "content": "Một <strong>hoán vị</strong> của tập hợp $n$ phần tử ($n \\ge 1$) là một cách sắp xếp <strong>TẤT CẢ $n$ phần tử đó theo một thứ tự</strong>.<br/>Số các hoán vị của $n$ phần tử kí hiệu $P_n$:$$P_n = n! = 1 \\cdot 2 \\cdot 3 \\cdots n$$",
+      "example": "Xếp $5$ bạn học sinh thành một hàng dọc có $P_5 = 5! = 120$ cách.",
+      "note": "Quy ước $0! = 1$. Khi bài toán yêu cầu một nhóm người <strong>luôn đứng cạnh nhau</strong>, ta dùng kĩ thuật <strong>\"buộc chung thành 1 khối\"</strong> rồi nhân thêm hoán vị nội bộ trong khối đó!"
+    }
+  ]
+}

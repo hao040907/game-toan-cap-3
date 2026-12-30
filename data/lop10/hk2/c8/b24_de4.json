@@ -1,0 +1,316 @@
+{
+  "id": "l10_c8_b24_de4",
+  "title": "Bài 24 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của $P_{5}$ bằng:",
+      "options": [
+        "A. $120$",
+        "B. $24$",
+        "C. $25$",
+        "D. $240$"
+      ],
+      "answer": 0,
+      "explanation": "$P_{5} = 5! = 120$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của $A_{7}^{3}$ bằng:",
+      "options": [
+        "A. $210$",
+        "B. $35$",
+        "C. $343$",
+        "D. $21$"
+      ],
+      "answer": 0,
+      "explanation": "$A_{7}^{3} = 210$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của $C_{7}^{3}$ bằng:",
+      "options": [
+        "A. $35$",
+        "B. $210$",
+        "C. $21$",
+        "D. $70$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{7}^{3} = 35$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đa giác lồi có $14$ cạnh có bao nhiêu đường chéo?",
+      "options": [
+        "A. $77$",
+        "B. $91$",
+        "C. $182$",
+        "D. $63$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{14}^2 - 14 = 77$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong một lớp có $7$ học sinh, số cách chọn $3$ bạn giữ $3$ chức vụ khác nhau là:",
+      "options": [
+        "A. $210$",
+        "B. $35$",
+        "C. $343$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "Có phân biệt chức vụ $\\Rightarrow A_{7}^{3} = 210$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong một lớp có $7$ học sinh, số cách chọn một nhóm $3$ bạn đi tình nguyện là:",
+      "options": [
+        "A. $35$",
+        "B. $210$",
+        "C. $21$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "Không phân biệt thứ tự $\\Rightarrow C_{7}^{3} = 35$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Có bao nhiêu cách xếp $6$ người ngồi quanh một <strong>bàn tròn</strong>?",
+      "options": [
+        "A. $120$",
+        "B. $720$",
+        "C. $6$",
+        "D. $60$"
+      ],
+      "answer": 0,
+      "explanation": "Hoán vị vòng quanh: $(6 - 1)! = 5! = 120$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $C_n^2 = 36$:",
+      "options": [
+        "A. $n = 9$",
+        "B. $n = 8$",
+        "C. $n = 10$",
+        "D. $n = 11$"
+      ],
+      "answer": 0,
+      "explanation": "$n(n-1) = 72 \\Rightarrow n = 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một hộp có $7$ bi đỏ và $5$ bi xanh. Số cách chọn $3$ bi gồm $2$ đỏ và $1$ xanh là:",
+      "options": [
+        "A. $105$",
+        "B. $26$",
+        "C. $220$",
+        "D. $70$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{7}^2 \\cdot C_{5}^1 = 105$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số cái bắt tay trong nhóm $14$ người (mỗi cặp bắt tay đúng $1$ lần) là:",
+      "options": [
+        "A. $91$",
+        "B. $182$",
+        "C. $77$",
+        "D. $28$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{14}^2 = 91$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đẳng thức nào sau đây luôn <strong>ĐÚNG</strong> ($1 \\le k \\le n$)?",
+      "options": [
+        "A. $A_n^k = k! \\cdot C_n^k$",
+        "B. $C_n^k = k! \\cdot A_n^k$",
+        "C. $A_n^k = C_n^{n - k}$",
+        "D. $C_n^k = \\frac{n!}{(n-k)!}$"
+      ],
+      "answer": 0,
+      "explanation": "Chọn $k$ phần tử ($C_n^k$) rồi xếp thứ tự ($k!$) ra chỉnh hợp ($A_n^k$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xếp $5$ nam và $3$ nữ thành hàng ngang sao cho $3$ nữ luôn đứng cạnh nhau. Số cách xếp là:",
+      "options": [
+        "A. $4320$",
+        "B. $40320$",
+        "C. $720$",
+        "D. $14400$"
+      ],
+      "answer": 0,
+      "explanation": "Buộc $3$ nữ thành 1 khối: $(5+1)!\\cdot 3! = 4320$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xếp $5$ bạn nam và $3$ bạn nữ thành một hàng ngang.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách xếp tùy ý là $8! = 40320$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách xếp để $3$ bạn nữ luôn đứng cạnh nhau là $4320$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách xếp để không có $2$ bạn nữ nào đứng cạnh nhau là $14400$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách xếp để $5$ nam đứng cạnh nhau và $3$ nữ đứng cạnh nhau là $720$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải nhân thêm $2!$ (đổi thứ tự hai khối) $= 1440$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng song song $d_1, d_2$. Trên $d_1$ lấy $7$ điểm, trên $d_2$ lấy $5$ điểm.",
+      "statements": [
+        {
+          "text": "a) Tổng số điểm là $12$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số tam giác có $3$ đỉnh từ các điểm trên là $175$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số tứ giác có $4$ đỉnh từ các điểm trên là $210$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số đoạn thẳng nối $1$ điểm trên $d_1$ với $1$ điểm trên $d_2$ là $12$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $7\\cdot 5 = 35$ đoạn thẳng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một hộp có $7$ bi đỏ và $5$ bi xanh. Lấy ngẫu nhiên cùng lúc $3$ viên bi.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách lấy là $C_{12}^3 = 220$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách lấy $3$ bi cùng màu là $45$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách lấy ít nhất $1$ bi đỏ là $210$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách lấy đúng $3$ bi đỏ là $210$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải dùng tổ hợp $C_{7}^3 = 35$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét đa giác lồi có $14$ đỉnh.",
+      "statements": [
+        {
+          "text": "a) Số đoạn thẳng nối $2$ đỉnh bất kì là $C_{14}^2 = 91$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số đường chéo của đa giác là $77$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số tam giác có $3$ đỉnh là đỉnh của đa giác là $C_{14}^3 = 364$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số vectơ khác $\\vec{0}$ tạo bởi $2$ đỉnh bất kì là $91$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vectơ có hướng nên là $A_{14}^2 = 182$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Xếp $5$ bạn nam và $3$ bạn nữ thành hàng ngang sao cho không có $2$ bạn nữ nào đứng cạnh nhau. Có bao nhiêu cách xếp?",
+      "answer": [
+        "14400"
+      ],
+      "explanation": "Xếp $5$ nam ($5!$), thả $3$ nữ vào $6$ khe ($A_{6}^{3}$) $\\Rightarrow 14400$ cách."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một hộp có $7$ bi đỏ và $5$ bi xanh. Có bao nhiêu cách lấy ra $3$ viên bi sao cho có <strong>ít nhất $1$ bi đỏ</strong>?",
+      "answer": [
+        "210"
+      ],
+      "explanation": "$C_{12}^3 - C_{5}^3 = 210$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trên $d_1$ có $7$ điểm, trên $d_2 \\parallel d_1$ có $5$ điểm. Có bao nhiêu tứ giác có $4$ đỉnh lấy từ các điểm trên?",
+      "answer": [
+        "210"
+      ],
+      "explanation": "$C_{7}^2 \\cdot C_{5}^2 = 210$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $A_n^2 + C_n^2 = 108$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$3C_n^2 = 108 \\Rightarrow C_n^2 = 36 \\Rightarrow n = 9$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tỉ lệ phần trăm (%) số cách xếp $3$ bạn nữ đứng cạnh nhau trong tổng số cách xếp $5$ nam và $3$ nữ thành hàng ngang (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "10.71"
+      ],
+      "explanation": "$\\frac{4320}{40320}\\times 100 \\approx 10.71\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tỉ lệ phần trăm (%) số cách lấy $3$ bi có ít nhất $1$ bi đỏ từ hộp $7$ đỏ, $5$ xanh (<em>làm tròn đến hàng phần mười, không ghi %</em>).",
+      "answer": [
+        "95.5"
+      ],
+      "explanation": "$\\frac{210}{220}\\times 100 \\approx 95.5\\%$."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Hoán vị Pn",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Số cách xếp $6$ học sinh thành một hàng ngang là:",
+      "options": [
+        "A. $720$",
+        "B. $120$",
+        "C. $36$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "$P_6 = 6! = 720$ cách."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4\\}$, lập được bao nhiêu số tự nhiên có $4$ chữ số đôi một khác nhau?",
+      "options": [
+        "A. $24$",
+        "B. $16$",
+        "C. $256$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "Mỗi số là một hoán vị của $4$ chữ số $\\Rightarrow 4! = 24$ số."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Xếp $4$ bạn nam và $3$ bạn nữ thành một hàng dọc. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Xếp tùy ý cả $7$ bạn có $7! = 5040$ cách.",
+          "answer": true
+        },
+        {
+          "text": "b) Xếp để $3$ bạn nữ luôn đứng cạnh nhau có $5! \\cdot 3! = 720$ cách.",
+          "answer": true
+        },
+        {
+          "text": "c) Xếp để $4$ bạn nam đứng cạnh nhau và $3$ bạn nữ đứng cạnh nhau có $4! \\cdot 3! = 144$ cách.",
+          "answer": false
+        },
+        {
+          "text": "d) Xếp sao cho nam và nữ đứng xen kẽ nhau có $4! \\cdot 3! = 144$ cách.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Phải nhân thêm $2!$ (khối Nam trước hoặc khối Nữ trước) $= 288$ cách! d) Bắt buộc thứ tự Nam-Nữ-Nam-Nữ-Nam-Nữ-Nam nên $4!\\cdot 3! = 144$ cách (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm số tự nhiên $n$ thỏa mãn $P_n = 120$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$5! = 120 \\Rightarrow n = 5$."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Chỉnh hợp Ank",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Giá trị của $A_7^3$ bằng:",
+      "options": [
+        "A. $210$",
+        "B. $35$",
+        "C. $42$",
+        "D. $343$"
+      ],
+      "answer": 0,
+      "explanation": "$A_7^3 = 7 \\cdot 6 \\cdot 5 = 210$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Một giải đấu có $8$ đội bóng. Số cách trao $3$ huy chương Vàng, Bạc, Đồng cho $3$ đội dẫn đầu là:",
+      "options": [
+        "A. $336$",
+        "B. $56$",
+        "C. $512$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "Vàng, Bạc, Đồng có phân biệt thứ tự $\\Rightarrow A_8^3 = 8\\cdot 7\\cdot 6 = 336$ cách."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Xét các bài toán sau (bài nào dùng Chỉnh hợp $A_n^k$?):",
+      "statements": [
+        {
+          "text": "a) Số vectơ khác $\\vec{0}$ tạo từ $10$ điểm phân biệt là $A_{10}^2 = 90$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số số tự nhiên có $4$ chữ số khác nhau lập từ $\\{1;2;3;4;5;6\\}$ là $A_6^4 = 360$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số đoạn thẳng tạo từ $10$ điểm phân biệt là $A_{10}^2 = 90$.",
+          "answer": false
+        },
+        {
+          "text": "d) Đặc biệt khi $k = n$ thì $A_n^n = P_n = n!$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Đoạn thẳng $AB = BA$ không phân biệt thứ tự nên dùng Tổ hợp $C_{10}^2 = 45$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $A_n^2 = 72$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$n(n - 1) = 72 = 9 \\times 8 \\Rightarrow n = 9$."
+    }
+  ]
+}

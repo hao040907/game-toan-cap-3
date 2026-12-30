@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 3: Mẹo Phần bù cho bài 'ít nhất 1' & Công thức đường chéo",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Thấy chữ \"ít nhất 1\" $\\Rightarrow$ Lấy TỔNG trừ đi \"KHÔNG CÓ CÁI NÀO\"!",
+      "content": "Thay vì chia 3–4 trường hợp dễ tính nhầm, cứ lấy <strong>Tổng tất cả cách chọn</strong> trừ đi <strong>số cách chọn toàn loại kia</strong> là xong ngay trong 1 dòng bấm máy!"
+    },
+    {
+      "heading": "⚡ 3 công thức hình học tổ hợp nhớ lòng",
+      "content": "• Số đường chéo đa giác $n$ cạnh: $C_n^2 - n = \\frac{n(n-3)}{2}$.<br/>• Số tam giác từ $m$ điểm trên $d_1$ và $n$ điểm trên $d_2$ ($d_1 \\parallel d_2$): $C_{m+n}^3 - C_m^3 - C_n^3$.<br/>• Số hình bình hành từ $m$ đường song song cắt $n$ đường song song: $C_m^2 \\cdot C_n^2$."
+    }
+  ]
+}

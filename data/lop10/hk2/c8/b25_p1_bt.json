@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khai triển Nhị thức Newton",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khai triển biểu thức $(x + 2)^4$ có tất cả bao nhiêu số hạng?",
+      "options": [
+        "A. $5$",
+        "B. $4$",
+        "C. $6$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "Khai triển $(a+b)^n$ có $n + 1 = 5$ số hạng."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khai triển $(x - 1)^4$ bằng biểu thức nào sau đây?",
+      "options": [
+        "A. $x^4 - 4x^3 + 6x^2 - 4x + 1$",
+        "B. $x^4 + 4x^3 + 6x^2 + 4x + 1$",
+        "C. $x^4 - 4x^3 - 6x^2 - 4x + 1$",
+        "D. $x^4 - 4x^3 + 4x^2 - 4x + 1$"
+      ],
+      "answer": 0,
+      "explanation": "Bộ hệ số $1, 4, 6, 4, 1$ kèm đan dấu $+, -, +, -, +$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Xét khai triển của $(2x + 1)^4$:",
+      "statements": [
+        {
+          "text": "a) Số hạng chứa $x^4$ là $16x^4$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số hạng chứa $x^3$ là $32x^3$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số hạng chứa $x^2$ là $24x^2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hệ số tự do (không chứa $x$) bằng $4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "$(2x+1)^4 = 16x^4 + 32x^3 + 24x^2 + 8x + 1$. Hệ số tự do là $1$ (d sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm hệ số của $x^3$ trong khai triển $(x + 2)^5$.",
+      "answer": [
+        "40"
+      ],
+      "explanation": "Số hạng chứa $x^3$ là $C_5^2 x^3 \\cdot 2^2 = 10 \\cdot 4 x^3 = 40x^3$."
+    }
+  ]
+}

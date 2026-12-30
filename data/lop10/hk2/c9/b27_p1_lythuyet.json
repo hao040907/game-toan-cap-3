@@ -1,0 +1,13 @@
+{
+  "title": "Phần 1: Tính xác suất bằng quy tắc đếm & tổ hợp",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy trình 3 bước tính xác suất cho bài toán chọn/xếp",
+      "content": "• <strong>Bước 1:</strong> Tính $n(\\Omega)$ bằng quy tắc đếm, $P_n, A_n^k$ hoặc $C_n^k$.<br/>• <strong>Bước 2:</strong> Tính $n(A)$ (số kết quả thuận lợi cho biến cố $A$) theo <strong>cùng cách đếm</strong> ở Bước 1.<br/>• <strong>Bước 3:</strong> Rút gọn phân số $P(A) = \\frac{n(A)}{n(\\Omega)}$.",
+      "example": "Hộp có $5$ bi đỏ, $4$ bi xanh. Lấy ngẫu nhiên $3$ bi. Xác suất lấy được $2$ đỏ và $1$ xanh:<br/>$n(\\Omega) = C_9^3 = 84$; $n(A) = C_5^2 \\cdot C_4^1 = 40 \\Rightarrow P(A) = \\frac{40}{84} = \\frac{10}{21}$."
+    }
+  ]
+}

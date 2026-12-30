@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Quét dấu $(-1)^k$ không bao giờ nhầm hệ số âm!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy dấu trừ trong $(ax - b)^n$",
+      "content": "Luôn đóng ngoặc cả dấu trừ vào trong số hạng thứ hai: $(ax + (-b))^n$. Số hạng chứa $(-b)^k$ sẽ mang dấu <strong>ÂM</strong> nếu $k$ lẻ, dấu <strong>DƯƠNG</strong> nếu $k$ chẵn!"
+    }
+  ]
+}

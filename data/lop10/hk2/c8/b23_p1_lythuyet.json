@@ -1,0 +1,20 @@
+{
+  "title": "Phần 1: Quy tắc cộng & Sơ đồ hình cây",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy tắc cộng",
+      "content": "Giả sử một công việc có thể được thực hiện theo <strong>phương án $A$</strong> (có $m$ cách) <strong>HOẶC</strong> theo <strong>phương án $B$</strong> (có $n$ cách), và hai phương án này <strong>không trùng nhau</strong> (mỗi phương án làm riêng đã hoàn thành trọn vẹn công việc). Khi đó tổng số cách thực hiện công việc là:$$m + n \\text{ cách}$$",
+      "example": "Trong hộp có $5$ bút bi xanh và $4$ bút bi đỏ. Số cách chọn ra <strong>$1$ cây bút</strong> là $5 + 4 = 9$ cách.",
+      "note": "Từ khóa nhận diện quy tắc cộng: <strong>\"chọn 1 trong hai loại\"</strong>, <strong>\"phương án này HOẶC phương án kia\"</strong>, <strong>\"chia trường hợp rời nhau\"</strong>."
+    },
+    {
+      "heading": "2. Sơ đồ hình cây",
+      "content": "Sơ đồ hình cây giúp minh họa trực quan các bước lựa chọn liên tiếp và kiểm đếm không bị sót trường hợp.",
+      "diagram": "<svg viewBox=\"0 0 340 160\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"160\" fill=\"#ffffff\"/>\n  <text x=\"170\" y=\"15\" text-anchor=\"middle\" fill=\"#1e3a8a\">Sơ đồ hình cây: Chọn 1 Áo (2 mẫu) &amp; 1 Quần (3 mẫu) → 2×3 = 6 bộ</text>\n  <!-- Root -->\n  <circle cx=\"38\" cy=\"88\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"38\" y=\"92\" text-anchor=\"middle\" fill=\"#1d4ed8\">BĐ</text>\n  <!-- Level 1: Áo 1, Áo 2 -->\n  <line x1=\"52\" y1=\"82\" x2=\"112\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"52\" y1=\"94\" x2=\"112\" y2=\"124\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"112\" y=\"38\" width=\"44\" height=\"24\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"134\" y=\"54\" text-anchor=\"middle\" fill=\"#1d4ed8\">Áo 1</text>\n  <rect x=\"112\" y=\"112\" width=\"44\" height=\"24\" rx=\"6\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.8\"/>\n  <text x=\"134\" y=\"128\" text-anchor=\"middle\" fill=\"#0f766e\">Áo 2</text>\n  <!-- Level 2: Quần 1,2,3 -->\n  <g stroke=\"#64748b\" stroke-width=\"1.5\">\n    <line x1=\"156\" y1=\"46\" x2=\"220\" y2=\"30\"/><line x1=\"156\" y1=\"50\" x2=\"220\" y2=\"52\"/><line x1=\"156\" y1=\"54\" x2=\"220\" y2=\"74\"/>\n    <line x1=\"156\" y1=\"120\" x2=\"220\" y2=\"104\"/><line x1=\"156\" y1=\"124\" x2=\"220\" y2=\"126\"/><line x1=\"156\" y1=\"128\" x2=\"220\" y2=\"148\"/>\n  </g>\n  <text x=\"226\" y=\"34\">Q1 → (Áo 1, Q1)</text>\n  <text x=\"226\" y=\"56\">Q2 → (Áo 1, Q2)</text>\n  <text x=\"226\" y=\"78\">Q3 → (Áo 1, Q3)</text>\n  <text x=\"226\" y=\"108\">Q1 → (Áo 2, Q1)</text>\n  <text x=\"226\" y=\"130\">Q2 → (Áo 2, Q2)</text>\n  <text x=\"226\" y=\"152\">Q3 → (Áo 2, Q3)</text>\n</svg>",
+      "diagramCaption": "Sơ đồ hình cây liệt kê đầy đủ 2 × 3 = 6 bộ trang phục"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 24: Hoán vị, Chỉnh hợp & Tổ hợp",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Số hoán vị của $5$ phần tử bằng:",
+      "options": [
+        "A. $120$",
+        "B. $25$",
+        "C. $24$",
+        "D. $60$"
+      ],
+      "answer": 0,
+      "explanation": "$P_5 = 5! = 120$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Giá trị của $A_6^2 + C_6^2$ bằng:",
+      "options": [
+        "A. $45$",
+        "B. $30$",
+        "C. $15$",
+        "D. $60$"
+      ],
+      "answer": 0,
+      "explanation": "$A_6^2 = 30, C_6^2 = 15 \\Rightarrow 30 + 15 = 45$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Từ $9$ học sinh, có bao nhiêu cách chọn $2$ bạn làm Tổ trưởng và Tổ phó?",
+      "options": [
+        "A. $72$",
+        "B. $36$",
+        "C. $81$",
+        "D. $18$"
+      ],
+      "answer": 0,
+      "explanation": "Có phân biệt chức vụ $\\Rightarrow A_9^2 = 72$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Từ $9$ học sinh, có bao nhiêu cách chọn $3$ bạn đi lao động?",
+      "options": [
+        "A. $84$",
+        "B. $504$",
+        "C. $27$",
+        "D. $72$"
+      ],
+      "answer": 0,
+      "explanation": "Không phân biệt thứ tự $\\Rightarrow C_9^3 = 84$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Đa giác lồi có $9$ cạnh có bao nhiêu đường chéo?",
+      "options": [
+        "A. $27$",
+        "B. $36$",
+        "C. $18$",
+        "D. $72$"
+      ],
+      "answer": 0,
+      "explanation": "$C_9^2 - 9 = 36 - 9 = 27$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Một hộp có $5$ bi đỏ và $4$ bi trắng. Lấy ngẫu nhiên cùng lúc $3$ viên bi.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách lấy $3$ bi bất kì là $C_9^3 = 84$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách lấy $3$ bi cùng màu là $C_5^3 + C_4^3 = 14$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách lấy $2$ bi đỏ và $1$ bi trắng là $C_5^2 \\cdot C_4^1 = 40$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách lấy ít nhất $1$ bi đỏ là $70$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $84 - C_4^3 = 84 - 4 = 80$ cách (không phải 70!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Xếp $3$ bạn nam và $3$ bạn nữ thành hàng ngang.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách xếp tùy ý là $6! = 720$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách xếp $3$ nữ đứng cạnh nhau là $4! \\cdot 3! = 144$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách xếp nam nữ xen kẽ nhau là $2 \\cdot 3! \\cdot 3! = 72$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách xếp $3$ nam đứng cạnh nhau và $3$ nữ đứng cạnh nhau là $3! \\cdot 3! = 36$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải nhân $2!$ (khối Nam trước hoặc Nữ trước) $= 72$ cách!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $C_n^2 = 36$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$n(n-1) = 72 \\Rightarrow n = 9$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho hai đường thẳng song song $d_1, d_2$. Trên $d_1$ có $6$ điểm, trên $d_2$ có $5$ điểm. Có bao nhiêu tứ giác có $4$ đỉnh lấy từ $11$ điểm đó?",
+      "answer": [
+        "150"
+      ],
+      "explanation": "Chọn $2$ điểm trên $d_1$ và $2$ điểm trên $d_2$: $C_6^2 \\cdot C_5^2 = 15 \\times 10 = 150$ tứ giác."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu cách xếp $6$ người ngồi quanh một bàn tròn?",
+      "answer": [
+        "120"
+      ],
+      "explanation": "$(6 - 1)! = 5! = 120$ cách."
+    }
+  ]
+}

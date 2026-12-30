@@ -1,0 +1,316 @@
+{
+  "id": "l10_c8_b23_de5",
+  "title": "Bài 23 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 70,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp có $9$ bút xanh và $6$ bút đỏ. Số cách chọn ra <strong>$1$ cây bút</strong> là:",
+      "options": [
+        "A. $15$",
+        "B. $54$",
+        "C. $9$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc cộng: $9 + 6 = 15$ cách."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một tủ đồ có $9$ áo và $6$ quần khác nhau. Số cách chọn $1$ bộ gồm $1$ áo và $1$ quần là:",
+      "options": [
+        "A. $54$",
+        "B. $15$",
+        "C. $108$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc nhân: $9 \\times 6 = 54$ bộ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $A$ đến $B$ có $4$ đường, từ $B$ đến $C$ có $6$ đường. Số cách đi từ $A$ đến $C$ qua $B$ là:",
+      "options": [
+        "A. $24$",
+        "B. $10$",
+        "C. $48$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$4 \\times 6 = 24$ cách."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ các chữ số $\\{1; 2; \\dots; 8\\}$, lập được bao nhiêu số tự nhiên có $2$ chữ số (không nhất thiết khác nhau)?",
+      "options": [
+        "A. $64$",
+        "B. $56$",
+        "C. $16$",
+        "D. $512$"
+      ],
+      "answer": 0,
+      "explanation": "$8 \\times 8 = 64$ số."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ các chữ số $\\{1; 2; \\dots; 8\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau?",
+      "options": [
+        "A. $336$",
+        "B. $512$",
+        "C. $24$",
+        "D. $56$"
+      ],
+      "answer": 0,
+      "explanation": "$8\\cdot 7\\cdot 6 = 336$ số."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau?",
+      "options": [
+        "A. $448$",
+        "B. $504$",
+        "C. $512$",
+        "D. $438$"
+      ],
+      "answer": 0,
+      "explanation": "Đầu $\\ne 0$ có $8$ cách $\\Rightarrow 8\\cdot 8\\cdot 7 = 448$ số."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số $80 = 2^{4} \\cdot 5^{1}$ có bao nhiêu ước số nguyên dương?",
+      "options": [
+        "A. $10$",
+        "B. $4$",
+        "C. $5$",
+        "D. $20$"
+      ],
+      "answer": 0,
+      "explanation": "$( 4+1 )(1+1) = 10$ ước."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một bài kiểm tra có $7$ câu trắc nghiệm, mỗi câu có $4$ đáp án $A, B, C, D$. Số cách điền đáp án là:",
+      "options": [
+        "A. $16384$",
+        "B. $28$",
+        "C. $4096$",
+        "D. $2401$"
+      ],
+      "answer": 0,
+      "explanation": "$4^{7} = 16384$ cách."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ $A$ đến $B$ có $4$ đường, $B$ đến $C$ có $6$ đường, và $5$ đường đi thẳng từ $A$ đến $C$. Tổng số cách đi từ $A$ đến $C$ là:",
+      "options": [
+        "A. $29$",
+        "B. $120$",
+        "C. $15$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "$4\\cdot 6 + 5 = 29$ cách."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hộp có $5$ bi đỏ, $6$ bi xanh, $4$ bi vàng. Số cách chọn $1$ viên bi bất kì là:",
+      "options": [
+        "A. $15$",
+        "B. $120$",
+        "C. $74$",
+        "D. $11$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc cộng: $5+6+4 = 15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số cách chọn $3$ viên bi đủ cả $3$ màu (1 đỏ, 1 xanh, 1 vàng) từ hộp trên là:",
+      "options": [
+        "A. $120$",
+        "B. $15$",
+        "C. $74$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc nhân: $5\\cdot 6\\cdot 4 = 120$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi nào ta áp dụng quy tắc <strong>nhân</strong> thay vì quy tắc cộng?",
+      "options": [
+        "A. Công việc gồm nhiều công đoạn thực hiện liên tiếp nhau.",
+        "B. Công việc chia thành các phương án rời nhau.",
+        "C. Chỉ chọn duy nhất một đối tượng.",
+        "D. Các đối tượng trùng lặp hoàn toàn."
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc nhân dùng cho chuỗi công đoạn liên tiếp."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ tập chữ số $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$, xét các số tự nhiên có $3$ chữ số đôi một khác nhau:",
+      "statements": [
+        {
+          "text": "a) Có tất cả $448$ số tự nhiên có $3$ chữ số đôi một khác nhau.",
+          "answer": true
+        },
+        {
+          "text": "b) Có đúng $196$ số tự nhiên lẻ.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $252$ số tự nhiên chẵn.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng số số lẻ và số chẵn lớn hơn $448$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Tổng $196 + 252 = 448$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ $A$ đến $B$ có $4$ con đường, từ $B$ đến $C$ có $6$ con đường.",
+      "statements": [
+        {
+          "text": "a) Có $24$ cách đi từ $A$ đến $C$ qua $B$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $576$ cách đi từ $A$ đến $C$ qua $B$ rồi quay về $A$ qua $B$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu lượt về không đi lại bất kì đường cũ nào đã đi ở lượt đi thì có $360$ cách.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách đi từ $A$ đến $C$ qua $B$ bằng $10$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Phải dùng quy tắc nhân cho 2 công đoạn liên tiếp."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Trong hộp có $5$ bi đỏ, $6$ bi xanh và $4$ bi vàng (các bi phân biệt).",
+      "statements": [
+        {
+          "text": "a) Số cách chọn $1$ bi là $15$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách chọn $1$ đỏ và $1$ xanh là $30$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách chọn $2$ bi khác màu là $74$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách chọn $3$ bi khác màu là $15$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $5\\cdot 6\\cdot 4 = 120$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét số nguyên dương $N = 80 = 2^{4} \\cdot 5^{1}$.",
+      "statements": [
+        {
+          "text": "a) Số mũ của $2$ trong mỗi ước có $5$ cách chọn.",
+          "answer": true
+        },
+        {
+          "text": "b) Số mũ của $5$ trong mỗi ước có $2$ cách chọn.",
+          "answer": true
+        },
+        {
+          "text": "c) Tổng số ước nguyên dương của $N$ là $10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng số ước nguyên (kể cả ước âm) của $N$ là $10$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tính cả ước âm phải nhân đôi: $20$ ước nguyên!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$, lập được bao nhiêu số tự nhiên <strong>chẵn</strong> có $2$ chữ số đôi một khác nhau?",
+      "answer": [
+        "36"
+      ],
+      "explanation": "Đuôi $0$: $8$ số; đuôi chẵn $\\ne 0$: $4\\cdot 7$ số $\\Rightarrow 36$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$, lập được bao nhiêu số tự nhiên <strong>lẻ</strong> có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "196"
+      ],
+      "explanation": "Chọn đuôi lẻ ($4$), đầu ($7$), giữa ($7$) $\\Rightarrow 196$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ tập $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$, lập được bao nhiêu số tự nhiên <strong>chẵn</strong> có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "252"
+      ],
+      "explanation": "Tách riêng đuôi $0$ và đuôi chẵn $\\ne 0$ được $252$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong hộp có $5$ bi đỏ, $6$ bi xanh, $4$ bi vàng. Có bao nhiêu cách chọn $2$ bi khác màu?",
+      "answer": [
+        "74"
+      ],
+      "explanation": "$5\\cdot 6 + 5\\cdot 4 + 6\\cdot 4 = 74$ cách."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ $A$ đến $B$ có $4$ đường, $B$ đến $C$ có $6$ đường. Tính tỉ lệ phần trăm (%) số cách đi và về không trùng đường cũ so với tổng số cách đi và về tùy ý (<em>làm tròn đến hàng phần mười, không ghi %</em>).",
+      "answer": [
+        "62.5"
+      ],
+      "explanation": "$\\frac{3\\cdot 5}{4\\cdot 6}\\times 100 \\approx 62.5\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau lập từ $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$ mà chia hết cho $5$?",
+      "answer": [
+        "105"
+      ],
+      "explanation": "Tận cùng $0$ ($56$) + tận cùng $5$ ($49$) $= 105$ số."
+    }
+  ]
+}

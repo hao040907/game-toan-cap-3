@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bẫy số $0$ khi lập số chẵn / chia hết cho $5$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nguyên tắc vàng: Có chữ số $0$ thì PHẢI tách riêng trường hợp tận cùng bằng $0$!",
+      "content": "Khi lập số chẵn (hoặc chia hết cho $5$) có các chữ số <strong>đôi một khác nhau</strong> từ tập có chứa số $0$, tuyệt đối KHÔNG gộp chung đuôi $0$ với đuôi $2, 4, 6, 8$ — vì nếu đuôi là $0$ thì chữ số đầu không bị vướng điều kiện $\\ne 0$ nữa!"
+    }
+  ]
+}

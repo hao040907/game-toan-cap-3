@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 23: Quy tắc đếm",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Trong bình có $7$ bông hồng đỏ và $5$ bông hồng trắng. Số cách chọn $1$ bông hoa là:",
+      "options": [
+        "A. $12$",
+        "B. $35$",
+        "C. $7$",
+        "D. $2$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc cộng: $7 + 5 = 12$ cách."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Một thực đơn có $6$ món chính và $4$ món tráng miệng. Số cách chọn một bữa ăn gồm $1$ món chính và $1$ món tráng miệng là:",
+      "options": [
+        "A. $24$",
+        "B. $10$",
+        "C. $12$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc nhân: $6 \\times 4 = 24$ cách."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau?",
+      "options": [
+        "A. $48$",
+        "B. $60$",
+        "C. $100$",
+        "D. $125$"
+      ],
+      "answer": 0,
+      "explanation": "Đầu ($\\ne 0$): $4$ cách; giữa: $4$ cách; cuối: $3$ cách $\\Rightarrow 4 \\times 4 \\times 3 = 48$ số."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Số $120 = 2^3 \\cdot 3^1 \\cdot 5^1$ có bao nhiêu ước số nguyên dương?",
+      "options": [
+        "A. $16$",
+        "B. $12$",
+        "C. $8$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "$(3+1)(1+1)(1+1) = 4 \\times 2 \\times 2 = 16$ ước."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Một mã PIN gồm $3$ chữ số chọn từ $0$ đến $9$ (có thể trùng nhau). Số mã PIN có thể tạo ra là:",
+      "options": [
+        "A. $1000$",
+        "B. $720$",
+        "C. $900$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "Mã PIN được phép bắt đầu bằng $0 \\Rightarrow 10 \\times 10 \\times 10 = 1000$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5\\}$, xét việc lập các số tự nhiên có $3$ chữ số đôi một khác nhau:",
+      "statements": [
+        {
+          "text": "a) Có tất cả $60$ số tự nhiên có $3$ chữ số khác nhau.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $24$ số chẵn.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $36$ số lẻ.",
+          "answer": true
+        },
+        {
+          "text": "d) Có $20$ số chia hết cho $5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tận cùng bằng $5$ ($1$ cách) $\\Rightarrow 4 \\times 3 = 12$ số (không phải 20!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Từ $A$ đến $B$ có $3$ đường, từ $B$ đến $C$ có $4$ đường, từ $C$ đến $D$ có $2$ đường.",
+      "statements": [
+        {
+          "text": "a) Có $24$ cách đi từ $A$ đến $D$ qua $B$ và $C$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $9$ cách đi từ $A$ đến $D$ qua $B$ và $C$.",
+          "answer": false
+        },
+        {
+          "text": "c) Nếu đi từ $A$ đến $D$ rồi quay về $A$ không đi lại đường cũ thì có $24 \\times 6 = 144$ cách.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu thêm $5$ con đường đi thẳng từ $A$ đến $D$ thì tổng số cách đi từ $A$ đến $D$ là $29$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Lượt về: $(2-1)(4-1)(3-1) = 1\\cdot 3\\cdot 2 = 6 \\Rightarrow 24 \\times 6 = 144$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Có $3$ học sinh nam và $5$ học sinh nữ. Có bao nhiêu cách chọn $1$ đôi song ca gồm $1$ nam và $1$ nữ?",
+      "answer": [
+        "15"
+      ],
+      "explanation": "$3 \\times 5 = 15$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4; 5\\}$, lập được bao nhiêu số tự nhiên <strong>chẵn</strong> có $3$ chữ số đôi một khác nhau?",
+      "answer": [
+        "52"
+      ],
+      "explanation": "TH1 (đuôi $0$): $5 \\times 4 = 20$ số. TH2 (đuôi $2, 4$ có $2$ cách): đầu $\\ne 0, $ đuôi ($4$ cách), giữa ($4$ cách) $\\Rightarrow 2\\cdot 4\\cdot 4 = 32$ số. Tổng $20 + 32 = 52$ số!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Trong hộp có $4$ bi đỏ, $5$ bi xanh, $6$ bi vàng. Có bao nhiêu cách chọn $2$ bi khác màu?",
+      "answer": [
+        "74"
+      ],
+      "explanation": "$4\\cdot 5 + 4\\cdot 6 + 5\\cdot 6 = 20 + 24 + 30 = 74$ cách."
+    }
+  ]
+}

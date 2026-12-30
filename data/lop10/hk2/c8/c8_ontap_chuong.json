@@ -1,0 +1,67 @@
+{
+  "title": "Ôn tập Chương 8 (10 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "chapter",
+  "exams": [
+    {
+      "id": "l10_c8_de1",
+      "title": "Đề số 1 — Tổng hợp chuẩn Chương 8",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de1.json"
+    },
+    {
+      "id": "l10_c8_de2",
+      "title": "Đề số 2 — Quy tắc đếm & Lập số tự nhiên",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de2.json"
+    },
+    {
+      "id": "l10_c8_de3",
+      "title": "Đề số 3 — Hoán vị, Buộc khối & Vách ngăn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de3.json"
+    },
+    {
+      "id": "l10_c8_de4",
+      "title": "Đề số 4 — Chỉnh hợp, Tổ hợp & Đường chéo",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de4.json"
+    },
+    {
+      "id": "l10_c8_de5",
+      "title": "Đề số 5 — Nhị thức Newton & Tam giác Pascal",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de5.json"
+    },
+    {
+      "id": "l10_c8_de6",
+      "title": "Đề số 6 — Số hạng không chứa x & Tổng hệ số",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de6.json"
+    },
+    {
+      "id": "l10_c8_de7",
+      "title": "Đề số 7 — Đếm hình học & Chọn tổ hợp có điều kiện",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de7.json"
+    },
+    {
+      "id": "l10_c8_de8",
+      "title": "Đề số 8 — Phương trình tổ hợp & Bẫy chữ số 0",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de8.json"
+    },
+    {
+      "id": "l10_c8_de9",
+      "title": "Đề số 9 — Vận dụng cao Chương 8",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de9.json"
+    },
+    {
+      "id": "l10_c8_de10",
+      "title": "Đề số 10 — Đề Boss Tổng Lực Chương 8",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk2/c8/c8_de10.json"
+    }
+  ]
+}

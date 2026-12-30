@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Số hạng tổng quát, số hạng không chứa $x$ & Tổng hệ số",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Số hạng tổng quát trong khai triển $(a + b)^n$",
+      "content": "Số hạng thứ $k + 1$ trong khai triển $(a + b)^n$ là:$$T_{k+1} = C_n^k a^{n - k} b^k \\quad (0 \\le k \\le n)$$Để tìm hệ số của $x^m$ (hoặc số hạng không chứa $x$, tức $x^0$): viết số hạng tổng quát, gom tất cả lũy thừa của $x$ về một dạng $x^{g(k)}$, rồi giải phương trình $g(k) = m$ để tìm $k$!",
+      "example": "Tìm số hạng không chứa $x$ trong $\\left(x + \\frac{2}{x}\\right)^4$: $T_{k+1} = C_4^k x^{4-k} \\cdot 2^k x^{-k} = C_4^k 2^k x^{4 - 2k}$. Cho $4 - 2k = 0 \\Rightarrow k = 2 \\Rightarrow C_4^2 2^2 = 24$."
+    },
+    {
+      "heading": "2. Mẹo tính TỔNG CÁC HỆ SỐ trong khai triển $P(x)$",
+      "content": "Cho $P(x) = (px + q)^n = a_0 + a_1 x + \\dots + a_n x^n$. Muốn tính tổng tất cả các hệ số $S = a_0 + a_1 + \\dots + a_n$, chỉ cần <strong>THAY $x = 1$</strong> vào $P(x)$:$$S = P(1) = (p + q)^n$$",
+      "example": "Tổng tất cả các hệ số trong khai triển $(3x - 1)^5$ là $(3\\cdot 1 - 1)^5 = 2^5 = 32$."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Chia trường hợp rời nhau & Tránh đếm trùng",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4\\}$, lập được bao nhiêu số tự nhiên <strong>chẵn</strong> có $2$ chữ số đôi một khác nhau?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Chia 2 TH: Chữ số cuối là $0$: có $4$ cách chọn chữ số đầu ($4$ số). Chữ số cuối là $2$ hoặc $4$ ($2$ cách): chữ số đầu khác $0$ và khác cuối có $3$ cách ($2\\cdot 3 = 6$ số). Tổng $4 + 6 = 10$ số!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4; 5\\}$, lập được bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau và chia hết cho $5$?",
+      "answer": [
+        "36"
+      ],
+      "explanation": "TH1 (tận cùng $0$): $5 \\cdot 4 = 20$ số. TH2 (tận cùng $5$): đầu $\\ne 0, 5$ có $4$ cách, giữa có $4$ cách $\\Rightarrow 16$ số. Tổng $20 + 16 = 36$ số."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Trong một hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Hỏi có bao nhiêu cách chọn ra $2$ viên bi <strong>khác màu</strong>?",
+      "answer": [
+        "47"
+      ],
+      "explanation": "Chia 3 TH: Đỏ–Xanh ($5\\cdot 4 = 20$) + Đỏ–Vàng ($5\\cdot 3 = 15$) + Xanh–Vàng ($4\\cdot 3 = 12$) $= 47$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ $A$ đến $B$ có $3$ con đường, từ $B$ đến $C$ có $4$ con đường; ngoài ra có $2$ con đường đi thẳng từ $A$ đến $C$ không qua $B$. Có bao nhiêu cách đi từ $A$ đến $C$?",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Đi qua $B$: $3 \\times 4 = 12$ cách. Đi thẳng: $2$ cách. Tổng $12 + 2 = 14$ cách."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 9: Xác suất cổ điển",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Số phần tử của không gian mẫu là:",
+      "options": [
+        "A. $36$",
+        "B. $12$",
+        "C. $6$",
+        "D. $18$"
+      ],
+      "answer": 0,
+      "explanation": "$6 \\times 6 = 36$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Biết $P(A) = 0{,}42$. Xác suất của biến cố đối $\\overline{A}$ bằng:",
+      "options": [
+        "A. $0{,}58$",
+        "B. $0{,}42$",
+        "C. $0{,}68$",
+        "D. $1{,}42$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - 0{,}42 = 0{,}58$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Gieo $1$ đồng xu cân đối $3$ lần. Xác suất xuất hiện ít nhất $1$ mặt Sấp là:",
+      "options": [
+        "A. $\\frac{7}{8}$",
+        "B. $\\frac{1}{8}$",
+        "C. $\\frac{3}{8}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$1 - \\frac{1}{8} = \\frac{7}{8}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Một hộp có $5$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên $2$ bi. Xác suất lấy được $2$ bi cùng màu là:",
+      "options": [
+        "A. $\\frac{13}{28}$",
+        "B. $\\frac{15}{28}$",
+        "C. $\\frac{5}{14}$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{C_5^2 + C_3^2}{C_8^2} = \\frac{10 + 3}{28} = \\frac{13}{28}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Xác suất để tổng số chấm bằng $10$ là:",
+      "options": [
+        "A. $\\frac{1}{12}$",
+        "B. $\\frac{1}{9}$",
+        "C. $\\frac{1}{6}$",
+        "D. $\\frac{1}{18}$"
+      ],
+      "answer": 0,
+      "explanation": "Tổng $10$ có $3$ kết quả $\\Rightarrow \\frac{3}{36} = \\frac{1}{12}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Xếp ngẫu nhiên $6$ người ngồi quanh một bàn tròn (trong đó có Lan và Mai). Xác suất để Lan và Mai ngồi cạnh nhau là:",
+      "options": [
+        "A. $\\frac{2}{5}$",
+        "B. $\\frac{1}{3}$",
+        "C. $\\frac{1}{5}$",
+        "D. $\\frac{3}{5}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{4!\\cdot 2!}{5!} = \\frac{2}{5}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Một hộp có $6$ bi đỏ và $4$ bi trắng. Lấy ngẫu nhiên cùng lúc $3$ viên bi.",
+      "statements": [
+        {
+          "text": "a) $n(\\Omega) = 120$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất lấy được $3$ bi đỏ là $\\frac{1}{6}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất lấy được $2$ đỏ và $1$ trắng là $\\frac{1}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất lấy được ít nhất $1$ bi trắng là $\\frac{5}{6}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) $\\frac{20}{120}=\\frac{1}{6}$; c) $\\frac{15\\cdot 4}{120}=\\frac{1}{2}$; d) $1 - \\frac{1}{6} = \\frac{5}{6}$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Rút ngẫu nhiên $1$ thẻ từ $30$ thẻ đánh số từ $1$ đến $30$.",
+      "statements": [
+        {
+          "text": "a) Xác suất rút được số chia hết cho $5$ là $0{,}2$.",
+          "answer": true
+        },
+        {
+          "text": "b) Xác suất rút được số chia hết cho $3$ là $\\frac{1}{3}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Xác suất rút được số chia hết cho cả $3$ và $5$ là $\\frac{1}{15}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Xác suất rút được số chia hết cho $3$ hoặc $5$ là $\\frac{8}{15}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $10 + 6 - 2 = 14$ số $\\Rightarrow \\frac{14}{30} = \\frac{7}{15} \\ne \\frac{8}{15}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để tích hai số chấm là số chẵn (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.75"
+      ],
+      "explanation": "$1 - \\frac{9}{36} = 0{,}75$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Hộp có $5$ bi đỏ, $3$ bi xanh, $2$ bi vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất lấy được $3$ bi đủ cả $3$ màu (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "0.25"
+      ],
+      "explanation": "$\\frac{5\\cdot 3\\cdot 2}{120} = 0{,}25$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Gieo $2$ con xúc xắc cân đối. Tính xác suất để ít nhất $1$ lần xuất hiện mặt $6$ chấm (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.31"
+      ],
+      "explanation": "$1 - \\frac{25}{36} = \\frac{11}{36} \\approx 0{,}31$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Từ tập $\\{1; 2; 3; 4; 5; 6; 7; 8\\}$, chọn ngẫu nhiên $2$ số. Tính xác suất để tích $2$ số đó là số chẵn (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.79"
+      ],
+      "explanation": "Tích lẻ $\\Leftrightarrow$ cả $2$ lẻ ($C_4^2 = 6$). Vậy $P = 1 - \\frac{6}{C_8^2} = 1 - \\frac{6}{28} = \\frac{11}{14} \\approx 0{,}7857... \\approx 0{,}79$."
+    }
+  ]
+}

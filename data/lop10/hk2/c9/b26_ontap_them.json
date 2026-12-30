@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 26 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c9_b26_de1",
+      "title": "Đề số 1 — Không gian mẫu & Biến cố cơ bản",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b26_de1.json"
+    },
+    {
+      "id": "l10_c9_b26_de2",
+      "title": "Đề số 2 — Xác suất xúc xắc & đồng xu",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b26_de2.json"
+    },
+    {
+      "id": "l10_c9_b26_de3",
+      "title": "Đề số 3 — Rút thẻ số & Chia hết",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b26_de3.json"
+    },
+    {
+      "id": "l10_c9_b26_de4",
+      "title": "Đề số 4 — Tổng & tích số chấm hai xúc xắc",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b26_de4.json"
+    },
+    {
+      "id": "l10_c9_b26_de5",
+      "title": "Đề số 5 — Tổng lực Bài 26 & Bẫy làm tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c9/b26_de5.json"
+    }
+  ]
+}

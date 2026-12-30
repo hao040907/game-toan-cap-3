@@ -1,0 +1,14 @@
+{
+  "title": "Phần 2: Quy tắc nhân",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy tắc nhân",
+      "content": "Giả sử một công việc phải được hoàn thành qua <strong>hai công đoạn liên tiếp</strong>:<br/>• Công đoạn $1$ có $m$ cách thực hiện.<br/>• Với mỗi cách làm công đoạn $1$, công đoạn $2$ có $n$ cách thực hiện.<br/>Khi đó tổng số cách hoàn thành công việc là:$$m \\times n \\text{ cách}$$",
+      "example": "Có $4$ áo và $3$ quần khác nhau. Để chọn $1$ bộ trang phục gồm <strong>$1$ áo VÀ $1$ quần</strong>, số cách là $4 \\times 3 = 12$ bộ.",
+      "note": "Phân biệt nhanh: <strong>HOẶC</strong> (làm 1 bước đã xong việc) $\\rightarrow$ <strong>CỘNG</strong>; <strong>VÀ / LIÊN TIẾP</strong> (làm đủ hết các bước mới xong việc) $\\rightarrow$ <strong>NHÂN</strong>!"
+    }
+  ]
+}

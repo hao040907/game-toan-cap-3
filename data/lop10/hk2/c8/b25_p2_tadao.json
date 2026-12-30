@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo $x = 1, x = -1$ & Nhận diện tổng $C_n^k a^{n-k} b^k$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ 3 phép thế vàng cho tổng hệ số",
+      "content": "Cho $P(x) = a_0 + a_1 x + a_2 x^2 + \\dots + a_n x^n$:<br/>• $a_0 = P(0)$ (hệ số tự do).<br/>• $a_0 + a_1 + a_2 + \\dots + a_n = P(1)$ (tổng tất cả hệ số).<br/>• $a_0 - a_1 + a_2 - \\dots + (-1)^n a_n = P(-1)$ (tổng đan dấu)."
+    }
+  ]
+}

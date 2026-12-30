@@ -1,0 +1,13 @@
+{
+  "title": "Phần 2: Định nghĩa cổ điển của xác suất",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức tính xác suất theo định nghĩa cổ điển",
+      "content": "Nếu các kết quả có thể của phép thử là <strong>đồng khả năng</strong> thì xác suất của biến cố $A$ là:$$P(A) = \\frac{n(A)}{n(\\Omega)}$$• Tính chất cơ bản: $0 \\le P(A) \\le 1$; $P(\\varnothing) = 0$; $P(\\Omega) = 1$.",
+      "example": "Gieo $2$ con xúc xắc, xác suất để tổng số chấm bằng $7$ là $P(A) = \\frac{6}{36} = \\frac{1}{6}$."
+    }
+  ]
+}

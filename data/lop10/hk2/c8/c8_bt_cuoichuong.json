@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 8: Đại số tổ hợp",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Có $4$ áo phông và $5$ quần jean. Số cách chọn $1$ bộ gồm $1$ áo và $1$ quần là:",
+      "options": [
+        "A. $20$",
+        "B. $9$",
+        "C. $16$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$4 \\times 5 = 20$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Số cách xếp $7$ học sinh thành một hàng ngang là:",
+      "options": [
+        "A. $5040$",
+        "B. $720$",
+        "C. $49$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "$7! = 5040$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Từ $10$ học sinh, số cách chọn $3$ bạn làm lớp trưởng, lớp phó, bí thư là:",
+      "options": [
+        "A. $720$",
+        "B. $120$",
+        "C. $1000$",
+        "D. $30$"
+      ],
+      "answer": 0,
+      "explanation": "$A_{10}^3 = 720$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Đa giác lồi có $10$ cạnh có bao nhiêu đường chéo?",
+      "options": [
+        "A. $35$",
+        "B. $45$",
+        "C. $25$",
+        "D. $90$"
+      ],
+      "answer": 0,
+      "explanation": "$C_{10}^2 - 10 = 35$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Hệ số của $x^3$ trong khai triển $(x - 2)^5$ là:",
+      "options": [
+        "A. $40$",
+        "B. $-40$",
+        "C. $80$",
+        "D. $-80$"
+      ],
+      "answer": 0,
+      "explanation": "$C_5^2 (-2)^2 = 10 \\cdot 4 = 40$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tổng tất cả các hệ số trong khai triển $(2x - 3)^5$ bằng:",
+      "options": [
+        "A. $-1$",
+        "B. $1$",
+        "C. $-32$",
+        "D. $3125$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1$: $(2 - 3)^5 = (-1)^5 = -1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Một hộp có $6$ bi đỏ và $5$ bi xanh. Chọn ngẫu nhiên $3$ bi.",
+      "statements": [
+        {
+          "text": "a) Tổng số cách chọn là $C_{11}^3 = 165$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số cách chọn $2$ đỏ và $1$ xanh là $C_6^2 \\cdot C_5^1 = 75$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số cách chọn $3$ bi cùng màu là $C_6^3 + C_5^3 = 30$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số cách chọn ít nhất $1$ bi đỏ là $145$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $165 - C_5^3 = 165 - 10 = 155$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Xét khai triển $\\left(2x + \\frac{1}{x}\\right)^4$ ($x \\ne 0$).",
+      "statements": [
+        {
+          "text": "a) Khai triển có $5$ số hạng.",
+          "answer": true
+        },
+        {
+          "text": "b) Hệ số của $x^4$ là $16$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số hạng không chứa $x$ bằng $24$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng các hệ số trong khai triển bằng $16$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $x = 1$: $(2 + 1)^4 = 81 \\ne 16$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{0; 1; 2; 3; 4\\}$, lập được bao nhiêu số tự nhiên chẵn có $2$ chữ số đôi một khác nhau?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Đuôi $0$: $4$ số; đuôi $2, 4$: $2\\cdot 3 = 6$ số $\\Rightarrow 10$ số."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Xếp $4$ bạn nam và $2$ bạn nữ thành hàng ngang sao cho $2$ bạn nữ không đứng cạnh nhau. Có bao nhiêu cách xếp?",
+      "answer": [
+        "480"
+      ],
+      "explanation": "$6! - 5!\\cdot 2! = 720 - 240 = 480$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $A_n^2 - C_n^2 = 21$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$n(n-1) - \\frac{n(n-1)}{2} = 21 \\Leftrightarrow \\frac{n(n-1)}{2} = 21 \\Leftrightarrow n(n-1) = 42 \\Rightarrow n = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 - \\frac{2}{x}\\right)^6$.",
+      "answer": [
+        "240"
+      ],
+      "explanation": "$12 - 3k = 0 \\Rightarrow k = 4 \\Rightarrow C_6^4 (-2)^4 = 15 \\cdot 16 = 240$."
+    }
+  ]
+}

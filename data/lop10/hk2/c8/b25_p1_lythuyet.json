@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Khai triển $(a+b)^4, (a+b)^5$ & Tam giác Pascal",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức khai triển Nhị thức Newton (bậc $4$ và bậc $5$)",
+      "content": "Trong Toán 10 KNTT, trọng tâm là khai triển bậc $n = 4$ và $n = 5$ (và công thức tổng quát với $n$ nhỏ):$$(a + b)^4 = C_4^0 a^4 + C_4^1 a^3 b + C_4^2 a^2 b^2 + C_4^3 a b^3 + C_4^4 b^4$$$$= a^4 + 4a^3 b + 6a^2 b^2 + 4ab^3 + b^4$$$$(a + b)^5 = a^5 + 5a^4 b + 10a^3 b^2 + 10a^2 b^3 + 5ab^4 + b^5$$",
+      "diagram": "<svg viewBox=\"0 0 340 165\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:800;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"165\" fill=\"#ffffff\"/>\n  <text x=\"170\" y=\"16\" text-anchor=\"middle\" fill=\"#1e3a8a\">Tam giác Pascal (Hệ số khai triển (a + b)ⁿ)</text>\n  <!-- Rows n=0..5 -->\n  <text x=\"24\" y=\"38\" fill=\"#64748b\">n=0:</text><text x=\"190\" y=\"38\" text-anchor=\"middle\">1</text>\n  <text x=\"24\" y=\"61\" fill=\"#64748b\">n=1:</text><text x=\"168\" y=\"61\" text-anchor=\"middle\">1</text><text x=\"212\" y=\"61\" text-anchor=\"middle\">1</text>\n  <text x=\"24\" y=\"84\" fill=\"#64748b\">n=2:</text><text x=\"146\" y=\"84\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"84\" text-anchor=\"middle\">2</text><text x=\"234\" y=\"84\" text-anchor=\"middle\">1</text>\n  <text x=\"24\" y=\"107\" fill=\"#64748b\">n=3:</text><text x=\"124\" y=\"107\" text-anchor=\"middle\">1</text><text x=\"168\" y=\"107\" text-anchor=\"middle\">3</text><text x=\"212\" y=\"107\" text-anchor=\"middle\">3</text><text x=\"256\" y=\"107\" text-anchor=\"middle\">1</text>\n  <!-- Highlight n=4 and n=5 -->\n  <rect x=\"76\" y=\"116\" width=\"228\" height=\"20\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"24\" y=\"130\" fill=\"#1d4ed8\">n=4:</text><text x=\"102\" y=\"130\" text-anchor=\"middle\" fill=\"#1d4ed8\">1</text><text x=\"146\" y=\"130\" text-anchor=\"middle\" fill=\"#1d4ed8\">4</text><text x=\"190\" y=\"130\" text-anchor=\"middle\" fill=\"#1d4ed8\">6</text><text x=\"234\" y=\"130\" text-anchor=\"middle\" fill=\"#1d4ed8\">4</text><text x=\"278\" y=\"130\" text-anchor=\"middle\" fill=\"#1d4ed8\">1</text>\n  <rect x=\"58\" y=\"140\" width=\"264\" height=\"21\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#f59e0b\"/>\n  <text x=\"24\" y=\"155\" fill=\"#b45309\">n=5:</text><text x=\"80\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">1</text><text x=\"124\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">5</text><text x=\"168\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">10</text><text x=\"212\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">10</text><text x=\"256\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">5</text><text x=\"300\" y=\"155\" text-anchor=\"middle\" fill=\"#b45309\">1</text>\n</svg>",
+      "diagramCaption": "Tam giác Pascal giúp nhớ ngay bộ hệ số (1-4-6-4-1) cho mũ 4 và (1-5-10-10-5-1) cho mũ 5"
+    },
+    {
+      "heading": "2. Quy luật nhận diện nhanh khai triển $(a + b)^n$",
+      "content": "• Có tất cả <strong>$n + 1$ số hạng</strong>.<br/>• Số mũ của $a$ giảm dần từ $n$ về $0$, số mũ của $b$ tăng dần từ $0$ lên $n$; tổng hai số mũ trong mỗi số hạng luôn bằng $n$.<br/>• Nếu là dấu trừ $(a - b)^n$: dấu các số hạng <strong>đan xen $+, -, +, -, \\dots$</strong>.",
+      "example": "$(x - 1)^4 = x^4 - 4x^3 + 6x^2 - 4x + 1$."
+    }
+  ]
+}

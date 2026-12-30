@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: 3 tuyệt chiêu Buộc khối – Vách ngăn – Bàn tròn",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bỏ túi 3 công thức xử gọn mọi bài xếp hàng",
+      "content": "• <strong>Đứng CẠNH nhau:</strong> Buộc chung $k$ người thành $1$ cục $\\Rightarrow$ xếp $(n - k + 1)! \\cdot k!$.<br/>• <strong>KHÔNG đứng cạnh nhau:</strong> Xếp nhóm kia trước để tạo khe trống (có $m + 1$ khe), rồi thả từng người nhóm này vào khe!<br/>• <strong>Ngồi bàn tròn:</strong> Cố định $1$ người làm mốc $\\Rightarrow (n - 1)!$ cách."
+    }
+  ]
+}

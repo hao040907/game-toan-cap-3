@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Đếm số phần tử biến cố trên xúc xắc & đồng xu",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính số kết quả thuận lợi cho biến cố \"Tổng số chấm ở hai lần gieo <strong>lớn hơn $9$</strong>\".",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Tổng $= 10$: $(4;6),(5;5),(6;4)$ (3); tổng $= 11$: $(5;6),(6;5)$ (2); tổng $= 12$: $(6;6)$ (1). Tổng cộng $6$ kết quả."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo đồng thời $1$ đồng xu và $1$ con xúc xắc. Số phần tử của không gian mẫu $n(\\Omega)$ bằng bao nhiêu?",
+      "answer": [
+        "12"
+      ],
+      "explanation": "$2 \\times 6 = 12$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo $1$ đồng xu cân đối $4$ lần. Tính số kết quả thuận lợi cho biến cố \"Xuất hiện đúng $2$ lần mặt ngửa\".",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Chọn $2$ vị trí trong $4$ lần để ra Ngửa: $C_4^2 = 6$ kết quả."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Rút ngẫu nhiên cùng lúc $2$ lá bài từ bộ bài tây $52$ lá. Số phần tử của không gian mẫu $n(\\Omega)$ bằng bao nhiêu?",
+      "answer": [
+        "1326"
+      ],
+      "explanation": "$C_{52}^2 = \\frac{52 \\cdot 51}{2} = 1326$."
+    }
+  ]
+}

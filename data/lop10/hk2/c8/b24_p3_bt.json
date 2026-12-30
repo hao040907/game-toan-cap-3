@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Tổ hợp Cnk",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Giá trị của $C_8^3$ bằng:",
+      "options": [
+        "A. $56$",
+        "B. $336$",
+        "C. $24$",
+        "D. $28$"
+      ],
+      "answer": 0,
+      "explanation": "$C_8^3 = \\frac{8\\cdot 7\\cdot 6}{6} = 56$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong một hội nghị có $10$ người, mỗi người bắt tay với tất cả những người còn lại đúng $1$ lần. Tổng số cái bắt tay là:",
+      "options": [
+        "A. $45$",
+        "B. $90$",
+        "C. $100$",
+        "D. $20$"
+      ],
+      "answer": 0,
+      "explanation": "Mỗi cặp $2$ người tạo thành $1$ cái bắt tay (không thứ tự) $\\Rightarrow C_{10}^2 = 45$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $10$ điểm trên mặt phẳng trong đó không có $3$ điểm nào thẳng hàng.",
+      "statements": [
+        {
+          "text": "a) Số đoạn thẳng nối $2$ trong $10$ điểm đó là $C_{10}^2 = 45$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số tam giác tạo thành từ $10$ điểm đó là $C_{10}^3 = 120$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số vectơ khác $\\vec{0}$ tạo thành là $C_{10}^2 = 45$.",
+          "answer": false
+        },
+        {
+          "text": "d) Nếu nối $10$ điểm thành đa giác lồi $10$ cạnh thì số đường chéo là $C_{10}^2 - 10 = 35$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Vectơ có thứ tự nên phải là $A_{10}^2 = 90$! d) Công thức đường chéo $C_n^2 - n = 45 - 10 = 35$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Một tổ có $6$ nam và $4$ nữ. Có bao nhiêu cách chọn ra một nhóm $4$ người gồm đúng $2$ nam và $2$ nữ?",
+      "answer": [
+        "90"
+      ],
+      "explanation": "$C_6^2 \\cdot C_4^2 = 15 \\times 6 = 90$ cách."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Phần 2: Quy tắc tính xác suất bằng Biến cố đối",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức biến cố đối",
+      "content": "Với mọi biến cố $A$ và biến cố đối $\\overline{A}$, ta luôn có:$$P(A) = 1 - P(\\overline{A})$$<strong>Khi nào NÊN dùng biến cố đối?</strong> Khi đề bài chứa các từ khóa: <strong>\"ít nhất $1$\"</strong>, <strong>\"không quá\"</strong>, <strong>\"có đủ cả hai loại\"</strong>, <strong>\"không cùng màu\"</strong>.",
+      "example": "Hộp có $6$ bi đỏ và $4$ bi xanh. Lấy ngẫu nhiên $3$ bi. Tính xác suất có <strong>ít nhất $1$ bi đỏ</strong>:<br/>Biến cố đối $\\overline{A}$: \"Không có bi đỏ nào (cả 3 bi đều xanh)\" $\\Rightarrow P(\\overline{A}) = \\frac{C_4^3}{C_{10}^3} = \\frac{4}{120} = \\frac{1}{30}$.<br/>Vậy $P(A) = 1 - \\frac{1}{30} = \\frac{29}{30}$!"
+    }
+  ]
+}

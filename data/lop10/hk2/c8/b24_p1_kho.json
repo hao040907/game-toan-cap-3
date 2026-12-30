@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Kĩ thuật buộc khối, vách ngăn & Xếp bàn tròn",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Xếp $3$ bạn nam và $2$ bạn nữ thành hàng ngang sao cho $2$ bạn nữ <strong>KHÔNG</strong> đứng cạnh nhau. Có bao nhiêu cách xếp?",
+      "answer": [
+        "72"
+      ],
+      "explanation": "Lấy toàn bộ trừ trường hợp $2$ nữ đứng cạnh nhau: $5! - 4!\\cdot 2! = 120 - 48 = 72$ cách (hoặc xếp $3$ nam trước $3!$, chọn $2$ trong $4$ khe cho nữ $A_4^2 \\Rightarrow 6\\cdot 12 = 72$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu cách xếp $5$ người ngồi quanh một <strong>bàn tròn</strong> (các cách xoay trùng nhau tính là $1$)?",
+      "answer": [
+        "24"
+      ],
+      "explanation": "Hoán vị vòng quanh $n$ phần tử là $(n - 1)! = 4! = 24$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Xếp $5$ quyển sách Toán khác nhau và $2$ quyển sách Văn khác nhau lên kệ sao cho $2$ quyển Văn nằm ở <strong>hai đầu kệ</strong>. Có bao nhiêu cách xếp?",
+      "answer": [
+        "240"
+      ],
+      "explanation": "Xếp $2$ quyển Văn vào 2 đầu: $2! = 2$ cách; xếp $5$ quyển Toán ở giữa: $5! = 120$ cách $\\Rightarrow 2 \\times 120 = 240$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $\\frac{P_{n+1}}{P_{n-1}} = 42$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$\\frac{(n+1)!}{(n-1)!} = n(n+1) = 42 = 6 \\times 7 \\Rightarrow n = 6$."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Tìm hệ số trong $\\left(x^2 + \\frac{a}{x}\\right)^n$ & Tổng tổ hợp",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 + \\frac{2}{x}\\right)^6$ (với $x \\ne 0$).",
+      "answer": [
+        "240"
+      ],
+      "explanation": "$T_{k+1} = C_6^k x^{12 - 3k} \\cdot 2^k$. Cho $12 - 3k = 0 \\Rightarrow k = 4 \\Rightarrow C_6^4 \\cdot 2^4 = 15 \\cdot 16 = 240$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm hệ số của $x^4$ trong khai triển $\\left(x^2 - \\frac{1}{x}\\right)^5$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$T_{k+1} = C_5^k x^{10 - 3k} (-1)^k$. Cho $10 - 3k = 4 \\Rightarrow k = 2 \\Rightarrow C_5^2 (-1)^2 = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tổng $S = C_5^0 + 2C_5^1 + 4C_5^2 + 8C_5^3 + 16C_5^4 + 32C_5^5$.",
+      "answer": [
+        "243"
+      ],
+      "explanation": "Đây chính là khai triển $(1 + 2)^5 = 3^5 = 243$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm hệ số của $x^2$ trong khai triển $(x + 1)^4 + (x + 2)^5$.",
+      "answer": [
+        "86"
+      ],
+      "explanation": "Từ $(x+1)^4$: $C_4^2 = 6$. Từ $(x+2)^5$: $C_5^3 \\cdot 2^3 = 10 \\cdot 8 = 80$. Tổng $6 + 80 = 86$."
+    }
+  ]
+}

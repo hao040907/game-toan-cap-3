@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Biến cố đối nâng cao (ít nhất 2, không cùng màu)",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính xác suất để <strong>ít nhất một lần</strong> xuất hiện mặt $6$ chấm (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.31"
+      ],
+      "explanation": "Biến cố đối: không lần nào ra $6$ ($5 \\times 5 = 25$). Vậy $P = 1 - \\frac{25}{36} = \\frac{11}{36} \\approx 0{,}3055... \\approx 0{,}31$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một hộp có $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên $3$ bi. Tính xác suất để $3$ bi lấy ra <strong>không cùng một màu</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.93"
+      ],
+      "explanation": "$n(\\Omega) = C_{12}^3 = 220$. Cùng màu: $C_5^3 + C_4^3 + C_3^3 = 10 + 4 + 1 = 15$. Vậy $P = 1 - \\frac{15}{220} = \\frac{41}{44} \\approx 0{,}9318... \\approx 0{,}93$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một bài thi có $3$ câu trắc nghiệm (mỗi câu $4$ đáp án). Một thí sinh khoanh bừa toàn bộ. Tính xác suất để thí sinh đó làm đúng <strong>ít nhất $1$ câu</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.58"
+      ],
+      "explanation": "Sai hết cả $3$ câu: $\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{64}$. Vậy $P = 1 - \\frac{27}{64} = \\frac{37}{64} = 0{,}578125 \\approx 0{,}58$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một lớp có $6$ học sinh nam và $4$ học sinh nữ. Chọn ngẫu nhiên $4$ bạn. Tính xác suất để trong $4$ bạn được chọn có <strong>cả nam và nữ</strong> (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.92"
+      ],
+      "explanation": "$n(\\Omega) = C_{10}^4 = 210$. Toàn nam hoặc toàn nữ: $C_6^4 + C_4^4 = 15 + 1 = 16$. Vậy $P = 1 - \\frac{16}{210} = \\frac{97}{105} \\approx 0{,}9238... \\approx 0{,}92$."
+    }
+  ]
+}

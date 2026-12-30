@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Không gian mẫu & Biến cố",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần liên tiếp. Số phần tử của không gian mẫu $n(\\Omega)$ bằng:",
+      "options": [
+        "A. $36$",
+        "B. $12$",
+        "C. $18$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "$n(\\Omega) = 6 \\times 6 = 36$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Gieo một đồng xu cân đối $3$ lần liên tiếp. Số phần tử của không gian mẫu $n(\\Omega)$ bằng:",
+      "options": [
+        "A. $8$",
+        "B. $6$",
+        "C. $9$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$n(\\Omega) = 2^3 = 8$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Gieo một con xúc xắc cân đối $1$ lần. Xét biến cố $A$: \"Mặt xuất hiện có số chấm là số chẵn\".",
+      "statements": [
+        {
+          "text": "a) Không gian mẫu $\\Omega = \\{1; 2; 3; 4; 5; 6\\}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập hợp mô tả biến cố $A$ là $\\{2; 4; 6\\}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Biến cố đối $\\overline{A}$ là \"Số chấm xuất hiện là số lẻ\".",
+          "answer": true
+        },
+        {
+          "text": "d) Biến cố \"Số chấm lớn hơn $6$\" là biến cố chắc chắn.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Xúc xắc chỉ có mặt $1..6$ nên số chấm $> 6$ là biến cố KHÔNG THỂ ($\\varnothing$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Gieo một con xúc xắc cân đối $2$ lần. Tính số phần tử $n(A)$ của biến cố $A$: \"Tổng số chấm trong hai lần gieo bằng $7$\".",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$A = \\{(1;6), (2;5), (3;4), (4;3), (5;2), (6;1)\\} \\Rightarrow n(A) = 6$."
+    }
+  ]
+}

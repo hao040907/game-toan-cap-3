@@ -1,0 +1,19 @@
+{
+  "title": "Phần 3: Tổ hợp ($C_n^k$)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa & Công thức Tổ hợp",
+      "content": "Một <strong>tổ hợp chập $k$ của $n$ phần tử</strong> ($0 \\le k \\le n$) là một <strong>tập con gồm $k$ phần tử</strong> lấy ra từ $n$ phần tử đó (<strong>KHÔNG phân biệt thứ tự</strong>!).<br/>Số các tổ hợp chập $k$ của $n$ phần tử là:$$C_n^k = \\frac{A_n^k}{k!} = \\frac{n!}{k!(n - k)!}$$",
+      "example": "Chọn $3$ bạn từ $10$ học sinh để đi trực nhật (vai trò như nhau, không xếp thứ tự): $C_{10}^3 = \\frac{10\\cdot 9\\cdot 8}{6} = 120$ cách.",
+      "casio": "fx-580VN X: Gõ n → SHIFT ÷ (chữ C) → gõ k → =. VD: 10C3 = 120."
+    },
+    {
+      "heading": "2. Hai tính chất quan trọng của $C_n^k$",
+      "content": "• Tính chất đối xứng: $C_n^k = C_n^{n - k}$ (VD $C_{10}^8 = C_{10}^2 = 45$).<br/>• Công thức Pascal: $C_n^k + C_n^{k + 1} = C_{n + 1}^{k + 1}$.",
+      "note": "<strong>Phân biệt nhanh $A_n^k$ và $C_n^k$:</strong> Đổi chỗ $2$ phần tử vừa chọn mà tạo ra kết quả <strong>KHÁC</strong> (lập số, chức vụ, vectơ) $\\rightarrow A_n^k$; đổi chỗ vẫn <strong>NHƯ CŨ</strong> (chọn nhóm, đoạn thẳng, tam giác, bắt tay) $\\rightarrow C_n^k$!"
+    }
+  ]
+}

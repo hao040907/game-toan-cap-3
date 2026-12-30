@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 24 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c8_b24_de1",
+      "title": "Đề số 1 — Hoán vị, Chỉnh hợp & Tổ hợp cơ bản",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c8/b24_de1.json"
+    },
+    {
+      "id": "l10_c8_b24_de2",
+      "title": "Đề số 2 — Xếp hàng, Buộc khối & Bàn tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c8/b24_de2.json"
+    },
+    {
+      "id": "l10_c8_b24_de3",
+      "title": "Đề số 3 — Chọn tổ hợp & Bài toán 'ít nhất 1'",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c8/b24_de3.json"
+    },
+    {
+      "id": "l10_c8_b24_de4",
+      "title": "Đề số 4 — Đếm hình học (Tam giác, Tứ giác, Đường chéo)",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c8/b24_de4.json"
+    },
+    {
+      "id": "l10_c8_b24_de5",
+      "title": "Đề số 5 — Phương trình tìm n & Tổng lực Bài 24",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c8/b24_de5.json"
+    }
+  ]
+}

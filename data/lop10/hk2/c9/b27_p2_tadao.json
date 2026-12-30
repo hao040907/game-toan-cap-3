@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Bảng đối lập nhanh $A \\leftrightarrow \\overline{A}$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bảng dịch nhanh sang Biến cố đối để giảm 80% thời gian tính",
+      "content": "• \"Ít nhất $1$ đỏ\" $\\longleftrightarrow$ \"Toàn không đỏ\".<br/>• \"Có đủ cả nam và nữ\" $\\longleftrightarrow$ \"Toàn nam HOẶC toàn nữ\".<br/>• \"Tích các số là số chẵn\" $\\longleftrightarrow$ \"Tất cả các số đều LẺ\".<br/>• \"Không cùng một màu\" $\\longleftrightarrow$ \"Cả $k$ viên cùng $1$ màu\"."
+    }
+  ]
+}

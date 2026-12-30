@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Phương trình Chỉnh hợp & Xếp chỗ",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ ($n \\ge 3$) thỏa mãn $A_n^3 = 20n$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$n(n-1)(n-2) = 20n \\Leftrightarrow (n-1)(n-2) = 20 = 5 \\times 4 \\Rightarrow n = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có $7$ chiếc ghế xếp thành hàng ngang. Hỏi có bao nhiêu cách xếp $3$ bạn học sinh ngồi vào $3$ trong $7$ chiếc ghế đó?",
+      "answer": [
+        "210"
+      ],
+      "explanation": "Chọn $3$ ghế và xếp $3$ bạn vào (có thứ tự) $\\Rightarrow A_7^3 = 210$ cách."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ thỏa mãn $A_n^2 + 3n = 48$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$n(n - 1) + 3n = 48 \\Leftrightarrow n^2 + 2n - 48 = 0 \\Leftrightarrow (n - 6)(n + 8) = 0 \\Rightarrow n = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ các chữ số $\\{1; 2; 3; 4; 5; 6; 7\\}$, lập được bao nhiêu số tự nhiên có $4$ chữ số khác nhau luôn có mặt chữ số $1$ ở hàng nghìn?",
+      "answer": [
+        "120"
+      ],
+      "explanation": "Cố định $1$ ở đầu, chọn $3$ chữ số còn lại từ $6$ số $\\Rightarrow A_6^3 = 120$ số."
+    }
+  ]
+}
