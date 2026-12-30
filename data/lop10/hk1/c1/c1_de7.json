@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de7",
+  "title": "Chương 1 — Đề số 7 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hình học phẳng, mệnh đề nào sau đây là mệnh đề <strong>SAI</strong>?",
+      "options": [
+        "A. Mọi hình vuông đều là hình chữ nhật.",
+        "B. Mọi hình chữ nhật đều là hình bình hành.",
+        "C. Mọi hình thoi đều là hình vuông.",
+        "D. Mọi tam giác đều đều là tam giác cân."
+      ],
+      "answer": 2,
+      "explanation": "Hình thoi chưa chắc có góc vuông nên không phải mọi hình thoi đều là hình vuông."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Mọi tam giác vuông đều có một góc bằng $90^\\circ$\" là:",
+      "options": [
+        "A. Tồn tại ít nhất một tam giác vuông không có góc nào bằng $90^\\circ$.",
+        "B. Mọi tam giác vuông đều không có góc nào bằng $90^\\circ$.",
+        "C. Tồn tại tam giác không vuông có một góc bằng $90^\\circ$.",
+        "D. Không có tam giác vuông nào có góc bằng $90^\\circ$."
+      ],
+      "answer": 0,
+      "explanation": "Đổi \"Mọi ... đều có ...\" thành \"Tồn tại ít nhất một ... không có ...\"."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Xét $\\triangle ABC$. Phát biểu nào dùng \"điều kiện cần và đủ\" là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\triangle ABC$ có $\\widehat{A} = 60^\\circ$ là điều kiện cần và đủ để $\\triangle ABC$ đều.",
+        "B. $\\triangle ABC$ có hai cạnh bằng nhau và một góc $60^\\circ$ là điều kiện cần và đủ để $\\triangle ABC$ đều.",
+        "C. $\\triangle ABC$ có chu vi bằng $12$ là điều kiện cần và đủ để $\\triangle ABC$ đều cạnh $4$.",
+        "D. $\\triangle ABC$ nhọn là điều kiện cần và đủ để $\\triangle ABC$ đều."
+      ],
+      "answer": 1,
+      "explanation": "Tam giác cân có một góc $60^\\circ$ khi và chỉ khi nó là tam giác đều."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gọi $H_1$ là tập hợp các hình bình hành, $H_2$ là tập hợp các hình chữ nhật, $H_3$ là tập hợp các hình thoi, $H_4$ là tập hợp các hình vuông. Khẳng định nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $H_2 \\cap H_3 = H_4$",
+        "B. $H_2 \\cup H_3 = H_4$",
+        "C. $H_1 \\subset H_2$",
+        "D. $H_2 \\subset H_3$"
+      ],
+      "answer": 0,
+      "explanation": "Tứ giác vừa là hình chữ nhật vừa là hình thoi chính là hình vuông $\\Rightarrow H_2 \\cap H_3 = H_4$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với các tập tứ giác ở câu trên, quan hệ bao hàm nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $H_4 \\subset H_2 \\subset H_1$",
+        "B. $H_1 \\subset H_2 \\subset H_4$",
+        "C. $H_2 \\subset H_4 \\subset H_1$",
+        "D. $H_3 \\subset H_4 \\subset H_1$"
+      ],
+      "answer": 0,
+      "explanation": "Hình vuông $\\subset$ Hình chữ nhật $\\subset$ Hình bình hành."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"Nếu $a, b$ là hai số lẻ thì $a + b$ là số chẵn\". Nhận xét nào đúng?",
+      "options": [
+        "A. $P$ đúng và mệnh đề đảo của $P$ sai.",
+        "B. $P$ đúng và mệnh đề đảo của $P$ đúng.",
+        "C. $P$ sai và mệnh đề đảo của $P$ đúng.",
+        "D. Cả $P$ và mệnh đề đảo đều sai."
+      ],
+      "answer": 0,
+      "explanation": "Tổng 2 số lẻ luôn chẵn ($P$ đúng), nhưng $a+b$ chẵn có thể do $a, b$ cùng chẵn (đảo sai)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong 1 câu lạc bộ có 40 thành viên, mỗi người chơi ít nhất một trong hai môn Cờ vua hoặc Cờ tướng. Có 25 người chơi Cờ vua, 22 người chơi Cờ tướng. Số người chơi cả hai môn là:",
+      "options": [
+        "A. 5",
+        "B. 7",
+        "C. 9",
+        "D. 12"
+      ],
+      "answer": 1,
+      "explanation": "$25 + 22 - 40 = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một đoàn khách gồm 50 người đi tham quan vịnh Hạ Long và Sa Pa. Có 34 người đi Hạ Long, 26 người đi Sa Pa và 15 người đi cả hai nơi. Số người <strong>không</strong> đi nơi nào trong hai nơi trên là:",
+      "options": [
+        "A. 5",
+        "B. 10",
+        "C. 15",
+        "D. 0"
+      ],
+      "answer": 0,
+      "explanation": "Đi ít nhất 1 nơi: $34+26-15=45 \\Rightarrow$ không đi nơi nào: $50-45=5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 - 9 \\le 0$ trên $\\mathbb{R}$ là:",
+      "options": [
+        "A. $(-3; 3)$",
+        "B. $[-3; 3]$",
+        "C. $(-\\infty; -3] \\cup [3; +\\infty)$",
+        "D. $[0; 3]$"
+      ],
+      "answer": 1,
+      "explanation": "$x^2 \\le 9 \\Leftrightarrow -3 \\le x \\le 3 \\Leftrightarrow x \\in [-3; 3]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-2; 6]$ và $B = (1; 9]$. Tập $A \\cap B$ có độ dài bằng:",
+      "options": [
+        "A. 4",
+        "B. 5",
+        "C. 7",
+        "D. 11"
+      ],
+      "answer": 1,
+      "explanation": "$A \\cap B = (1; 6]$, độ dài $6 - 1 = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $E = \\{x \\in \\mathbb{N} \\mid x < 6\\}$ và $A = \\{0; 2; 4\\}$. Phần bù $C_E A$ là:",
+      "options": [
+        "A. $\\{1; 3; 5\\}$",
+        "B. $\\{1; 3; 5; 6\\}$",
+        "C. $\\{1; 3\\}$",
+        "D. $\\{2; 4\\}$"
+      ],
+      "answer": 0,
+      "explanation": "$E = \\{0;1;2;3;4;5\\} \\Rightarrow E \\setminus A = \\{1; 3; 5\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Gọi $T$ là tập các tam giác đều và $C$ là tập các tam giác cân. Tập hợp $T \\cap C$ là:",
+      "options": [
+        "A. $T$",
+        "B. $C$",
+        "C. $\\varnothing$",
+        "D. Tập các tam giác vuông cân"
+      ],
+      "answer": 0,
+      "explanation": "Vì $T \\subset C$ nên $T \\cap C = T$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các mệnh đề hình học sau về đường tròn tâm $O$, bán kính $R$:",
+      "statements": [
+        {
+          "text": "a) Điểm $M$ nằm trên đường tròn $\\Leftrightarrow OM = R$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $M$ nằm trong đường tròn $\\Leftrightarrow OM \\le R$.",
+          "answer": false
+        },
+        {
+          "text": "c) Nếu $AB$ là dây cung đi qua tâm $O$ thì $AB = 2R$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu $AB = 2R$ (với $A, B$ thuộc đường tròn) thì $AB$ là đường kính.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) Điểm nằm bên trong đường tròn phải là $OM < R$ (nếu $OM=R$ thì nằm TRÊN đường tròn)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Khảo sát 100 học sinh khối 10 về 2 ngoại ngữ Anh và Trung: có 68 em học Tiếng Anh, 42 em học Tiếng Trung và 20 em học cả hai.",
+      "statements": [
+        {
+          "text": "a) Có $90$ em học ít nhất một trong hai ngoại ngữ trên.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $10$ em không học ngoại ngữ nào trong hai thứ tiếng trên.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $48$ em chỉ học Tiếng Anh.",
+          "answer": true
+        },
+        {
+          "text": "d) Có $28$ em chỉ học Tiếng Trung.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ học Tiếng Trung là $42 - 20 = 22$ em."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid |x| \\le 4\\}$ và $B = \\{x \\in \\mathbb{R} \\mid x > 1\\}$.",
+      "statements": [
+        {
+          "text": "a) $A = [-4; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cap B = (1; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cup B = [-4; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\setminus B = [-4; 1)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $1 \\notin B$ nên $1$ vẫn thuộc $A \\setminus B = [-4; 1]$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $M = \\{x \\in \\mathbb{N}^* \\mid x \\le 20, x \\text{ là số nguyên tố}\\}$.",
+      "statements": [
+        {
+          "text": "a) $2 \\in M$.",
+          "answer": true
+        },
+        {
+          "text": "b) $1 \\in M$.",
+          "answer": false
+        },
+        {
+          "text": "c) $n(M) = 8$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng hai phần tử lớn nhất của $M$ bằng $36$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$M = \\{2; 3; 5; 7; 11; 13; 17; 19\\}$ gồm $8$ phần tử; hai phần tử lớn nhất là $17 + 19 = 36$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 5, BC = 2$. Biết mệnh đề \"Độ dài đường chéo $AC$ bằng $d$\" đúng. Tính $d$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.39"
+      ],
+      "explanation": "$d = \\sqrt{5^2+2^2} = \\sqrt{29} \\approx 5{,}38516... \\approx 5{,}39$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một lớp có 45 học sinh, 25 bạn đạt học sinh giỏi Toán, 23 bạn đạt học sinh giỏi Văn, 11 bạn đạt giỏi cả hai môn. Hỏi có bao nhiêu bạn <strong>không</strong> đạt giỏi môn nào trong hai môn trên?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Giỏi ít nhất 1 môn: $25+23-11=37 \\Rightarrow 45-37=8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên dương từ $1$ đến $50$ chia hết cho $2$ hoặc chia hết cho $5$?",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$\\lfloor 50/2 \\rfloor + \\lfloor 50/5 \\rfloor - \\lfloor 50/10 \\rfloor = 25 + 10 - 5 = 30$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tam giác đều cạnh bằng $6$. Biết mệnh đề \"Diện tích tam giác đều bằng $S$\" đúng. Tính $S$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "15.6"
+      ],
+      "explanation": "$S = \\frac{6^2\\sqrt{3}}{4} = 9\\sqrt{3} \\approx 15{,}588... \\approx 15{,}6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong một kỳ thi có 32 thí sinh làm đúng câu 1, 28 thí sinh làm đúng câu 2, 16 thí sinh làm đúng cả 2 câu và 4 thí sinh không làm đúng câu nào. Hỏi phòng thi có tổng cộng bao nhiêu thí sinh?",
+      "answer": [
+        "48"
+      ],
+      "explanation": "Làm đúng ít nhất 1 câu: $32+28-16=44$. Tổng số thí sinh: $44 + 4 = 48$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ dữ kiện câu trên (48 thí sinh, 16 thí sinh đúng cả 2 câu), tính tỉ lệ phần trăm (%) thí sinh làm đúng cả 2 câu (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "33.33"
+      ],
+      "explanation": "$\\frac{16}{48}\\times 100 = 33{,}333... \\approx 33{,}33$."
+    }
+  ]
+}

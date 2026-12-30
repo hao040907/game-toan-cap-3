@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Tập số & tập con của ℝ",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{R} \\mid -2 < x \\le 5\\}$ viết dưới dạng kí hiệu khoảng/đoạn là:",
+      "options": [
+        "A. $[-2; 5]$",
+        "B. $(-2; 5)$",
+        "C. $(-2; 5]$",
+        "D. $[-2; 5)$"
+      ],
+      "answer": 2,
+      "explanation": "Tại $-2$ không có dấu bằng (ngoặc tròn), tại $5$ có dấu bằng (ngoặc vuông) $\\Rightarrow (-2; 5]$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây là <strong>SAI</strong>?",
+      "options": [
+        "A. $\\mathbb{N}^* \\subset \\mathbb{N}$",
+        "B. $\\mathbb{Z} \\subset \\mathbb{Q}$",
+        "C. $\\sqrt{5} \\in \\mathbb{Q}$",
+        "D. $\\pi \\in \\mathbb{R}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\sqrt{5}$ là số vô tỉ nên $\\sqrt{5} \\notin \\mathbb{Q}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = [-3; 4)$ và $B = (-3; 4]$. Xét các khẳng định sau:",
+      "statements": [
+        {
+          "text": "a) $-3 \\in A$ nhưng $-3 \\notin B$.",
+          "answer": true
+        },
+        {
+          "text": "b) $4 \\in B$ nhưng $4 \\notin A$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A = B$.",
+          "answer": false
+        },
+        {
+          "text": "d) Tập $A$ chứa đúng $7$ số nguyên.",
+          "answer": true
+        }
+      ],
+      "explanation": "Các số nguyên trong $[-3; 4)$ là $-3, -2, -1, 0, 1, 2, 3$ (gồm $7$ số)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tập hợp $M = \\{x \\in \\mathbb{R} \\mid 2x - 1 \\ge 5\\}$ có dạng $[a; +\\infty)$. Tìm giá trị của $a$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$2x - 1 \\ge 5 \\Leftrightarrow 2x \\ge 6 \\Leftrightarrow x \\ge 3 \\Rightarrow M = [3; +\\infty)$, vậy $a = 3$."
+    }
+  ]
+}

@@ -472,11 +472,19 @@ function formatRemainingTime(endMs) {
   return `Còn ${d} ngày ${pad(h)}:${pad(m)}:${pad(s)}`;
 }
 
-function getNextPullRatePercent(currentPity) {
+// Tỷ lệ ẩn (không lộ cho người chơi):
+// - 20 lượt đầu (1..20): giảm dần đều từ 10% xuống 1%
+// - Lượt 21..70: 1%
+// - 10 lượt cuối (71..79): 10%
+// - Lượt 80: 100% chắc chắn ra Skin
+function getSecretPullChance(currentPity) {
   const nextPull = currentPity + 1;
-  if (nextPull >= GACHA_PITY_MAX) return 100;
-  if (nextPull <= 10 || nextPull >= 71) return 10;
-  return 1;
+  if (nextPull >= GACHA_PITY_MAX) return 1.0;
+  if (nextPull <= 20) {
+    return 0.10 - ((nextPull - 1) / 19) * 0.09;
+  }
+  if (nextPull >= 71) return 0.10;
+  return 0.01;
 }
 
 function renderShopTab() {
@@ -526,7 +534,6 @@ function renderShopTab() {
 
   if (state.shopTab === "gacha") {
     const active = isChristmasBannerActive();
-    const rateNow = getNextPullRatePercent(p.gachaPity);
     const ownedXmas = p.ownedSkins.includes("christmas");
     const pityPct = Math.min(100, (p.gachaPity / GACHA_PITY_MAX) * 100);
 
@@ -563,7 +570,7 @@ function renderShopTab() {
         </div>
         <div class="pity-bar"><div class="pity-fill" style="width:${pityPct}%"></div></div>
         <div class="pity-rate-hint">
-          Lượt quay kế tiếp (#${p.gachaPity + 1}): Tỷ lệ ra skin hiện tại là <strong>${rateNow}%</strong>
+          Tỷ lệ cơ bản: <strong>1%</strong> • Tối đa <strong>80 lượt</strong> chắc chắn sở hữu Skin ✨
         </div>
       </div>
 
@@ -579,12 +586,11 @@ function renderShopTab() {
       </div>
 
       <div class="rate-table-box">
-        <strong>📜 Luật Vòng Quay (Pity 80):</strong><br/>
-        • <strong>10 lượt đầu (1–10)</strong> & <strong>10 lượt cuối (71–79)</strong>: tỷ lệ ra skin <strong>10%</strong>.<br/>
-        • <strong>Lượt 11–70</strong>: tỷ lệ ra skin <strong>1%</strong>.<br/>
-        • <strong>Lượt 80</strong>: chắc chắn <strong>100%</strong> ra skin (sau khi ra skin, Pity về 0).<br/>
-        • <strong>Cơ chế 50/50</strong>: 50% ra Skin Giáng Sinh / 50% ra 1 trong 5 Skin lệch chưa sở hữu (nếu trùng hoặc đã full 5 skin lệch → nhận <strong>40 ✨ Bụi ánh sáng</strong>).<br/>
-        • Mỗi lượt không ra skin nhận ngay <strong>+1 ✨ Bụi ánh sáng</strong>.
+        <strong>📜 Thể Lệ Vòng Quay:</strong><br/>
+        • <strong>Tỷ lệ ra Skin:</strong> <strong>1%</strong> mỗi lượt quay.<br/>
+        • <strong>Bảo hiểm Pity:</strong> Trong <strong>80 lượt</strong> chắc chắn sở hữu 1 trang phục (sau khi ra Skin, mốc bảo hiểm đặt lại về 0).<br/>
+        • <strong>Cơ chế 50/50:</strong> 50% ra Skin Giáng Sinh / 50% ra 1 trong 5 Skin lệch chưa sở hữu (nếu trùng hoặc đã full 5 skin lệch → nhận <strong>40 ✨ Bụi ánh sáng</strong>).<br/>
+        • Mỗi lượt không ra Skin nhận ngay <strong>+1 ✨ Bụi ánh sáng</strong>.
       </div>
     `;
 
@@ -714,9 +720,7 @@ async function performGachaPull(count) {
 
   for (let i = 0; i < count; i++) {
     const nextPull = p.gachaPity + 1;
-    let chance = 0.01;
-    if (nextPull >= GACHA_PITY_MAX) chance = 1.0;
-    else if (nextPull <= 10 || nextPull >= 71) chance = 0.1;
+    const chance = getSecretPullChance(p.gachaPity);
 
     const hitSkin = Math.random() < chance;
     if (hitSkin) {
@@ -942,7 +946,7 @@ function renderWardrobe() {
 // ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=3`);
+    const res = await fetch(`data/map_${grade}.json?v=4`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -1257,7 +1261,7 @@ function saveCurrentNode(nodeId) {
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=3`);
+    const res = await fetch(`${node.file}?v=4`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -1278,58 +1282,135 @@ async function openContentFile(node) {
   }
 }
 
-// ===== LÝ THUYẾT (20 COIN LẦN ĐẦU) & TÀ ĐẠO (0 COIN) =====
-function renderTheoryView(node, data) {
-  const body = $("content-body");
-  const isTadao = data.mode === "tadao";
-  const alreadyDone = isCompleted(node.id);
-  const coinReward = isTadao ? 0 : alreadyDone ? 0 : data.rewardCoin ?? 20;
-  const xpReward = alreadyDone ? 5 : data.rewardXp ?? (isTadao ? 25 : 20);
-
-  body.innerHTML = (data.sections || [])
-    .map(
-      (sec) => `
-      <div class="${isTadao ? "tadao-card" : "theory-card"}">
-        <h3 style="margin-bottom:6px;font-size:15px;">${sec.heading}</h3>
-        <div>${sec.content}</div>
-        ${sec.table ? sec.table : ""}
-        ${sec.example ? `<div class="example-box"><strong>Ví dụ:</strong> ${sec.example}</div>` : ""}
-        ${sec.note ? `<div class="note-box">💡 <strong>Lưu ý:</strong> ${sec.note}</div>` : ""}
-        ${sec.casio ? `<div class="casio-box">🧮 <strong>Casio:</strong> ${sec.casio}</div>` : ""}
-      </div>`
-    )
-    .join("");
-
-  renderMath(body);
-
-  const rewardText =
-    coinReward > 0
-      ? `Đã hiểu xong! (+${xpReward} XP, +${coinReward} 🪙)`
-      : isTadao
-      ? `Đã nắm bí kíp! (+${xpReward} XP • Tà đạo không cộng Coin)`
-      : `Ôn lại xong! (+${xpReward} XP • Đã nhận Coin lần đầu)`;
-
-  $("content-footer").innerHTML = `<button id="btn-finish-theory" class="btn-green full-width">${rewardText}</button>`;
-  $("btn-finish-theory").onclick = async () => {
-    await completeLessonOrTadao(node.id, xpReward, coinReward);
-    $("modal-content").classList.add("hidden");
-  };
+// ===== LÝ THUYẾT (TỪNG PHẦN KHI HỌC MỚI • TOÀN BỘ KHI ÔN LẠI) & TÀ ĐẠO (0 COIN) =====
+function buildSectionCardHtml(sec, isTadao) {
+  return `
+    <div class="${isTadao ? "tadao-card" : "theory-card"}">
+      <h3 style="margin-bottom:6px;font-size:15.5px;">${sec.heading}</h3>
+      <div>${sec.content}</div>
+      ${sec.table ? sec.table : ""}
+      ${
+        sec.diagram
+          ? `<div class="diagram-box">${sec.diagram}${
+              sec.diagramCaption ? `<div class="diagram-caption">${sec.diagramCaption}</div>` : ""
+            }</div>`
+          : ""
+      }
+      ${sec.example ? `<div class="example-box"><strong>Ví dụ:</strong> ${sec.example}</div>` : ""}
+      ${sec.note ? `<div class="note-box">💡 <strong>Lưu ý:</strong> ${sec.note}</div>` : ""}
+      ${sec.casio ? `<div class="casio-box">🧮 <strong>Casio:</strong> ${sec.casio}</div>` : ""}
+    </div>`;
 }
 
-async function completeLessonOrTadao(nodeId, baseXp, addCoin) {
+function renderTheoryView(node, data) {
+  const body = $("content-body");
+  const footer = $("content-footer");
+  const isTadao = data.mode === "tadao";
+  const alreadyDone = isCompleted(node.id);
+  const sections = data.sections || [];
+  const coinReward = isTadao ? 0 : alreadyDone ? 0 : data.rewardCoin ?? 20;
+  const xpReward = alreadyDone ? 5 : data.rewardXp ?? (isTadao ? 25 : 20);
+  const qualifiesForStreak = !isTadao && !alreadyDone; // Chỉ bài học lý thuyết MỚI mới tăng chuỗi
+
+  // Nếu đã học xong trước đó -> hiển thị toàn bộ hàng loạt để ôn nhanh
+  if (alreadyDone || sections.length <= 1) {
+    body.innerHTML =
+      (alreadyDone
+        ? `<div class="replay-banner">✓ Bạn đã học xong bài này — đang hiển thị toàn bộ để tra cứu nhanh.</div>`
+        : "") + sections.map((sec) => buildSectionCardHtml(sec, isTadao)).join("");
+    renderMath(body);
+
+    const rewardText =
+      coinReward > 0
+        ? `Hoàn thành bài học! (+${xpReward} XP, +${coinReward} 🪙${qualifiesForStreak ? ", 🔥 Chuỗi" : ""})`
+        : isTadao
+        ? `Đã nắm bí kíp! (+${xpReward} XP • Tà đạo không cộng Coin)`
+        : `Ôn lại xong! (+${xpReward} XP)`;
+
+    footer.innerHTML = `<button id="btn-finish-theory" class="btn-green full-width">${rewardText}</button>`;
+    $("btn-finish-theory").onclick = async () => {
+      await completeLessonOrTadao(node.id, xpReward, coinReward, qualifiesForStreak);
+      $("modal-content").classList.add("hidden");
+    };
+    return;
+  }
+
+  // Chưa học xong -> học từng phần một, bấm Next qua phần tiếp theo
+  let stepIdx = 0;
+
+  function renderStep() {
+    const sec = sections[stepIdx];
+    const pct = Math.round(((stepIdx + 1) / sections.length) * 100);
+    body.innerHTML = `
+      <div class="theory-step-header">
+        <span>${isTadao ? "⚡ Bí kíp" : "📖 Phần kiến thức"} ${stepIdx + 1} / ${sections.length}</span>
+        <span>${pct}%</span>
+      </div>
+      <div class="theory-step-bar"><div class="theory-step-fill" style="width:${pct}%"></div></div>
+      ${buildSectionCardHtml(sec, isTadao)}
+    `;
+    body.scrollTop = 0;
+    renderMath(body);
+
+    const isLast = stepIdx === sections.length - 1;
+    const nextLabel = isLast
+      ? coinReward > 0
+        ? `Hoàn thành! (+${xpReward} XP, +${coinReward} 🪙)`
+        : `Đã nắm xong! (+${xpReward} XP)`
+      : `Tiếp theo (${stepIdx + 2}/${sections.length}) →`;
+
+    footer.innerHTML = `
+      <div class="theory-step-footer">
+        <button id="btn-step-prev" class="btn-outline" ${stepIdx === 0 ? "disabled" : ""}>← Trước</button>
+        <button id="btn-step-next" class="${isLast ? "btn-green" : "btn-primary"}" style="margin-top:0">${nextLabel}</button>
+      </div>
+    `;
+
+    $("btn-step-prev").onclick = () => {
+      if (stepIdx > 0) {
+        audio.playClick();
+        stepIdx--;
+        renderStep();
+      }
+    };
+    $("btn-step-next").onclick = async () => {
+      if (!isLast) {
+        audio.playClick();
+        stepIdx++;
+        renderStep();
+      } else {
+        await completeLessonOrTadao(node.id, xpReward, coinReward, qualifiesForStreak);
+        $("modal-content").classList.add("hidden");
+      }
+    };
+  }
+
+  renderStep();
+}
+
+async function completeLessonOrTadao(nodeId, baseXp, addCoin, qualifiesForStreak) {
   audio.playWin();
   const p = state.profile;
   if (!isCompleted(nodeId)) p.completedNodes = [...p.completedNodes, nodeId];
 
   const { finalXp, usedBuff } = applyXpWithBuff(p, baseXp);
   p.coin = round2(p.coin + addCoin);
-  const shieldMsg = applyStudyStreak(p);
+
+  let shieldMsg = null;
+  let streakAdded = false;
+  if (qualifiesForStreak) {
+    const prevDate = p.lastStudyDate;
+    shieldMsg = applyStudyStreak(p);
+    streakAdded = prevDate !== todayStr();
+  }
 
   renderHUD();
   renderMap();
   showToast(
     shieldMsg ||
-      `+${finalXp} XP${usedBuff ? " (x2!)" : ""}${addCoin > 0 ? ` • +${formatCoin(addCoin)} 🪙` : ""}`
+      `+${finalXp} XP${usedBuff ? " (x2!)" : ""}${addCoin > 0 ? ` • +${formatCoin(addCoin)} 🪙` : ""}${
+        streakAdded ? ` • 🔥 Chuỗi ${p.streak} ngày!` : ""
+      }`
   );
 
   await syncProfileToFirebase({
@@ -1600,7 +1681,7 @@ function startQuizView(node, data) {
     body.innerHTML = `
       <div class="center-box" style="padding:24px 10px;text-align:center;">
         <div style="font-size:52px;">${passed ? "🎉" : "💪"}</div>
-        <h2>${passed ? "Vượt màn thành công!" : "Chưa đạt 60% để mở chặng tiếp"}</h2>
+        <h2>${passed ? "Hoàn thành trọn bộ!" : "Chưa đạt 60% để hoàn thành"}</h2>
         <p style="font-size:18px;font-weight:800;color:#2563eb;">Đúng ${score} / ${questions.length} câu</p>
         <div class="note-box" style="width:100%;text-align:center;">
           <strong>Thưởng lượt này:</strong>
@@ -1654,6 +1735,7 @@ function renderExamPackMenu(node, packData) {
       • <strong>Quy đổi Coin:</strong> ${
         isChapter ? "1 điểm = 20 🪙 (VD: 5,25 đ = 105 🪙)" : "1 điểm = 10 🪙 (VD: 5,25 đ = 52,5 🪙)"
       }. Câu đã đúng & nhận Coin rồi sẽ không cộng lại khi làm lại!<br/>
+      • <strong>Chuỗi ngày học:</strong> Làm đạt <strong>trên 5,0 điểm</strong> sẽ được tính tăng 🔥 Chuỗi.<br/>
       <strong>Tiến độ:</strong> ${passedCount} / ${exams.length} đề đạt (≥ 6,0 điểm)
     </div>
   `;
@@ -1686,7 +1768,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=3`);
+        const res = await fetch(`${exMeta.file}?v=4`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);
@@ -1968,7 +2050,7 @@ function startExam343View(packNode, examData, packData) {
     footer.innerHTML = `
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
         <button id="btn-review-detail" class="btn-primary" style="margin-top:0">Xem giải chi tiết</button>
-        <button id="btn-back-pack" class="btn-green">${packData ? "Danh sách 5 đề" : "Hoàn tất"}</button>
+        <button id="btn-back-pack" class="btn-green">${packData ? `Danh sách ${(packData.exams || []).length} đề` : "Hoàn tất"}</button>
       </div>
     `;
 
@@ -2017,7 +2099,11 @@ async function saveExamOutcome(packNode, examData, result) {
   }
 
   p.coin = round2(p.coin + addedCoin);
-  const shieldMsg = applyStudyStreak(p);
+  const qualifiesExamStreak = result.total > 5.0;
+  let shieldMsg = null;
+  if (qualifiesExamStreak) {
+    shieldMsg = applyStudyStreak(p);
+  }
 
   if (passed) audio.playWin();
   else audio.playWrong();

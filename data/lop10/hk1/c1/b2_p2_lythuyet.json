@@ -1,0 +1,23 @@
+{
+  "title": "Phần 2: Tập con và hai tập hợp bằng nhau",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Khái niệm tập con ($A \\subset B$)",
+      "content": "Tập $A$ là <strong>tập con</strong> của tập $B$ (kí hiệu $A \\subset B$) nếu mọi phần tử của $A$ đều là phần tử của $B$: $$A \\subset B \\Leftrightarrow (\\forall x, x \\in A \\Rightarrow x \\in B)$$",
+      "note": "Quy ước quan trọng: Tập rỗng $\\varnothing$ là tập con của <strong>mọi</strong> tập hợp ($\\varnothing \\subset A$); mọi tập hợp đều là tập con của chính nó ($A \\subset A$)."
+    },
+    {
+      "heading": "2. Công thức đếm số tập con",
+      "content": "Nếu tập hợp hữu hạn $A$ có $k$ phần tử ($n(A) = k$) thì:<br/>• Tổng số tập con của $A$ là <strong>$2^k$</strong>.<br/>• Số tập con khác rỗng của $A$ là $2^k - 1$.",
+      "example": "Tập $A = \\{1; 2; 3\\}$ có $3$ phần tử nên có tất cả $2^3 = 8$ tập con: $\\varnothing, \\{1\\}, \\{2\\}, \\{3\\}, \\{1;2\\}, \\{1;3\\}, \\{2;3\\}, \\{1;2;3\\}$."
+    },
+    {
+      "heading": "3. Hai tập hợp bằng nhau ($A = B$)",
+      "content": "Hai tập hợp $A$ và $B$ gọi là <strong>bằng nhau</strong> (kí hiệu $A = B$) nếu $A \\subset B$ và $B \\subset A$ (chúng có đúng cùng các phần tử).",
+      "example": "$A = \\{1; 2; 3\\}$ và $B = \\{x \\in \\mathbb{N}^* \\mid x \\le 3\\}$ thì $A = B$."
+    }
+  ]
+}

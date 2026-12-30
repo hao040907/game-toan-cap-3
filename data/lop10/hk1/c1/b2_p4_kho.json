@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 4: Tham số phép toán tập hợp & Ven",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho hai tập hợp $A = (-\\infty; m)$ và $B = [3; +\\infty)$. Điều kiện của $m$ để $A \\cap B = \\varnothing$ là:",
+      "options": [
+        "A. $m < 3$",
+        "B. $m \\le 3$",
+        "C. $m > 3$",
+        "D. $m \\ge 3$"
+      ],
+      "answer": 1,
+      "explanation": "Khi $m = 3$: $(-\\infty; 3) \\cap [3; +\\infty) = \\varnothing$ (vẫn rỗng vì $3 \\notin A$). Do đó $m \\le 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 3]$ và $B = [1; 6]$. Có bao nhiêu số nguyên $m$ để $A \\cap B \\ne \\varnothing$?",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$A \\cap B = \\varnothing \\Leftrightarrow m + 3 < 1$ hoặc $m > 6 \\Leftrightarrow m < -2$ hoặc $m > 6$. Lấy phủ định: $-2 \\le m \\le 6$. Số nguyên: $6 - (-2) + 1 = 9$ giá trị."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Lớp 10B có 45 học sinh. Mỗi bạn đăng kí ít nhất 1 trong 2 câu lạc bộ Toán và Tin. Biết có 28 bạn đăng kí Toán và 25 bạn đăng kí Tin. Hỏi có bao nhiêu bạn đăng kí <strong>đúng một</strong> câu lạc bộ?",
+      "answer": [
+        "37"
+      ],
+      "explanation": "Số bạn đăng kí cả hai CLB là $28 + 25 - 45 = 8$. Vậy số bạn đăng kí đúng 1 CLB là $45 - 8 = 37$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-3; 5]$ và $B = [1; 8)$. Tập hợp $(A \\cup B) \\setminus (A \\cap B)$ chứa bao nhiêu <strong>số nguyên</strong>?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\cup B = (-3; 8)$, $A \\cap B = [1; 5]$. Hiệu là $(-3; 1) \\cup (5; 8)$, chứa các số nguyên $\\{-2; -1; 0; 6; 7\\}$ gồm đúng $5$ số nguyên."
+    }
+  ]
+}

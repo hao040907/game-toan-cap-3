@@ -1,0 +1,18 @@
+{
+  "title": "Tà đạo Phần 2: Công thức nhanh $2^k$ & $C_n^k$ Casio",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức \"Đóng đinh phần tử\"",
+      "content": "Khi gặp bài \"Có bao nhiêu tập $X$ thỏa $A \\subset X \\subset B$?\" (với $A \\subset B$):<br/>Chỉ cần lấy số phần tử còn dư $r = n(B) - n(A)$, đáp án ngay lập tức là <strong>$2^r$</strong>! Không cần liệt kê!",
+      "example": "$n(A) = 2, n(B) = 6 \\Rightarrow$ có $2^{6-2} = 16$ tập $X$."
+    },
+    {
+      "heading": "⚡ Đếm tập con có đúng $k$ phần tử bằng Casio",
+      "content": "Số tập con gồm đúng $k$ phần tử của tập $n$ phần tử chính là tổ hợp $C_n^k$.",
+      "casio": "fx-580VN X: Nhập n → SHIFT ÷ (hiện chữ C) → Nhập k → Bấm =. VD: 5 C 2 = 10."
+    }
+  ]
+}

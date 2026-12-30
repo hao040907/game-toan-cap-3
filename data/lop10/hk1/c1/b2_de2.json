@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_b2_de2",
+  "title": "Bài 2 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{R} \\mid x > -3\\}$ viết bằng kí hiệu khoảng là:",
+      "options": [
+        "A. $[-3; +\\infty)$",
+        "B. $(-3; +\\infty)$",
+        "C. $(-\\infty; -3)$",
+        "D. $(-\\infty; -3]$"
+      ],
+      "answer": 1,
+      "explanation": "Dấu $>$ dùng ngoặc tròn $\\Rightarrow (-3; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $B = \\{x \\in \\mathbb{N} \\mid x^2 < 10\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 7",
+        "D. 6"
+      ],
+      "answer": 1,
+      "explanation": "$x \\in \\{0; 1; 2; 3\\}$, có $4$ phần tử."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = \\{1; 2\\}$ và $B = \\{1; 2; 3; 4\\}$. Số tập hợp $X$ thỏa $A \\subset X \\subset B$ là:",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 6"
+      ],
+      "answer": 2,
+      "explanation": "$2^{4-2} = 4$ tập: $\\{1;2\\}, \\{1;2;3\\}, \\{1;2;4\\}, \\{1;2;3;4\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số tập con gồm đúng $2$ phần tử của tập $E = \\{a; b; c; d; e\\}$ là:",
+      "options": [
+        "A. 10",
+        "B. 20",
+        "C. 15",
+        "D. 25"
+      ],
+      "answer": 0,
+      "explanation": "$C_5^2 = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp nào sau đây bằng tập $M = \\{0; 1\\}$?",
+      "options": [
+        "A. $\\{x \\in \\mathbb{R} \\mid x^2 - x = 0\\}$",
+        "B. $\\{x \\in \\mathbb{N}^* \\mid x^2 - x = 0\\}$",
+        "C. $\\{x \\in \\mathbb{R} \\mid x^2 - 1 = 0\\}$",
+        "D. $[0; 1]$"
+      ],
+      "answer": 0,
+      "explanation": "$x^2 - x = 0 \\Leftrightarrow x = 0$ hoặc $x = 1$. B loại số $0$, C ra $\\pm 1$, D có vô số số thực."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $C_{\\mathbb{R}} (-1; 4]$ là:",
+      "options": [
+        "A. $(-\\infty; -1] \\cup (4; +\\infty)$",
+        "B. $(-\\infty; -1) \\cup [4; +\\infty)$",
+        "C. $(-\\infty; -1] \\cup [4; +\\infty)$",
+        "D. $(-\\infty; -1) \\cup (4; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi ngoặc ở hai đầu biên: $(-1$ thành $-1]$ và $4]$ thành $(4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 0]$ và $B = [0; +\\infty)$. Khi đó $A \\cap B$ là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\{0\\}$",
+        "C. $\\mathbb{R}$",
+        "D. $(0; +\\infty)$"
+      ],
+      "answer": 1,
+      "explanation": "Cả hai tập đều lấy điểm $0$ nên giao chỉ có đúng 1 phần tử $\\{0\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 0)$ và $B = (0; +\\infty)$. Khi đó $A \\cup B$ là:",
+      "options": [
+        "A. $\\mathbb{R}$",
+        "B. $\\mathbb{R} \\setminus \\{0\\}$",
+        "C. $\\varnothing$",
+        "D. $\\{0\\}$"
+      ],
+      "answer": 1,
+      "explanation": "Cả hai tập đều không lấy $0$, nên hợp là $\\mathbb{R} \\setminus \\{0\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp nào sau đây là con của tập $\\mathbb{Q}$?",
+      "options": [
+        "A. $\\{\\sqrt{2}; 1\\}$",
+        "B. $\\{-3; 0; \\frac{2}{5}; 1{,}25\\}$",
+        "C. $\\{\\pi; 3\\}$",
+        "D. $[0; 1]$"
+      ],
+      "answer": 1,
+      "explanation": "Mọi số nguyên, phân số và số thập phân hữu hạn đều thuộc $\\mathbb{Q}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-5; 1)$ và $B = (-2; 4]$. Tập $A \\setminus B$ là:",
+      "options": [
+        "A. $[-5; -2]$",
+        "B. $[-5; -2)$",
+        "C. $(-2; 1)$",
+        "D. $[1; 4]$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $-2 \\notin B$ nên $-2$ vẫn còn lại trong $A \\setminus B \\Rightarrow [-5; -2]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của $m$ để $[m; +\\infty) \\subset [-1; +\\infty)$ là:",
+      "options": [
+        "A. $m > -1$",
+        "B. $m \\ge -1$",
+        "C. $m < -1$",
+        "D. $m \\le -1$"
+      ],
+      "answer": 1,
+      "explanation": "Tại $m = -1$ hai tập bằng nhau nên vẫn là tập con $\\Rightarrow m \\ge -1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $A = \\{x \\in \\mathbb{Z} \\mid |x| < 3\\}$. Tổng tất cả các phần tử của $A$ bằng:",
+      "options": [
+        "A. 0",
+        "B. 3",
+        "C. 6",
+        "D. -3"
+      ],
+      "answer": 0,
+      "explanation": "$A = \\{-2; -1; 0; 1; 2\\}$, tổng đối xứng bằng $0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{Z} \\mid (x^2 - 9)(2x^2 - 5x + 2) = 0\\}$.",
+      "statements": [
+        {
+          "text": "a) Phương trình có $4$ nghiệm thực phân biệt.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập $A$ có $4$ phần tử.",
+          "answer": false
+        },
+        {
+          "text": "c) $A = \\{-3; 2; 3\\}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập $A$ có $8$ tập con.",
+          "answer": true
+        }
+      ],
+      "explanation": "Nghiệm là $\\pm 3; 2; \\frac{1}{2}$. Vì $x \\in \\mathbb{Z}$ nên loại $\\frac{1}{2}$, còn $3$ phần tử $\\Rightarrow 2^3 = 8$ tập con."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho các tập hợp số thực $A = (-4; 3]$ và $B = (-1; 7)$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = (-1; 3]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = (-4; 7)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cap \\mathbb{Z}$ có $7$ phần tử.",
+          "answer": true
+        },
+        {
+          "text": "d) $B \\setminus A = [3; 7)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $\\{-3;-2;-1;0;1;2;3\\}$ gồm $7$ số (Đ). d) $3 \\in A$ nên $B \\setminus A = (3; 7)$ (S)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = \\{1; 2; 3; 4; 5\\}$ và $B = \\{1; 3; 5\\}$.",
+      "statements": [
+        {
+          "text": "a) $B \\subset A$.",
+          "answer": true
+        },
+        {
+          "text": "b) $C_A B = \\{2; 4\\}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $4$ tập hợp $X$ thỏa mãn $B \\subset X \\subset A$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\cup B = B$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $B \\subset A$ nên $A \\cup B = A$ và $A \\cap B = B$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai khi chuyển bất phương trình sang tập con của $\\mathbb{R}$:",
+      "statements": [
+        {
+          "text": "a) $\\{x \\in \\mathbb{R} \\mid |x| \\le 2\\} = [-2; 2]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\{x \\in \\mathbb{R} \\mid |x| > 3\\} = (-\\infty; -3) \\cup (3; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\{x \\in \\mathbb{R} \\mid x^2 \\ge 4\\} = [2; +\\infty)$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\{x \\in \\mathbb{R} \\mid (x-1)^2 > 0\\} = \\mathbb{R} \\setminus \\{1\\}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Thiếu nhánh âm $(-\\infty; -2]$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; 2; 3; 4; 5; 6\\}$. Có bao nhiêu tập con của $A$ có chứa số $2$ và không chứa số $6$?",
+      "answer": [
+        "16"
+      ],
+      "explanation": "Cố định lấy $2$, bỏ $6$; còn $4$ phần tử tự do $\\Rightarrow 2^4 = 16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid x^2 - 7 = 0\\}$ và $B = [-\\sqrt{7}; 5]$. Hiệu giữa đầu mút lớn và đầu mút nhỏ của $B$ là $5 + \\sqrt{7}$. Tính giá trị đó (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "7.6"
+      ],
+      "explanation": "$5 + \\sqrt{7} \\approx 5 + 2{,}64575 = 7{,}64575... \\approx 7{,}6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tập hợp $A = [-2{,}4; 5{,}8)$ chứa bao nhiêu <strong>số nguyên</strong>?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Các số nguyên là $-2, -1, 0, 1, 2, 3, 4, 5$, gồm $8$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tập $A = [m; m + 3]$ và $B = [-2; 6]$. Có bao nhiêu số nguyên $m$ để $A \\subset B$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$m \\ge -2$ và $m+3 \\le 6 \\Leftrightarrow -2 \\le m \\le 3 \\Rightarrow m \\in \\{-2;-1;0;1;2;3\\}$, gồm $6$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (\\frac{1}{7}; 2)$. Độ dài khoảng $A$ là $2 - \\frac{1}{7}$. Tính độ dài đó (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "1.86"
+      ],
+      "explanation": "$\\frac{13}{7} \\approx 1{,}85714...$ Làm tròn đến hàng phần trăm là $1{,}86$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{Z} \\mid \\frac{8}{x + 1} \\in \\mathbb{Z}\\}$. Hỏi tập $A$ có bao nhiêu phần tử?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Các ước nguyên của $8$ là $\\pm 1, \\pm 2, \\pm 4, \\pm 8$ ($8$ ước) $\\Rightarrow 8$ giá trị nguyên của $x$."
+    }
+  ]
+}

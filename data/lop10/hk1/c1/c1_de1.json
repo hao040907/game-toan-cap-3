@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de1",
+  "title": "Chương 1 — Đề số 1 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phát biểu nào sau đây là một mệnh đề toán học <strong>SAI</strong>?",
+      "options": [
+        "A. $2^4 = 16$",
+        "B. $x + 5 = 9$",
+        "C. Số $27$ là số nguyên tố.",
+        "D. $\\sqrt{25} = 5$"
+      ],
+      "answer": 2,
+      "explanation": "$27 = 3^3$ là hợp số nên C là mệnh đề sai (B là mệnh đề chứa biến)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 + 3 > 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 + 3 < 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 + 3 \\le 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 + 3 \\le 0$",
+        "D. $\\exists x \\in \\mathbb{R}, x^2 + 3 = 0$"
+      ],
+      "answer": 1,
+      "explanation": "Đổi $\\forall \\to \\exists$ và $> \\to \\le$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho định lí \"Nếu $a$ chia hết cho $15$ thì $a$ chia hết cho $5$\". Khẳng định nào đúng?",
+      "options": [
+        "A. \"$a \\vdots 5$\" là điều kiện đủ để $a \\vdots 15$.",
+        "B. \"$a \\vdots 15$\" là điều kiện cần để $a \\vdots 5$.",
+        "C. \"$a \\vdots 15$\" là điều kiện đủ để $a \\vdots 5$.",
+        "D. \"$a \\vdots 15$\" là điều kiện cần và đủ để $a \\vdots 5$."
+      ],
+      "answer": 2,
+      "explanation": "Đứng trước mũi tên ($a \\vdots 15$) là điều kiện đủ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P$: \"$3 > 7$\" và $Q$: \"$1 + 2 = 4$\". Tính đúng – sai của $P \\Rightarrow Q$ là:",
+      "options": [
+        "A. Đúng",
+        "B. Sai",
+        "C. Không xác định",
+        "D. Vừa đúng vừa sai"
+      ],
+      "answer": 0,
+      "explanation": "$P$ sai, $Q$ sai nên $P \\Rightarrow Q$ ĐÚNG."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 > 1$",
+        "B. $\\exists x \\in \\mathbb{Z}, 2x = 5$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 - 5 = 0$",
+        "D. $\\forall n \\in \\mathbb{N}, n^2 > 0$"
+      ],
+      "answer": 2,
+      "explanation": "C đúng với $x = \\sqrt{5} \\in \\mathbb{R}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^2 - 7x + 10 = 0$\". Mệnh đề nào sau đây đúng?",
+      "options": [
+        "A. $P(1)$",
+        "B. $P(2)$",
+        "C. $P(3)$",
+        "D. $P(-2)$"
+      ],
+      "answer": 1,
+      "explanation": "Thay $x = 2$: $4 - 14 + 10 = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{N} \\mid 2x^2 - 3x + 1 = 0\\}$ là:",
+      "options": [
+        "A. $\\{1; \\frac{1}{2}\\}$",
+        "B. $\\{1\\}$",
+        "C. $\\varnothing$",
+        "D. $\\{0; 1\\}$"
+      ],
+      "answer": 1,
+      "explanation": "Loại $\\frac{1}{2} \\notin \\mathbb{N}$, còn $A = \\{1\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số tập con của tập hợp $E = \\{2; 4; 6; 8\\}$ là:",
+      "options": [
+        "A. 8",
+        "B. 12",
+        "C. 15",
+        "D. 16"
+      ],
+      "answer": 3,
+      "explanation": "$2^4 = 16$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $\\{x \\in \\mathbb{R} \\mid -4 < x \\le 2\\}$ viết là:",
+      "options": [
+        "A. $[-4; 2)$",
+        "B. $(-4; 2]$",
+        "C. $(-4; 2)$",
+        "D. $[-4; 2]$"
+      ],
+      "answer": 1,
+      "explanation": "Tròn tại $-4$, vuông tại $2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-3; 4)$ và $B = [0; 7]$. Tập hợp $A \\cap B$ là:",
+      "options": [
+        "A. $[0; 4)$",
+        "B. $[-3; 7]$",
+        "C. $(0; 4]$",
+        "D. $[-3; 0)$"
+      ],
+      "answer": 0,
+      "explanation": "Phần chung là $[0; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 5)$. Phần bù $C_{\\mathbb{R}} A$ là:",
+      "options": [
+        "A. $(5; +\\infty)$",
+        "B. $[5; +\\infty)$",
+        "C. $(-\\infty; 5]$",
+        "D. $\\{5\\}$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $5 \\notin A$ nên phần bù lấy cả $5$: $[5; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $n(A) = 18, n(B) = 14$ và $n(A \\cap B) = 6$. Tính $n(A \\cup B)$:",
+      "options": [
+        "A. 32",
+        "B. 26",
+        "C. 24",
+        "D. 20"
+      ],
+      "answer": 1,
+      "explanation": "$18 + 14 - 6 = 26$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $P$: \"Nếu tam giác $ABC$ vuông cân tại $A$ thì $\\widehat{B} = 45^\\circ$\".",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $P$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề đảo của $P$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) \"$\\widehat{B} = 45^\\circ$\" là điều kiện cần để $\\triangle ABC$ vuông cân tại $A$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phủ định của \"$\\widehat{B} = 45^\\circ$\" là \"$\\widehat{B} > 45^\\circ$\".",
+          "answer": false
+        }
+      ],
+      "explanation": "b) Đảo sai (tam giác có $\\widehat{B}=45^\\circ$ chưa chắc vuông). d) Phủ định phải là $\\widehat{B} \\ne 45^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các mệnh đề lượng từ sau:",
+      "statements": [
+        {
+          "text": "a) $\\forall x \\in \\mathbb{R}, x^2 - 4x + 5 > 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\exists x \\in \\mathbb{Q}, x^2 = 11$.",
+          "answer": false
+        },
+        {
+          "text": "c) $\\forall n \\in \\mathbb{N}, n^2 + n$ chia hết cho $2$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\exists x \\in \\mathbb{R}, x^2 + 2 = 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) $(x-2)^2+1 > 0$ (Đ); b) $\\pm\\sqrt{11} \\notin \\mathbb{Q}$ (S); c) $n(n+1)$ chẵn (Đ); d) vô nghiệm thực (S)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = (-2; 5]$ và $B = [2; 8)$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = [2; 5]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = (-2; 8)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\setminus B = (-2; 2]$.",
+          "answer": false
+        },
+        {
+          "text": "d) $B \\setminus A = (5; 8)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai vì $2 \\in B$ nên $A \\setminus B = (-2; 2)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Lớp 10A có 40 học sinh, trong đó 25 em thích Toán, 20 em thích Tiếng Anh và 10 em thích cả hai môn.",
+      "statements": [
+        {
+          "text": "a) Số em thích ít nhất một trong hai môn là $35$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số em không thích môn nào trong hai môn là $5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số em chỉ thích Toán là $15$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số em chỉ thích Tiếng Anh là $15$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ thích Tiếng Anh là $20 - 10 = 10$ em."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $x$ thỏa mãn mệnh đề chứa biến \"$x^2 - 4x - 5 \\le 0$\"?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$-1 \\le x \\le 5 \\Rightarrow 5-(-1)+1 = 7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $x^2 - 3 = 0$ để mệnh đề \"$x^2 - 3 = 0$\" đúng (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "1.73"
+      ],
+      "explanation": "$\\sqrt{3} \\approx 1{,}732... \\approx 1{,}73$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nguyên nhỏ nhất của $m$ để mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 6x + m > 0$\" đúng.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$\\Delta' = 9 - m < 0 \\Leftrightarrow m > 9 \\Rightarrow m_{\\min} = 10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; 2\\}$ và $B = \\{1; 2; 3; 4; 5; 6\\}$. Có bao nhiêu tập $X$ thỏa $A \\subset X \\subset B$?",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$2^{6-2} = 16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [0; \\sqrt{10}]$ và $B = [1; 5]$. Độ dài của đoạn $A \\cap B$ bằng $\\sqrt{10} - 1$. Tính độ dài đó (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "2.2"
+      ],
+      "explanation": "$\\sqrt{10} - 1 \\approx 2{,}1622... \\approx 2{,}2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 2]$ và $B = [-2; 5]$. Có bao nhiêu số nguyên $m$ để $A \\subset B$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$-2 \\le m \\le 3 \\Rightarrow 6$ số nguyên."
+    }
+  ]
+}

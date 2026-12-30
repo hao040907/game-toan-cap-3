@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 4: Trục số gạch bỏ & Mẹo Giao rỗng",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Quy tắc Giao khác rỗng: Tính Giao RỖNG rồi lật ngược!",
+      "content": "Đề hỏi \"Tìm $m$ để $A \\cap B \\ne \\varnothing$\" rất dễ bị thiếu trường hợp. Hãy luôn làm ngược:<br/>1) Tìm điều kiện để $A \\cap B = \\varnothing$ (hai đoạn tách hẳn nhau: đầu phải đoạn này nằm bên trái đầu trái đoạn kia).<br/>2) <strong>Lấy phần bù (phủ định)</strong> của điều kiện vừa tìm $\\Rightarrow$ ra ngay $A \\cap B \\ne \\varnothing$ không bao giờ sót!",
+      "example": "$[m; m+3] \\cap [1; 6] = \\varnothing \\Leftrightarrow m+3 < 1$ hoặc $m > 6 \\Leftrightarrow m < -2$ hoặc $m > 6$. Lật ngược: $-2 \\le m \\le 6$!"
+    },
+    {
+      "heading": "⚡ Đổi ngoặc thần tốc khi lấy Hiệu $A \\setminus B$ & Phần bù",
+      "content": "Cứ hễ một đầu mút của tập $B$ cắt ngang tập $A$:<br/>• Đầu mút đó ở $B$ là <strong>ngoặc vuông</strong> (có lấy) $\\Rightarrow$ sang $A \\setminus B$ thành <strong>ngoặc tròn</strong> (vì đã bị $B$ lấy mất).<br/>• Đầu mút đó ở $B$ là <strong>ngoặc tròn</strong> (không lấy) $\\Rightarrow$ sang $A \\setminus B$ thành <strong>ngoặc vuông</strong> (vẫn còn nguyên trong $A$)."
+    }
+  ]
+}

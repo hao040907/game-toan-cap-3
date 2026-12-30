@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_b2_de3",
+  "title": "Bài 2 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-5; 3]$ và $B = [3; 8)$. Tập $A \\cap B$ là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\{3\\}$",
+        "C. $(-5; 8)$",
+        "D. $[3; 3)$"
+      ],
+      "answer": 1,
+      "explanation": "Cả hai tập đều lấy điểm $3$ nên giao là $\\{3\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-5; 3)$ và $B = [3; 8)$. Tập $A \\cap B$ là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\{3\\}$",
+        "C. $(-5; 8)$",
+        "D. $(3; 8)$"
+      ],
+      "answer": 0,
+      "explanation": "$3 \\notin A$ nên không có phần tử chung $\\Rightarrow \\varnothing$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-5; 3)$ và $B = [3; 8)$. Tập $A \\cup B$ là:",
+      "options": [
+        "A. $(-5; 8)$",
+        "B. $(-5; 8] \\setminus \\{3\\}$",
+        "C. $[-5; 8)$",
+        "D. $(-5; 3) \\cup (3; 8)$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $3 \\in B$ nên gộp liền mạch thành $(-5; 8)$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 4)$ và $B = [1; 7]$. Tập $A \\setminus B$ là:",
+      "options": [
+        "A. $(-\\infty; 1)$",
+        "B. $(-\\infty; 1]$",
+        "C. $[1; 4)$",
+        "D. $[4; 7]$"
+      ],
+      "answer": 0,
+      "explanation": "$1 \\in B$ bị bỏ đi nên còn $(-\\infty; 1)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [0; 6]$ và $B = (2; 9)$. Tập $B \\setminus A$ là:",
+      "options": [
+        "A. $[6; 9)$",
+        "B. $(6; 9)$",
+        "C. $[0; 2]$",
+        "D. $(2; 6]$"
+      ],
+      "answer": 1,
+      "explanation": "$6 \\in A$ bị bỏ đi nên còn $(6; 9)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-3; 5)$ và $B = (0; 2)$. Tập $A \\setminus B$ là:",
+      "options": [
+        "A. $(-3; 0] \\cup [2; 5)$",
+        "B. $(-3; 0) \\cup (2; 5)$",
+        "C. $(-3; 0] \\cup (2; 5)$",
+        "D. $(0; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Hai đầu $0$ và $2$ không thuộc $B$ nên vẫn giữ nguyên (ngoặc vuông) trong $A \\setminus B$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phần bù của $A = (-\\infty; -2) \\cup [3; +\\infty)$ trong $\\mathbb{R}$ là:",
+      "options": [
+        "A. $[-2; 3)$",
+        "B. $(-2; 3]$",
+        "C. $[-2; 3]$",
+        "D. $(-2; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi ngoặc: $-2)$ thành $[-2$ và $[3$ thành $3)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-1; 4)$, $B = [0; 6]$ và $C = (2; 8)$. Tập $A \\cap B \\cap C$ là:",
+      "options": [
+        "A. $(2; 4)$",
+        "B. $[2; 4]$",
+        "C. $[0; 4)$",
+        "D. $(-1; 8)$"
+      ],
+      "answer": 0,
+      "explanation": "Giao cả ba tập là phần chung từ $\\max(-1, 0, 2) = 2$ (tròn) đến $\\min(4, 6, 8) = 4$ (tròn)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-2; 3]$ và $B = (3; 7]$. Tập $(A \\cup B) \\setminus (A \\cap B)$ là:",
+      "options": [
+        "A. $[-2; 7]$",
+        "B. $[-2; 7] \\setminus \\{3\\}$",
+        "C. $\\varnothing$",
+        "D. $[-2; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "Ở đây $A \\cup B = [-2; 7]$ và $A \\cap B = \\varnothing$, nên hiệu vẫn là $[-2; 7]$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $\\mathbb{R} \\setminus (-\\infty; 0)$ là:",
+      "options": [
+        "A. $(0; +\\infty)$",
+        "B. $[0; +\\infty)$",
+        "C. $(-\\infty; 0]$",
+        "D. $\\mathbb{R}^*$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $0 \\notin (-\\infty; 0)$ nên $0$ vẫn còn trong phần bù $\\Rightarrow [0; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid x^2 - 4x < 0\\}$ và $B = [1; 5]$. Tập $A \\cap B$ là:",
+      "options": [
+        "A. $(0; 4)$",
+        "B. $[1; 4)$",
+        "C. $[1; 4]$",
+        "D. $(0; 5]$"
+      ],
+      "answer": 1,
+      "explanation": "$A = (0; 4) \\Rightarrow A \\cap B = [1; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số phần tử nguyên của tập $A = (-3; 5] \\setminus [0; 3)$ là:",
+      "options": [
+        "A. 4",
+        "B. 5",
+        "C. 6",
+        "D. 3"
+      ],
+      "answer": 1,
+      "explanation": "$A = (-3; 0) \\cup [3; 5]$, chứa các số nguyên $\\{-2; -1; 3; 4; 5\\}$ (5 số)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = (-\\infty; 2]$, $B = (-3; 5)$ và $C = [0; +\\infty)$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap C = [0; 2]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $(A \\cap B) \\cup C = (-3; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $C_{\\mathbb{R}} (A \\cap C) = (-\\infty; 0) \\cup (2; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $B \\setminus C = (-3; 0]$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $0 \\in C$ nên bỏ $C$ chỉ còn $(-3; 0)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid |x - 1| \\le 3\\}$ và $B = (0; 6)$.",
+      "statements": [
+        {
+          "text": "a) $A = [-2; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cap B = (0; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cup B = [-2; 6)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\setminus B = [-2; 0)$. ",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $0 \\notin B$ nên $0$ vẫn còn trong $A \\setminus B = [-2; 0]$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = [-1; 3)$ và $B = [3; 5]$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = \\varnothing$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = [-1; 5]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\setminus B = A$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(A \\cup B) \\cap \\mathbb{Z}$ có $6$ phần tử.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $[-1; 5]$ chứa $\\{-1; 0; 1; 2; 3; 4; 5\\}$, gồm $7$ số nguyên (không phải 6!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các đẳng thức tập hợp với mọi tập $A, B, E$ ($A, B \\subset E$):",
+      "statements": [
+        {
+          "text": "a) $A \\cap B \\subset A \\cup B$.",
+          "answer": true
+        },
+        {
+          "text": "b) $C_E (A \\cup B) = (C_E A) \\cap (C_E B)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $C_E (A \\cap B) = (C_E A) \\cup (C_E B)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\setminus B = B \\setminus A$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b, c là luật De Morgan luôn đúng; d sai vì phép hiệu không có tính giao hoán."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-4; 5]$ và $B = [2; 9)$. Có bao nhiêu số nguyên thuộc tập $A \\setminus B$?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\setminus B = (-4; 2)$, các số nguyên là $-3, -2, -1, 0, 1$ (5 số)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [0; \\sqrt{15}]$ và $B = [\\sqrt{3}; 6]$. Độ dài đoạn $A \\cap B$ là $\\sqrt{15} - \\sqrt{3}$. Tính độ dài đó (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.14"
+      ],
+      "explanation": "$\\sqrt{15} - \\sqrt{3} \\approx 3{,}87298 - 1{,}73205 = 2{,}14093... \\approx 2{,}14$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-\\infty; 3)$ và $B = [-2; 7]$. Tập $A \\cap B$ có bao nhiêu số nguyên?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\cap B = [-2; 3) \\Rightarrow \\{-2; -1; 0; 1; 2\\}$, gồm $5$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [-\\frac{5}{4}; 3]$ và $B = (1; \\frac{15}{4}]$. Tính độ dài của tập hợp $A \\cup B$ (<em>nhập chính xác dạng số nguyên, không làm tròn</em>).",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\cup B = [-1{,}25; 3{,}75]$. Độ dài $= 3{,}75 - (-1{,}25) = 5$ (bẫy số nguyên đẹp!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [1; 10]$ và $B = (3; 7)$. Tính tổng các số nguyên thuộc tập $A \\setminus B$.",
+      "answer": [
+        "40"
+      ],
+      "explanation": "$A \\setminus B = [1; 3] \\cup [7; 10]$, các số nguyên là $1,2,3,7,8,9,10$. Tổng $= 6 + 34 = 40$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (\\frac{2}{3}; \\frac{11}{3})$ và $B = (2; 5)$. Độ dài khoảng $A \\cap B$ là $\\frac{11}{3} - 2$. Tính độ dài đó (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "1.7"
+      ],
+      "explanation": "$\\frac{5}{3} = 1{,}6666...$ Làm tròn đến hàng phần mười được $1{,}7$."
+    }
+  ]
+}

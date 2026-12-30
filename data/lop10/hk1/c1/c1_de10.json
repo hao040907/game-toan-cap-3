@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de10",
+  "title": "Chương 1 — Đề số 10 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong các mệnh đề sau, có bao nhiêu mệnh đề <strong>ĐÚNG</strong>?<br/>(1) $\\forall x \\in \\mathbb{R}, x^2 - x + 1 > 0$; (2) $\\exists x \\in \\mathbb{Q}, x^2 = 3$; (3) $\\forall n \\in \\mathbb{N}, n^3 - n \\vdots 6$; (4) $\\exists n \\in \\mathbb{N}, n^2 + 1 \\vdots 4$.",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "answer": 1,
+      "explanation": "(1) đúng, (3) đúng; (2) sai, (4) sai. Vậy có đúng $2$ mệnh đề đúng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Nếu $a$ và $b$ cùng chia hết cho $3$ thì $a + b$ chia hết cho $3$\" là:",
+      "options": [
+        "A. $a$ và $b$ cùng chia hết cho $3$ nhưng $a + b$ không chia hết cho $3$.",
+        "B. Nếu $a$ hoặc $b$ không chia hết cho $3$ thì $a + b$ không chia hết cho $3$.",
+        "C. Nếu $a + b$ không chia hết cho $3$ thì $a$ hoặc $b$ không chia hết cho $3$.",
+        "D. $a$ hoặc $b$ không chia hết cho $3$ và $a + b$ chia hết cho $3$."
+      ],
+      "answer": 0,
+      "explanation": "Phủ định của $P \\Rightarrow Q$ là ($P$ và $\\overline{Q}$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$x^2 - 5x + 6 = 0$\" và $Q$: \"$x = 2$ hoặc $x = 3$\". Khẳng định nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P$ là điều kiện cần và đủ để có $Q$.",
+        "B. $P$ chỉ là điều kiện đủ để có $Q$.",
+        "C. $P$ chỉ là điều kiện cần để có $Q$.",
+        "D. $P \\Rightarrow Q$ sai."
+      ],
+      "answer": 0,
+      "explanation": "Hai mệnh đề tương đương nhau nên $P$ là điều kiện cần và đủ để có $Q$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P$: \"$\\forall x \\in \\mathbb{R}, x^2 + 2mx + 2m + 3 > 0$\". Tập giá trị của $m$ để $P$ đúng là:",
+      "options": [
+        "A. $-1 < m < 3$",
+        "B. $-1 \\le m \\le 3$",
+        "C. $m < -1$ hoặc $m > 3$",
+        "D. $-3 < m < 1$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 2m - 3 < 0 \\Leftrightarrow -1 < m < 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x < -3 \\Rightarrow x^2 > 9$",
+        "B. $\\forall x \\in \\mathbb{R}, x > -3 \\Rightarrow x^2 > 9$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 > 9 \\Rightarrow x > 3$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 < 9 \\Rightarrow x < 3$ và $x > 0$"
+      ],
+      "answer": 0,
+      "explanation": "Nếu $x < -3$ thì $|x| > 3 \\Rightarrow x^2 > 9$ luôn đúng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{Z} \\mid (x^2 - 1)(x^2 - 2)(x^2 - 4) = 0\\}$ có bao nhiêu tập con?",
+      "options": [
+        "A. 8",
+        "B. 16",
+        "C. 32",
+        "D. 64"
+      ],
+      "answer": 1,
+      "explanation": "Loại $\\pm\\sqrt{2} \\notin \\mathbb{Z}$, còn $A = \\{-2; -1; 1; 2\\}$ ($4$ phần tử) $\\Rightarrow 2^4 = 16$ tập con."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 2m - 1]$ và $B = (m + 2; +\\infty)$. Tìm $m$ để $A \\cap B = \\varnothing$:",
+      "options": [
+        "A. $m \\le 3$",
+        "B. $m < 3$",
+        "C. $m \\ge 3$",
+        "D. $m > 3$"
+      ],
+      "answer": 0,
+      "explanation": "Tại $m = 3$: $(-\\infty; 5] \\cap (5; +\\infty) = \\varnothing$, nên lấy $m \\le 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 2m - 1]$ và $B = [m + 2; +\\infty)$. Tìm $m$ để $A \\cap B = \\varnothing$:",
+      "options": [
+        "A. $m \\le 3$",
+        "B. $m < 3$",
+        "C. $m \\ge 3$",
+        "D. $m > 3$"
+      ],
+      "answer": 1,
+      "explanation": "Cả hai đều ngoặc vuông nên tại $m=3$ có chung điểm $5 \\Rightarrow$ phải lấy $m < 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-4; 3]$ và $B = [1; 7)$. Tập hợp $C_{\\mathbb{R}} (A \\cap B)$ là:",
+      "options": [
+        "A. $(-\\infty; 1) \\cup (3; +\\infty)$",
+        "B. $(-\\infty; 1] \\cup [3; +\\infty)$",
+        "C. $(-\\infty; -4] \\cup [7; +\\infty)$",
+        "D. $(-4; 1) \\cup (3; 7)$"
+      ],
+      "answer": 0,
+      "explanation": "$A \\cap B = [1; 3] \\Rightarrow C_{\\mathbb{R}} [1; 3] = (-\\infty; 1) \\cup (3; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [m; m + 2]$ và $B = [-1; 3]$. Tìm $m$ để $A \\cap B$ có đúng $1$ phần tử:",
+      "options": [
+        "A. $m = -3$ hoặc $m = 3$",
+        "B. $m = -1$ hoặc $m = 1$",
+        "C. $m = -3$",
+        "D. $m = 3$"
+      ],
+      "answer": 0,
+      "explanation": "Hai đoạn chạm nhau đúng 1 điểm đầu mút: $m+2 = -1 \\Leftrightarrow m = -3$, hoặc $m = 3$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hai tập $A, B$ hữu hạn. Nếu $A \\subset B$ thì khẳng định nào sau đây <strong>SAI</strong>?",
+      "options": [
+        "A. $A \\cap B = A$",
+        "B. $A \\cup B = B$",
+        "C. $A \\setminus B = \\varnothing$",
+        "D. $B \\setminus A = \\varnothing$"
+      ],
+      "answer": 3,
+      "explanation": "Nếu $A$ là tập con thực sự của $B$ thì $B \\setminus A \\ne \\varnothing$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong 100 học sinh, có 65 em thích Toán, 55 em thích Anh. Số học sinh thích cả hai môn <strong>ít nhất</strong> là bao nhiêu?",
+      "options": [
+        "A. 10",
+        "B. 20",
+        "C. 35",
+        "D. 55"
+      ],
+      "answer": 1,
+      "explanation": "$n(T \\cap A) = n(T) + n(A) - n(T \\cup A) \\ge 65 + 55 - 100 = 20$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $P(m)$: \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 2m + 8 \\ge 0$\".",
+      "statements": [
+        {
+          "text": "a) $P(m)$ đúng khi và chỉ khi $m^2 - 2m - 8 \\le 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(m)$ đúng khi và chỉ khi $-2 \\le m \\le 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $7$ số nguyên $m$ làm $P(m)$ đúng.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi $m = 4$, mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 2m + 8 > 0$\" cũng đúng.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khi $m = 4$: $(x-4)^2 = 0$ tại $x=4$ nên không $> 0$ với mọi $x$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = [m - 2; m + 3]$ và $B = (-3; 4]$.",
+      "statements": [
+        {
+          "text": "a) Với $m = 0$, $A \\cap B = [-2; 3]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\subset B \\Leftrightarrow -1 < m \\le 1$.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $2$ giá trị nguyên của $m$ để $A \\subset B$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\cap B = \\varnothing \\Leftrightarrow m \\le -6$ hoặc $m > 6$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) $m-2 > -3$ và $m+3 \\le 4 \\Leftrightarrow -1 < m \\le 1 \\Rightarrow m \\in \\{0; 1\\}$ (2 số nguyên). d) $m+3 \\le -3 \\Leftrightarrow m \\le -6$ (vì $-3 \\notin B$) hoặc $m-2 > 4 \\Leftrightarrow m > 6$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $X = \\{1; 2; 3; 4; 5; 6\\}$.",
+      "statements": [
+        {
+          "text": "a) Tổng số tập con của $X$ là $64$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số tập con chỉ gồm các số chẵn (khác rỗng) là $7$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số tập con chứa đúng $2$ phần tử là $15$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số tập con chứa ít nhất một số lẻ là $56$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) Tập chẵn $\\{2;4;6\\}$ có $2^3-1 = 7$ tập con khác rỗng. c) $C_6^2 = 15$. d) Tổng $64$ trừ $2^3=8$ tập không có số lẻ nào $= 56$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các nhận định tổng hợp Chương 1:",
+      "statements": [
+        {
+          "text": "a) Nếu $P$ đúng và $Q$ sai thì $(P \\Rightarrow Q)$ sai nhưng $(\\overline{Q} \\Rightarrow \\overline{P})$ cũng sai.",
+          "answer": true
+        },
+        {
+          "text": "b) Với mọi tập $A, B$: $(A \\setminus B) \\cap B = \\varnothing$.",
+          "answer": true
+        },
+        {
+          "text": "c) Mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 \\ge 0$\" tương đương với tập nghiệm của $x^2 < 0$ là $\\varnothing$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu $n(A \\cup B) = n(A) + n(B)$ thì $A = B$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải suy ra $A \\cap B = \\varnothing$, không phải $A = B$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 3]$ và $B = (-\\infty; -1) \\cup (6; +\\infty)$. Có bao nhiêu giá trị nguyên của $m$ để $A \\cap B = \\varnothing$?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\subset [-1; 6] \\Leftrightarrow -1 \\le m \\le 3 \\Rightarrow m \\in \\{-1; 0; 1; 2; 3\\}$, gồm $5$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (1; m)$ và $B = (2; 9)$. Tìm giá trị nguyên <strong>lớn nhất</strong> của $m$ sao cho $A \\cap B$ có đúng $4$ số nguyên.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$A \\cap B = (2; m)$ chứa đúng 4 số nguyên $\\{3; 4; 5; 6\\} \\Leftrightarrow 6 < m \\le 7$. Giá trị nguyên lớn nhất là $m = 7$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết mệnh đề \"$\\exists x \\in \\mathbb{R}, 3x^2 - 8x + 2 = 0$\" đúng. Tính nghiệm lớn hơn của phương trình trên (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.39"
+      ],
+      "explanation": "$x = \\frac{4 + \\sqrt{10}}{3} \\approx \\frac{4 + 3{,}16227}{3} = 2{,}3874... \\approx 2{,}39$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một trường khảo sát 120 học sinh: có 70 em thích Toán, 65 em thích Anh, 50 em thích Lý; 30 em thích Toán & Anh, 25 em thích Anh & Lý, 20 em thích Toán & Lý, và 10 em thích cả 3 môn. Hỏi có bao nhiêu em <strong>không</strong> thích môn nào trong 3 môn trên?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "Thích ít nhất 1 môn: $70+65+50 - (30+25+20) + 10 = 185 - 75 + 10 = 120$. Không thích môn nào: $120 - 120 = 0$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Giá trị nhỏ nhất của $F = x^2 - \\sqrt{3}x + 2$ ($x \\in \\mathbb{R}$) là $m_0$. Tính $m_0$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "1.25"
+      ],
+      "explanation": "$F = (x - \\frac{\\sqrt{3}}{2})^2 + 2 - \\frac{3}{4} = (x - \\frac{\\sqrt{3}}{2})^2 + 1{,}25 \\ge 1{,}25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [\\frac{1}{3}; \\sqrt{20}]$ và $B = [\\sqrt{2}; 6]$. Độ dài đoạn $A \\cap B$ là $\\sqrt{20} - \\sqrt{2}$. Tính độ dài đó (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "3.1"
+      ],
+      "explanation": "$\\sqrt{20} - \\sqrt{2} \\approx 4{,}4721 - 1{,}4142 = 3{,}0579... \\approx 3{,}1$ (bẫy làm tròn quá bán $5$!)."
+    }
+  ]
+}

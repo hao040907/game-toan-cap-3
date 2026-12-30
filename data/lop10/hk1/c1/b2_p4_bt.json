@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 4: Giao, Hợp, Hiệu, Phần bù",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $A = \\{0; 2; 4; 6\\}$ và $B = \\{1; 2; 3; 4\\}$. Tập hợp $A \\cap B$ là:",
+      "options": [
+        "A. $\\{0; 1; 2; 3; 4; 6\\}$",
+        "B. $\\{2; 4\\}$",
+        "C. $\\{0; 6\\}$",
+        "D. $\\{1; 3\\}$"
+      ],
+      "answer": 1,
+      "explanation": "Giao là lấy phần tử chung của cả hai tập $\\Rightarrow A \\cap B = \\{2; 4\\}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $A = (-1; 4]$ và $B = [2; 6)$. Tập hợp $A \\cap B$ là:",
+      "options": [
+        "A. $(-1; 6)$",
+        "B. $[2; 4]$",
+        "C. $(2; 4)$",
+        "D. $(-1; 2)$"
+      ],
+      "answer": 1,
+      "explanation": "Phần chung của $(-1; 4]$ và $[2; 6)$ là đoạn $[2; 4]$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = (-\\infty; 3]$ và $B = (1; 5]$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = (1; 3]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = (-\\infty; 5]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\setminus B = (-\\infty; 1]$.",
+          "answer": true
+        },
+        {
+          "text": "d) $C_{\\mathbb{R}} A = [3; +\\infty)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "a, b, c đúng. Ý d sai vì $3 \\in A$ nên khi lấy phần bù $C_{\\mathbb{R}} A$ phải bỏ số $3$, tức $(3; +\\infty)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Lớp 10A có 40 học sinh, trong đó có 24 bạn thích bóng đá, 18 bạn thích cầu lông và 8 bạn thích cả hai môn. Hỏi có bao nhiêu bạn <strong>không</strong> thích môn nào trong hai môn trên?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Số bạn thích ít nhất 1 môn là $24 + 18 - 8 = 34$. Số bạn không thích môn nào là $40 - 34 = 6$."
+    }
+  ]
+}

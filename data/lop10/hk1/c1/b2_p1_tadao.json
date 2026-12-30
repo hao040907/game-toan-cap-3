@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Bẫy trùng phần tử & Casio giải PT",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy 3 chỗ dễ mất điểm nhất khi đếm $n(A)$",
+      "content": "1) <strong>Quên lọc tập số:</strong> Đề cho $x \\in \\mathbb{N}$ (có 0), $x \\in \\mathbb{N}^*$ (bỏ 0), $x \\in \\mathbb{Z}$ (lấy cả âm, bỏ phân số), $x \\in \\mathbb{Q}$ (bỏ căn vô tỉ).<br/>2) <strong>Đếm trùng phần tử:</strong> Với dạng $\\{f(n) \\mid n \\in \\dots\\}$, hai giá trị $n$ khác nhau (như $n=2$ và $n=-2$) ra cùng $n^2=4$ chỉ được tính là <strong>1 phần tử</strong>!<br/>3) <strong>Nhầm $\\varnothing$ và $\\{0\\}$:</strong> Tập $\\{0\\}$ có $1$ phần tử, KHÔNG phải tập rỗng."
+    },
+    {
+      "heading": "⚡ Dùng Casio lọc nghiệm cực nhanh",
+      "content": "Gặp tập nghiệm phương trình bậc 2, bậc 3 hoặc biểu thức nguyên $\\frac{k}{x-a}$, bấm máy để không sót nghiệm âm.",
+      "casio": "fx-580VN X: MENU 9 → 2 (Giải PT) để lấy đủ nghiệm; hoặc MENU 8 (TABLE) dò x nguyên."
+    }
+  ]
+}

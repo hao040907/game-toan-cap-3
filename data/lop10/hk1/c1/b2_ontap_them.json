@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 2 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c1_b2_de1",
+      "title": "Đề số 1 — Tập hợp & Liệt kê chuẩn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c1/b2_de1.json"
+    },
+    {
+      "id": "l10_c1_b2_de2",
+      "title": "Đề số 2 — Tập con & Tập số thực ℝ",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c1/b2_de2.json"
+    },
+    {
+      "id": "l10_c1_b2_de3",
+      "title": "Đề số 3 — Phép toán trên trục số",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c1/b2_de3.json"
+    },
+    {
+      "id": "l10_c1_b2_de4",
+      "title": "Đề số 4 — Biểu đồ Ven & Thực tế",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c1/b2_de4.json"
+    },
+    {
+      "id": "l10_c1_b2_de5",
+      "title": "Đề số 5 — Tham số m & Bẫy tâm lý",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c1/b2_de5.json"
+    }
+  ]
+}

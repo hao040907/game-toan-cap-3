@@ -793,3 +793,63 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
   font-size: 13px; font-weight: 700; z-index: 250; box-shadow: 0 8px 20px rgba(0,0,0,0.25);
   text-align: center; max-width: 92%;
 }
+
+/* ===== LÝ THUYẾT TỪNG PHẦN (STEP-BY-STEP) & HÌNH VẼ SVG ===== */
+.theory-step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+.theory-step-bar {
+  width: 100%;
+  height: 7px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.theory-step-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #22c55e);
+  transition: width 0.25s ease;
+}
+.theory-step-footer {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 8px;
+}
+.diagram-box {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px 8px;
+  margin-top: 10px;
+  text-align: center;
+}
+.diagram-box svg {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.diagram-caption {
+  font-size: 11.5px;
+  color: var(--muted);
+  font-weight: 700;
+  margin-top: 6px;
+}
+.replay-banner {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

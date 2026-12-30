@@ -1,0 +1,317 @@
+{
+  "id": "l10_c1_de9",
+  "title": "Chương 1 — Đề số 9 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P(n)$: \"$n^2 + 1$ chia hết cho $4$\" ($n \\in \\mathbb{N}$). Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\exists n \\in \\mathbb{N}, P(n)$",
+        "B. $\\forall n \\in \\mathbb{N}, \\overline{P(n)}$",
+        "C. $\\forall n \\in \\mathbb{N}, P(n)$",
+        "D. $P(3)$ đúng"
+      ],
+      "answer": 1,
+      "explanation": "Số chính phương chia 4 dư 0 hoặc 1 $\\Rightarrow n^2+1$ chia 4 dư 1 hoặc 2, không bao giờ chia hết cho 4. Vậy $\\forall n \\in \\mathbb{N}, \\overline{P(n)}$ ĐÚNG."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x > 0 \\Rightarrow x^2 > 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x > 0$ và $x^2 \\le 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x \\le 0 \\Rightarrow x^2 \\le 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x > 0$ và $x^2 \\le 0$",
+        "D. $\\exists x \\in \\mathbb{R}, x > 0$ hoặc $x^2 \\le 0$"
+      ],
+      "answer": 0,
+      "explanation": "Phủ định của $P \\Rightarrow Q$ là ($P$ và $\\overline{Q}$), kết hợp đổi $\\forall \\to \\exists$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$\\forall x \\in \\mathbb{R}, mx^2 - 4x + 1 > 0$\". Tập giá trị của $m$ để $P$ đúng là:",
+      "options": [
+        "A. $m > 4$",
+        "B. $m \\ge 4$",
+        "C. $m > 0$",
+        "D. $m < 4$"
+      ],
+      "answer": 0,
+      "explanation": "Thử $m=0$: $-4x+1>0$ sai. Với $m > 0$ và $\\Delta' = 4 - m < 0 \\Leftrightarrow m > 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hai tập $A = \\{x \\in \\mathbb{R} \\mid x^2 - (2m+1)x + m^2 + m = 0\\}$ và $B = [1; 5]$. Tìm $m$ để $A \\subset B$:",
+      "options": [
+        "A. $1 \\le m \\le 4$",
+        "B. $1 \\le m \\le 5$",
+        "C. $0 \\le m \\le 4$",
+        "D. $1 < m < 4$"
+      ],
+      "answer": 0,
+      "explanation": "PT có nghiệm $x = m$ và $x = m + 1$, nên $A = \\{m; m+1\\} \\subset [1; 5] \\Leftrightarrow m \\ge 1$ và $m+1 \\le 5 \\Leftrightarrow 1 \\le m \\le 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, \\exists y \\in \\mathbb{R}, x \\cdot y = 1$",
+        "B. $\\forall x \\in \\mathbb{R}, \\exists y \\in \\mathbb{R}, y > x$",
+        "C. $\\exists y \\in \\mathbb{R}, \\forall x \\in \\mathbb{R}, y > x$",
+        "D. $\\exists x \\in \\mathbb{R}, \\forall y \\in \\mathbb{R}, x \\cdot y = 1$"
+      ],
+      "answer": 1,
+      "explanation": "B đúng (chọn $y = x + 1$). A sai tại $x = 0$; C sai vì không có số thực lớn nhất."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $A = \\{x \\in \\mathbb{Z} \\mid \\frac{10}{x - 2} \\in \\mathbb{Z}\\}$. Số phần tử của $A$ là:",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 8",
+        "D. 10"
+      ],
+      "answer": 2,
+      "explanation": "Ước nguyên của $10$ là $\\pm 1, \\pm 2, \\pm 5, \\pm 10$ ($8$ ước) $\\Rightarrow n(A) = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; m + 1)$ và $B = (2m - 3; +\\infty)$. Điều kiện để $A \\cup B = \\mathbb{R}$ là:",
+      "options": [
+        "A. $m < 4$",
+        "B. $m \\le 4$",
+        "C. $m > 4$",
+        "D. $m \\ge 4$"
+      ],
+      "answer": 0,
+      "explanation": "Cả hai đều ngoặc tròn nên cần $m + 1 > 2m - 3 \\Leftrightarrow m < 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; m + 1]$ và $B = (2m - 3; +\\infty)$. Điều kiện để $A \\cup B = \\mathbb{R}$ là:",
+      "options": [
+        "A. $m < 4$",
+        "B. $m \\le 4$",
+        "C. $m > 4$",
+        "D. $m \\ge 4$"
+      ],
+      "answer": 1,
+      "explanation": "Khi $m = 4$: $(-\\infty; 5] \\cup (5; +\\infty) = \\mathbb{R}$ vẫn phủ kín! Do đó $m \\le 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $E$ có $n$ phần tử ($n \\ge 2$). Biết số tập con của $E$ có nhiều hơn $1$ phần tử bằng $57$. Tìm $n$:",
+      "options": [
+        "A. 5",
+        "B. 6",
+        "C. 7",
+        "D. 8"
+      ],
+      "answer": 1,
+      "explanation": "Số tập con nhiều hơn 1 phần tử = $2^n - (1 + n) = 57$. Thử $n = 6$: $64 - 7 = 57$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [m - 3; m + 2]$ và $B = (-3; 5)$. Điều kiện để $A \\subset B$ là:",
+      "options": [
+        "A. $0 < m < 3$",
+        "B. $0 \\le m \\le 3$",
+        "C. $-1 < m < 3$",
+        "D. $0 < m \\le 3$"
+      ],
+      "answer": 0,
+      "explanation": "Vuông trong Tròn: $m - 3 > -3$ và $m + 2 < 5 \\Leftrightarrow 0 < m < 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A, B$ là hai tập hợp khác rỗng thỏa mãn $A \\cup B = A$. Khẳng định nào luôn đúng?",
+      "options": [
+        "A. $B \\subset A$",
+        "B. $A \\subset B$",
+        "C. $A \\cap B = \\varnothing$",
+        "D. $A \\setminus B = \\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "$A \\cup B = A \\Leftrightarrow B \\subset A$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $n(A) = 20, n(B) = 25, n(C) = 18$, biết $A, B, C$ đôi một rời nhau. Tính $n(A \\cup B \\cup C)$:",
+      "options": [
+        "A. 63",
+        "B. 45",
+        "C. 25",
+        "D. 50"
+      ],
+      "answer": 0,
+      "explanation": "Đôi một rời nhau nên tổng số phần tử bằng $20 + 25 + 18 = 63$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = [m - 1; 2m + 1]$ (khác rỗng) và $B = [-2; 6]$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện để $A$ khác rỗng là $m \\ge -2$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\subset B \\Leftrightarrow -1 \\le m \\le 2{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Có đúng $4$ số nguyên $m$ để $A \\subset B$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi $m = 3$, $A \\cap B = [2; 6]$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$m-1 \\ge -2 \\Rightarrow m \\ge -1$; $2m+1 \\le 6 \\Rightarrow m \\le 2{,}5$. Số nguyên: $\\{-1; 0; 1; 2\\}$ (4 số). Khi $m=3$: $A=[2; 7] \\Rightarrow A \\cap B = [2; 6]$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^2 - 2mx + m^2 - 1 \\le 0$\" và $Q(x)$: \"$x \\in [0; 4]$\".",
+      "statements": [
+        {
+          "text": "a) Tập nghiệm của $P(x)$ là đoạn $[m - 1; m + 1]$.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề \"$\\forall x \\in \\mathbb{R}, P(x) \\Rightarrow Q(x)$\" đúng $\\Leftrightarrow [m - 1; m + 1] \\subset [0; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điều kiện của $m$ ở ý b là $1 \\le m \\le 3$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi $m = 4$, mệnh đề \"$\\exists x \\in \\mathbb{R}, P(x) \\text{ và } Q(x)$\" là sai.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khi $m = 4$, $[3; 5] \\cap [0; 4] = [3; 4] \\ne \\varnothing$ nên tồn tại $x$ thỏa cả hai (đúng)!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Trong một lớp có 40 học sinh đăng kí 3 môn tự chọn Lý, Hóa, Sinh (mỗi em chọn ít nhất 1 môn). Biết: 20 Lý, 18 Hóa, 17 Sinh; 7 Lý & Hóa, 6 Hóa & Sinh, 5 Lý & Sinh.",
+      "statements": [
+        {
+          "text": "a) Số học sinh chọn cả 3 môn là $3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số học sinh chỉ chọn Lý và Hóa (không Sinh) là $4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số học sinh chỉ chọn đúng môn Lý là $11$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số học sinh chọn ít nhất 2 môn là $15$.",
+          "answer": false
+        }
+      ],
+      "explanation": "$40 = 20+18+17 - (7+6+5) + x \\Rightarrow 40 = 37 + x \\Rightarrow x = 3$. Chỉ Lý&Hóa: $7-3=4$. Chỉ Lý: $20-(4+2+3)=11$. Ít nhất 2 môn: $(7-3)+(6-3)+(5-3)+3 = 4+3+2+3 = 12$ (d sai!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "text": "a) $n^2$ chia hết cho $3 \\Leftrightarrow n$ chia hết cho $3$ (với $n \\in \\mathbb{Z}$).",
+          "answer": true
+        },
+        {
+          "text": "b) $n^2$ chia hết cho $4 \\Leftrightarrow n$ chia hết cho $4$ (với $n \\in \\mathbb{Z}$).",
+          "answer": false
+        },
+        {
+          "text": "c) Phủ định của \"$\\forall x \\in \\mathbb{R}, x^2 + 1 \\ne 0$\" là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "d) Với mọi số nguyên dương $n$, $n^2 + 3n + 5$ không chia hết cho $2$.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) Sai với $n = 2$ ($2^2=4 \\vdots 4$ nhưng $2 \\not\\vdots 4$). d) $n(n+3)$ luôn chẵn nên $+5$ luôn lẻ (đúng)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [-5; 10]$ sao cho mệnh đề \"$\\forall x \\in \\mathbb{R}, mx^2 - 4x + 2 > 0$\" đúng?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Cần $m > 0$ và $\\Delta' = 4 - 2m < 0 \\Leftrightarrow m > 2$. Trong $[-5; 10]$ có $m \\in \\{3;4;5;6;7;8;9;10\\}$, gồm $8$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid x^2 - 2x - 5 = 0\\}$. Tính độ dài đoạn nối hai phần tử của $A$ trên trục số (tức $|x_1 - x_2|$) (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.90",
+        "4.9"
+      ],
+      "explanation": "$|x_1 - x_2| = \\sqrt{\\Delta} = \\sqrt{4+20} = 2\\sqrt{6} \\approx 4{,}89897... \\approx 4{,}90$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu tập hợp $X$ thỏa mãn $\\{1; 2\\} \\subset X \\subset \\{1; 2; 3; 4; 5; 6; 7\\}$ và $X$ có <strong>ít nhất 4</strong> phần tử?",
+      "answer": [
+        "26"
+      ],
+      "explanation": "Từ 5 phần tử dư $\\{3;4;5;6;7\\}$, chọn thêm $k \\ge 2$ phần tử: $2^5 - C_5^0 - C_5^1 = 32 - 1 - 5 = 26$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 2]$ và $B = (-\\infty; 1) \\cup (6; +\\infty)$. Tìm tổng tất cả các số nguyên $m$ sao cho $A \\cap B = \\varnothing$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$A \\subset [1; 6] \\Leftrightarrow 1 \\le m \\le 4 \\Rightarrow m \\in \\{1; 2; 3; 4\\}$, tổng $= 10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tập hợp $A = [0; \\frac{11}{4}]$ và $B = [\\frac{3}{4}; 5]$. Độ dài của $A \\cap B$ bằng bao nhiêu? (<em>nhập chính xác dạng số nguyên, không làm tròn</em>)",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$A \\cap B = [0{,}75; 2{,}75]$, độ dài $= 2{,}75 - 0{,}75 = 2$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong 1 đội tuyển 35 học sinh, có 21 em thi Toán, 19 em thi Tin, 8 em thi cả hai. Tính tỉ lệ phần trăm (%) học sinh <strong>chỉ thi đúng 1 môn</strong> (<em>làm tròn đến hàng phần mười, không ghi %</em>).",
+      "answer": [
+        "68.6"
+      ],
+      "explanation": "Ít nhất 1 môn: $21+19-8=32$. Đúng 1 môn: $32-8=24$. Tỉ lệ: $\\frac{24}{35}\\times 100 = 68{,}571... \\approx 68{,}6$."
+    }
+  ]
+}

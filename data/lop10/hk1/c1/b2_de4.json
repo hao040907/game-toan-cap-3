@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_b2_de4",
+  "title": "Bài 2 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với hai tập hữu hạn $A, B$, công thức nào sau đây luôn <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $n(A \\cup B) = n(A) + n(B)$",
+        "B. $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$",
+        "C. $n(A \\cup B) = n(A) + n(B) + n(A \\cap B)$",
+        "D. $n(A \\setminus B) = n(A) - n(B)$"
+      ],
+      "answer": 1,
+      "explanation": "Công thức bao hàm – loại trừ cho 2 tập hữu hạn."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $n(A) = 15, n(B) = 12$ và $n(A \\cap B) = 5$. Tính $n(A \\cup B)$:",
+      "options": [
+        "A. 27",
+        "B. 22",
+        "C. 17",
+        "D. 32"
+      ],
+      "answer": 1,
+      "explanation": "$15 + 12 - 5 = 22$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $n(A) = 20, n(A \\cap B) = 7$. Tính $n(A \\setminus B)$:",
+      "options": [
+        "A. 13",
+        "B. 27",
+        "C. 7",
+        "D. 14"
+      ],
+      "answer": 0,
+      "explanation": "$n(A \\setminus B) = n(A) - n(A \\cap B) = 20 - 7 = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Lớp 10C có 35 học sinh thích Toán hoặc Văn, trong đó 22 bạn thích Toán và 19 bạn thích Văn. Số bạn thích cả hai môn là:",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 8",
+        "D. 13"
+      ],
+      "answer": 1,
+      "explanation": "$22 + 19 - 35 = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong một nhóm 30 bạn, có 18 bạn biết bơi, 15 bạn biết đi xe đạp và 10 bạn biết cả hai. Số bạn không biết cả hai kỹ năng là:",
+      "options": [
+        "A. 3",
+        "B. 5",
+        "C. 7",
+        "D. 8"
+      ],
+      "answer": 2,
+      "explanation": "Biết ít nhất 1: $18 + 15 - 10 = 23 \\Rightarrow$ không biết cả hai: $30 - 23 = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu $A \\cap B = \\varnothing$, thì $n(A \\cup B)$ bằng:",
+      "options": [
+        "A. $n(A) + n(B)$",
+        "B. $n(A) \\cdot n(B)$",
+        "C. $|n(A) - n(B)|$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $n(A \\cap B) = 0$ nên $n(A \\cup B) = n(A) + n(B)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nếu $A \\subset B$ và $n(A) = 6, n(B) = 14$ thì $n(B \\setminus A)$ bằng:",
+      "options": [
+        "A. 20",
+        "B. 8",
+        "C. 6",
+        "D. 14"
+      ],
+      "answer": 1,
+      "explanation": "$14 - 6 = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một trường cử 25 học sinh đi thi HSG Toán và Lý (mỗi em thi ít nhất 1 môn). Có 16 em thi Toán, 14 em thi Lý. Số em <strong>chỉ thi Toán</strong> là:",
+      "options": [
+        "A. 5",
+        "B. 9",
+        "C. 11",
+        "D. 16"
+      ],
+      "answer": 2,
+      "explanation": "Thi cả hai: $16 + 14 - 25 = 5 \\Rightarrow$ chỉ thi Toán: $16 - 5 = 11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong 50 khách du lịch có 30 người nói tiếng Anh, 25 người nói tiếng Nhật và 10 người không nói được thứ tiếng nào trong hai thứ tiếng đó. Số người nói được <strong>cả hai</strong> thứ tiếng là:",
+      "options": [
+        "A. 5",
+        "B. 10",
+        "C. 15",
+        "D. 20"
+      ],
+      "answer": 2,
+      "explanation": "Nói ít nhất 1 tiếng: $50 - 10 = 40 \\Rightarrow$ nói cả hai: $30 + 25 - 40 = 15$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $n(A \\cup B) = 30, n(A \\setminus B) = 12, n(B \\setminus A) = 10$. Tính $n(A \\cap B)$:",
+      "options": [
+        "A. 8",
+        "B. 18",
+        "C. 22",
+        "D. 2"
+      ],
+      "answer": 0,
+      "explanation": "Ba phần rời nhau $A \\setminus B$, $A \\cap B$, $B \\setminus A$ hợp lại thành $A \\cup B \\Rightarrow 30 - 12 - 10 = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $A$ gồm các số nguyên dương chia hết cho $2$ không vượt quá $20$, tập $B$ gồm các số nguyên dương chia hết cho $3$ không vượt quá $20$. Tính $n(A \\cap B)$:",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 6"
+      ],
+      "answer": 1,
+      "explanation": "Chia hết cho cả 2 và 3 là bội của $6$: $\\{6; 12; 18\\} \\Rightarrow 3$ số."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Từ câu trên, tính $n(A \\cup B)$ (số các số từ $1$ đến $20$ chia hết cho $2$ hoặc $3$):",
+      "options": [
+        "A. 16",
+        "B. 13",
+        "C. 14",
+        "D. 12"
+      ],
+      "answer": 1,
+      "explanation": "$n(A)=10, n(B)=6, n(A \\cap B)=3 \\Rightarrow 10 + 6 - 3 = 13$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Khảo sát 45 học sinh lớp 10D về môn thể thao yêu thích: có 28 bạn thích bóng đá, 24 bạn thích bóng rổ, 5 bạn không thích môn nào trong hai môn trên.",
+      "statements": [
+        {
+          "text": "a) Có $40$ học sinh thích ít nhất một trong hai môn.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $12$ học sinh thích cả hai môn.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $16$ học sinh chỉ thích bóng đá.",
+          "answer": true
+        },
+        {
+          "text": "d) Có $24$ học sinh chỉ thích đúng một môn.",
+          "answer": false
+        }
+      ],
+      "explanation": "Ít nhất 1: $45-5=40$. Cả hai: $28+24-40=12$. Chỉ đá banh: $16$. Chỉ bóng rổ: $12$. Đúng 1 môn: $16+12=28$ (d sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai tập $A = \\{x \\in \\mathbb{N}^* \\mid x \\le 30, x \\vdots 3\\}$ và $B = \\{x \\in \\mathbb{N}^* \\mid x \\le 30, x \\vdots 5\\}$.",
+      "statements": [
+        {
+          "text": "a) $n(A) = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) $n(B) = 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cap B = \\{15; 30\\}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số các số tự nhiên từ $1$ đến $30$ không chia hết cho $3$ cũng không chia hết cho $5$ là $14$.",
+          "answer": false
+        }
+      ],
+      "explanation": "$n(A \\cup B) = 10 + 6 - 2 = 14 \\Rightarrow$ số không chia hết cho 3 và 5 là $30 - 14 = 16$ (d sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Trong một buổi dã ngoại có 60 học sinh. Có 35 em mang nước ngọt, 30 em mang bánh mì, 15 em mang cả hai.",
+      "statements": [
+        {
+          "text": "a) Có $50$ em mang ít nhất một trong hai món.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $10$ em không mang món nào trong hai món trên.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $20$ em chỉ mang nước ngọt.",
+          "answer": true
+        },
+        {
+          "text": "d) Tỉ lệ học sinh mang cả hai món chiếm $30\\%$ tổng số học sinh.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\frac{15}{60} = 25\\%$ (không phải 30%)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp hữu hạn $A, B$ thỏa mãn $n(A) = 10, n(B) = 15$.",
+      "statements": [
+        {
+          "text": "a) Giá trị lớn nhất của $n(A \\cup B)$ là $25$.",
+          "answer": true
+        },
+        {
+          "text": "b) Giá trị nhỏ nhất của $n(A \\cup B)$ là $15$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị lớn nhất của $n(A \\cap B)$ là $10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị nhỏ nhất của $n(A \\cap B)$ là $5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $A$ và $B$ có thể rời nhau ($A \\cap B = \\varnothing$), nên $\\min n(A \\cap B) = 0$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một lớp học có 40 học sinh, trong đó 26 bạn giỏi Toán, 22 bạn giỏi Anh, 4 bạn không giỏi môn nào trong hai môn trên. Hỏi có bao nhiêu bạn giỏi <strong>cả hai</strong> môn?",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Giỏi ít nhất 1 môn: $40-4=36$. Giỏi cả hai: $26 + 22 - 36 = 12$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong câu trên (40 học sinh, 12 bạn giỏi cả Toán và Anh), tỉ lệ phần trăm (%) học sinh chỉ giỏi <strong>đúng một môn</strong> trong lớp là bao nhiêu? (<em>chỉ nhập số nguyên, không ghi ký hiệu %</em>)",
+      "answer": [
+        "60"
+      ],
+      "explanation": "Chỉ giỏi đúng 1 môn: $36 - 12 = 24$ bạn. Tỉ lệ: $\\frac{24}{40} \\times 100\\% = 60\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên dương từ $1$ đến $100$ chia hết cho $4$ hoặc chia hết cho $6$?",
+      "answer": [
+        "33"
+      ],
+      "explanation": "Chia hết cho 4: $\\lfloor 100/4 \\rfloor = 25$; chia hết cho 6: $\\lfloor 100/6 \\rfloor = 16$; chia hết cho $\\text{BCNN}(4,6)=12$: $\\lfloor 100/12 \\rfloor = 8$. Kết quả: $25 + 16 - 8 = 33$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Khảo sát 45 người về 2 loại thức uống Trà và Cà phê: 25 người uống Trà, 28 người uống Cà phê, 13 người uống cả hai. Tính tỉ lệ phần trăm (%) người <strong>không uống</strong> cả hai loại trên (<em>làm tròn đến hàng phần mười, không ghi ký hiệu %</em>).",
+      "answer": [
+        "11.1"
+      ],
+      "explanation": "Uống ít nhất 1 loại: $25+28-13 = 40$. Không uống cả hai: $5$ người. Tỉ lệ: $\\frac{5}{45} \\times 100 = 11{,}111...\\approx 11{,}1$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một nhóm có 30 bạn đăng kí thi 3 môn Toán, Lý, Hóa: có 15 bạn thi Toán, 14 bạn thi Lý, 12 bạn thi Hóa; 5 bạn thi Toán & Lý, 4 bạn thi Lý & Hóa, 3 bạn thi Toán & Hóa, và 1 bạn thi cả 3 môn. Hỏi có bao nhiêu bạn thi ít nhất 1 môn?",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$n(T \\cup L \\cup H) = 15+14+12 - (5+4+3) + 1 = 41 - 12 + 1 = 30$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một siêu thị khảo sát 70 khách hàng, thấy có 42 khách mua trái cây, 35 khách mua sữa và 15 khách mua cả hai. Tính tỉ lệ phần trăm (%) khách chỉ mua <strong>sữa</strong> mà không mua trái cây (<em>làm tròn đến hàng phần trăm, không ghi ký hiệu %</em>).",
+      "answer": [
+        "28.57"
+      ],
+      "explanation": "Chỉ mua sữa: $35 - 15 = 20$ khách. Tỉ lệ: $\\frac{20}{70} \\times 100 = 28{,}5714... \\approx 28{,}57$."
+    }
+  ]
+}

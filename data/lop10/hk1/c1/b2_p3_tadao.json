@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 3: Thần chú xét dấu '=' ở biên m",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo 2 giây kiểm tra có lấy dấu '=' tại biên m hay không",
+      "content": "Đừng bao giờ đoán mò $m > a$ hay $m \\ge a$! Hãy <strong>thay thẳng $m = a$</strong> vào đề bài rồi nhìn bằng mắt:<br/>• $(2; +\\infty) \\subset [2; +\\infty)$: tập nhỏ NGOẶC TRÒN nằm trong tập lớn NGOẶC VUÔNG $\\Rightarrow$ <strong>ĐÚNG</strong> (lấy dấu $=$).<br/>• $[2; +\\infty) \\subset (2; +\\infty)$: tập nhỏ NGOẶC VUÔNG có số 2 nhưng tập lớn NGOẶC TRÒN không có số 2 $\\Rightarrow$ <strong>SAI</strong> (bỏ dấu $=$)!",
+      "note": "Quy tắc vàng: <strong>Tròn chui lọt vào Vuông (Đúng), Vuông KHÔNG chui lọt vào Tròn (Sai)!</strong>"
+    },
+    {
+      "heading": "⚡ Luôn nhớ điều kiện tồn tại khoảng $(a; b)$",
+      "content": "Khi đề bài cho tập $A = (m; 2m - 3)$ khác rỗng, đừng quên điều kiện tiên quyết <strong>$m < 2m - 3 \\Leftrightarrow m > 3$</strong> trước khi giải tiếp!"
+    }
+  ]
+}

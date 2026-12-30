@@ -1,0 +1,56 @@
+{
+  "title": "Bài khó Phần 3: Điều kiện bao hàm khoảng/đoạn",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hai tập hợp $A = [m; m + 2]$ và $B = [-1; 5]$. Có bao nhiêu giá trị nguyên của $m$ để $A \\subset B$?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$A \\subset B \\Leftrightarrow \\begin{cases} m \\ge -1 \\\\ m + 2 \\le 5 \\end{cases} \\Leftrightarrow -1 \\le m \\le 3$. Có $m \\in \\{-1; 0; 1; 2; 3\\}$, gồm $5$ giá trị nguyên."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Tìm tất cả các giá trị thực của $m$ để $(m; +\\infty) \\subset [2; +\\infty)$:",
+      "options": [
+        "A. $m > 2$",
+        "B. $m \\ge 2$",
+        "C. $m \\le 2$",
+        "D. $m < 2$"
+      ],
+      "answer": 1,
+      "explanation": "Với $m = 2$, ta có $(2; +\\infty) \\subset [2; +\\infty)$ vẫn đúng! Do đó $m \\ge 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Tìm tất cả các giá trị thực của $m$ để $[m; +\\infty) \\subset (2; +\\infty)$:",
+      "options": [
+        "A. $m > 2$",
+        "B. $m \\ge 2$",
+        "C. $m < 2$",
+        "D. $m \\le 2$"
+      ],
+      "answer": 0,
+      "explanation": "Nếu $m = 2$ thì $2 \\in [2; +\\infty)$ nhưng $2 \\notin (2; +\\infty)$ nên không thể là tập con! Phải lấy $m > 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tập hợp $A = [m - 1; 2m + 1]$ (khác rỗng) và $B = [-2; 7]$. Tìm giá trị nguyên <strong>lớn nhất</strong> của $m$ để $A \\subset B$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Điều kiện $A$ có nghĩa: $m-1 \\le 2m+1 \\Leftrightarrow m \\ge -2$. Điều kiện $A \\subset B$: $m-1 \\ge -2$ và $2m+1 \\le 7 \\Leftrightarrow -1 \\le m \\le 3$. Vậy $m_{\\max} = 3$."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Tập con & tập bằng nhau",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho tập hợp $A = \\{a; b; c; d\\}$. Số tập con của tập $A$ là:",
+      "options": [
+        "A. 4",
+        "B. 8",
+        "C. 15",
+        "D. 16"
+      ],
+      "answer": 3,
+      "explanation": "$n(A) = 4 \\Rightarrow$ số tập con là $2^4 = 16$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho tập $X = \\{1; 2; 3\\}$. Cách viết nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $1 \\subset X$",
+        "B. $\\{1\\} \\in X$",
+        "C. $\\{1; 2\\} \\subset X$",
+        "D. $\\varnothing \\in X$"
+      ],
+      "answer": 2,
+      "explanation": "Quan hệ giữa phần tử và tập là $\\in$; quan hệ giữa tập con và tập là $\\subset$. Do đó $\\{1; 2\\} \\subset X$ đúng."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai tập hợp $A = \\{x \\in \\mathbb{N} \\mid x < 3\\}$ và $B = \\{0; 1; 2; 3\\}$. Xét các khẳng định:",
+      "statements": [
+        {
+          "text": "a) $A = \\{0; 1; 2\\}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\subset B$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A = B$.",
+          "answer": false
+        },
+        {
+          "text": "d) Tập $A$ có đúng $7$ tập con khác rỗng.",
+          "answer": true
+        }
+      ],
+      "explanation": "$A = \\{0; 1; 2\\} \\subset B$, nhưng $3 \\in B, 3 \\notin A$ nên $A \\ne B$. Số tập con khác rỗng của $A$ là $2^3 - 1 = 7$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho tập hợp $M = \\{1; 2; 3; 4\\}$. Hỏi $M$ có bao nhiêu tập con gồm <strong>đúng 2 phần tử</strong>?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Các tập con 2 phần tử là: $\\{1;2\\}, \\{1;3\\}, \\{1;4\\}, \\{2;3\\}, \\{2;4\\}, \\{3;4\\}$. Có $C_4^2 = 6$ tập con."
+    }
+  ]
+}

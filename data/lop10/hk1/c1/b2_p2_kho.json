@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 2: Đếm tập con có ràng buộc",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; 2\\}$ và $B = \\{1; 2; 3; 4; 5\\}$. Có bao nhiêu tập hợp $X$ thỏa mãn $A \\subset X \\subset B$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$X$ bắt buộc phải chứa $1, 2$ và có thể chọn thêm tùy ý từ $3$ phần tử còn lại $\\{3; 4; 5\\}$. Số tập $X$ là $2^3 = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tập $A = \\{1; 2; 3; 4; 5\\}$. Có bao nhiêu tập con của $A$ có chứa phần tử $1$ nhưng <strong>không</strong> chứa phần tử $5$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Bắt buộc chọn $1$, bắt buộc bỏ $5$. Còn $3$ phần tử $\\{2; 3; 4\\}$ tùy chọn $\\Rightarrow 2^3 = 8$ tập con."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho hai tập hợp $A = \\{x \\in \\mathbb{Z} \\mid x \\text{ chia hết cho } 6\\}$ và $B = \\{x \\in \\mathbb{Z} \\mid x \\text{ chia hết cho } 2 \\text{ và } 3\\}$. Khẳng định nào đúng?",
+      "options": [
+        "A. $A = B$",
+        "B. $A \\subset B$ và $A \\ne B$",
+        "C. $B \\subset A$ và $A \\ne B$",
+        "D. Không tập nào là con của tập kia"
+      ],
+      "answer": 0,
+      "explanation": "Vì $\\text{ƯCLN}(2, 3) = 1$, một số nguyên chia hết đồng thời cho $2$ và $3$ khi và chỉ khi nó chia hết cho $6$. Vậy $A = B$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; m\\}$ và $B = \\{1; 2; 3\\}$ (với $m \\ne 1$). Tìm tổng tất cả các giá trị của $m$ để $A \\subset B$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Để $A \\subset B$ với $m \\ne 1$ thì $m \\in \\{2; 3\\}$. Tổng là $2 + 3 = 5$."
+    }
+  ]
+}

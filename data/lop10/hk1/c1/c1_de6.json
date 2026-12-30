@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de6",
+  "title": "Chương 1 — Đề số 6 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phát biểu nào sau đây là mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. Số $51$ là số nguyên tố.",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 + 1 \\ge 1$.",
+        "C. $2x - 3 = 0$.",
+        "D. Số $0$ thuộc tập $\\mathbb{N}^*$."
+      ],
+      "answer": 1,
+      "explanation": "$51 = 3 \\times 17$ (hợp số), C là mệnh đề chứa biến, D sai vì $0 \\notin \\mathbb{N}^*$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 + 2x + 5 \\le 0$\" là:",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 + 2x + 5 > 0$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 + 2x + 5 \\ge 0$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 + 2x + 5 > 0$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 + 2x + 5 < 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$ và $\\le \\to >$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nào sau đây là phản ví dụ chứng tỏ mệnh đề \"$\\forall n \\in \\mathbb{N}^*, n^2 + n + 11$ là số nguyên tố\" <strong>SAI</strong>?",
+      "options": [
+        "A. $n = 1$",
+        "B. $n = 3$",
+        "C. $n = 5$",
+        "D. $n = 10$"
+      ],
+      "answer": 3,
+      "explanation": "$n=1 \\to 13, n=3 \\to 23, n=5 \\to 41$ đều nguyên tố; còn $n=10 \\to 121 = 11^2$ là hợp số!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 25 > 0$\". Tập giá trị của $m$ để mệnh đề đúng là:",
+      "options": [
+        "A. $-5 < m < 5$",
+        "B. $-5 \\le m \\le 5$",
+        "C. $m > 5$",
+        "D. $m < -5$ hoặc $m > 5$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 25 < 0 \\Leftrightarrow -5 < m < 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề phản đảo của \"$P \\Rightarrow Q$\" là mệnh đề nào sau đây?",
+      "options": [
+        "A. $Q \\Rightarrow P$",
+        "B. $\\overline{P} \\Rightarrow \\overline{Q}$",
+        "C. $\\overline{Q} \\Rightarrow \\overline{P}$",
+        "D. $P \\Leftrightarrow Q$"
+      ],
+      "answer": 2,
+      "explanation": "Mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ luôn cùng tính đúng/sai với $P \\Rightarrow Q$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Cả hai số $a$ và $b$ đều là số dương\" là:",
+      "options": [
+        "A. Cả hai số $a$ và $b$ đều không dương.",
+        "B. Ít nhất một trong hai số $a, b$ nhỏ hơn hoặc bằng $0$.",
+        "C. Ít nhất một trong hai số $a, b$ là số âm.",
+        "D. $a \\le 0$ và $b > 0$."
+      ],
+      "answer": 1,
+      "explanation": "Phủ định của \"$a > 0$ và $b > 0$\" là \"$a \\le 0$ hoặc $b \\le 0$\"."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{Z} \\mid (2x - 1)(x^2 - 3x - 4) = 0\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "answer": 1,
+      "explanation": "Loại $x = 0{,}5 \\notin \\mathbb{Z}$, còn $x = -1$ và $x = 4 \\Rightarrow 2$ phần tử."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $A = \\{x \\in \\mathbb{R} \\mid x^2 - 6x + m = 0\\}$. Tìm $m$ để tập $A$ có đúng $4$ tập con:",
+      "options": [
+        "A. $m < 9$",
+        "B. $m \\le 9$",
+        "C. $m = 9$",
+        "D. $m > 9$"
+      ],
+      "answer": 0,
+      "explanation": "$4 = 2^2 \\Rightarrow A$ có 2 phần tử $\\Leftrightarrow \\Delta' = 9 - m > 0 \\Leftrightarrow m < 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của $m$ để tập hợp $A = [m - 2; 2m + 1]$ khác rỗng là:",
+      "options": [
+        "A. $m \\ge -3$",
+        "B. $m > -3$",
+        "C. $m \\ge 3$",
+        "D. $m > -1$"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn $[a; b]$ khác rỗng khi $a \\le b \\Leftrightarrow m - 2 \\le 2m + 1 \\Leftrightarrow m \\ge -3$ (tại $m=-3$ tập là $\\{-5\\} \\ne \\varnothing$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; m)$ và $B = [2m - 5; +\\infty)$. Điều kiện để $A \\cap B = \\varnothing$ là:",
+      "options": [
+        "A. $m \\le 5$",
+        "B. $m < 5$",
+        "C. $m \\ge 5$",
+        "D. $m > 5$"
+      ],
+      "answer": 2,
+      "explanation": "Cần $m \\le 2m - 5 \\Leftrightarrow m \\ge 5$ (tại $m=5$: $(-\\infty; 5) \\cap [5; +\\infty) = \\varnothing$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-3; 5)$ và $B = [m; +\\infty)$. Điều kiện để $A \\cap B = \\varnothing$ là:",
+      "options": [
+        "A. $m \\ge 5$",
+        "B. $m > 5$",
+        "C. $m \\le -3$",
+        "D. $m < -3$"
+      ],
+      "answer": 0,
+      "explanation": "Khi $m = 5$: $(-3; 5) \\cap [5; +\\infty) = \\varnothing$ nên lấy $m \\ge 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [1; 5]$ và $B = (m; m + 2)$. Điều kiện để $B \\subset A$ là:",
+      "options": [
+        "A. $1 \\le m \\le 3$",
+        "B. $1 < m < 3$",
+        "C. $1 \\le m < 3$",
+        "D. $1 < m \\le 3$"
+      ],
+      "answer": 0,
+      "explanation": "Tròn chui lọt vào Vuông ở hai đầu $\\Rightarrow 1 \\le m \\le 3$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(m)$: \"$\\forall x \\in \\mathbb{R}, x^2 - 2(m+1)x + m^2 + 3 > 0$\".",
+      "statements": [
+        {
+          "text": "a) $\\Delta' = 2m - 2$.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(0)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) $P(1)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "d) $P(m)$ đúng khi và chỉ khi $m < 1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$\\Delta' = (m+1)^2 - (m^2+3) = 2m - 2 < 0 \\Leftrightarrow m < 1$. Tại $m=1$, $\\Delta'=0$ nên không $> 0$ với mọi $x$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $P(x)$: \"$x > m$\" và $Q(x)$: \"$x > 3$\" ($x \\in \\mathbb{R}$).",
+      "statements": [
+        {
+          "text": "a) Khi $m = 5$, $P(x) \\Rightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m = 3$, $P(x) \\Leftrightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khi $m = 1$, $P(x) \\Rightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": false
+        },
+        {
+          "text": "d) $P(x) \\Rightarrow Q(x)$ đúng với mọi $x \\in \\mathbb{R}$ khi và chỉ khi $m \\ge 3$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai với $x = 2$: $P(2)$ đúng ($2 > 1$) nhưng $Q(2)$ sai ($2 > 3$)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = (-\\infty; m]$ và $B = (1; 7)$.",
+      "statements": [
+        {
+          "text": "a) Khi $m = 4$, $A \\cap B = (1; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cap B = \\varnothing \\Leftrightarrow m \\le 1$.",
+          "answer": true
+        },
+        {
+          "text": "c) $B \\subset A \\Leftrightarrow m \\ge 7$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi $m = 7$, $B \\setminus A = \\{7\\}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $7 \\notin B$ nên $B \\subset A \\Rightarrow B \\setminus A = \\varnothing$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = \\{x \\in \\mathbb{R} \\mid (x - 2)(x^2 - 4x + m) = 0\\}$.",
+      "statements": [
+        {
+          "text": "a) Luôn có $2 \\in A$ với mọi $m$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m = 4$, tập $A$ có đúng $1$ phần tử.",
+          "answer": true
+        },
+        {
+          "text": "c) Khi $m = 5$, tập $A$ có đúng $1$ phần tử.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập $A$ có đúng $3$ phần tử khi và chỉ khi $m \\le 4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $m < 4$ (tại $m=4$ chỉ có nghiệm trùng $x=2$ nên $n(A)=1$)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên $m \\in [-6; 6]$ để mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 10 > 0$\" đúng?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$m^2 - 10 < 0 \\Leftrightarrow -\\sqrt{10} < m < \\sqrt{10} \\approx 3{,}16 \\Rightarrow m \\in \\{-3;-2;-1;0;1;2;3\\}$, gồm $7$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 10 > 0$\" đúng khi $m \\in (-a; a)$ với $a = \\sqrt{10}$. Tính $a$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.16"
+      ],
+      "explanation": "$\\sqrt{10} \\approx 3{,}1622... \\approx 3{,}16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 2]$ và $B = [-3; 4]$. Có bao nhiêu số nguyên $m$ để $A \\cap B \\ne \\varnothing$?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$A \\cap B = \\varnothing \\Leftrightarrow m+2 < -3$ hoặc $m > 4 \\Leftrightarrow m < -5$ hoặc $m > 4$. Lật ngược: $-5 \\le m \\le 4$, có $10$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-2; m)$ ($m > -2$) và $B = [1; 5]$. Tìm giá trị nguyên lớn nhất của $m$ sao cho $A \\cap B$ chứa đúng $3$ số nguyên.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$A \\cap B = [1; m)$ chứa đúng 3 số nguyên $\\{1; 2; 3\\} \\Leftrightarrow 3 < m \\le 4$. Giá trị nguyên lớn nhất là $m = 4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho tập $A = \\{x \\in \\mathbb{R} \\mid 5x^2 - 11x + 2 = 0\\}$. Tính tổng hai phần tử của $A$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "2.2"
+      ],
+      "explanation": "Tổng hai nghiệm $= \\frac{11}{5} = 2{,}2$ (chính xác!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (\\frac{1}{3}; m)$ và $B = [1; 6]$. Tìm giá trị thực $m$ sao cho $A \\cap B$ có độ dài bằng $\\sqrt{7}$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "3.6"
+      ],
+      "explanation": "$m - 1 = \\sqrt{7} \\Rightarrow m = 1 + \\sqrt{7} \\approx 3{,}6457... \\approx 3{,}6$."
+    }
+  ]
+}

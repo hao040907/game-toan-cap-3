@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de2",
+  "title": "Chương 1 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong các câu sau, câu nào <strong>KHÔNG</strong> phải là mệnh đề?",
+      "options": [
+        "A. $11$ là số nguyên tố.",
+        "B. $\\pi > 4$.",
+        "C. Hôm nay trời đẹp quá!",
+        "D. $12$ chia hết cho $5$."
+      ],
+      "answer": 2,
+      "explanation": "C là câu cảm thán nên không phải mệnh đề."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\exists n \\in \\mathbb{N}, n^2 = 3n$\" là:",
+      "options": [
+        "A. $\\forall n \\in \\mathbb{N}, n^2 \\ne 3n$",
+        "B. $\\exists n \\in \\mathbb{N}, n^2 \\ne 3n$",
+        "C. $\\forall n \\in \\mathbb{N}, n^2 > 3n$",
+        "D. $\\forall n \\notin \\mathbb{N}, n^2 \\ne 3n$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$, giữ nguyên $n \\in \\mathbb{N}$, đổi $= \\to \\ne$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây có <strong>mệnh đề đảo ĐÚNG</strong>?",
+      "options": [
+        "A. Nếu $x = 3$ thì $x^2 = 9$.",
+        "B. Nếu hai góc đối đỉnh thì bằng nhau.",
+        "C. Nếu tứ giác là hình thoi thì có bốn cạnh bằng nhau.",
+        "D. Nếu $n \\vdots 10$ thì $n \\vdots 2$."
+      ],
+      "answer": 2,
+      "explanation": "Tứ giác có bốn cạnh bằng nhau luôn là hình thoi (hai chiều đều đúng)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$x \\ge 1$ và $y < 2$\" là:",
+      "options": [
+        "A. $x < 1$ và $y \\ge 2$",
+        "B. $x < 1$ hoặc $y \\ge 2$",
+        "C. $x \\le 1$ hoặc $y > 2$",
+        "D. $x < 1$ hoặc $y > 2$"
+      ],
+      "answer": 1,
+      "explanation": "Đổi \"và\" thành \"hoặc\", $\\ge \\to <$, $< \\to \\ge$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>SAI</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, |x| \\ge 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 < x$",
+        "C. $\\forall n \\in \\mathbb{N}, n^2 \\ge n$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 > 0$"
+      ],
+      "answer": 3,
+      "explanation": "D sai tại $x = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"$x^2 = 25$\" và $Q$: \"$x = 5$\". Phát biểu nào đúng?",
+      "options": [
+        "A. $P$ là điều kiện đủ để có $Q$.",
+        "B. $P$ là điều kiện cần để có $Q$.",
+        "C. $Q$ là điều kiện cần để có $P$.",
+        "D. $P$ là điều kiện cần và đủ để có $Q$."
+      ],
+      "answer": 1,
+      "explanation": "$Q \\Rightarrow P$ đúng nên $P$ đứng sau mũi tên là điều kiện cần để có $Q$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{Z} \\mid |x| \\le 2\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 2"
+      ],
+      "answer": 2,
+      "explanation": "$A = \\{-2; -1; 0; 1; 2\\}$, có $5$ phần tử."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số tập con gồm đúng $2$ phần tử của tập $B = \\{1; 2; 3; 4\\}$ là:",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 8",
+        "D. 12"
+      ],
+      "answer": 1,
+      "explanation": "$C_4^2 = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $M = \\{x \\in \\mathbb{R} \\mid 3x - 2 < 7\\}$ là:",
+      "options": [
+        "A. $(-\\infty; 3)$",
+        "B. $(-\\infty; 3]$",
+        "C. $(3; +\\infty)$",
+        "D. $[3; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$3x < 9 \\Leftrightarrow x < 3 \\Rightarrow (-\\infty; 3)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-5; 2]$ và $B = (-1; 6)$. Tập hợp $A \\cup B$ là:",
+      "options": [
+        "A. $(-1; 2]$",
+        "B. $(-5; 6)$",
+        "C. $[-5; 6]$",
+        "D. $(-5; -1]$"
+      ],
+      "answer": 1,
+      "explanation": "Hợp hai tập là $(-5; 6)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-4; 3]$ và $B = (1; 5)$. Tập $A \\setminus B$ là:",
+      "options": [
+        "A. $[-4; 1)$",
+        "B. $[-4; 1]$",
+        "C. $(3; 5)$",
+        "D. $[3; 5)$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $1 \\notin B$ nên $1$ còn giữ lại trong $A \\setminus B = [-4; 1]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của $m$ để $(-\\infty; m] \\cap [4; +\\infty) = \\varnothing$ là:",
+      "options": [
+        "A. $m < 4$",
+        "B. $m \\le 4$",
+        "C. $m > 4$",
+        "D. $m \\ge 4$"
+      ],
+      "answer": 0,
+      "explanation": "Cả hai đều ngoặc vuông nên tại $m=4$ giao bằng $\\{4\\} \\ne \\varnothing \\Rightarrow m < 4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $A$: \"Mọi số chẵn đều chia hết cho $4$\".",
+      "statements": [
+        {
+          "text": "a) Mệnh đề $A$ là mệnh đề sai.",
+          "answer": true
+        },
+        {
+          "text": "b) Số $6$ là một phản ví dụ bác bỏ $A$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phủ định $\\overline{A}$ là \"Tồn tại ít nhất một số chẵn không chia hết cho $4$\".",
+          "answer": true
+        },
+        {
+          "text": "d) Mệnh đề $\\overline{A}$ là mệnh đề sai.",
+          "answer": false
+        }
+      ],
+      "explanation": "Vì $A$ sai nên phủ định $\\overline{A}$ phải là mệnh đề đúng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề chứa biến $P(x)$: \"$x^2 - 5x + 6 < 0$\".",
+      "statements": [
+        {
+          "text": "a) $P(2)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "b) $P(2{,}5)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) Không có số nguyên nào làm $P(x)$ đúng.",
+          "answer": true
+        },
+        {
+          "text": "d) $P(3)$ là mệnh đề sai.",
+          "answer": true
+        }
+      ],
+      "explanation": "$2 < x < 3$ không chứa số nguyên nào, và tại $x=2, x=3$ biểu thức bằng $0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = (-\\infty; 1]$ và $B = (-2; 4]$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = (-2; 1]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = (-\\infty; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $C_{\\mathbb{R}} A = (1; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) $B \\setminus A = [1; 4]$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $1 \\in A$ nên bỏ $A$ còn $(1; 4]$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{N}^* \\mid x \\le 12, x \\vdots 2\\}$ và $B = \\{x \\in \\mathbb{N}^* \\mid x \\le 12, x \\vdots 3\\}$.",
+      "statements": [
+        {
+          "text": "a) $n(A) = 6$.",
+          "answer": true
+        },
+        {
+          "text": "b) $n(B) = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cap B = \\{6; 12\\}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $n(A \\cup B) = 10$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $n(A \\cup B) = 6 + 4 - 2 = 8$ (không phải 10!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số tự nhiên $n$ nhỏ nhất làm phản ví dụ bác bỏ mệnh đề \"$\\forall n \\in \\mathbb{N}, n^2 + n + 3$ là số nguyên tố\".",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$n=0 \\to 3$ (NT), $n=1 \\to 5$ (NT), $n=2 \\to 4+2+3=9$ (hợp số). Vậy $n=2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 3x + m \\ge 0$\" đúng. Tìm giá trị thực nhỏ nhất của $m$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "2.25"
+      ],
+      "explanation": "$\\Delta = 9 - 4m \\le 0 \\Leftrightarrow m \\ge \\frac{9}{4} = 2{,}25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Nghiệm dương của phương trình $x^2 - 2x - 4 = 0$ là $x_0 = 1 + \\sqrt{5}$. Tính $x_0$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "3.2"
+      ],
+      "explanation": "$1 + \\sqrt{5} \\approx 3{,}236... \\approx 3{,}2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Lớp 10B có 38 học sinh, có 22 bạn chơi cờ vua, 20 bạn chơi cầu lông, 6 bạn không chơi môn nào. Có bao nhiêu bạn chơi <strong>cả hai</strong> môn?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Chơi ít nhất 1: $38-6=32$. Cả hai: $22+20-32=10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-3; 4]$ và $B = [1; 7)$. Có bao nhiêu số nguyên thuộc tập $A \\setminus B$?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$A \\setminus B = (-3; 1)$, chứa các số nguyên $\\{-2; -1; 0\\}$, gồm đúng $3$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [\\frac{2}{7}; 3]$. Độ dài của đoạn $A$ bằng $3 - \\frac{2}{7}$. Tính độ dài đó (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.71"
+      ],
+      "explanation": "$\\frac{19}{7} \\approx 2{,}7142... \\approx 2{,}71$."
+    }
+  ]
+}

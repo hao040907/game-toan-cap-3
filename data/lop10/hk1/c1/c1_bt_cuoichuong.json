@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 1: Mệnh đề & Tập hợp",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Câu nào sau đây là một mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $x^2 + 1 > 0$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 + 1 > 0$",
+        "C. $\\exists x \\in \\mathbb{Q}, x^2 = 6$",
+        "D. $2027$ chia hết cho $2$"
+      ],
+      "answer": 1,
+      "explanation": "A là mệnh đề chứa biến; B đúng với mọi số thực $x$; C sai vì $\\pm\\sqrt{6} \\notin \\mathbb{Q}$; D sai."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 3x + 2 \\le 0$\" là:",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 - 3x + 2 > 0$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 - 3x + 2 \\ge 0$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 - 3x + 2 > 0$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 - 3x + 2 < 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$ và đổi $\\le \\to >$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho hai mệnh đề $P$: \"$n$ chia hết cho $8$\" và $Q$: \"$n$ chia hết cho $4$\" ($n \\in \\mathbb{N}$). Khẳng định nào đúng?",
+      "options": [
+        "A. $P$ là điều kiện cần để có $Q$.",
+        "B. $P$ là điều kiện đủ để có $Q$.",
+        "C. $P$ là điều kiện cần và đủ để có $Q$.",
+        "D. $Q$ là điều kiện đủ để có $P$."
+      ],
+      "answer": 1,
+      "explanation": "$n \\vdots 8 \\Rightarrow n \\vdots 4$ (chiều ngược sai với $n=4$), nên $P$ đứng trước mũi tên là điều kiện đủ."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho tập $A = \\{x \\in \\mathbb{Z} \\mid (x^2 - 1)(2x - 5) = 0\\}$. Số tập con của tập $A$ là:",
+      "options": [
+        "A. 2",
+        "B. 4",
+        "C. 8",
+        "D. 3"
+      ],
+      "answer": 1,
+      "explanation": "Vì $x \\in \\mathbb{Z}$ nên loại $x = 2{,}5$, còn $A = \\{-1; 1\\}$. Số tập con là $2^2 = 4$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $A = (-2; 5]$ và $B = [1; 8)$. Tập hợp $A \\setminus B$ là:",
+      "options": [
+        "A. $(-2; 1]$",
+        "B. $(-2; 1)$",
+        "C. $[1; 5]$",
+        "D. $(5; 8)$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $1 \\in B$ nên bỏ $1$ đi, còn $(-2; 1)$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; m)$ và $B = [2; +\\infty)$. Điều kiện để $A \\cap B \\ne \\varnothing$ là:",
+      "options": [
+        "A. $m > 2$",
+        "B. $m \\ge 2$",
+        "C. $m < 2$",
+        "D. $m \\le 2$"
+      ],
+      "answer": 0,
+      "explanation": "Giao rỗng khi $m \\le 2$, nên giao khác rỗng khi $m > 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Xét các mệnh đề liên quan đến tập hợp số:",
+      "statements": [
+        {
+          "text": "a) $\\forall x \\in \\mathbb{N}, x \\in \\mathbb{Z}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\exists x \\in \\mathbb{R}, x \\notin \\mathbb{Q}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Mệnh đề \"Nếu $x \\in [-1; 3]$ thì $x \\in (-1; 4)$\" là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\mathbb{R} \\setminus (-\\infty; 2) = [2; +\\infty)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai với phản ví dụ $x = -1$ ($-1 \\in [-1; 3]$ nhưng $-1 \\notin (-1; 4)$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho $A = [-3; 4]$ và $B = [m; m + 2]$.",
+      "statements": [
+        {
+          "text": "a) Khi $m = 1$, $A \\cap B = [1; 3]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $B \\subset A \\Leftrightarrow -3 \\le m \\le 2$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cap B = \\varnothing \\Leftrightarrow m < -5$ hoặc $m > 4$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $8$ giá trị nguyên của $m$ để $A \\cap B \\ne \\varnothing$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $-5 \\le m \\le 4$ có $4 - (-5) + 1 = 10$ giá trị nguyên."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Lớp 10E có 44 học sinh. Có 27 bạn thích Văn, 25 bạn thích Sử và 12 bạn thích cả hai môn. Hỏi có bao nhiêu bạn không thích môn nào trong hai môn đó?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Thích ít nhất 1 môn: $27 + 25 - 12 = 40 \\Rightarrow$ không thích môn nào: $44 - 40 = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 4x + m > 0$\". Tìm số nguyên $m$ nhỏ nhất để mệnh đề này đúng.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\Delta' = 4 - m < 0 \\Leftrightarrow m > 4 \\Rightarrow m_{\\min} = 5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho tập $A = \\{1; 2; 3\\}$ và $B = \\{1; 2; 3; 4; 5; 6; 7\\}$. Có bao nhiêu tập hợp $X$ thỏa mãn $A \\subset X \\subset B$?",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$2^{7-3} = 2^4 = 16$ tập hợp."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho tập hợp $M = (-2; 6] \\setminus [1; 4)$. Có bao nhiêu số nguyên thuộc tập $M$?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$M = (-2; 1) \\cup [4; 6]$, các số nguyên là $\\{-1; 0; 4; 5; 6\\}$, gồm $5$ số."
+    }
+  ]
+}

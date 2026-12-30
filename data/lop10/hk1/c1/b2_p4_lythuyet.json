@@ -1,0 +1,26 @@
+{
+  "title": "Phần 4: Các phép toán trên tập hợp",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Giao, Hợp và Hiệu của hai tập hợp",
+      "content": "• <strong>Giao ($A \\cap B$):</strong> gồm các phần tử thuộc <strong>cả $A$ và $B$</strong>.<br/>• <strong>Hợp ($A \\cup B$):</strong> gồm các phần tử thuộc <strong>$A$ hoặc $B$</strong>.<br/>• <strong>Hiệu ($A \\setminus B$):</strong> gồm các phần tử thuộc <strong>$A$ nhưng không thuộc $B$</strong>.",
+      "diagram": "<svg viewBox=\"0 0 340 112\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:800;fill:#0f172a}</style>\n  <!-- 1. Giao -->\n  <g transform=\"translate(0,0)\">\n    <defs><clipPath id=\"vClipA\"><circle cx=\"42\" cy=\"54\" r=\"28\"/></clipPath></defs>\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"54\" r=\"28\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"54\" r=\"28\" fill=\"#3b82f6\" opacity=\"0.72\" clip-path=\"url(#vClipA)\"/>\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"54\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"27\" y=\"21\">A</text><text x=\"74\" y=\"21\">B</text>\n    <text x=\"55\" y=\"102\" text-anchor=\"middle\">A ∩ B (Giao)</text>\n  </g>\n  <!-- 2. Hợp -->\n  <g transform=\"translate(115,0)\">\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"#2dd4bf\" opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"54\" r=\"28\" fill=\"#2dd4bf\" opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"27\" y=\"21\">A</text><text x=\"74\" y=\"21\">B</text>\n    <text x=\"55\" y=\"102\" text-anchor=\"middle\">A ∪ B (Hợp)</text>\n  </g>\n  <!-- 3. Hiệu -->\n  <g transform=\"translate(230,0)\">\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"#60a5fa\" opacity=\"0.75\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"68\" cy=\"54\" r=\"28\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <circle cx=\"42\" cy=\"54\" r=\"28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"27\" y=\"21\">A</text><text x=\"74\" y=\"21\">B</text>\n    <text x=\"55\" y=\"102\" text-anchor=\"middle\">A \\ B (Hiệu)</text>\n  </g>\n</svg>",
+      "diagramCaption": "Biểu đồ Ven minh họa Giao (A ∩ B), Hợp (A ∪ B) và Hiệu (A \\ B)",
+      "example": "Với $A = \\{1; 2; 3\\}, B = \\{2; 3; 4\\}$: $A \\cap B = \\{2; 3\\}$, $A \\cup B = \\{1; 2; 3; 4\\}$, $A \\setminus B = \\{1\\}$."
+    },
+    {
+      "heading": "2. Phần bù của tập con",
+      "content": "Khi $A \\subset E$, phần bù của $A$ trong $E$ kí hiệu là $C_E A = E \\setminus A$ (phần còn lại của $E$ sau khi bỏ đi $A$).",
+      "example": "Cho $A = (-\\infty; 2]$, khi đó $C_{\\mathbb{R}} A = \\mathbb{R} \\setminus (-\\infty; 2] = (2; +\\infty)$.",
+      "note": "Khi lấy phần bù (hoặc hiệu trên trục số thực), ngoặc tại điểm bị cắt luôn <strong>đổi loại</strong>: ngoặc vuông <code>]</code> biến thành ngoặc tròn <code>(</code> và ngược lại!"
+    },
+    {
+      "heading": "3. Công thức đếm phần tử (Biểu đồ Ven thực tế)",
+      "content": "Với hai tập hợp hữu hạn $A, B$ bất kì:<br/>$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$",
+      "example": "Lớp có 25 bạn thích Toán, 20 bạn thích Văn, 10 bạn thích cả hai môn. Số bạn thích ít nhất một trong hai môn là $25 + 20 - 10 = 35$ bạn."
+    }
+  ]
+}

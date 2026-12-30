@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Liệt kê & đếm phần tử nâng cao",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tổng tất cả các phần tử của tập hợp $A = \\{x \\in \\mathbb{Z} \\mid (x^2 - 5x + 6)(2x^2 - 3x + 1) = 0\\}$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$x^2-5x+6=0 \\Leftrightarrow x=2, 3$; $2x^2-3x+1=0 \\Leftrightarrow x=1, \\frac{1}{2}$. Do $x \\in \\mathbb{Z}$ nên $A = \\{1; 2; 3\\}$. Tổng $1+2+3 = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho tập hợp $B = \\{x \\in \\mathbb{Z} \\mid \\frac{6}{x - 1} \\in \\mathbb{Z}\\}$. Hỏi tập $B$ có bao nhiêu phần tử?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$x - 1$ phải là ước nguyên của $6$, tức $x - 1 \\in \\{\\pm 1; \\pm 2; \\pm 3; \\pm 6\\}$ (8 giá trị). Mỗi giá trị cho 1 số nguyên $x$ khác nhau $\\Rightarrow n(B) = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Tập hợp $C = \\{n^2 + 1 \\mid n \\in \\mathbb{Z}, |n| \\le 2\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 5",
+        "B. 4",
+        "C. 3",
+        "D. 2"
+      ],
+      "answer": 2,
+      "explanation": "$n \\in \\{-2; -1; 0; 1; 2\\} \\Rightarrow n^2 + 1$ nhận các giá trị $5, 2, 1, 2, 5$. Bỏ giá trị trùng lặp, $C = \\{1; 2; 5\\}$ có 3 phần tử!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [-5; 5]$ để tập hợp $D = \\{x \\in \\mathbb{R} \\mid x^2 - 2x + m = 0\\}$ là <strong>tập rỗng</strong>?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$D = \\varnothing \\Leftrightarrow \\Delta' = 1 - m < 0 \\Leftrightarrow m > 1$. Trong $[-5; 5]$ có $m \\in \\{2; 3; 4; 5\\}$, gồm $4$ giá trị."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de3",
+  "title": "Chương 1 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P$: \"Số $2028$ chia hết cho $4$\". Nhận xét nào đúng?",
+      "options": [
+        "A. $P$ đúng và $\\overline{P}$ sai.",
+        "B. $P$ sai và $\\overline{P}$ đúng.",
+        "C. $P$ không phải mệnh đề.",
+        "D. $P$ và $\\overline{P}$ đều đúng."
+      ],
+      "answer": 0,
+      "explanation": "$2028 = 4 \\times 507$ nên $P$ đúng, $\\overline{P}$ sai."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{Z}, x^2 - 1 \\ne 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{Z}, x^2 - 1 = 0$",
+        "B. $\\forall x \\in \\mathbb{Z}, x^2 - 1 = 0$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 - 1 = 0$",
+        "D. $\\exists x \\in \\mathbb{Z}, x^2 - 1 > 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\forall \\to \\exists$, giữ nguyên $\\mathbb{Z}$, đổi $\\ne \\to =$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hình học, phát biểu nào là điều kiện <strong>cần và đủ</strong> để tứ giác $ABCD$ là hình chữ nhật?",
+      "options": [
+        "A. $ABCD$ có hai đường chéo bằng nhau.",
+        "B. $ABCD$ là hình bình hành có một góc vuông.",
+        "C. $ABCD$ là hình thang cân.",
+        "D. $ABCD$ có hai cạnh đối song song."
+      ],
+      "answer": 1,
+      "explanation": "Hình bình hành có một góc vuông $\\Leftrightarrow$ hình chữ nhật."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P$: \"$\\sqrt{9} = 3$\" và $Q$: \"$2 > 5$\". Mệnh đề nào sau đây <strong>SAI</strong>?",
+      "options": [
+        "A. $P \\Rightarrow Q$",
+        "B. $Q \\Rightarrow P$",
+        "C. $\\overline{Q}$",
+        "D. $P \\Rightarrow \\overline{Q}$"
+      ],
+      "answer": 0,
+      "explanation": "$P$ đúng, $Q$ sai nên $P \\Rightarrow Q$ SAI."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x > 1 \\Rightarrow x^2 > 1$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 > 1 \\Rightarrow x > 1$",
+        "C. $\\forall x \\in \\mathbb{R}, x < 1 \\Rightarrow x^2 < 1$",
+        "D. $\\forall x \\in \\mathbb{R}, x > -1 \\Rightarrow x^2 > 1$"
+      ],
+      "answer": 0,
+      "explanation": "$x > 1 > 0 \\Rightarrow x^2 > 1$ luôn đúng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với giá trị nào của $m$ thì mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 + 4x + m > 0$\" đúng?",
+      "options": [
+        "A. $m > 4$",
+        "B. $m \\ge 4$",
+        "C. $m < 4$",
+        "D. $m > 2$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = 4 - m < 0 \\Leftrightarrow m > 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{n^2 \\mid n \\in \\mathbb{Z}, |n| \\le 2\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 5",
+        "B. 4",
+        "C. 3",
+        "D. 2"
+      ],
+      "answer": 2,
+      "explanation": "$n \\in \\{-2;-1;0;1;2\\} \\Rightarrow n^2 \\in \\{0; 1; 4\\}$, có 3 phần tử."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = \\{a; b\\}$ và $B = \\{a; b; c; d; e\\}$. Số tập $X$ thỏa $A \\subset X \\subset B$ là:",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 8",
+        "D. 16"
+      ],
+      "answer": 2,
+      "explanation": "$2^{5-2} = 8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\mathbb{Q} \\subset \\mathbb{Z}$",
+        "B. $\\sqrt{3} \\in \\mathbb{Q}$",
+        "C. $\\mathbb{N}^* \\subset \\mathbb{Z}$",
+        "D. $\\mathbb{R} \\subset \\mathbb{Q}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\mathbb{N}^* \\subset \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; 3]$ và $B = [3; +\\infty)$. Tập $A \\cap B$ là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\{3\\}$",
+        "C. $\\mathbb{R}$",
+        "D. $(3; +\\infty)$"
+      ],
+      "answer": 1,
+      "explanation": "Cả hai tập đều lấy điểm $3$ nên giao bằng $\\{3\\}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-2; 6)$ và $B = [1; 3]$. Tập $A \\setminus B$ là:",
+      "options": [
+        "A. $(-2; 1) \\cup (3; 6)$",
+        "B. $(-2; 1] \\cup [3; 6)$",
+        "C. $(-2; 1) \\cup [3; 6)$",
+        "D. $[1; 3]$"
+      ],
+      "answer": 0,
+      "explanation": "$1, 3 \\in B$ bị bỏ hết nên thành hai ngoặc tròn: $(-2; 1) \\cup (3; 6)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (m; m + 3)$ và $B = [1; 6]$. Điều kiện để $A \\subset B$ là:",
+      "options": [
+        "A. $1 \\le m \\le 3$",
+        "B. $1 < m < 3$",
+        "C. $1 \\le m < 3$",
+        "D. $1 < m \\le 3$"
+      ],
+      "answer": 0,
+      "explanation": "Tròn chui lọt vào Vuông ở cả hai biên: $m \\ge 1$ và $m+3 \\le 6 \\Leftrightarrow 1 \\le m \\le 3$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai mệnh đề $P$: \"Tứ giác $ABCD$ là hình vuông\" và $Q$: \"Tứ giác $ABCD$ có hai đường chéo vuông góc\".",
+      "statements": [
+        {
+          "text": "a) $P \\Rightarrow Q$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) $Q \\Rightarrow P$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) $Q$ là điều kiện cần để có $P$.",
+          "answer": true
+        },
+        {
+          "text": "d) $P$ là điều kiện cần và đủ để có $Q$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Hình vuông có 2 đường chéo vuông góc ($P \\Rightarrow Q$ đúng), nhưng ngược lại sai (hình thoi cũng có)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $M$: \"$\\forall n \\in \\mathbb{N}^*, n(n+1)(n+2)$ chia hết cho $6$\".",
+      "statements": [
+        {
+          "text": "a) Với $n = 1$, tích bằng $6$ chia hết cho $6$.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề $M$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "c) Phủ định $\\overline{M}$ là \"$\\exists n \\in \\mathbb{N}^*, n(n+1)(n+2)$ không chia hết cho $6$\".",
+          "answer": true
+        },
+        {
+          "text": "d) Mệnh đề $\\overline{M}$ là mệnh đề đúng.",
+          "answer": false
+        }
+      ],
+      "explanation": "Tích 3 số tự nhiên liên tiếp luôn chia hết cho 2 và 3 $\\Rightarrow$ chia hết cho 6 ($M$ đúng, $\\overline{M}$ sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = [-5; 2)$ và $B = (-1; 4]$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = (-1; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = [-5; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\setminus B = [-5; -1]$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số phần tử nguyên của $A \\cap B$ là $3$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(-1; 2)$ chỉ chứa $2$ số nguyên là $0$ và $1$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một nhóm 50 người gồm 32 người thích đọc sách, 28 người thích nghe nhạc và 15 người thích cả hai.",
+      "statements": [
+        {
+          "text": "a) Số người thích ít nhất một trong hai sở thích là $45$.",
+          "answer": true
+        },
+        {
+          "text": "b) Số người không thích cả hai là $5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số người chỉ thích đọc sách là $17$.",
+          "answer": true
+        },
+        {
+          "text": "d) Số người chỉ thích đúng một sở thích là $25$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Chỉ đọc sách: $17$, chỉ nghe nhạc: $28-15=13$, đúng 1 sở thích: $17+13=30$ (d sai)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [-4; 6]$ để mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 2x + m = 0$\" là mệnh đề <strong>SAI</strong>?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "PT vô nghiệm $\\Leftrightarrow 1 - m < 0 \\Leftrightarrow m > 1 \\Rightarrow m \\in \\{2;3;4;5;6\\}$, gồm $5$ giá trị."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $P(x)$: \"$x^2 - 6x + 4 = 0$\". Tính nghiệm lớn hơn của phương trình làm $P(x)$ đúng (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.24"
+      ],
+      "explanation": "$x = 3 + \\sqrt{5} \\approx 5{,}23606... \\approx 5{,}24$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho mệnh đề \"$\\forall x \\in \\mathbb{R}, |2x - 1| \\ge 0$\" đúng và $Q(x)$: \"$|2x - 1| < 4$\". Có bao nhiêu số nguyên $x$ làm $Q(x)$ đúng?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$-4 < 2x - 1 < 4 \\Leftrightarrow -1{,}5 < x < 2{,}5 \\Rightarrow x \\in \\{-1;0;1;2\\}$, gồm $4$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; 2; 3; 4; 5\\}$. Có bao nhiêu tập con của $A$ có <strong>nhiều hơn 3</strong> phần tử?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Số tập con 4 phần tử ($C_5^4 = 5$) + số tập con 5 phần tử ($C_5^5 = 1$) $= 6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 3]$ và $B = [0; 7]$. Có bao nhiêu số nguyên $m$ để $A \\cap B \\ne \\varnothing$?",
+      "answer": [
+        "11"
+      ],
+      "explanation": "$A \\cap B = \\varnothing \\Leftrightarrow m+3 < 0$ hoặc $m > 7 \\Leftrightarrow m < -3$ hoặc $m > 7$. Lật ngược: $-3 \\le m \\le 7$, có $7-(-3)+1=11$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (\\frac{1}{6}; 4)$ và $B = (1; \\frac{17}{6})$. Tính độ dài của khoảng $A \\cap B$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "1.8"
+      ],
+      "explanation": "$A \\cap B = (1; \\frac{17}{6})$, độ dài $\\frac{11}{6} = 1{,}8333... \\approx 1{,}8$."
+    }
+  ]
+}

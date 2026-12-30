@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de5",
+  "title": "Chương 1 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $A$: \"$\\sqrt{7} < 2{,}7$\". Khẳng định nào đúng?",
+      "options": [
+        "A. $A$ đúng vì $7 < 7{,}29$.",
+        "B. $A$ sai vì $7 > 7{,}29$.",
+        "C. $\\overline{A}$ đúng.",
+        "D. $A$ là mệnh đề chứa biến."
+      ],
+      "answer": 0,
+      "explanation": "$2{,}7^2 = 7{,}29 > 7$ nên $\\sqrt{7} < 2{,}7$ ĐÚNG."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}, x^2 - 2x + 1 \\ge 0$\" là:",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 - 2x + 1 < 0$",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 - 2x + 1 \\le 0$",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 - 2x + 1 < 0$",
+        "D. $\\exists x \\in \\mathbb{R}, x^2 - 2x + 1 > 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\forall \\to \\exists$ và $\\ge \\to <$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây có <strong>mệnh đề đảo SAI</strong>?",
+      "options": [
+        "A. Tam giác có ba cạnh bằng nhau thì là tam giác đều.",
+        "B. Tứ giác là hình vuông thì có bốn góc vuông.",
+        "C. Số nguyên có chữ số tận cùng là $0$ hoặc $5$ thì chia hết cho $5$.",
+        "D. $x^3 = 8$ thì $x = 2$."
+      ],
+      "answer": 1,
+      "explanation": "B có đảo \"Tứ giác có 4 góc vuông thì là hình vuông\" là SAI (có thể là hình chữ nhật)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P$: \"$5$ là số chẵn\" và $Q$: \"$10$ chia hết cho $3$\". Mệnh đề nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $P \\Leftrightarrow Q$",
+        "B. $\\overline{P} \\Rightarrow Q$",
+        "C. $\\overline{Q} \\Rightarrow P$",
+        "D. $P$ và $Q$ đều đúng"
+      ],
+      "answer": 0,
+      "explanation": "Cả $P$ và $Q$ đều sai nên $P \\Leftrightarrow Q$ ĐÚNG!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\forall n \\in \\mathbb{N}, n^2 + 2$ chia hết cho $3$.",
+        "B. $\\exists n \\in \\mathbb{N}, n^2 + 1$ chia hết cho $5$.",
+        "C. $\\forall x \\in \\mathbb{R}, x + 2 > 2$.",
+        "D. $\\exists x \\in \\mathbb{Z}, 3x + 1 = 5$."
+      ],
+      "answer": 1,
+      "explanation": "B đúng với $n = 2$ ($2^2 + 1 = 5 \\vdots 5$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để mệnh đề \"$\\exists x \\in \\mathbb{R}, x^2 - 4x + m = 0$\" là mệnh đề <strong>SAI</strong>:",
+      "options": [
+        "A. $m > 4$",
+        "B. $m \\ge 4$",
+        "C. $m < 4$",
+        "D. $m \\le 4$"
+      ],
+      "answer": 0,
+      "explanation": "PT vô nghiệm $\\Leftrightarrow \\Delta' = 4 - m < 0 \\Leftrightarrow m > 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp nào sau đây bằng tập $A = \\{2; 4; 6; 8\\}$?",
+      "options": [
+        "A. $\\{2k \\mid k \\in \\mathbb{N}, 1 \\le k \\le 4\\}$",
+        "B. $\\{2k \\mid k \\in \\mathbb{N}, k \\le 4\\}$",
+        "C. $\\{2k + 1 \\mid k \\in \\mathbb{N}, k \\le 3\\}$",
+        "D. $[2; 8]$"
+      ],
+      "answer": 0,
+      "explanation": "B có thêm $0$ (khi $k=0$), C là số lẻ, D là đoạn số thực."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho tập $M = \\{1; 2; 3; 4; 5\\}$. Số tập con của $M$ chứa đúng $3$ phần tử là:",
+      "options": [
+        "A. 5",
+        "B. 10",
+        "C. 15",
+        "D. 20"
+      ],
+      "answer": 1,
+      "explanation": "$C_5^3 = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-\\infty; -1) \\cup [4; +\\infty)$. Phần bù $C_{\\mathbb{R}} A$ là:",
+      "options": [
+        "A. $[-1; 4)$",
+        "B. $(-1; 4]$",
+        "C. $[-1; 4]$",
+        "D. $(-1; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi ngoặc ở hai biên: $-1) \\to [-1$ và $[4 \\to 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [-6; 1]$ và $B = (-3; 5)$. Tập $A \\cap B$ là:",
+      "options": [
+        "A. $(-3; 1]$",
+        "B. $[-3; 1]$",
+        "C. $[-6; 5)$",
+        "D. $[-6; -3]$"
+      ],
+      "answer": 0,
+      "explanation": "Giao hai tập là $(-3; 1]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-2; 7]$ và $B = (2; 9)$. Tập $B \\setminus A$ là:",
+      "options": [
+        "A. $(7; 9)$",
+        "B. $[7; 9)$",
+        "C. $(-2; 2]$",
+        "D. $(-2; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "$7 \\in A$ bị bỏ đi nên còn $(7; 9)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = [m; m + 1]$ và $B = (0; 4)$. Điều kiện của $m$ để $A \\subset B$ là:",
+      "options": [
+        "A. $0 < m < 3$",
+        "B. $0 \\le m \\le 3$",
+        "C. $0 < m \\le 3$",
+        "D. $0 \\le m < 3$"
+      ],
+      "answer": 0,
+      "explanation": "Vuông không chui lọt vào Tròn nên $m > 0$ và $m+1 < 4 \\Leftrightarrow 0 < m < 3$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $P$: \"Nếu $n$ chia hết cho $6$ thì $n$ chia hết cho $3$\" ($n \\in \\mathbb{N}$).",
+      "statements": [
+        {
+          "text": "a) $P$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) Mệnh đề đảo của $P$ sai khi $n = 9$.",
+          "answer": true
+        },
+        {
+          "text": "c) \"$n \\vdots 3$\" là điều kiện cần để $n \\vdots 6$.",
+          "answer": true
+        },
+        {
+          "text": "d) \"$n \\vdots 6$\" là điều kiện cần để $n \\vdots 3$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $n \\vdots 6$ là điều kiện ĐỦ, không phải điều kiện cần."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "text": "a) $\\forall x \\in \\mathbb{R}, (x + 1)^2 \\ge 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\exists x \\in \\mathbb{R}, (x + 1)^2 \\le 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\exists x \\in \\mathbb{R}, (x + 1)^2 < 0$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\forall x \\in \\mathbb{R}, (x + 1)^2 > 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Tại $x=-1$ thì $(x+1)^2 = 0$ nên a, b đúng; c, d sai."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{Z} \\mid x^2 - 4x < 0\\}$ và $B = \\{2; 3; 4; 5\\}$.",
+      "statements": [
+        {
+          "text": "a) $A = \\{1; 2; 3\\}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cap B = \\{2; 3\\}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cup B = \\{1; 2; 3; 4; 5\\}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $A \\setminus B = \\{4; 5\\}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $A \\setminus B = \\{1\\}$, còn $\\{4; 5\\}$ là $B \\setminus A$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = (-\\infty; m]$ và $B = [2; 6]$.",
+      "statements": [
+        {
+          "text": "a) Khi $m = 4$, $A \\cap B = [2; 4]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $B \\subset A \\Leftrightarrow m \\ge 6$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\cap B = \\varnothing \\Leftrightarrow m < 2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi $m = 2$, $A \\cap B = \\varnothing$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khi $m = 2$, $A \\cap B = \\{2\\} \\ne \\varnothing$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $x \\in [-5; 5]$ làm mệnh đề \"$x^2 - x - 6 < 0$\" đúng?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$-2 < x < 3 \\Rightarrow x \\in \\{-1; 0; 1; 2\\}$, có $4$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết $\\triangle ABC$ vuông tại $A$ có $AB = 2, AC = 3$. Tính độ dài cạnh huyền $BC$ làm mệnh đề \"Độ dài cạnh huyền bằng $BC$\" đúng (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.61"
+      ],
+      "explanation": "$BC = \\sqrt{2^2+3^2} = \\sqrt{13} \\approx 3{,}60555... \\approx 3{,}61$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $P(m)$: \"$\\forall x \\in \\mathbb{R}, 2x^2 - 4x + m \\ge 0$\". Tìm giá trị thực nhỏ nhất của $m$ (<em>nhập chính xác dạng số nguyên, không làm tròn</em>).",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\Delta' = 4 - 2m \\le 0 \\Leftrightarrow m \\ge 2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = \\{1; 2; 3; 4; 5; 6\\}$. Có bao nhiêu tập con của $A$ chứa $1$ và $2$ nhưng không chứa $6$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Cố định $1, 2$ (lấy) và $6$ (bỏ). Còn $3$ phần tử tự do $\\{3; 4; 5\\} \\Rightarrow 2^3 = 8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = [m; m + 5]$ và $B = [-1; 4]$. Có bao nhiêu số nguyên $m$ sao cho $A \\cap B \\ne \\varnothing$?",
+      "answer": [
+        "11"
+      ],
+      "explanation": "$A \\cap B = \\varnothing \\Leftrightarrow m+5 < -1$ hoặc $m > 4 \\Leftrightarrow m < -6$ hoặc $m > 4$. Vậy $-6 \\le m \\le 4$, có $4 - (-6) + 1 = 11$ số."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một lớp có 45 học sinh, 28 bạn thích Toán, 24 bạn thích Lý, 10 bạn thích cả hai. Tính tỉ lệ phần trăm (%) số bạn chỉ thích <strong>đúng 1 môn</strong> (<em>làm tròn đến hàng phần mười, không ghi %</em>).",
+      "answer": [
+        "71.1"
+      ],
+      "explanation": "Thích ít nhất 1: $28+24-10=42$. Đúng 1 môn: $42-10=32$. Tỉ lệ: $\\frac{32}{45}\\times 100 = 71{,}11... \\approx 71{,}1$."
+    }
+  ]
+}

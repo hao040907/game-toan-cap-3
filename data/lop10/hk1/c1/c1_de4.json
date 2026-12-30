@@ -1,0 +1,316 @@
+{
+  "id": "l10_c1_de4",
+  "title": "Chương 1 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong các phát biểu sau, có bao nhiêu mệnh đề? (1) $4 + 5 = 9$; (2) $3x > 1$; (3) Hãy đứng dậy!; (4) $10$ là số lẻ.",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "answer": 1,
+      "explanation": "Chỉ có (1) và (4) là mệnh đề."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phủ định của mệnh đề \"Có ít nhất một số thực bình phương nhỏ hơn chính nó\" là:",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}, x^2 \\ge x$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 > x$",
+        "C. $\\exists x \\in \\mathbb{R}, x^2 \\ge x$",
+        "D. $\\forall x \\in \\mathbb{R}, x^2 \\le x$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi $\\exists \\to \\forall$ và $< \\to \\ge$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho mệnh đề $P \\Rightarrow Q$ là mệnh đề <strong>SAI</strong>. Khẳng định nào chắc chắn đúng?",
+      "options": [
+        "A. $P$ đúng và $Q$ sai.",
+        "B. $P$ sai và $Q$ đúng.",
+        "C. $P$ và $Q$ cùng sai.",
+        "D. $Q \\Rightarrow P$ cũng sai."
+      ],
+      "answer": 0,
+      "explanation": "$P \\Rightarrow Q$ chỉ sai trong 1 trường hợp duy nhất: $P$ đúng và $Q$ sai (khi đó $Q \\Rightarrow P$ lại đúng!)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề tương đương <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $x^2 = 4 \\Leftrightarrow x = 2$",
+        "B. $\\triangle ABC$ đều $\\Leftrightarrow \\triangle ABC$ cân",
+        "C. $n \\vdots 2$ và $n \\vdots 5 \\Leftrightarrow n \\vdots 10$",
+        "D. $a > b \\Leftrightarrow a^2 > b^2$"
+      ],
+      "answer": 2,
+      "explanation": "$\\text{BCNN}(2, 5) = 10$ nên C đúng hai chiều."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Mệnh đề nào sau đây là mệnh đề <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{Q}, x^2 = 8$",
+        "B. $\\forall x \\in \\mathbb{R}, x^2 + 2x + 2 > 0$",
+        "C. $\\forall n \\in \\mathbb{N}, 2n + 1 \\vdots 3$",
+        "D. $\\exists x \\in \\mathbb{R}, (x-1)^2 < 0$"
+      ],
+      "answer": 1,
+      "explanation": "$(x+1)^2 + 1 \\ge 1 > 0, \\forall x \\in \\mathbb{R}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $P(x)$: \"$x^2 - 4x + 3 > 0$\". Tập các giá trị thực của $x$ để $P(x)$ SAI là:",
+      "options": [
+        "A. $(1; 3)$",
+        "B. $[1; 3]$",
+        "C. $(-\\infty; 1) \\cup (3; +\\infty)$",
+        "D. $(-\\infty; 1] \\cup [3; +\\infty)$"
+      ],
+      "answer": 1,
+      "explanation": "$P(x)$ sai $\\Leftrightarrow x^2 - 4x + 3 \\le 0 \\Leftrightarrow x \\in [1; 3]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{x \\in \\mathbb{N} \\mid x \\text{ là ước của } 18\\}$ có bao nhiêu phần tử?",
+      "options": [
+        "A. 4",
+        "B. 5",
+        "C. 6",
+        "D. 8"
+      ],
+      "answer": 2,
+      "explanation": "Các ước tự nhiên của 18: $1, 2, 3, 6, 9, 18$ (6 ước)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $A = \\{1; 2; 3; 4; 5; 6\\}$ có bao nhiêu tập con khác rỗng?",
+      "options": [
+        "A. 64",
+        "B. 63",
+        "C. 32",
+        "D. 31"
+      ],
+      "answer": 1,
+      "explanation": "$2^6 - 1 = 63$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập hợp $C_{\\mathbb{R}} [-3; 2)$ là:",
+      "options": [
+        "A. $(-\\infty; -3) \\cup [2; +\\infty)$",
+        "B. $(-\\infty; -3] \\cup (2; +\\infty)$",
+        "C. $(-\\infty; -3) \\cup (2; +\\infty)$",
+        "D. $(-3; 2]$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi ngoặc ở hai biên: $[-3 \\to -3)$ và $2) \\to [2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = (-2; 4)$ và $B = [4; 9]$. Tập $A \\cup B$ là:",
+      "options": [
+        "A. $(-2; 9]$",
+        "B. $(-2; 9) \\setminus \\{4\\}$",
+        "C. $\\varnothing$",
+        "D. $[-2; 9]$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $4 \\in B$ nên gộp liền mạch thành $(-2; 9]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $A = \\{1; 3; 5; 7; 9\\}$ và $B = \\{2; 3; 5; 7\\}$. Tập $B \\setminus A$ là:",
+      "options": [
+        "A. $\\{1; 9\\}$",
+        "B. $\\{2\\}$",
+        "C. $\\{3; 5; 7\\}$",
+        "D. $\\{1; 2; 9\\}$"
+      ],
+      "answer": 1,
+      "explanation": "Phần tử thuộc $B$ mà không thuộc $A$ chỉ có $2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong 60 học sinh có 38 em thích Bóng đá, 30 em thích Bóng chuyền và 12 em thích cả hai. Số em không thích môn nào trong hai môn là:",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 8",
+        "D. 10"
+      ],
+      "answer": 0,
+      "explanation": "Ít nhất 1 môn: $38+30-12=56 \\Rightarrow$ không thích môn nào: $60-56=4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các mệnh đề sau với $x, y \\in \\mathbb{R}$:",
+      "statements": [
+        {
+          "text": "a) Nếu $x + y > 4$ thì ít nhất một trong hai số $x, y$ lớn hơn $2$.",
+          "answer": true
+        },
+        {
+          "text": "b) Nếu $xy > 0$ thì $x > 0$ và $y > 0$.",
+          "answer": false
+        },
+        {
+          "text": "c) $x^2 + y^2 = 0 \\Leftrightarrow x = 0$ và $y = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phủ định của \"$xy > 0$\" là \"$xy \\le 0$\".",
+          "answer": true
+        }
+      ],
+      "explanation": "b) Sai vì có thể cả $x < 0$ và $y < 0$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho mệnh đề $P(m)$: \"$\\forall x \\in \\mathbb{R}, x^2 - 2mx + 9 > 0$\".",
+      "statements": [
+        {
+          "text": "a) $P(0)$ là mệnh đề đúng.",
+          "answer": true
+        },
+        {
+          "text": "b) $P(3)$ là mệnh đề đúng.",
+          "answer": false
+        },
+        {
+          "text": "c) $P(m)$ đúng $\\Leftrightarrow -3 < m < 3$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $5$ giá trị nguyên của $m$ để $P(m)$ đúng.",
+          "answer": true
+        }
+      ],
+      "explanation": "Tại $m=3$: $(x-3)^2 > 0$ sai ở $x=3$. Các số nguyên trong $(-3; 3)$ là $-2,-1,0,1,2$ (5 số)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $A = (-4; 2]$ và $B = (-1; 5)$.",
+      "statements": [
+        {
+          "text": "a) $A \\cap B = (-1; 2]$.",
+          "answer": true
+        },
+        {
+          "text": "b) $A \\cup B = (-4; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $A \\setminus B = (-4; -1]$.",
+          "answer": true
+        },
+        {
+          "text": "d) $(A \\cup B) \\setminus (A \\cap B) = (-4; -1) \\cup (2; 5)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $-1 \\notin A \\cap B$ nên $-1$ vẫn còn lại (ngoặc vuông $[-1$): $(-4; -1] \\cup (2; 5)$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Khảo sát 80 khách hàng: 50 người mua bánh, 40 người mua sữa, 20 người mua cả hai.",
+      "statements": [
+        {
+          "text": "a) Có $70$ người mua ít nhất một trong hai mặt hàng.",
+          "answer": true
+        },
+        {
+          "text": "b) Có $10$ người không mua mặt hàng nào trong hai mặt hàng trên.",
+          "answer": true
+        },
+        {
+          "text": "c) Có $30$ người chỉ mua bánh.",
+          "answer": true
+        },
+        {
+          "text": "d) Tỉ lệ khách chỉ mua sữa là $30\\%$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ mua sữa là $40 - 20 = 20$ người, chiếm $\\frac{20}{80} = 25\\%$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $P(x)$: \"$2x^2 - 5x - 3 \\le 0$\". Có bao nhiêu số nguyên $x$ để $P(x)$ đúng?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$-0{,}5 \\le x \\le 3 \\Rightarrow x \\in \\{0; 1; 2; 3\\}$, gồm $4$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $x^2 - 4x - 2 = 0$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "4.4"
+      ],
+      "explanation": "$x = 2 + \\sqrt{6} \\approx 4{,}449... \\approx 4{,}4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên dương $n$ nhỏ nhất để mệnh đề \"$n^2 + n + 17$ là hợp số\" đúng.",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$n=1\\dots 15$ đều nguyên tố; tại $n=16$: $16^2+16+17 = 289 = 17^2$ (hợp số). Vậy $n=16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên dương từ $1$ đến $60$ chia hết cho $3$ hoặc chia hết cho $4$?",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$\\lfloor 60/3 \\rfloor + \\lfloor 60/4 \\rfloor - \\lfloor 60/12 \\rfloor = 20 + 15 - 5 = 30$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong một nhóm 55 học sinh có 30 bạn thích Lý, 28 bạn thích Hóa, 10 bạn thích cả hai. Tính tỉ lệ phần trăm (%) số bạn <strong>không thích</strong> cả hai môn (<em>làm tròn đến hàng phần trăm, không ghi %</em>).",
+      "answer": [
+        "12.73"
+      ],
+      "explanation": "Ít nhất 1: $30+28-10=48$; không thích cả hai: $7$. Tỉ lệ: $\\frac{7}{55}\\times 100 \\approx 12{,}727... \\approx 12{,}73$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $A = (-\\infty; 2m - 3]$ và $B = [m + 1; +\\infty)$. Tìm giá trị nguyên nhỏ nhất của $m$ để $A \\cup B = \\mathbb{R}$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$2m - 3 \\ge m + 1 \\Leftrightarrow m \\ge 4 \\Rightarrow m_{\\min} = 4$."
+    }
+  ]
+}

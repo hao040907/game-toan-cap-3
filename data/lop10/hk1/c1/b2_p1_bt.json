@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khái niệm tập hợp",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Viết tập hợp $A = \\{x \\in \\mathbb{N} \\mid x \\le 4\\}$ bằng cách liệt kê phần tử:",
+      "options": [
+        "A. $\\{1; 2; 3; 4\\}$",
+        "B. $\\{0; 1; 2; 3\\}$",
+        "C. $\\{0; 1; 2; 3; 4\\}$",
+        "D. $\\{1; 2; 3\\}$"
+      ],
+      "answer": 2,
+      "explanation": "Tập số tự nhiên $\\mathbb{N}$ bao gồm số $0$, và dấu $\\le 4$ lấy cả số $4$, nên $A = \\{0; 1; 2; 3; 4\\}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tập hợp nào sau đây là <strong>tập rỗng</strong>?",
+      "options": [
+        "A. $\\{x \\in \\mathbb{R} \\mid x^2 - 1 = 0\\}$",
+        "B. $\\{x \\in \\mathbb{Z} \\mid |x| < 1\\}$",
+        "C. $\\{x \\in \\mathbb{Q} \\mid x^2 - 2 = 0\\}$",
+        "D. $\\{0\\}$"
+      ],
+      "answer": 2,
+      "explanation": "$x^2 - 2 = 0 \\Leftrightarrow x = \\pm\\sqrt{2} \\notin \\mathbb{Q}$, nên tập C là tập rỗng $\\varnothing$. (B có $x=0$, D có $0$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho tập hợp $M = \\{x \\in \\mathbb{Z} \\mid (x^2 - 4)(2x - 1) = 0\\}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $2 \\in M$.",
+          "answer": true
+        },
+        {
+          "text": "b) $-2 \\in M$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\frac{1}{2} \\in M$.",
+          "answer": false
+        },
+        {
+          "text": "d) $n(M) = 2$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Nghiệm của PT là $x = \\pm 2$ và $x = \\frac{1}{2}$. Vì $x \\in \\mathbb{Z}$ nên loại $\\frac{1}{2}$, còn $M = \\{-2; 2\\}$ và $n(M) = 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm số phần tử của tập hợp $K = \\{x \\in \\mathbb{N} \\mid x$ là ước của $12\\}$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Các ước tự nhiên của $12$ là $1, 2, 3, 4, 6, 12$. Vậy $n(K) = 6$."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Ôn tập Chương 1 (10 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "chapter",
+  "exams": [
+    {
+      "id": "l10_c1_de1",
+      "title": "Đề số 1 — Tổng hợp chuẩn Chương 1",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de1.json"
+    },
+    {
+      "id": "l10_c1_de2",
+      "title": "Đề số 2 — Phủ định & Trục số thực",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de2.json"
+    },
+    {
+      "id": "l10_c1_de3",
+      "title": "Đề số 3 — Điều kiện Cần-Đủ & Tập con",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de3.json"
+    },
+    {
+      "id": "l10_c1_de4",
+      "title": "Đề số 4 — Lượng từ ∀, ∃ & Biểu đồ Ven",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de4.json"
+    },
+    {
+      "id": "l10_c1_de5",
+      "title": "Đề số 5 — Phép toán tập hợp & Đảo",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de5.json"
+    },
+    {
+      "id": "l10_c1_de6",
+      "title": "Đề số 6 — Tham số m & Phản ví dụ",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de6.json"
+    },
+    {
+      "id": "l10_c1_de7",
+      "title": "Đề số 7 — Ứng dụng thực tế & Hình học",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de7.json"
+    },
+    {
+      "id": "l10_c1_de8",
+      "title": "Đề số 8 — Bẫy dấu biên & Bẫy làm tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de8.json"
+    },
+    {
+      "id": "l10_c1_de9",
+      "title": "Đề số 9 — Vận dụng cao Chương 1",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de9.json"
+    },
+    {
+      "id": "l10_c1_de10",
+      "title": "Đề số 10 — Đề Boss Tổng Lực Chương 1",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 200 🪙",
+      "file": "data/lop10/hk1/c1/c1_de10.json"
+    }
+  ]
+}
