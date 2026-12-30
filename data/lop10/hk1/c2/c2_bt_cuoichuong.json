@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 2: BPT & Hệ BPT bậc nhất hai ẩn",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "A. $x^2 + 2y \\le 5$",
+        "B. $4x - 3y > 7$",
+        "C. $xy - x \\ge 1$",
+        "D. $x + y + z < 2$"
+      ],
+      "answer": 1,
+      "explanation": "Chỉ B có dạng $ax + by > c$ với bậc của hai ẩn $x, y$ đều bằng $1$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cặp số $(2; -1)$ là nghiệm của bất phương trình nào sau đây?",
+      "options": [
+        "A. $x + 2y > 1$",
+        "B. $2x - y < 4$",
+        "C. $3x + 2y \\le 4$",
+        "D. $-x + y \\ge 0$"
+      ],
+      "answer": 2,
+      "explanation": "Thay $(2; -1)$ vào C: $3(2) + 2(-1) = 4 \\le 4$ (Đúng). A ra $0$, B ra $5$, D ra $-3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $2x - 5y < 10$ là nửa mặt phẳng:",
+      "options": [
+        "A. Chứa $O(0;0)$ và không kể bờ $2x - 5y = 10$.",
+        "B. Chứa $O(0;0)$ và kể cả bờ $2x - 5y = 10$.",
+        "C. Không chứa $O(0;0)$ và không kể bờ $2x - 5y = 10$.",
+        "D. Không chứa $O(0;0)$ và kể cả bờ $2x - 5y = 10$."
+      ],
+      "answer": 0,
+      "explanation": "Thay $O(0;0)$: $0 < 10$ (Đúng) và dấu $<$ ngặt nên không kể bờ."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của hệ $\\begin{cases} x + y \\le 5 \\\\ 2x - y \\ge 1 \\\\ y \\ge 0 \\end{cases}$?",
+      "options": [
+        "A. $(0; 2)$",
+        "B. $(2; 2)$",
+        "C. $(3; 3)$",
+        "D. $(1; -1)$"
+      ],
+      "answer": 1,
+      "explanation": "Thay $(2; 2)$: $4 \\le 5$ (Đ), $4-2=2 \\ge 1$ (Đ), $2 \\ge 0$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $F(x; y) = 5x + 3y$ trên miền nghiệm có 4 đỉnh $O(0;0), A(0;4), B(2;3), C(4;0)$ là:",
+      "options": [
+        "A. 12",
+        "B. 19",
+        "C. 20",
+        "D. 25"
+      ],
+      "answer": 2,
+      "explanation": "$F(O)=0, F(A)=12, F(B)=10+9=19, F(C)=20 \\Rightarrow F_{\\max} = 20$ tại $C(4;0)$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để bất phương trình $(m^2 - 4)x + (m + 2)y \\le 5$ là bất phương trình bậc nhất hai ẩn:",
+      "options": [
+        "A. $m \\ne -2$",
+        "B. $m \\ne \\pm 2$",
+        "C. $m \\ne 2$",
+        "D. $m > 2$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số $a, b$ đồng thời bằng $0$ khi $m^2-4=0$ và $m+2=0 \\Leftrightarrow m = -2$. Vậy điều kiện là $m \\ne -2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 10 \\\\ 2x + y \\le 8 \\end{cases}$ và $F(x; y) = 3x + 4y$.",
+      "statements": [
+        {
+          "text": "a) Giao điểm hai đường thẳng biên $x+2y=10$ và $2x+y=8$ là $B(2; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bốn đỉnh miền nghiệm là $O(0;0), A(0;5), B(2;4), C(4;0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích miền nghiệm tứ giác $OABC$ bằng $13$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của $F(x; y)$ trên miền nghiệm là $20$.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $S = \\frac{1}{2}(5\\cdot 2 + 4\\cdot 4) = 13$ (Đ). d) $F(2;4) = 6 + 16 = 22 > 20$ (d sai)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Một công ty sản xuất bàn ($x$ chiếc) và ghế ($y$ chiếc). Mỗi bàn cần $2$ giờ gỗ, $1$ giờ sơn (lãi $500$ nghìn); mỗi ghế cần $1$ giờ gỗ, $2$ giờ sơn (lãi $400$ nghìn). Xưởng có tối đa $10$ giờ gỗ và $8$ giờ sơn.",
+      "statements": [
+        {
+          "text": "a) Hệ ràng buộc là $2x + y \\le 10$, $x + 2y \\le 8$ và $x, y \\ge 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) Giao điểm hai đường biên là $(4; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu chỉ làm bàn ($y=0$), lãi tối đa đạt $2500$ nghìn đồng.",
+          "answer": true
+        },
+        {
+          "text": "d) Lợi nhuận lớn nhất đạt $2800$ nghìn đồng khi làm $4$ bàn và $2$ ghế.",
+          "answer": true
+        }
+      ],
+      "explanation": "$F(0;4)=1600, F(4;2)=2000+800=2800, F(5;0)=2500 \\Rightarrow \\max = 2800$ nghìn đồng."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu cặp số <strong>nguyên dương</strong> $(x; y)$ thỏa mãn bất phương trình $2x + y \\le 6$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$x=1: y \\in \\{1;2;3;4\\}$ (4); $x=2: y \\in \\{1;2\\}$ (2). Tổng $6$ cặp."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tính diện tích miền nghiệm của hệ bất phương trình $\\begin{cases} 0 \\le x \\le 5 \\\\ 0 \\le y \\le 4 \\\\ x + y \\ge 2 \\end{cases}$.",
+      "answer": [
+        "18"
+      ],
+      "explanation": "$5\\times 4 - \\frac{1}{2}\\cdot 2\\cdot 2 = 20 - 2 = 18$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nhỏ nhất của $F(x; y) = 4x + 3y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\ge 4 \\\\ 2x + y \\ge 6 \\end{cases}$.",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Đỉnh biên dưới: $(0;6), (2;2), (4;0)$. Tính $F$: $18, 14, 16 \\Rightarrow F_{\\min} = 14$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ nhỏ nhất để điểm $A(3; 1)$ thuộc miền nghiệm của bất phương trình $mx - 2y > 7$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$3m - 2 > 7 \\Leftrightarrow 3m > 9 \\Leftrightarrow m > 3 \\Rightarrow m_{\\min} = 4$."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "l10_c2_de9",
+  "title": "Chương 2 — Đề số 9 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cặp số nào sau đây là một <strong>nghiệm</strong> của bất phương trình $3x - 5y < -2$?",
+      "options": [
+        "A. $(0; 0)$",
+        "B. $(-2; 0)$",
+        "C. $(5; -2)$",
+        "D. $(2; -3)$"
+      ],
+      "answer": 1,
+      "explanation": "Thay $(-2; 0)$ vào vế trái được $-6 < -2$ (đúng)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $4x - 5y \\le -20$ là nửa mặt phẳng:",
+      "options": [
+        "A. Chứa gốc tọa độ $O(0; 0)$, kể cả bờ $d$.",
+        "B. Chứa gốc tọa độ $O(0; 0)$, không kể bờ $d$.",
+        "C. Không chứa gốc tọa độ $O(0; 0)$, kể cả bờ $d$.",
+        "D. Không chứa gốc tọa độ $O(0; 0)$, không kể bờ $d$."
+      ],
+      "answer": 2,
+      "explanation": "Thay $O(0;0)$ ra $0 \\le -20$ (Sai), nên chọn đáp án tương ứng với bờ nét liền."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nửa mặt phẳng <strong>kể cả bờ</strong> $d$ qua $A(-4; 0)$, $B(0; 3)$ và <strong>không chứa</strong> $O(0; 0)$ là miền nghiệm của:",
+      "options": [
+        "A. $3x - 4y \\le -12$",
+        "B. $3x - 4y < -12$",
+        "C. $3x - 4y \\ge -12$",
+        "D. $3x - 4y > -12$"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn chắn: $3x - 4y = -12$. Thay $O(0;0)$ và xét bờ cho dấu $\\le$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của tham số $m$ để $(m^2 - 25)x + (m - 5)y \\le 5$ là bất phương trình bậc nhất hai ẩn là:",
+      "options": [
+        "A. $m \\ne 5$",
+        "B. $m \\ne \\pm 5$",
+        "C. $m \\ne -5$",
+        "D. $m \\in \\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "Hai hệ số đồng thời bằng $0$ khi $m^2 = 25$ và $m = 5 \\Leftrightarrow m = 5$. Do đó chỉ cần $m \\ne 5$!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng bờ $d: 4x + 7y = 28$ cắt trục $Ox$ và $Oy$ lần lượt tại:",
+      "options": [
+        "A. $(7; 0)$ và $(0; 4)$",
+        "B. $(4; 0)$ và $(0; 7)$",
+        "C. $(-7; 0)$ và $(0; 4)$",
+        "D. $(28; 0)$ và $(0; 28)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $y=0 \\Rightarrow x = 7$; cho $x=0 \\Rightarrow y = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trên mặt phẳng $Oxy$, miền nghiệm của bất phương trình $x \\ge 9$ là:",
+      "options": [
+        "A. Nửa mặt phẳng bên phải đường thẳng $x = 9$, kể cả bờ.",
+        "B. Nửa mặt phẳng bên trái đường thẳng $x = 9$, kể cả bờ.",
+        "C. Nửa mặt phẳng bên phải đường thẳng $x = 9$, không kể bờ.",
+        "D. Nửa mặt phẳng phía trên đường thẳng $y = 9$, kể cả bờ."
+      ],
+      "answer": 0,
+      "explanation": "$x \\ge 9$ biểu diễn miền nằm từ đường thẳng đứng $x = 9$ sang bên phải, kể cả bờ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 22 \\\\ 2x + y \\le 14 \\end{cases}$?",
+      "options": [
+        "A. $(9; 0)$",
+        "B. $(1; 1)$",
+        "C. $(-1; 2)$",
+        "D. $(0; 9)$"
+      ],
+      "answer": 1,
+      "explanation": "Thay $(1;1)$ thỏa cả 4 BPT: $1 \\ge 0$, $1 \\ge 0$, $5 \\le 22$, $3 \\le 14$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giao điểm $B$ của hai đường thẳng biên $2x + 3y = 22$ và $2x + y = 14$ có tọa độ là:",
+      "options": [
+        "A. $(5; 4)$",
+        "B. $(4; 5)$",
+        "C. $(6; 3)$",
+        "D. $(4; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "Giải hệ 2 phương trình ta được $x = 5, y = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $F(x; y) = 7x + 6y$ trên miền tứ giác $OABC$ của hệ trên là:",
+      "options": [
+        "A. $44$",
+        "B. $49$",
+        "C. $59$",
+        "D. $62$"
+      ],
+      "answer": 2,
+      "explanation": "Tại 4 đỉnh $O, A, B, C$: $F$ lần lượt bằng $0, 44, 59, 49 \\Rightarrow F_{\\max} = 59$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị <strong>nhỏ nhất</strong> của $C(x; y) = 4x + 7y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\ge 19 \\\\ 2x + y \\ge 11 \\end{cases}$ là:",
+      "options": [
+        "A. $38$",
+        "B. $42$",
+        "C. $77$",
+        "D. $80$"
+      ],
+      "answer": 0,
+      "explanation": "So sánh 3 đỉnh biên dưới: 77, 42, 38 $\\Rightarrow C_{\\min} = 38$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tính diện tích miền nghiệm của hệ $\\begin{cases} 0 \\le x \\le 7 \\\\ 0 \\le y \\le 5 \\\\ x + y \\ge 4 \\end{cases}$:",
+      "options": [
+        "A. $27$",
+        "B. $35$",
+        "C. $29$",
+        "D. $25$"
+      ],
+      "answer": 0,
+      "explanation": "$S = 7\\cdot 5 - \\frac{1}{2}\\cdot 4^2 = 27$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Diện tích miền nghiệm tứ giác $OABC$ của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 22 \\\\ 2x + y \\le 14 \\end{cases}$ bằng:",
+      "options": [
+        "A. $\\frac{97}{3}$",
+        "B. $\\frac{103}{3}$",
+        "C. $\\frac{194}{3}$",
+        "D. $\\frac{94}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$S = \\frac{1}{2}(\\frac{22}{3}\\cdot 5 + 7\\cdot 4) = \\frac{97}{3}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $4x + 7y \\le 28$ có bờ là đường thẳng $d: 4x + 7y = 28$.",
+      "statements": [
+        {
+          "text": "a) Bờ $d$ cắt trục $Ox$ tại $A(7; 0)$ và trục $Oy$ tại $B(0; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Gốc tọa độ $O(0; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích tam giác $OAB$ bằng $14$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(7; 4)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $(7; 4)$ ra $56 > 28$ (Sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 22 \\\\ 2x + y \\le 14 \\end{cases}$ có miền nghiệm $OABC$ và $F(x; y) = 7x + 6y$.",
+      "statements": [
+        {
+          "text": "a) Tọa độ đỉnh $A$ là $(0; \\frac{22}{3})$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tọa độ đỉnh $C$ là $(7; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị của $F$ tại đỉnh $B(5; 4)$ bằng $59$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $(8; 1)$ thuộc miền nghiệm của hệ.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Điểm có hoành độ vượt quá $x_C = 7$ và $y=1$ chắc chắn vi phạm ít nhất 1 BPT trong hệ."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một cửa hàng làm $x$ phần máy quạt (lãi $55$ nghìn) và $y$ phần đèn bàn (lãi $65$ nghìn) dưới ràng buộc $x + 2y \\le 16$ và $3x + 2y \\le 24$ ($x, y \\ge 0$).",
+      "statements": [
+        {
+          "text": "a) Hàm mục tiêu lợi nhuận là $F(x; y) = 55x + 65y$ (nghìn đồng).",
+          "answer": true
+        },
+        {
+          "text": "b) Giao điểm hai đường thẳng ràng buộc là $(4; 6)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu chỉ làm đèn bàn ($x = 0$), lãi tối đa là $520$ nghìn đồng.",
+          "answer": true
+        },
+        {
+          "text": "d) Lợi nhuận lớn nhất đạt được là $610$ nghìn đồng.",
+          "answer": true
+        }
+      ],
+      "explanation": "Tính tại 4 đỉnh được 0, 520, 610, 440 $\\Rightarrow \\max = 610$ nghìn đồng."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\ge 19 \\\\ 2x + y \\ge 11 \\end{cases}$ và $C(x; y) = 4x + 7y$.",
+      "statements": [
+        {
+          "text": "a) Gốc tọa độ $O(0; 0)$ không thuộc miền nghiệm của hệ.",
+          "answer": true
+        },
+        {
+          "text": "b) Đỉnh giao điểm hai bờ là $(3{,}5; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Biểu thức $C(x; y)$ không có giá trị lớn nhất trên miền nghiệm này.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị nhỏ nhất của $C(x; y)$ bằng $36$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Sai vì $C_{\\min} = 38$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu cặp số <strong>nguyên dương</strong> $(x; y)$ thỏa mãn bất phương trình $2x + 5y \\le 16$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Liệt kê $y \\ge 1, x \\ge 1$ thỏa $2x + 5y \\le 16$ có đúng $8$ cặp."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng bờ $d: 4x + 7y = 28$ cắt hai trục tọa độ tại $A$ và $B$. Tính độ dài đoạn thẳng $AB$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "8.06"
+      ],
+      "explanation": "$AB = \\sqrt{(7)^2 + (4)^2} \\approx 8.0623 \\approx 8.06$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 3x + 4y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 15 \\\\ 3x + 2y \\le 24 \\end{cases}$ (<em>nhập kết quả chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "34.5"
+      ],
+      "explanation": "So sánh 4 đỉnh ta được $F_{\\max} = 34.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 5x + 6y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 25 \\\\ 3x + y \\le 21 \\end{cases}$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "55.43"
+      ],
+      "explanation": "$F_{\\max} = \\frac{388}{7} \\approx 55.4286 \\approx 55.43$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Trong bài toán sản xuất máy quạt và đèn bàn ở Phần II (ràng buộc $x + 2y \\le 16$, $3x + 2y \\le 24$, $x, y \\ge 0$), tính giá trị lớn nhất của biểu thức $G(x; y) = 65x + 65y$ (<em>nhập kết quả chính xác</em>).",
+      "answer": [
+        "650"
+      ],
+      "explanation": "Thay 4 đỉnh $(0;0), (0;8), (4;6), (8;0)$ vào $G(x;y)$ cho $\\max = 650$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 5x + 3y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 16 \\\\ 2x + y \\le 19 \\end{cases}$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "49.7"
+      ],
+      "explanation": "$F_{\\max} = \\frac{149}{3} \\approx 49.6667 \\approx 49.7$."
+    }
+  ]
+}

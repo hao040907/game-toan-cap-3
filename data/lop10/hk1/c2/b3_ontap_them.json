@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 3 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c2_b3_de1",
+      "title": "Đề số 1 — Nhận diện & Thử nghiệm",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c2/b3_de1.json"
+    },
+    {
+      "id": "l10_c2_b3_de2",
+      "title": "Đề số 2 — Miền nghiệm nửa mặt phẳng",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c2/b3_de2.json"
+    },
+    {
+      "id": "l10_c2_b3_de3",
+      "title": "Đề số 3 — Đường bờ & Tam giác trục tọa độ",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c2/b3_de3.json"
+    },
+    {
+      "id": "l10_c2_b3_de4",
+      "title": "Đề số 4 — Lập BPT thực tế & Đếm nghiệm nguyên",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c2/b3_de4.json"
+    },
+    {
+      "id": "l10_c2_b3_de5",
+      "title": "Đề số 5 — Tham số m & Bẫy tâm lý",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk1/c2/b3_de5.json"
+    }
+  ]
+}

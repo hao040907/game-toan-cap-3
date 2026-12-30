@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 2: Công thức đoạn chắn & Quét 3 bước",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nhìn hình đoán ngay BPT chỉ trong 5 giây",
+      "content": "Khi đề cho hình vẽ nửa mặt phẳng có bờ cắt $Ox$ tại $(a; 0)$ và $Oy$ tại $(0; b)$:<br/>1) Viết nhanh phương trình bờ theo <strong>đoạn chắn</strong>: $\\frac{x}{a} + \\frac{y}{b} = 1$, rồi quy đồng khử mẫu.<br/>2) Nhìn nét vẽ: <strong>nét liền $\\to \\le, \\ge$</strong>; <strong>nét đứt $\\to <, >$</strong> (loại ngay 2 đáp án!).<br/>3) Nhìn gốc $O(0; 0)$ có nằm trong vùng không bị gạch không rồi thay $(0; 0)$ vào chọn chiều dấu!"
+    },
+    {
+      "heading": "⚡ Mẹo kiểm tra 2 điểm cùng phía hay khác phía bờ $d$",
+      "content": "Đặt $f(x; y) = ax + by - c$. Hai điểm $M, N$:<br/>• <strong>Cùng phía</strong> bờ $d \\Leftrightarrow f(M) \\cdot f(N) > 0$.<br/>• <strong>Khác phía</strong> bờ $d \\Leftrightarrow f(M) \\cdot f(N) < 0$."
+    }
+  ]
+}

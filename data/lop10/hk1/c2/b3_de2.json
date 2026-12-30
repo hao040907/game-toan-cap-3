@@ -1,0 +1,317 @@
+{
+  "id": "l10_c2_b3_de2",
+  "title": "Bài 3 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Bất phương trình nào sau đây là <strong>bất phương trình bậc nhất hai ẩn</strong>?",
+      "options": [
+        "A. $3x - y^2 \\ge 1$",
+        "B. $\\frac{1}{x} + y < 2$",
+        "C. $4x - 5y \\le 10$",
+        "D. $2xy + y > 0$"
+      ],
+      "answer": 2,
+      "explanation": "Bất phương trình bậc nhất hai ẩn có dạng $ax+by < c$ (hoặc $>, \\le, \\ge$) với bậc của $x, y$ bằng $1$ và $a^2+b^2 \\ne 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cặp số nào sau đây là một <strong>nghiệm</strong> của bất phương trình $4x + y > 5$?",
+      "options": [
+        "A. $(0; 4)$",
+        "B. $(1; 1)$",
+        "C. $(2; -1)$",
+        "D. $(1; -2)$"
+      ],
+      "answer": 2,
+      "explanation": "Thay $(2; -1)$ vào vế trái được $7 > 5$ (đúng)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây <strong>KHÔNG</strong> thuộc miền nghiệm của bất phương trình $2x - 5y \\ge 4$?",
+      "options": [
+        "A. $(2; 0)$",
+        "B. $(3; -1)$",
+        "C. $(1; 0)$",
+        "D. $(5; 1)$"
+      ],
+      "answer": 2,
+      "explanation": "Thay $(1; 0)$ vào vế trái được $2$, không thỏa mãn $\\ge 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng bờ $d: 2x + 5y = 10$ cắt trục $Ox$ và trục $Oy$ lần lượt tại hai điểm:",
+      "options": [
+        "A. $(5; 0)$ và $(0; 2)$",
+        "B. $(2; 0)$ và $(0; 5)$",
+        "C. $(-5; 0)$ và $(0; 2)$",
+        "D. $(0; 5)$ và $(2; 0)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $y=0 \\Rightarrow x=5$; cho $x=0 \\Rightarrow y=2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $3x - 4y \\le 12$ là nửa mặt phẳng:",
+      "options": [
+        "A. Chứa gốc tọa độ $O(0; 0)$, kể cả bờ $d$.",
+        "B. Chứa gốc tọa độ $O(0; 0)$, không kể bờ $d$.",
+        "C. Không chứa gốc tọa độ $O(0; 0)$, kể cả bờ $d$.",
+        "D. Không chứa gốc tọa độ $O(0; 0)$, không kể bờ $d$."
+      ],
+      "answer": 0,
+      "explanation": "Thay $O(0;0)$ ra $0 \\le 12$ (Đúng), nên chứa gốc tọa độ $o(0; 0)$, kể cả bờ $d$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho bất phương trình $3x - 2y \\le 0$. Điểm nào sau đây thuộc miền nghiệm và <strong>không</strong> nằm trên bờ?",
+      "options": [
+        "A. $(1; 0)$",
+        "B. $(0; 0)$",
+        "C. $(-1; 0)$",
+        "D. $(-2; -3)$"
+      ],
+      "answer": 2,
+      "explanation": "Điểm $(0;0)$ và $(-2; -3)$ nằm trên bờ (bằng $0$). Thay $(-1; 0)$ ra $-3 < 0$ (thỏa và không nằm trên bờ)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nửa mặt phẳng <strong>không kể bờ</strong> $d$ đi qua $A(-3; 0)$, $B(0; 2)$ và <strong>không chứa</strong> gốc $O(0; 0)$ là miền nghiệm của BPT:",
+      "options": [
+        "A. $2x - 3y \\le -6$",
+        "B. $2x - 3y < -6$",
+        "C. $2x - 3y \\ge -6$",
+        "D. $2x - 3y > -6$"
+      ],
+      "answer": 1,
+      "explanation": "Phương trình bờ $d: \\frac{x}{-3} + \\frac{y}{2} = 1 \\Leftrightarrow 2x - 3y = -6$. Thay $O(0;0)$ và xét bờ được $2x - 3y < -6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Rút gọn bất phương trình $3(x + 1) - 2(y - 1) \\le 10$ về dạng $ax + by \\le c$ ta được:",
+      "options": [
+        "A. $3x - 2y \\le 5$",
+        "B. $3x - 2y \\le 10$",
+        "C. $3x - 2y \\le 7$",
+        "D. $3x - 2y \\ge 5$"
+      ],
+      "answer": 0,
+      "explanation": "Khai triển: $3x + (3) + (-2)y + (2) \\le 10 \\Leftrightarrow 3x - 2y \\le 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $x < 3$ trên mặt phẳng tọa độ $Oxy$ là:",
+      "options": [
+        "A. Nửa mặt phẳng nằm bên trái đường thẳng $x = 3$, không kể bờ.",
+        "B. Toàn bộ mặt phẳng tọa độ $Oxy$.",
+        "C. Chỉ gồm một đường thẳng duy nhất.",
+        "D. Tập hợp rỗng."
+      ],
+      "answer": 0,
+      "explanation": "Viết đủ hai ẩn ta thấy đây là nửa mặt phẳng giới hạn bởi đường thẳng song song trục tọa độ: Nửa mặt phẳng nằm bên trái đường thẳng $x = 3$, không kể bờ."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây nằm <strong>cùng phía</strong> với gốc tọa độ $O(0; 0)$ so với đường thẳng $d: 2x - y = 4$?",
+      "options": [
+        "A. $(10; 0)$",
+        "B. $(0; 1)$",
+        "C. $(6; 0)$",
+        "D. $(5; 2)$"
+      ],
+      "answer": 1,
+      "explanation": "Tại $O(0;0)$: $0 - 4 < 0$. Thay $(0; 1)$ được $-1 - 4 < 0$ (cùng dấu)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm tất cả giá trị thực của $m$ để cặp số $(3; 2)$ là nghiệm của bất phương trình $mx - y \\le 10$:",
+      "options": [
+        "A. $m \\le 4$",
+        "B. $m < 4$",
+        "C. $m \\ge 4$",
+        "D. $m > 4$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x=3, y=2$: $3m + (-2) \\le 10 \\Leftrightarrow m \\le 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một bạn có $220$ nghìn đồng để mua $x$ quyển vở (giá $25$ nghìn/quyển) và $y$ cây bút (giá $40$ nghìn/cây). Nếu mua $y = 3$ cây bút thì mua được <strong>tối đa</strong> bao nhiêu quyển vở?",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6"
+      ],
+      "answer": 1,
+      "explanation": "$25x + 40(3) \\le 220 \\Leftrightarrow 25x \\le 100 \\Leftrightarrow x \\le 4.00$. Tối đa $4$ quyển."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $2x + 3y \\le 12$ có đường thẳng bờ $d: 2x + 3y = 12$.",
+      "statements": [
+        {
+          "text": "a) Gốc tọa độ $O(0; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $A(6; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $M(1; 1)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "d) Miền nghiệm là nửa mặt phẳng không kể đường thẳng bờ $d$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Thay $O(0;0)$ ra $0 \\le 12$ (Đ). Điểm trên bờ $d$ thuộc miền nghiệm vì có dấu $\\le$ (nên d sai). Thay $(1;1)$ ra $5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $3x - y > 6$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Bất phương trình trên là bất phương trình bậc nhất hai ẩn.",
+          "answer": true
+        },
+        {
+          "text": "b) Cặp số $(0; 0)$ là một nghiệm của bất phương trình.",
+          "answer": false
+        },
+        {
+          "text": "c) Cặp số $(6; 0)$ là một nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "d) Cặp số $(2; 2)$ là một nghiệm của bất phương trình.",
+          "answer": false
+        }
+      ],
+      "explanation": "Kiểm tra từng cặp bằng cách thay trực tiếp vào $3x - y > 6$: $O \\to 0$; $(6;0) \\to 18$; $(2;2) \\to 4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một cửa hàng bán sản phẩm $A$ lãi $50$ nghìn đồng/sp và sản phẩm $B$ lãi $30$ nghìn đồng/sp. Gọi $x, y \\in \\mathbb{N}$ là số sản phẩm mỗi loại để tổng lãi tối thiểu $450$ nghìn đồng:",
+      "statements": [
+        {
+          "text": "a) Bất phương trình biểu thị điều kiện là $50x + 30y \\ge 450$.",
+          "answer": true
+        },
+        {
+          "text": "b) Rút gọn bất phương trình ta được $5x + 3y \\ge 45$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu bán $5$ sản phẩm $A$ và $5$ sản phẩm $B$ thì đạt mục tiêu.",
+          "answer": false
+        },
+        {
+          "text": "d) Nếu bán $0$ sản phẩm $B$ thì cần bán tối thiểu $\\lceil 450/50 \\rceil = 9$ sản phẩm $A$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Thay $(5;5)$ ra $400$ so với $450$. Với $y=0$, $x \\ge 9.00 \\Rightarrow$ tối thiểu $9$ sản phẩm."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $mx + y \\le 5$ (với $m$ là tham số thực).",
+      "statements": [
+        {
+          "text": "a) Khi $m = 0$, bất phương trình vẫn là bất phương trình bậc nhất hai ẩn.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m = 2$, cặp số $(1; 1)$ là một nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "c) Để cặp số $(1; 1)$ là nghiệm thì $m \\le 4$.",
+          "answer": true
+        },
+        {
+          "text": "d) Gốc tọa độ $O(0; 0)$ luôn thuộc miền nghiệm với mọi giá trị của $m$.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Hệ số của $y$ là $1 \\ne 0$ nên $m=0$ vẫn hợp lệ! d) Thay $(0;0)$ ra $0 \\le 5$ luôn đúng với mọi $m$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu cặp số <strong>nguyên dương</strong> $(x; y)$ là nghiệm của bất phương trình $2x + y \\le 7$?",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Thử từng giá trị $y \\ge 1$ và đếm $x \\ge 1$ thỏa $2x + y \\le 7$ ta được đúng $9$ cặp."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng bờ $d: 4x + 5y = 20$ cắt hai trục tọa độ tại $A$ và $B$. Tính diện tích tam giác $OAB$ (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$OA = \\frac{20}{4}$, $OB = \\frac{20}{5} \\Rightarrow S = \\frac{1}{2} OA \\cdot OB = 10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng bờ $d: 4x + 3y = 12$ cắt hai trục $Ox, Oy$ tại $A$ và $B$. Tính độ dài đoạn thẳng $AB$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "5.00",
+        "5"
+      ],
+      "explanation": "$OA = 3, OB = 4 \\Rightarrow AB = \\sqrt{OA^2 + OB^2} \\approx 5.0000 \\approx 5.00$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>lớn nhất</strong> sao cho điểm $M(4; 1)$ thuộc miền nghiệm của bất phương trình $mx + 3y < 15$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Thay $(4; 1)$: $4m + (3) < 15 \\Leftrightarrow m < 3$. Giá trị nguyên lớn nhất là $m = 2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ gốc tọa độ $O(0; 0)$ đến đường thẳng bờ $d: 6x + 8y = 25$ (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "2.5"
+      ],
+      "explanation": "$d(O, d) = \\frac{|25|}{\\sqrt{6^2 + 8^2}} = \\frac{25}{10} = 2.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho bất phương trình $3x + 5y \\le 15$. Đường thẳng bờ cắt hai trục tọa độ tại $M$ và $N$. Tính độ dài đoạn thẳng $MN$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "5.8"
+      ],
+      "explanation": "$OM = 5, ON = 3 \\Rightarrow MN = \\sqrt{OM^2+ON^2} \\approx 5.8310 \\approx 5.8$."
+    }
+  ]
+}

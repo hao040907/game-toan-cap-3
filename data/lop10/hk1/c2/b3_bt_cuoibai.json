@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 3: BPT bậc nhất hai ẩn",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Bất phương trình nào sau đây <strong>KHÔNG</strong> phải là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "A. $x - 5y \\le 2$",
+        "B. $y > 3$",
+        "C. $2x + y^2 < 4$",
+        "D. $3x - y \\ge 0$"
+      ],
+      "answer": 2,
+      "explanation": "C chứa $y^2$ (bậc hai)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cặp số $(1; -1)$ là nghiệm của bất phương trình nào sau đây?",
+      "options": [
+        "A. $x + y > 1$",
+        "B. $2x - y < 3$",
+        "C. $-x + 3y \\ge 0$",
+        "D. $3x - 2y \\ge 5$"
+      ],
+      "answer": 3,
+      "explanation": "Thay $(1; -1)$ vào D: $3(1) - 2(-1) = 5 \\ge 5$ (Đúng). A ra $0$, B ra $3$ (không $< 3$), C ra $-4$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $3x + 2y \\ge 6$ là nửa mặt phẳng:",
+      "options": [
+        "A. Chứa $O(0; 0)$, kể cả bờ $3x + 2y = 6$.",
+        "B. Không chứa $O(0; 0)$, kể cả bờ $3x + 2y = 6$.",
+        "C. Không chứa $O(0; 0)$, không kể bờ $3x + 2y = 6$.",
+        "D. Chứa $O(0; 0)$, không kể bờ $3x + 2y = 6$."
+      ],
+      "answer": 1,
+      "explanation": "Thay $O(0;0)$: $0 \\ge 6$ (Sai) $\\Rightarrow$ không chứa $O$. Dấu $\\ge$ nên kể cả bờ."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Đường thẳng bờ $d$ đi qua $A(3; 0)$ và $B(0; -2)$. Nửa mặt phẳng không chứa $O(0; 0)$ và không kể bờ $d$ là miền nghiệm của BPT:",
+      "options": [
+        "A. $2x - 3y > 6$",
+        "B. $2x - 3y < 6$",
+        "C. $2x - 3y \\ge 6$",
+        "D. $3x - 2y > 6$"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn chắn: $\\frac{x}{3} + \\frac{y}{-2} = 1 \\Leftrightarrow 2x - 3y = 6$. Thay $O(0;0)$ ra $0 < 6$, muốn KHÔNG chứa $O$ phải lấy $2x - 3y > 6$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của bất phương trình $2(x - 1) + 3(y + 2) < 5$?",
+      "options": [
+        "A. $(1; 0)$",
+        "B. $(2; 0)$",
+        "C. $(0; 1)$",
+        "D. $(1; -1)$"
+      ],
+      "answer": 3,
+      "explanation": "Rút gọn: $2x + 3y < 1$. Thay $(1; -1)$: $2 - 3 = -1 < 1$ (Đúng). A ra $2$, B ra $4$, C ra $3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $2x - y + 4 > 0$. Xét các khẳng định sau:",
+      "statements": [
+        {
+          "text": "a) Đường thẳng bờ $d: 2x - y + 4 = 0$ cắt trục $Ox$ tại $(-2; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Đường thẳng bờ $d$ cắt trục $Oy$ tại $(0; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Gốc tọa độ $O(0; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $(-2; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Dấu $>$ ngặt không kể bờ nên điểm $(-2; 0) \\in d$ không thuộc miền nghiệm."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Một rạp chiếu phim bán vé người lớn giá $80$ nghìn đồng và vé trẻ em giá $50$ nghìn đồng. Gọi $x, y$ lần lượt là số vé người lớn và trẻ em bán được ($x, y \\in \\mathbb{N}$). Để doanh thu đạt tối thiểu $4000$ nghìn đồng:",
+      "statements": [
+        {
+          "text": "a) Bất phương trình biểu thị điều kiện doanh thu là $80x + 50y \\ge 4000$.",
+          "answer": true
+        },
+        {
+          "text": "b) Rút gọn bất phương trình trên ta được $8x + 5y \\ge 400$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu bán được $30$ vé người lớn và $30$ vé trẻ em thì đạt chỉ tiêu doanh thu.",
+          "answer": false
+        },
+        {
+          "text": "d) Nếu bán được $25$ vé người lớn thì cần bán thêm ít nhất $40$ vé trẻ em mới đạt chỉ tiêu.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $8(30)+5(30) = 390 < 400$ (S). d) $8(25)+5y \\ge 400 \\Leftrightarrow 5y \\ge 200 \\Leftrightarrow y \\ge 40$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho bất phương trình $x + 2y \\le 5$. Có bao nhiêu cặp số <strong>nguyên dương</strong> $(x; y)$ thỏa mãn bất phương trình?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$y=1 \\Rightarrow x \\in \\{1;2;3\\}$ (3 cặp); $y=2 \\Rightarrow x = 1$ (1 cặp). Tổng cộng $4$ cặp."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Đường thẳng bờ của miền nghiệm BPT $3x + 4y \\le 12$ tạo với hai trục tọa độ một tam giác vuông. Tính diện tích tam giác đó.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Giao trục tại $(4; 0)$ và $(0; 3)$. Diện tích $S = \\frac{1}{2} \\cdot 4 \\cdot 3 = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ nhỏ nhất để điểm $A(2; 3)$ thuộc miền nghiệm của bất phương trình $mx - 2y > 4$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Thay $(2; 3)$: $2m - 6 > 4 \\Leftrightarrow 2m > 10 \\Leftrightarrow m > 5$. Số nguyên nhỏ nhất là $m = 6$."
+    }
+  ]
+}

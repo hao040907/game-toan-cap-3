@@ -1,0 +1,20 @@
+{
+  "title": "Phần 1: Khái niệm & nghiệm BPT bậc nhất hai ẩn",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Dạng tổng quát của bất phương trình bậc nhất hai ẩn",
+      "content": "Bất phương trình bậc nhất hai ẩn $x, y$ có một trong bốn dạng sau:<br/>$$ax + by < c, \\quad ax + by > c, \\quad ax + by \\le c, \\quad ax + by \\ge c$$<br/>trong đó $a, b, c$ là các số thực đã cho, với điều kiện <strong>$a$ và $b$ không đồng thời bằng $0$</strong> ($a^2 + b^2 \\ne 0$).",
+      "example": "$2x - 3y \\le 6$ và $y > 2x + 1$ là các BPT bậc nhất hai ẩn. Còn $x^2 + y < 3$, $xy \\ge 1$, $\\frac{1}{x} + y > 2$ <strong>không phải</strong> BPT bậc nhất hai ẩn.",
+      "note": "Một trong hai hệ số $a$ hoặc $b$ vẫn có thể bằng $0$! Ví dụ $x \\ge 2$ (tức $1\\cdot x + 0\\cdot y \\ge 2$) vẫn là BPT bậc nhất hai ẩn."
+    },
+    {
+      "heading": "2. Nghiệm của bất phương trình bậc nhất hai ẩn",
+      "content": "Cặp số thực $(x_0; y_0)$ được gọi là một <strong>nghiệm</strong> của bất phương trình $ax + by < c$ nếu khi thay $x = x_0, y = y_0$ vào ta được một bất đẳng thức đúng ($ax_0 + by_0 < c$).<br/>Tương tự cho các dấu $>, \\le, \\ge$.",
+      "example": "Với BPT $2x + y \\le 5$:<br/>• Thay $(1; 2)$: $2(1) + 2 = 4 \\le 5$ (Đúng) $\\Rightarrow (1; 2)$ là nghiệm.<br/>• Thay $(3; 0)$: $2(3) + 0 = 6 \\le 5$ (Sai) $\\Rightarrow (3; 0)$ không phải là nghiệm.",
+      "note": "Mỗi BPT bậc nhất hai ẩn luôn có <strong>vô số nghiệm</strong>."
+    }
+  ]
+}

@@ -946,7 +946,7 @@ function renderWardrobe() {
 // ===== BẢN ĐỒ LỘ TRÌNH TỪ DƯỚI LÊN TRÊN =====
 async function openGradeMap(grade) {
   try {
-    const res = await fetch(`data/map_${grade}.json?v=4`);
+    const res = await fetch(`data/map_${grade}.json?v=5`);
     if (!res.ok) throw new Error("Chưa có dữ liệu");
     state.mapData = await res.json();
   } catch {
@@ -1261,7 +1261,7 @@ function saveCurrentNode(nodeId) {
 // ===== MỞ FILE JSON NỘI DUNG =====
 async function openContentFile(node) {
   try {
-    const res = await fetch(`${node.file}?v=4`);
+    const res = await fetch(`${node.file}?v=5`);
     if (!res.ok) throw new Error("Không tìm thấy file");
     const data = await res.json();
 
@@ -1768,7 +1768,7 @@ function renderExamPackMenu(node, packData) {
       audio.playClick();
       const exMeta = exams[Number(card.dataset.examIdx)];
       try {
-        const res = await fetch(`${exMeta.file}?v=4`);
+        const res = await fetch(`${exMeta.file}?v=5`);
         if (!res.ok) throw new Error();
         const examData = await res.json();
         startExam343View(node, examData, packData);

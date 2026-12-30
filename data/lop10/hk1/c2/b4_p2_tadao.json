@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Bấm CALC so đỉnh cực nhanh & Bẫy số nguyên",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Quy trình 20 giây giải gọn mọi bài toán tối ưu",
+      "content": "1) Giải nhanh giao điểm các cặp đường thẳng bờ bằng <strong>MENU 9 → 1 → 2</strong>.<br/>2) Loại ngay các giao điểm <em>không</em> thỏa các BPT còn lại trong hệ.<br/>3) Nhập hàm mục tiêu $aX + bY$ vào máy tính rồi bấm <strong>CALC</strong> lần lượt cho từng đỉnh hợp lệ — số to nhất là Max, bé nhất là Min!",
+      "casio": "Nhập 40X + 50Y → CALC (4,0)=160 → CALC (3,2)=220 → CALC (0,3.5)=175 ⇒ Chốt ngay 220!"
+    },
+    {
+      "heading": "⚡ Chú ý bẫy bài toán thực tế có yêu cầu nguyên hay không",
+      "content": "• Nếu đại lượng là <strong>kg, lít, giờ, héc-ta</strong>: đỉnh có tọa độ thập phân (như $(3; 4{,}5)$) vẫn <strong>HỢP LỆ</strong>.<br/>• Nếu đề bài nói rõ số <strong>chiếc, hộp, bàn, ghế</strong> nguyên mà đỉnh ra lẻ, phải xét thêm các điểm nguyên lân cận nằm trong miền nghiệm!"
+    }
+  ]
+}

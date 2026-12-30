@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 4: Hệ BPT & Tối ưu",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của hệ $\\begin{cases} 2x + y \\le 5 \\\\ x - y \\le 1 \\\\ y \\ge 0 \\end{cases}$?",
+      "options": [
+        "A. $(3; 0)$",
+        "B. $(2; 2)$",
+        "C. $(1; 2)$",
+        "D. $(2; -1)$"
+      ],
+      "answer": 2,
+      "explanation": "Thay $(1; 2)$: $2+2=4 \\le 5$ (Đ), $1-2=-1 \\le 1$ (Đ), $2 \\ge 0$ (Đ)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $F(x; y) = 2x + 5y$ trên miền tứ giác có các đỉnh $(0;0), (4;0), (2;3), (0;4)$ là:",
+      "options": [
+        "A. 8",
+        "B. 19",
+        "C. 20",
+        "D. 23"
+      ],
+      "answer": 2,
+      "explanation": "$F(0;0)=0, F(4;0)=8, F(2;3)=19, F(0;4)=20 \\Rightarrow F_{\\max} = 20$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\le 4 \\\\ x \\le 2 \\end{cases}$ có miền nghiệm là một hình thang vuông với các đỉnh nào?",
+      "options": [
+        "A. $(0;0), (2;0), (2;2), (0;4)$",
+        "B. $(0;0), (4;0), (2;2), (0;4)$",
+        "C. $(0;0), (2;0), (2;4), (0;4)$",
+        "D. $(0;0), (2;0), (0;2)$"
+      ],
+      "answer": 0,
+      "explanation": "Giao $x=2$ với $x+y=4$ là $(2; 2)$, với $Ox$ là $(2; 0)$; giao $x+y=4$ với $Oy$ là $(0; 4)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Giá trị nhỏ nhất của $F(x; y) = 3x - y$ trên miền tam giác có 3 đỉnh $A(1; 2), B(3; 1), C(2; 5)$ là:",
+      "options": [
+        "A. 1",
+        "B. 8",
+        "C. 0",
+        "D. 2"
+      ],
+      "answer": 0,
+      "explanation": "$F(1;2) = 1, F(3;1) = 8, F(2;5) = 1 \\Rightarrow F_{\\min} = 1$ (đạt trên cả cạnh $AC$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Diện tích miền nghiệm của hệ $\\begin{cases} 0 \\le x \\le 4 \\\\ 0 \\le y \\le 3 \\\\ x + y \\ge 2 \\end{cases}$ bằng:",
+      "options": [
+        "A. 12",
+        "B. 10",
+        "C. 8",
+        "D. 6"
+      ],
+      "answer": 1,
+      "explanation": "Hình chữ nhật $4 \\times 3 = 12$ cắt bỏ tam giác vuông góc gốc $O$ cạnh $2 \\times 2$ (diện tích $2$) $\\Rightarrow 12 - 2 = 10$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\le 6 \\\\ 2x + y \\le 8 \\end{cases}$ và biểu thức $F(x; y) = 3x + 2y$.",
+      "statements": [
+        {
+          "text": "a) Miền nghiệm là tứ giác có các đỉnh $O(0;0), A(0;6), B(2;4), C(4;0)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích miền nghiệm bằng $14$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị của $F$ tại đỉnh $B(2; 4)$ bằng $14$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của $F$ trên miền nghiệm là $12$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) $S_{OABC} = \\frac{1}{2}(6\\cdot 2 + 4\\cdot 4) = 14$ (Đ). d) $F_{\\max} = 14$ tại $B(2; 4)$ (nên d nói 12 là Sai)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Một hộ nông dân trồng đậu và cà trên diện tích tối đa $8$ ha. Trồng $1$ ha đậu cần $20$ công, lãi $3$ triệu; trồng $1$ ha cà cần $30$ công, lãi $4$ triệu. Tổng số công không quá $180$ công. Gọi $x, y$ là số ha đậu và cà ($x, y \\ge 0$).",
+      "statements": [
+        {
+          "text": "a) Hệ ràng buộc là $x + y \\le 8$ và $2x + 3y \\le 18$ (cùng $x, y \\ge 0$).",
+          "answer": true
+        },
+        {
+          "text": "b) Giao điểm của hai đường thẳng bờ là $(6; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Biểu thức lợi nhuận là $F(x; y) = 3x + 4y$ (triệu đồng).",
+          "answer": true
+        },
+        {
+          "text": "d) Lợi nhuận lớn nhất đạt $26$ triệu đồng khi trồng $6$ ha đậu và $2$ ha cà.",
+          "answer": true
+        }
+      ],
+      "explanation": "$F(0;6)=24, F(6;2)=18+8=26, F(8;0)=24 \\Rightarrow \\max = 26$ triệu tại $(6; 2)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 4x + 3y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\le 4 \\\\ x + 2y \\le 6 \\end{cases}$.",
+      "answer": [
+        "16"
+      ],
+      "explanation": "Đỉnh: $(0;0), (4;0), (2;2), (0;3)$. Tính $F$: $0, 16, 14, 9 \\Rightarrow F_{\\max} = 16$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu điểm có tọa độ nguyên $(x; y)$ thỏa mãn hệ $\\begin{cases} x \\ge 1 \\\\ y \\ge 1 \\\\ x + y \\le 5 \\end{cases}$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$x=1: y \\in \\{1;2;3\\}$ (3); $x=2: y \\in \\{1;2\\}$ (2); $x=3: y=1$ (1). Tổng $3+2+1 = 6$ điểm."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nhỏ nhất của $F(x; y) = 3x + 2y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\ge 5 \\\\ 2x + y \\ge 7 \\end{cases}$.",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Đỉnh biên dưới: $(0; 7), (2; 3), (5; 0)$. Tính $F$: $F(0;7)=14$, $F(2;3)=6+6=12$, $F(5;0)=15 \\Rightarrow F_{\\min} = 12$."
+    }
+  ]
+}

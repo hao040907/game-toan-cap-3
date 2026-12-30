@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Hệ BPT bậc nhất hai ẩn & miền nghiệm",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Khái niệm hệ bất phương trình bậc nhất hai ẩn",
+      "content": "Là một hệ gồm hai hay nhiều bất phương trình bậc nhất hai ẩn $x, y$ được xét đồng thời.<br/>Cặp số $(x_0; y_0)$ là <strong>nghiệm của hệ</strong> nếu nó là nghiệm chung của <strong>TẤT CẢ</strong> các bất phương trình trong hệ.",
+      "example": "Hệ $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + 2y \\le 8 \\\\ 3x + 2y \\le 12 \\end{cases}$ nhận $(2; 1)$ là nghiệm (vì thỏa cả 4 BPT), nhưng không nhận $(4; 1)$ vì $3(4)+2(1) = 14 > 12$."
+    },
+    {
+      "heading": "2. Cách xác định miền nghiệm của hệ trên mặt phẳng Oxy",
+      "content": "Miền nghiệm của hệ là <strong>phần giao</strong> các miền nghiệm của từng bất phương trình thành phần.<br/><strong>Mẹo vẽ sạch đẹp:</strong> Với mỗi BPT trong hệ, vẽ bờ và <strong>gạch bỏ</strong> phần <em>không</em> là miền nghiệm. Sau khi làm hết các BPT, phần <strong>còn trắng (không bị gạch)</strong> chính là miền nghiệm của hệ (thường là một miền đa giác lồi).",
+      "diagram": "<svg viewBox=\"0 0 340 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"205\" fill=\"#ffffff\"/>\n  <!-- Origin O at (55, 165), scale 32px per unit -->\n  <!-- System: x>=0, y>=0, x+2y<=8, 3x+2y<=12 => vertices O(0,0), A(0,4), B(2,3), C(4,0) -->\n  <!-- Screen coords: O(55,165), A(55,37), B(119,69), C(183,165) -->\n  <g stroke=\"#e2e8f0\" stroke-width=\"1\">\n    <line x1=\"87\" y1=\"15\" x2=\"87\" y2=\"180\"/><line x1=\"119\" y1=\"15\" x2=\"119\" y2=\"180\"/>\n    <line x1=\"151\" y1=\"15\" x2=\"151\" y2=\"180\"/><line x1=\"183\" y1=\"15\" x2=\"183\" y2=\"180\"/>\n    <line x1=\"215\" y1=\"15\" x2=\"215\" y2=\"180\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"180\"/>\n    <line x1=\"279\" y1=\"15\" x2=\"279\" y2=\"180\"/><line x1=\"311\" y1=\"15\" x2=\"311\" y2=\"180\"/>\n    <line x1=\"35\" y1=\"133\" x2=\"322\" y2=\"133\"/><line x1=\"35\" y1=\"101\" x2=\"322\" y2=\"101\"/>\n    <line x1=\"35\" y1=\"69\" x2=\"322\" y2=\"69\"/><line x1=\"35\" y1=\"37\" x2=\"322\" y2=\"37\"/>\n  </g>\n  <!-- Feasible polygon OABC -->\n  <polygon points=\"55,165 55,37 119,69 183,165\" fill=\"#60a5fa\" opacity=\"0.45\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <!-- Axes -->\n  <line x1=\"32\" y1=\"165\" x2=\"324\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"324,161 332,165 324,169\" fill=\"#1e293b\"/>\n  <line x1=\"55\" y1=\"188\" x2=\"55\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"51,16 55,8 59,16\" fill=\"#1e293b\"/>\n  <!-- Boundary extensions -->\n  <line x1=\"35\" y1=\"27\" x2=\"311\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/>\n  <line x1=\"87\" y1=\"21\" x2=\"195\" y2=\"183\" stroke=\"#0d9488\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/>\n  <!-- Vertices -->\n  <circle cx=\"55\" cy=\"165\" r=\"4\" fill=\"#1e293b\"/><text x=\"37\" y=\"180\">O(0;0)</text>\n  <circle cx=\"55\" cy=\"37\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"61\" y=\"34\">A(0;4)</text>\n  <circle cx=\"119\" cy=\"69\" r=\"5\" fill=\"#dc2626\"/><text x=\"125\" y=\"66\" fill=\"#dc2626\">B(2;3)</text>\n  <circle cx=\"183\" cy=\"165\" r=\"4.5\" fill=\"#0d9488\"/><text x=\"176\" y=\"180\">C(4;0)</text>\n  <text x=\"66\" y=\"128\" fill=\"#1e3a8a\">Miền nghiệm</text>\n  <text x=\"76\" y=\"142\" fill=\"#1e3a8a\">OABC</text>\n  <text x=\"225\" y=\"122\" fill=\"#2563eb\">x+2y=8</text>\n  <text x=\"112\" y=\"30\" fill=\"#0f766e\">3x+2y=12</text>\n  <text x=\"322\" y=\"158\">x</text><text x=\"61\" y=\"20\">y</text>\n</svg>",
+      "diagramCaption": "Miền nghiệm tứ giác OABC với các đỉnh O(0;0), A(0;4), B(2;3), C(4;0)"
+    }
+  ]
+}

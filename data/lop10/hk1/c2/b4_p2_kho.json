@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 2: Bài toán tối ưu kinh tế & tham số",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một xưởng làm 2 loại bánh $A$ và $B$. Mỗi hộp bánh $A$ cần $2$ kg bột và $1$ kg đường (lãi $40$ nghìn); mỗi hộp bánh $B$ cần $1$ kg bột và $2$ kg đường (lãi $50$ nghìn). Xưởng có tối đa $8$ kg bột và $7$ kg đường. Hỏi lợi nhuận lớn nhất đạt được là bao nhiêu <strong>nghìn đồng</strong>?",
+      "answer": [
+        "220"
+      ],
+      "explanation": "Hệ: $2x+y \\le 8, x+2y \\le 7, x, y \\ge 0$. Các đỉnh: $(0;0), (4;0), (3;2), (0; 3{,}5)$. Tính $F = 40x + 50y$: $F(0;0)=0$, $F(4;0)=160$, $F(3;2)=120+100=220$, $F(0; 3{,}5)=175$. Vậy lợi nhuận lớn nhất là $220$ nghìn đồng."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một trang trại cần bổ sung ít nhất $18$ đơn vị chất $A$ và $12$ đơn vị chất $B$ bằng cách trộn hai loại thức ăn $X$ ($3$ đv $A$, $1$ đv $B$, giá $20$ nghìn/kg) và $Y$ ($2$ đv $A$, $2$ đv $B$, giá $25$ nghìn/kg). Chi phí mua thức ăn <strong>thấp nhất</strong> là bao nhiêu <strong>nghìn đồng</strong>?",
+      "answer": [
+        "172.5"
+      ],
+      "explanation": "Hệ: $3x+2y \\ge 18, x+2y \\ge 12, x, y \\ge 0$. Các đỉnh biên dưới: $(0;9), (3; 4{,}5), (12;0)$. Tính chi phí $C = 20x + 25y$: $C(0;9)=225$, $C(3; 4{,}5) = 60 + 112{,}5 = 172{,}5$, $C(12;0)=240$. Vậy chi phí thấp nhất là $172{,}5$ nghìn đồng."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho miền tam giác nghiệm có 3 đỉnh $O(0; 0)$, $A(4; 0)$, $B(0; 3)$. Để biểu thức $F(x; y) = mx + 4y$ đạt giá trị lớn nhất <strong>duy nhất</strong> tại $A(4; 0)$ thì điều kiện của $m$ là:",
+      "options": [
+        "A. $m > 3$",
+        "B. $m \\ge 3$",
+        "C. $m < 3$",
+        "D. $m > 4$"
+      ],
+      "answer": 0,
+      "explanation": "$F(O)=0$, $F(A)=4m$, $F(B)=12$. Để đạt Max duy nhất tại $A$ thì $4m > 12$ và $4m > 0 \\Leftrightarrow m > 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nhỏ nhất của $F(x; y) = 2x + 3y$ trên miền nghiệm của hệ $\\begin{cases} x + y \\ge 4 \\\\ x \\ge 1 \\\\ y \\ge 2 \\end{cases}$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Các đỉnh góc dưới: giao $x=1, x+y=4$ là $(1; 3)$; giao $y=2, x+y=4$ là $(2; 2)$. Tính $F$: $F(1;3)=2+9=11$; $F(2;2)=4+6=10$. Vậy $F_{\\min} = 10$."
+    }
+  ]
+}

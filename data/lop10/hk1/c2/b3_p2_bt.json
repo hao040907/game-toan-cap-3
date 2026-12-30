@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Biểu diễn miền nghiệm trên Oxy",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường thẳng bờ $d: 2x + 3y = 6$ cắt trục $Ox$ và trục $Oy$ lần lượt tại hai điểm nào?",
+      "options": [
+        "A. $(3; 0)$ và $(0; 2)$",
+        "B. $(2; 0)$ và $(0; 3)$",
+        "C. $(-3; 0)$ và $(0; 2)$",
+        "D. $(6; 0)$ và $(0; 6)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $y = 0 \\Rightarrow 2x = 6 \\Rightarrow x = 3$, điểm $(3; 0)$. Cho $x = 0 \\Rightarrow 3y = 6 \\Rightarrow y = 2$, điểm $(0; 2)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của bất phương trình $x - 2y > 4$ là nửa mặt phẳng:",
+      "options": [
+        "A. Chứa gốc tọa độ $O(0; 0)$ và kể cả bờ $d: x - 2y = 4$.",
+        "B. Chứa gốc tọa độ $O(0; 0)$ và không kể bờ $d$.",
+        "C. Không chứa gốc tọa độ $O(0; 0)$ và kể cả bờ $d$.",
+        "D. Không chứa gốc tọa độ $O(0; 0)$ và không kể bờ $d$."
+      ],
+      "answer": 3,
+      "explanation": "Thay $O(0; 0)$: $0 - 0 = 0 > 4$ (Sai) $\\Rightarrow$ không chứa $O$. Dấu $>$ ngặt nên không kể bờ $d$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Xét bất phương trình $3x - y \\le 0$ trên mặt phẳng tọa độ $Oxy$:",
+      "statements": [
+        {
+          "text": "a) Đường thẳng bờ $d: 3x - y = 0$ đi qua gốc tọa độ $O(0; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Ta có thể chọn gốc $O(0; 0)$ làm điểm thử để xác định nửa mặt phẳng nghiệm.",
+          "answer": false
+        },
+        {
+          "text": "c) Điểm $M(1; 0)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": false
+        },
+        {
+          "text": "d) Điểm $N(0; 1)$ thuộc miền nghiệm của bất phương trình.",
+          "answer": true
+        }
+      ],
+      "explanation": "Vì $O \\in d$ nên không được chọn $O$ làm điểm thử. Thay $M(1;0)$: $3 \\le 0$ (S); thay $N(0;1)$: $-1 \\le 0$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Đường thẳng bờ $d$ của miền nghiệm BPT $ax + by \\le 6$ đi qua hai điểm $A(2; 0)$ và $B(0; 3)$. Tính giá trị của biểu thức $a + b$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Thay $A(2; 0)$: $2a = 6 \\Rightarrow a = 3$. Thay $B(0; 3)$: $3b = 6 \\Rightarrow b = 2$. Vậy $a + b = 5$."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Bài khó Phần 2: Nhận diện đồ thị & Miền nghiệm ngược",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Nửa mặt phẳng <strong>không kể bờ</strong> $d$ đi qua hai điểm $A(-2; 0)$, $B(0; 4)$ và <strong>chứa gốc tọa độ</strong> $O(0; 0)$ là miền nghiệm của bất phương trình nào?",
+      "options": [
+        "A. $2x - y > -4$",
+        "B. $2x - y < -4$",
+        "C. $2x - y \\ge -4$",
+        "D. $2x + y > -4$"
+      ],
+      "answer": 0,
+      "explanation": "Phương trình đoạn chắn của $d$: $\\frac{x}{-2} + \\frac{y}{4} = 1 \\Leftrightarrow -2x + y = 4 \\Leftrightarrow 2x - y = -4$. Thay $O(0; 0)$: $0 > -4$ (Đúng), không kể bờ nên lấy dấu $> \\Rightarrow 2x - y > -4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho đường thẳng $d: x + 2y = 4$ cắt hai trục $Ox, Oy$ tại $A$ và $B$. Tính diện tích tam giác $OAB$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$A(4; 0) \\Rightarrow OA = 4$; $B(0; 2) \\Rightarrow OB = 2$. Diện tích $S_{\\triangle OAB} = \\frac{1}{2} OA \\cdot OB = \\frac{1}{2} \\cdot 4 \\cdot 2 = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Tìm tất cả các giá trị thực của $m$ để miền nghiệm của bất phương trình $x + (m - 1)y \\ge 2$ chứa cả hai điểm $A(3; 0)$ và $B(0; 1)$:",
+      "options": [
+        "A. $m \\ge 3$",
+        "B. $m > 3$",
+        "C. $m \\le 3$",
+        "D. $m \\ge 2$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $A(3;0)$: $3 \\ge 2$ (luôn đúng). Thay $B(0;1)$: $m - 1 \\ge 2 \\Leftrightarrow m \\ge 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hai điểm $P(1; 2)$ và $Q(3; -1)$ nằm <strong>khác phía</strong> so với đường thẳng $d: 2x + y = m$. Có bao nhiêu giá trị nguyên của $m$ thỏa mãn điều kiện trên?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "Tính $2x+y$ tại $P(1;2)$ ra $4$; tại $Q(3;-1)$ ra $5$. Khác phía $\\Leftrightarrow (4 - m)(5 - m) < 0 \\Leftrightarrow 4 < m < 5$. Không có số nguyên $m$ nào nằm giữa $4$ và $5$! Đáp án là $0$."
+    }
+  ]
+}

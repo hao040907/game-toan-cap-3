@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khái niệm & nghiệm BPT hai ẩn",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Bất phương trình nào sau đây là <strong>bất phương trình bậc nhất hai ẩn</strong>?",
+      "options": [
+        "A. $2x^2 + y \\le 4$",
+        "B. $3x - 2y > 5$",
+        "C. $xy + x \\ge 2$",
+        "D. $x + 2y - z < 1$"
+      ],
+      "answer": 1,
+      "explanation": "A có bậc 2 ($x^2$), C có tích $xy$ (bậc 2), D có 3 ẩn $x, y, z$. Chỉ B đúng dạng $ax + by > c$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cặp số nào sau đây là một <strong>nghiệm</strong> của bất phương trình $3x - 2y < 4$?",
+      "options": [
+        "A. $(2; 1)$",
+        "B. $(3; 2)$",
+        "C. $(1; -2)$",
+        "D. $(0; -1)$"
+      ],
+      "answer": 3,
+      "explanation": "Thử D $(0; -1)$: $3(0) - 2(-1) = 2 < 4$ (Đúng). A ra $4$ (không $< 4$), B ra $5$, C ra $7$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $2x + 3y \\ge 6$. Xét tính đúng/sai của các khẳng định:",
+      "statements": [
+        {
+          "text": "a) Cặp số $(0; 2)$ là một nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "b) Cặp số $(1; 1)$ là một nghiệm của bất phương trình.",
+          "answer": false
+        },
+        {
+          "text": "c) Cặp số $(3; 0)$ là một nghiệm của bất phương trình.",
+          "answer": true
+        },
+        {
+          "text": "d) Cặp số $(-1; 3)$ là một nghiệm của bất phương trình.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) $0+6=6 \\ge 6$ (Đ). b) $2+3=5 < 6$ (S). c) $6+0=6 \\ge 6$ (Đ). d) $-2+9=7 \\ge 6$ (Đ)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Một cửa hàng bán áo giá $150$ nghìn đồng/chiếc và quần giá $200$ nghìn đồng/chiếc. Bạn Nam có tối đa $900$ nghìn đồng mua $x$ chiếc áo và $y$ chiếc quần. Nếu Nam mua $y = 3$ chiếc quần thì Nam mua được <strong>tối đa</strong> bao nhiêu chiếc áo?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "BPT: $150x + 200y \\le 900$. Thay $y = 3$: $150x + 600 \\le 900 \\Leftrightarrow 150x \\le 300 \\Leftrightarrow x \\le 2$. Vậy tối đa $2$ chiếc áo."
+    }
+  ]
+}

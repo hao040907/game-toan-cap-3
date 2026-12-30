@@ -1,0 +1,18 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio tìm đỉnh & Công thức diện tích",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Tìm tọa độ các đỉnh đa giác siêu tốc bằng Casio",
+      "content": "Đỉnh của miền nghiệm luôn là giao điểm của 2 đường thẳng bờ. Bấm giải hệ phương trình 2 ẩn rồi kiểm tra xem đỉnh vừa tìm có thỏa các BPT còn lại không!",
+      "casio": "fx-580VN X: MENU 9 → 1 → 2 (Hệ 2 ẩn) → Nhập a1, b1, c1 và a2, b2, c2 → Ra ngay tọa độ đỉnh (x; y)."
+    },
+    {
+      "heading": "⚡ Công thức chia nhanh diện tích tứ giác $OABC$ ở góc phần tư I",
+      "content": "Nếu miền nghiệm có 4 đỉnh $O(0;0)$, $A(0; y_A)$, $B(x_B; y_B)$, $C(x_C; 0)$ thì nối $OB$ chia thành 2 tam giác tính nhẩm trong 3 giây:<br/>$$S_{OABC} = \\frac{1}{2} y_A \\cdot x_B + \\frac{1}{2} x_C \\cdot y_B$$",
+      "example": "Với $A(0;4), B(2;3), C(4;0)$: $S = \\frac{1}{2}(4\\cdot 2 + 4\\cdot 3) = \\frac{20}{2} = 10$!"
+    }
+  ]
+}

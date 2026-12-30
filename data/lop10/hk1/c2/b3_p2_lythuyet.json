@@ -1,0 +1,19 @@
+{
+  "title": "Phần 2: Biểu diễn miền nghiệm trên Oxy",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy trình 3 bước vẽ miền nghiệm của $ax + by \\le c$",
+      "content": "• <strong>Bước 1:</strong> Vẽ đường thẳng bờ $d: ax + by = c$ trên mặt phẳng tọa độ $Oxy$ (tìm nhanh 2 giao điểm với trục $Ox, Oy$ bằng cách lần lượt cho $y=0$ và $x=0$).<br/>• <strong>Bước 2:</strong> Chọn một điểm thử $M(x_0; y_0)$ <strong>không nằm trên $d$</strong> (ưu tiên gốc tọa độ $O(0; 0)$ nếu $c \\ne 0$). Tính giá trị $ax_0 + by_0$ rồi so sánh với $c$.<br/>• <strong>Bước 3:</strong> Nếu $ax_0 + by_0 \\le c$ (đúng) thì nửa mặt phẳng <strong>chứa $M$</strong> là miền nghiệm; ngược lại là nửa mặt phẳng <strong>không chứa $M$</strong> (gạch bỏ phần không là miền nghiệm).",
+      "diagram": "<svg viewBox=\"0 0 340 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"190\" fill=\"#ffffff\"/>\n  <!-- Shaded feasible half-plane: x + 2y <= 4 (contains O(0,0)) -->\n  <!-- Coordinate transform: Ox at y=145, Oy at x=75; scale 40px per unit -->\n  <!-- Line x + 2y = 4: (0,2)->(75,65), (4,0)->(235,145), (-2,3)->(-5,25), (6,-1)->(315,185) -->\n  <polygon points=\"0,28 315,185 315,190 0,190\" fill=\"#93c5fd\" opacity=\"0.45\"/>\n  <!-- Grid -->\n  <g stroke=\"#e2e8f0\" stroke-width=\"1\">\n    <line x1=\"35\" y1=\"15\" x2=\"35\" y2=\"180\"/><line x1=\"115\" y1=\"15\" x2=\"115\" y2=\"180\"/>\n    <line x1=\"155\" y1=\"15\" x2=\"155\" y2=\"180\"/><line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"180\"/>\n    <line x1=\"235\" y1=\"15\" x2=\"235\" y2=\"180\"/><line x1=\"275\" y1=\"15\" x2=\"275\" y2=\"180\"/>\n    <line x1=\"15\" y1=\"25\" x2=\"320\" y2=\"25\"/><line x1=\"15\" y1=\"65\" x2=\"320\" y2=\"65\"/>\n    <line x1=\"15\" y1=\"105\" x2=\"320\" y2=\"105\"/>\n  </g>\n  <!-- Axes -->\n  <line x1=\"15\" y1=\"145\" x2=\"322\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"322,141 330,145 322,149\" fill=\"#1e293b\"/>\n  <line x1=\"75\" y1=\"182\" x2=\"75\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"71,16 75,8 79,16\" fill=\"#1e293b\"/>\n  <!-- Boundary line d: x + 2y = 4 -->\n  <line x1=\"0\" y1=\"28\" x2=\"310\" y2=\"183\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n  <!-- Points -->\n  <circle cx=\"75\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/>\n  <text x=\"58\" y=\"160\" fill=\"#dc2626\">O(0;0)</text>\n  <circle cx=\"75\" cy=\"65\" r=\"4\" fill=\"#2563eb\"/>\n  <text x=\"82\" y=\"62\">B(0;2)</text>\n  <circle cx=\"235\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/>\n  <text x=\"228\" y=\"162\">A(4;0)</text>\n  <text x=\"155\" y=\"96\" fill=\"#1d4ed8\">d: x + 2y = 4</text>\n  <text x=\"108\" y=\"132\" fill=\"#1e40af\">Miền nghiệm</text>\n  <text x=\"320\" y=\"138\">x</text>\n  <text x=\"82\" y=\"20\">y</text>\n</svg>",
+      "diagramCaption": "Minh họa miền nghiệm của bất phương trình x + 2y ≤ 4 (chứa O(0;0) và kể cả bờ d)"
+    },
+    {
+      "heading": "2. Phân biệt bờ nét liền và bờ nét đứt",
+      "content": "• Với BPT có dấu bằng ($\\le$ hoặc $\\ge$): miền nghiệm <strong>kể cả đường thẳng bờ $d$</strong> (vẽ nét liền).<br/>• Với BPT ngặt ($<$ hoặc $>$): miền nghiệm <strong>không kể đường thẳng bờ $d$</strong> (thường vẽ nét đứt).",
+      "note": "Nếu đường thẳng bờ đi qua gốc tọa độ ($c = 0$, dạng $ax + by = 0$), tuyệt đối <strong>KHÔNG</strong> được chọn $O(0; 0)$ làm điểm thử — hãy chọn ngay $(1; 0)$ hoặc $(0; 1)$!"
+    }
+  ]
+}

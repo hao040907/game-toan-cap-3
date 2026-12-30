@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Bấm CALC thử 4 đáp án trong 3 giây",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy dấu '<' vs '≤' và bẫy 'không đồng thời bằng 0'",
+      "content": "• Khi thay điểm $(x_0; y_0)$ vào vế trái mà ra <strong>đúng bằng vế phải</strong>: nếu đề là $\\le$ hoặc $\\ge$ thì <strong>nhận</strong>; nếu là $<$ hoặc $>$ thì <strong>loại ngay</strong>.<br/>• Dạng $(m^2-1)x + (m-1)y < c$ là BPT bậc nhất hai ẩn chỉ cần $a, b$ <strong>không cùng bằng $0$</strong>, nên chỉ loại giá trị làm CẢ HAI bằng $0$ ($m = 1$), KHÔNG loại $m = -1$!"
+    },
+    {
+      "heading": "⚡ Dùng phím CALC trên Casio kiểm tra nhanh nhiều điểm",
+      "content": "Thay vì nhẩm dễ nhầm dấu âm với $3x - 2y$, nhập biểu thức vào máy tính rồi bấm CALC liên tiếp cho 4 đáp án.",
+      "casio": "Nhập 3X - 2Y → Bấm CALC → Nhập X=?, Y=? → Bấm = để đọc giá trị và so sánh với vế phải ngay!"
+    }
+  ]
+}

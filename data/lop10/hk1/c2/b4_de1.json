@@ -1,0 +1,316 @@
+{
+  "id": "l10_c2_b4_de1",
+  "title": "Bài 4 — Đề số 1 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ bất phương trình nào sau đây là <strong>hệ bất phương trình bậc nhất hai ẩn</strong>?",
+      "options": [
+        "A. $\\begin{cases} x + 2y \\le 10 \\\\ x^2 + y \\ge 1 \\end{cases}$",
+        "B. $\\begin{cases} x + 2y \\le 10 \\\\ 3x + 2y \\le 18 \\end{cases}$",
+        "C. $\\begin{cases} xy \\le 4 \\\\ x + y \\ge 2 \\end{cases}$",
+        "D. $\\begin{cases} x + y + z \\le 3 \\\\ x - y \\ge 0 \\end{cases}$"
+      ],
+      "answer": 1,
+      "explanation": "Tất cả các bất phương trình trong hệ B đều là BPT bậc nhất theo hai ẩn $x, y$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 10 \\\\ 3x + 2y \\le 18 \\end{cases}$?",
+      "options": [
+        "A. $(8; 1)$",
+        "B. $(-1; 1)$",
+        "C. $(1; 1)$",
+        "D. $(1; 7)$"
+      ],
+      "answer": 2,
+      "explanation": "Thay $(1; 1)$: $1 \\ge 0$, $1 \\ge 0$, $3 \\le 10$ và $5 \\le 18$ đều đúng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 10 \\\\ 3x + 2y \\le 18 \\end{cases}$, tọa độ đỉnh $B$ (giao điểm của hai đường thẳng biên không trùng trục tọa độ) là:",
+      "options": [
+        "A. $(4; 3)$",
+        "B. $(3; 4)$",
+        "C. $(5; 3)$",
+        "D. $(4; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "Giải hệ $\\begin{cases} x + 2y = 10 \\\\ 3x + 2y = 18 \\end{cases}$ ta được $x = 4, y = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của biểu thức $F(x; y) = 4x + 5y$ trên miền nghiệm tứ giác $OABC$ của hệ câu trên bằng:",
+      "options": [
+        "A. $24$",
+        "B. $25$",
+        "C. $31$",
+        "D. $37$"
+      ],
+      "answer": 2,
+      "explanation": "Tính $F$ tại 4 đỉnh: $F(O)=0$, $F(A)=25$, $F(B)=31$, $F(C)=24 \\Rightarrow F_{\\max} = 31$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + y \\le 8 \\end{cases}$ là một miền tam giác vuông có diện tích bằng:",
+      "options": [
+        "A. $16$",
+        "B. $32$",
+        "C. $18$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "Đỉnh là $O(0;0)$, $(4; 0)$, $(0; 8) \\Rightarrow S = 16$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị <strong>nhỏ nhất</strong> của $F(x; y) = 3x + 4y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\ge 8 \\\\ 2x + y \\ge 10 \\end{cases}$ là:",
+      "options": [
+        "A. $20$",
+        "B. $24$",
+        "C. $40$",
+        "D. $44$"
+      ],
+      "answer": 0,
+      "explanation": "3 đỉnh biên dưới cho các giá trị $F$: 40, 20, 24 $\\Rightarrow F_{\\min} = 20$ tại $(4; 2)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn (nếu không rỗng và bị chặn) luôn có dạng:",
+      "options": [
+        "A. Một miền đa giác lồi.",
+        "B. Một hình tròn.",
+        "C. Một parabol.",
+        "D. Một điểm duy nhất bất kể hệ nào."
+      ],
+      "answer": 0,
+      "explanation": "Giao của hữu hạn các nửa mặt phẳng (nếu bị chặn và có phần trong) luôn là một miền đa giác lồi."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị nhỏ nhất của $F(x; y) = x - y$ trên miền nghiệm của hệ $\\begin{cases} 0 \\le x \\le 5 \\\\ 0 \\le y \\le 4 \\\\ x + y \\ge 3 \\end{cases}$ là:",
+      "options": [
+        "A. $-4$",
+        "B. $5$",
+        "C. $-3$",
+        "D. $0$"
+      ],
+      "answer": 0,
+      "explanation": "Thay 5 đỉnh: $(0; 4)$ cho $F = 0 - 4 = -4$ là giá trị nhỏ nhất."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Diện tích miền nghiệm của hệ $\\begin{cases} 0 \\le x \\le 5 \\\\ 0 \\le y \\le 4 \\\\ x + y \\ge 3 \\end{cases}$ bằng:",
+      "options": [
+        "A. $15{,}5$",
+        "B. $20$",
+        "C. $14{,}5$",
+        "D. $4{,}5$"
+      ],
+      "answer": 0,
+      "explanation": "Diện tích HCN $5\\times 4 = 20$ trừ tam giác vuông cắt góc $\\frac{1}{2}\\cdot 3^2 = 4{,}5$ bằng $15{,}5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất và nhỏ nhất của biểu thức $F(x; y) = ax + by$ trên miền đa giác lồi $ABCD$ luôn đạt được tại:",
+      "options": [
+        "A. Tâm đường tròn ngoại tiếp đa giác.",
+        "B. Một trong các đỉnh của đa giác $ABCD$.",
+        "C. Điểm nằm chính giữa đa giác.",
+        "D. Gốc tọa độ $O(0; 0)$."
+      ],
+      "answer": 1,
+      "explanation": "Theo định lí cơ bản của quy hoạch tuyến tính, cực trị của hàm bậc nhất luôn đạt tại ít nhất một đỉnh của miền đa giác."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ bất phương trình nào sau đây có miền nghiệm là <strong>tập rỗng</strong>?",
+      "options": [
+        "A. $\\begin{cases} x + y \\le 2 \\\\ x + y \\ge 5 \\end{cases}$",
+        "B. $\\begin{cases} x + y \\le 5 \\\\ x + y \\ge 2 \\end{cases}$",
+        "C. $\\begin{cases} x \\ge 0 \\\\ y \\le 0 \\end{cases}$",
+        "D. $\\begin{cases} x - y \\le 1 \\\\ x + y \\le 1 \\end{cases}$"
+      ],
+      "answer": 0,
+      "explanation": "Không có cặp số $(x; y)$ nào có tổng vừa $\\le 2$ vừa $\\ge 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tính diện tích miền nghiệm (hình thang vuông) của hệ $\\begin{cases} x \\ge 1 \\\\ 0 \\le y \\le 4 \\\\ x + y \\le 6 \\end{cases}$:",
+      "options": [
+        "A. $12$",
+        "B. $14$",
+        "C. $20$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "Đáy dưới dài $5$, đáy trên dài $1$, chiều cao $4 \\Rightarrow S = \\frac{(5+1)\\cdot 4}{2} = 12$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 10 \\\\ 3x + 2y \\le 18 \\end{cases}$ có miền nghiệm $OABC$ và $F(x; y) = 4x + 5y$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh $A$ trên trục $Oy$ có tọa độ $(0; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Đỉnh $C$ trên trục $Ox$ có tọa độ $(6; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích tứ giác $OABC$ bằng $19$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của $F(x; y)$ trên miền $OABC$ bằng $34$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Diện tích $S = \\frac{1}{2}(5\\cdot 4 + 6\\cdot 3) = 19$. Giá trị lớn nhất đúng là $31$ (d sai)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một cơ sở sản xuất $x$ đơn vị bánh ngọt (lãi $30$ nghìn) và $y$ đơn vị bánh mặn (lãi $40$ nghìn) với hai ràng buộc nguyên liệu $2x + y \\le 10$ và $x + 2y \\le 11$ ($x, y \\ge 0$).",
+      "statements": [
+        {
+          "text": "a) Biểu thức lợi nhuận là $F(x; y) = 30x + 40y$ (nghìn đồng).",
+          "answer": true
+        },
+        {
+          "text": "b) Giao điểm của hai đường thẳng ràng buộc là $(3; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu chỉ sản xuất bánh ngọt ($y = 0$), lợi nhuận đạt $150$ nghìn đồng.",
+          "answer": true
+        },
+        {
+          "text": "d) Lợi nhuận lớn nhất đạt được là $250$ nghìn đồng.",
+          "answer": true
+        }
+      ],
+      "explanation": "Tại 4 đỉnh: 0, 220, 250, 150 $\\Rightarrow \\max = 250$ nghìn đồng tại $(3; 4)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\ge 8 \\\\ 2x + y \\ge 10 \\end{cases}$ và hàm chi phí $C(x; y) = 3x + 4y$.",
+      "statements": [
+        {
+          "text": "a) Miền nghiệm của hệ không bị chặn về phía trên bên phải.",
+          "answer": true
+        },
+        {
+          "text": "b) Gốc tọa độ $O(0; 0)$ thuộc miền nghiệm của hệ.",
+          "answer": false
+        },
+        {
+          "text": "c) Giao điểm hai đường biên là $(4; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chi phí nhỏ nhất bằng $20$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Thay $O(0;0)$ không thỏa $\\ge 8$ (b sai). Ba đỉnh biên dưới cho $C_{\\min} = 20$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho miền tam giác $OAB$ với $O(0;0)$, $A(5; 0)$, $B(0; 4)$ và hàm $F(x; y) = mx + 3y$.",
+      "statements": [
+        {
+          "text": "a) Giá trị $F(O) = 0$ và $F(B) = 12$.",
+          "answer": true
+        },
+        {
+          "text": "b) Giá trị $F(A) = 5m$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khi $m = 0$, giá trị lớn nhất của $F$ trên miền $OAB$ bằng $12$.",
+          "answer": true
+        },
+        {
+          "text": "d) Để $F$ đạt giá trị lớn nhất <strong>duy nhất</strong> tại $A$ thì $m \\ge 2{,}4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Để đạt Max DUY NHẤT tại $A$ thì $F(A) > F(B) \\Leftrightarrow 5m > 12 \\Leftrightarrow m > 2{,}4$ (không lấy dấu bằng vì khi đó đạt trên cả đoạn $AB$!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu điểm có tọa độ <strong>nguyên</strong> $(x; y)$ thuộc miền nghiệm của hệ $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 4 \\end{cases}$?",
+      "answer": [
+        "15"
+      ],
+      "explanation": "Tổng số điểm nguyên bằng $1 + 2 + \\dots + 5 = \\frac{(5)(6)}{2} = 15$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 4x + 5y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 3x + 2y \\le 13 \\\\ x + 2y \\le 9 \\end{cases}$ (<em>nhập kết quả chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "25.5"
+      ],
+      "explanation": "Giao điểm hai biên là $(2; 3.5)$. So sánh 4 đỉnh ta được $F_{\\max} = 25.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 6x + 5y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\le 13 \\\\ 3x + y \\le 11 \\end{cases}$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "29.29"
+      ],
+      "explanation": "Tại các đỉnh, giá trị lớn nhất bằng $\\frac{205}{7} \\approx 29.2857 \\approx 29.29$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho miền tam giác $OAB$ với $O(0;0)$, $A(5; 0)$, $B(0; 4)$. Tìm số nguyên $m$ <strong>nhỏ nhất</strong> để $F(x; y) = mx + 3y$ đạt giá trị lớn nhất duy nhất tại đỉnh $A$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Cần $5m > 12 \\Leftrightarrow m > 2.4$. Số nguyên nhỏ nhất là $m = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính diện tích miền nghiệm tứ giác $OABC$ của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 10 \\\\ 3x + 2y \\le 18 \\end{cases}$ (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "19"
+      ],
+      "explanation": "$S = \\frac{1}{2}(5\\cdot 4 + 6\\cdot 3) = 19$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 5x + 3y$ trên miền nghiệm của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 9 \\\\ 2x + y \\le 10 \\end{cases}$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "26.3"
+      ],
+      "explanation": "So sánh 4 đỉnh ta được $F_{\\max} = \\frac{79}{3} \\approx 26.3333 \\approx 26.3$."
+    }
+  ]
+}

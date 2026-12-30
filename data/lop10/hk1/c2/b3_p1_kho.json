@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Tham số & Đếm nghiệm nguyên",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho bất phương trình $2x + 3y \\le 8$. Có bao nhiêu cặp số <strong>nguyên dương</strong> $(x; y)$ là nghiệm của bất phương trình trên?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Với $y = 1$: $2x \\le 5 \\Rightarrow x \\in \\{1; 2\\}$ (2 cặp). Với $y = 2$: $2x \\le 2 \\Rightarrow x = 1$ (1 cặp). Với $y \\ge 3$: $2x \\le -1$ (loại). Tổng cộng có $3$ cặp: $(1;1), (2;1), (1;2)$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Tìm tất cả các giá trị thực của tham số $m$ để bất phương trình $(m^2 - 1)x + (m - 1)y > 3$ là bất phương trình bậc nhất hai ẩn:",
+      "options": [
+        "A. $m \\ne 1$",
+        "B. $m \\ne \\pm 1$",
+        "C. $m \\ne -1$",
+        "D. $m \\in \\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số $a, b$ không đồng thời bằng $0 \\Leftrightarrow \\begin{cases} m^2 - 1 = 0 \\\\ m - 1 = 0 \\end{cases}$ không xảy ra $\\Leftrightarrow m \\ne 1$! (Khi $m = -1$, $a = 0$ nhưng $b = -2 \\ne 0$ vẫn là BPT bậc nhất hai ẩn!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho bất phương trình $mx - 2y < 5$. Tìm giá trị nguyên <strong>lớn nhất</strong> của $m$ sao cho cặp số $(2; 1)$ là một nghiệm của bất phương trình.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Thay $(2; 1)$: $2m - 2 < 5 \\Leftrightarrow 2m < 7 \\Leftrightarrow m < 3{,}5$. Giá trị nguyên lớn nhất là $m = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ nhỏ nhất để điểm $M(1; -2)$ <strong>không</strong> phải là nghiệm của bất phương trình $3x + my > 1$.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$M(1; -2)$ không là nghiệm $\\Leftrightarrow 3(1) + m(-2) \\le 1 \\Leftrightarrow -2m \\le -2 \\Leftrightarrow m \\ge 1$. Số nguyên nhỏ nhất là $m = 1$."
+    }
+  ]
+}

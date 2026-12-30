@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Hệ BPT & miền nghiệm",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc miền nghiệm của hệ $\\begin{cases} x + y \\le 4 \\\\ x - y \\ge 0 \\\\ y \\ge 1 \\end{cases}$?",
+      "options": [
+        "A. $(1; 2)$",
+        "B. $(2; 1)$",
+        "C. $(3; 2)$",
+        "D. $(2; 0)$"
+      ],
+      "answer": 1,
+      "explanation": "Thay $B(2; 1)$: $2+1=3 \\le 4$ (Đ), $2-1=1 \\ge 0$ (Đ), $1 \\ge 1$ (Đ). A sai BPT 2, C sai BPT 1, D sai BPT 3."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Miền nghiệm của hệ $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 2 \\end{cases}$ là hình gì?",
+      "options": [
+        "A. Một miền tam giác vuông cân.",
+        "B. Một miền hình vuông.",
+        "C. Một miền ngũ giác.",
+        "D. Một đoạn thẳng."
+      ],
+      "answer": 0,
+      "explanation": "Các đỉnh là $O(0; 0)$, $A(2; 0)$, $B(0; 2)$ tạo thành tam giác vuông cân tại $O$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + 2y \\le 8 \\\\ 3x + 2y \\le 12 \\end{cases}$ có miền nghiệm là tứ giác $OABC$:",
+      "statements": [
+        {
+          "text": "a) Tọa độ đỉnh $A$ trên trục $Oy$ là $(0; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tọa độ đỉnh $C$ trên trục $Ox$ là $(4; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giao điểm $B$ của hai đường thẳng $x + 2y = 8$ và $3x + 2y = 12$ là $(2; 3)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(3; 2)$ thuộc miền nghiệm của hệ.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $(3; 2)$ vào $3x+2y \\le 12$ được $9 + 4 = 13 > 12$ (Sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính diện tích miền tam giác nghiệm của hệ bất phương trình $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ 2x + y \\le 6 \\end{cases}$.",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Tam giác vuông có 3 đỉnh $O(0;0), A(3;0), B(0;6)$. Diện tích $S = \\frac{1}{2} \\cdot 3 \\cdot 6 = 9$."
+    }
+  ]
+}

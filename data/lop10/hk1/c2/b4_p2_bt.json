@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Tìm Max / Min của F(x; y)",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Biểu thức $F(x; y) = 3x + 2y$ đạt giá trị lớn nhất trên miền tam giác có các đỉnh $O(0; 0)$, $A(4; 0)$, $B(0; 5)$ bằng:",
+      "options": [
+        "A. 10",
+        "B. 12",
+        "C. 15",
+        "D. 22"
+      ],
+      "answer": 1,
+      "explanation": "$F(0;0) = 0$, $F(4;0) = 12$, $F(0;5) = 10$. Giá trị lớn nhất là $12$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Giá trị <strong>nhỏ nhất</strong> của $F(x; y) = y - x$ trên miền tam giác có các đỉnh $A(1; 1)$, $B(4; 1)$, $C(1; 5)$ là:",
+      "options": [
+        "A. $-3$",
+        "B. $0$",
+        "C. $4$",
+        "D. $-4$"
+      ],
+      "answer": 0,
+      "explanation": "$F(1;1)=0$, $F(4;1)=1-4=-3$, $F(1;5)=5-1=4$. Vậy $F_{\\min} = -3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Xét hàm mục tiêu $F(x; y) = 5x + 4y$ trên miền nghiệm tứ giác $OABC$ của hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\le 8 \\\\ 3x + 2y \\le 12 \\end{cases}$:",
+      "statements": [
+        {
+          "text": "a) Tại đỉnh $A(0; 4)$, giá trị $F = 16$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tại đỉnh $B(2; 3)$, giá trị $F = 22$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tại đỉnh $C(4; 0)$, giá trị $F = 20$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của $F$ đạt được tại đỉnh $C(4; 0)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "So sánh $0, 16, 22, 20 \\Rightarrow F_{\\max} = 22$ đạt tại $B(2; 3)$ (nên d sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của $F(x; y) = 2x + 3y$ với $(x; y)$ thỏa mãn hệ $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\le 5 \\\\ x \\le 3 \\end{cases}$.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "Các đỉnh của miền nghiệm: $(0;0), (3;0), (3;2), (0;5)$. Tính $F$: $0, 6, 12, 15 \\Rightarrow F_{\\max} = 15$."
+    }
+  ]
+}
