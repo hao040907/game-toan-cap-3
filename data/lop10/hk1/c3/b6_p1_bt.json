@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Định lí côsin",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong $\\triangle ABC$, công thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $a^2 = b^2 + c^2 + 2bc\\cos A$",
+        "B. $a^2 = b^2 + c^2 - 2bc\\cos A$",
+        "C. $a^2 = b^2 + c^2 - bc\\cos A$",
+        "D. $a^2 = b^2 + c^2 - 2bc\\sin A$"
+      ],
+      "answer": 1,
+      "explanation": "Định lí côsin: $a^2 = b^2 + c^2 - 2bc\\cos A$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 3, c = 5$ và $\\widehat{A} = 120^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $\\sqrt{19}$",
+        "C. $8$",
+        "D. $\\sqrt{34}$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 = 9 + 25 - 2\\cdot 3\\cdot 5\\cdot(-\\frac{1}{2}) = 34 + 15 = 49 \\Rightarrow a = 7$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có độ dài ba cạnh $a = 13, b = 8, c = 7$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Góc $A$ là góc lớn nhất trong tam giác.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos A = -\\frac{1}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Số đo góc $\\widehat{A} = 120^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\triangle ABC$ là tam giác nhọn.",
+          "answer": false
+        }
+      ],
+      "explanation": "$\\cos A = \\frac{64+49-169}{2\\cdot 8\\cdot 7} = \\frac{-56}{112} = -\\frac{1}{2} \\Rightarrow \\widehat{A} = 120^\\circ$ (tam giác tù, nên d sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 5, b = 7, c = 8$. Tính số đo góc $\\widehat{B}$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "60"
+      ],
+      "explanation": "$\\cos B = \\frac{a^2 + c^2 - b^2}{2ac} = \\frac{25 + 64 - 49}{2\\cdot 5\\cdot 8} = \\frac{40}{80} = \\frac{1}{2} \\Rightarrow \\widehat{B} = 60^\\circ$."
+    }
+  ]
+}

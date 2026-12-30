@@ -1,0 +1,316 @@
+{
+  "id": "l10_c3_de2",
+  "title": "Chương 3 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc tù $\\alpha$ thỏa mãn $\\sin\\alpha = \\frac{5}{13}$. Giá trị của $\\cos\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{12}{13}$",
+        "B. $-\\frac{12}{13}$",
+        "C. $-\\frac{5}{12}$",
+        "D. $-\\frac{5}{13}$"
+      ],
+      "answer": 1,
+      "explanation": "Góc tù nên $\\cos\\alpha < 0 \\Rightarrow \\cos\\alpha = -\\sqrt{1 - (\\frac{5}{13})^2} = -\\frac{12}{13}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc tù $\\alpha$ thỏa mãn $\\cos\\alpha = -\\frac{12}{13}$. Giá trị của $\\tan\\alpha$ bằng:",
+      "options": [
+        "A. $-\\frac{5}{12}$",
+        "B. $\\frac{5}{12}$",
+        "C. $-\\frac{12}{5}$",
+        "D. $\\frac{5}{13}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin\\alpha = \\frac{5}{13} \\Rightarrow \\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} = -\\frac{5}{12}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Biết $\\tan\\alpha = 3$. Giá trị của $\\cos^2\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{1}{10}$",
+        "B. $\\frac{9}{10}$",
+        "C. $\\frac{1}{4}$",
+        "D. $\\frac{1}{9}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos^2\\alpha = \\frac{1}{1 + \\tan^2\\alpha} = \\frac{1}{10}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của biểu thức $A = \\sin^2 15^\\circ + \\sin^2 75^\\circ + \\cos 55^\\circ + \\cos 125^\\circ$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $-1$"
+      ],
+      "answer": 1,
+      "explanation": "Cặp phụ nhau có tổng bình phương $\\sin$ bằng $1$, cặp bù nhau có tổng $\\cos$ bằng $0 \\Rightarrow A = 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong $\\triangle ABC$, đẳng thức nào sau đây luôn <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\cos(A + B) = -\\cos C$",
+        "B. $\\sin(A + B) = -\\sin C$",
+        "C. $\\cos(A + B) = \\cos C$",
+        "D. $\\sin\\frac{A+B}{2} = -\\cos\\frac{C}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$A + B = 180^\\circ - C$ nên $\\cos(A+B) = -\\cos C$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 3, c = 8$ và $\\widehat{A} = 60^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $9$",
+        "C. $5$",
+        "D. $\\sqrt{73}$"
+      ],
+      "answer": 0,
+      "explanation": "$a = \\sqrt{3^2 + 8^2 - 2\\cdot 3\\cdot 8\\cos 60^\\circ} = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 13, b = 8, c = 7$. Số đo góc $\\widehat{A}$ bằng:",
+      "options": [
+        "A. $120^\\circ$",
+        "B. $60^\\circ$",
+        "C. $90^\\circ$",
+        "D. $30^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos A = -\\frac{1}{2} \\Rightarrow \\widehat{A} = 120^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 10$ và $\\widehat{A} = 150^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $5$",
+        "C. $20$",
+        "D. $10\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$R = \\frac{a}{2\\sin A} = \\frac{10}{2\\cdot 0{,}5} = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 8, c = 12$ và $\\widehat{A} = 150^\\circ$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $24$",
+        "B. $48$",
+        "C. $24\\sqrt{3}$",
+        "D. $20$"
+      ],
+      "answer": 0,
+      "explanation": "$S = \\frac{1}{2}\\cdot 8\\cdot 12\\cdot \\sin 150^\\circ = 24$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 10, b = 17, c = 21$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $84$",
+        "B. $96$",
+        "C. $78$",
+        "D. $168$"
+      ],
+      "answer": 0,
+      "explanation": "$p = 24 \\Rightarrow S = \\sqrt{24(14)(7)(3)} = 84$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 5, b = 12, c = 13$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $3$",
+        "C. $6.5$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "Tam giác vuông: $S = 30$, $p = 15 \\Rightarrow r = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 5, b = 12, c = 13$. Độ dài đường trung tuyến $m_c$ kẻ từ đỉnh $C$ bằng:",
+      "options": [
+        "A. $6{,}5$",
+        "B. $13$",
+        "C. $2$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "Tam giác vuông tại $C$ nên trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền: $m_c = \\frac{13}{2} = 6{,}5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho góc $\\alpha \\in (90^\\circ; 180^\\circ)$ có $\\cos\\alpha = -\\frac{12}{13}$.",
+      "statements": [
+        {
+          "text": "a) $\\sin\\alpha = \\frac{5}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\tan\\alpha = -\\frac{5}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\sin(180^\\circ - \\alpha) = \\frac{5}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\tan(180^\\circ - \\alpha) = -\\frac{5}{12}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\tan(180^\\circ - \\alpha) = -\\tan\\alpha = \\frac{5}{12}$ (dương!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có độ dài ba cạnh $a = 10, b = 17, c = 21$.",
+      "statements": [
+        {
+          "text": "a) Nửa chu vi $p = 24$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích $S = 84$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn nội tiếp $r = 3{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường cao kẻ từ $A$ nhỏ hơn đường cao kẻ từ $C$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì cạnh $a = 10 < c = 21$ nên đường cao $h_a = \\frac{2S}{a} > h_c = \\frac{2S}{c}$ (d sai!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $b = 3, c = 8$ và $\\widehat{A} = 60^\\circ$.",
+      "statements": [
+        {
+          "text": "a) Độ dài cạnh $a = 7$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\sin A = \\frac{\\sqrt{3}}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích tam giác $S = 6\\sqrt{3}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Bán kính đường tròn ngoại tiếp $R = 7$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $R = \\frac{a}{2\\sin A} = \\frac{7}{\\sqrt{3}} \\ne 7$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 5, b = 12, c = 13$.",
+      "statements": [
+        {
+          "text": "a) $\\triangle ABC$ vuông tại $C$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bán kính ngoại tiếp $R = 6{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính nội tiếp $r = 2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng $R + r = 8{,}5$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Kiểm tra: $5^2 + 12^2 = 13^2$, $R = 13/2 = 6.5$, $r = 30/15 = 2 \\Rightarrow R+r = 8.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết $\\tan\\alpha = 3$. Tính giá trị biểu thức $P = \\frac{4\\sin\\alpha + 1\\cos\\alpha}{1\\sin\\alpha + 3\\cos\\alpha}$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "2.17"
+      ],
+      "explanation": "$P = \\frac{4(3)+(1)}{1(3)+(3)} = \\frac{13}{6} \\approx 2.17$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\sin\\alpha + \\cos\\alpha = \\frac{6}{5}$. Tính giá trị của $\\sin\\alpha \\cdot \\cos\\alpha$ (<em>nhập kết quả chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "0.22"
+      ],
+      "explanation": "$\\sin\\alpha\\cos\\alpha = \\frac{(\\frac{6}{5})^2 - 1}{2} = 0.22$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6, b = 10$ và $\\widehat{C} = 60^\\circ$. Tính độ dài cạnh $c$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "8.72"
+      ],
+      "explanation": "$c = \\sqrt{6^2 + 10^2 - 2\\cdot 6\\cdot 10\\cos 60^\\circ} \\approx 8.7178 \\approx 8.72$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đặt giác kế cao $1{,}2$ m tại hai điểm $D, C$ cách nhau $40$ m thẳng hàng với chân tháp, đo được hai góc nâng lên đỉnh tháp là $30^\\circ$ và $45^\\circ$. Tính chiều cao tháp theo mét (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "55.8"
+      ],
+      "explanation": "$h = 1{,}2 + 40\\cdot\\frac{\\sin 30^\\circ \\sin 45^\\circ}{\\sin 15^\\circ} \\approx 55.841 \\approx 55.8$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đi dọc bờ sông một đoạn $AB = 60$ m, ngắm sang cây $C$ bên kia sông đo được $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBA} = 45^\\circ$. Tính bề rộng khúc sông theo mét (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "38.04"
+      ],
+      "explanation": "$h = 60\\cdot\\frac{\\sin 60^\\circ \\sin 45^\\circ}{\\sin 105^\\circ} \\approx 38.0385 \\approx 38.04$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 7, b = 8, c = 11$. Tính diện tích $\\triangle ABC$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "27.9"
+      ],
+      "explanation": "Công thức Heron cho $S \\approx 27.9285 \\approx 27.9$."
+    }
+  ]
+}

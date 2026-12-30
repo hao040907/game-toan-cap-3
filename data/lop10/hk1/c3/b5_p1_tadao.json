@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio chế độ Độ (D) & Thần chú dấu",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bắt buộc kiểm tra chữ 'D' trên màn hình Casio!",
+      "content": "Trước khi bấm lượng giác Toán 10, nhìn góc trên cùng máy tính xem có hiện chữ <strong>D (Degree - Độ)</strong> chưa. Nếu đang là chữ <strong>R (Radian)</strong> thì bấm sai sạch!",
+      "casio": "fx-580VN X: SHIFT MENU → 2 (Angle Unit) → 1 (Degree). Muốn tính cot(α) trên máy bấm 1 ÷ tan(α)!"
+    },
+    {
+      "heading": "⚡ Thần chú nhớ dấu góc tù trong 1 giây",
+      "content": "Góc tù ($90^\\circ < \\alpha < 180^\\circ$) nằm ở góc phần tư II: <strong>\"Tù thì CHỈ SIN DƯƠNG, còn lại ÂM HẾT!\"</strong><br/>Mẹo nhớ góc $120^\\circ, 135^\\circ, 150^\\circ$: lấy $180^\\circ$ trừ đi ra $60^\\circ, 45^\\circ, 30^\\circ$ — giữ nguyên dấu cho $\\sin$, thêm dấu trừ cho $\\cos, \\tan, \\cot$."
+    }
+  ]
+}

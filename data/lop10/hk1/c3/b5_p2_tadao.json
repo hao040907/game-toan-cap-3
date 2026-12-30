@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo Casio SHIFT tan / SHIFT cos tính biểu thức",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Không cần biến đổi tay khi biết $\\tan\\alpha = k$ hoặc $\\cos\\alpha = k$!",
+      "content": "Đề cho $\\tan\\alpha = 2$ rồi bắt tính biểu thức phức tạp chứa $\\sin\\alpha, \\cos\\alpha$? Tìm thẳng góc $\\alpha$ lưu vào biến nhớ <strong>A</strong> rồi nhập nguyên đề bấm dấu <code>=</code>!",
+      "casio": "Bấm SHIFT tan(2) = → STO A → Nhập (3sin(A)+2cos(A)) ÷ (sin(A)+2cos(A)) = ⇒ Ra ngay 2! (Nếu tanα < 0 thì cộng thêm 180° trước khi STO A để đúng góc tù!)"
+    },
+    {
+      "heading": "⚡ Mẹo chia cho $\\cos\\alpha$ hoặc $\\cos^2\\alpha$",
+      "content": "Gặp phân thức bậc 1 theo $\\sin, \\cos$ chia cả tử mẫu cho $\\cos\\alpha$ (biến thành $\\tan\\alpha$). Gặp phân thức bậc 2 theo $\\sin^2, \\sin\\cos, \\cos^2$ chia cả tử mẫu cho $\\cos^2\\alpha$ (nhớ $\\frac{1}{\\cos^2\\alpha} = 1 + \\tan^2\\alpha$)."
+    }
+  ]
+}

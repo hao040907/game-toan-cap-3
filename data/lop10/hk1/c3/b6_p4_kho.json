@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 4: Phối hợp Heron, r, R & diện tích tứ giác",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 13, b = 14, c = 15$. Tính bán kính đường tròn ngoại tiếp $R$ (<em>nhập kết quả chính xác dạng số thập phân</em>).",
+      "answer": [
+        "8.125"
+      ],
+      "explanation": "$S = 84 \\Rightarrow R = \\frac{13\\cdot 14\\cdot 15}{4\\cdot 84} = \\frac{2730}{336} = \\frac{65}{8} = 8{,}125$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 5, b = 7, c = 8$. Tính độ dài đường cao $h_c$ kẻ từ đỉnh $C$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.33"
+      ],
+      "explanation": "$p = 10 \\Rightarrow S = \\sqrt{10\\cdot 5\\cdot 3\\cdot 2} = 10\\sqrt{3}$. Vậy $h_c = \\frac{2S}{c} = \\frac{20\\sqrt{3}}{8} = 2{,}5\\sqrt{3} \\approx 4{,}3301... \\approx 4{,}33$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có diện tích $S = 20$, bán kính đường tròn nội tiếp $r = 2$. Tính chu vi của $\\triangle ABC$.",
+      "answer": [
+        "20"
+      ],
+      "explanation": "$S = pr \\Rightarrow p = \\frac{S}{r} = 10$. Chu vi $= 2p = 20$ (cẩn thận bẫy nhập nhầm nửa chu vi $10$!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình bình hành $ABCD$ có $AB = 6, AD = 8$ và $\\widehat{BAD} = 150^\\circ$. Tính diện tích hình bình hành $ABCD$.",
+      "answer": [
+        "24"
+      ],
+      "explanation": "$S_{ABCD} = 2S_{\\triangle ABD} = AB\\cdot AD\\cdot\\sin 150^\\circ = 6\\cdot 8\\cdot \\frac{1}{2} = 24$."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Bài khó Phần 3: Bài toán đo đạc có giác kế & hàng hải",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Để đo chiều cao một tòa tháp, người ta đặt giác kế cao $1{,}5$ m tại hai điểm $D, C$ cách nhau $40$ m thẳng hàng với chân tháp. Góc nâng đo được là $\\alpha = 30^\\circ$ và $\\beta = 45^\\circ$. Tính chiều cao tòa tháp (đơn vị mét, <em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "56.1"
+      ],
+      "explanation": "$h = 1{,}5 + 40\\cdot\\frac{\\sin 30^\\circ \\sin 45^\\circ}{\\sin 15^\\circ} = 1{,}5 + 20(\\sqrt{3}+1) \\approx 1{,}5 + 54{,}641 = 56{,}141 \\approx 56{,}1$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một người đứng ở bờ sông tại điểm $A$, nhìn thấy cây $C$ bên kia sông. Đi dọc bờ sông một đoạn $AB = 60$ m, người đó đo được $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBA} = 45^\\circ$. Tính bề rộng khúc sông (khoảng cách từ $C$ đến $AB$, đơn vị mét, <em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "38.0",
+        "38"
+      ],
+      "explanation": "$\\widehat{ACB} = 75^\\circ$. $AC = 60\\frac{\\sin 45^\\circ}{\\sin 75^\\circ}$, bề rộng $h = AC\\sin 60^\\circ = 60\\frac{\\sin 45^\\circ \\sin 60^\\circ}{\\sin 75^\\circ} \\approx 38{,}038 \\approx 38{,}0$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một con tàu rời cảng $O$ chạy theo hướng Đông với vận tốc $15$ hải lí/giờ; cùng lúc tàu thứ hai chạy theo hướng tạo với hướng Đông góc $120^\\circ$ với vận tốc $25$ hải lí/giờ. Sau $2$ giờ, hai tàu cách nhau bao nhiêu hải lí?",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Sau 2 giờ: $OA = 30$, $OB = 50$, góc $120^\\circ \\Rightarrow AB = 70$ hải lí."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một cây mọc nghiêng so với mặt đất nằm ngang một góc $75^\\circ$. Khi tia nắng mặt trời tạo với mặt đất góc $45^\\circ$ (ngược phía nghiêng), bóng cây trên mặt đất dài $10$ m. Tính chiều dài thân cây (đơn vị mét, <em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "8.16"
+      ],
+      "explanation": "Tam giác có đáy $10$ m, hai góc kề đáy là $45^\\circ$ và $75^\\circ \\Rightarrow$ góc đỉnh $= 60^\\circ$. Chiều dài cây $L = 10\\frac{\\sin 45^\\circ}{\\sin 60^\\circ} = 10\\sqrt{\\frac{2}{3}} \\approx 8{,}1649... \\approx 8{,}16$ m."
+    }
+  ]
+}

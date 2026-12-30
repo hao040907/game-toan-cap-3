@@ -1,0 +1,316 @@
+{
+  "id": "l10_c3_b5_de3",
+  "title": "Bài 5 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của $\\cot 135^\\circ$ bằng:",
+      "options": [
+        "A. $1$",
+        "B. $-1$",
+        "C. $0$",
+        "D. $\\frac{\\sqrt{2}}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Áp dụng bảng giá trị lượng giác (hoặc tính chất hai góc bù nhau): $\\cot 135^\\circ = -1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của $\\sin 150^\\circ$ bằng:",
+      "options": [
+        "A. $-\\frac{1}{2}$",
+        "B. $\\frac{1}{2}$",
+        "C. $\\frac{\\sqrt{3}}{2}$",
+        "D. $-\\frac{\\sqrt{3}}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Theo định nghĩa trên nửa đường tròn đơn vị, $\\sin 150^\\circ = \\frac{1}{2}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc $\\alpha$ thỏa mãn $90^\\circ < \\alpha < 180^\\circ$. Tích nào sau đây luôn <strong>âm</strong> ($< 0$)?",
+      "options": [
+        "A. $\\sin\\alpha \\cdot \\cos\\alpha$",
+        "B. $\\cos\\alpha \\cdot \\tan\\alpha$",
+        "C. $\\tan\\alpha \\cdot \\cot\\alpha$",
+        "D. $\\cos\\alpha \\cdot \\cot\\alpha$"
+      ],
+      "answer": 0,
+      "explanation": "Với góc tù: $\\sin\\alpha > 0$, còn $\\cos\\alpha, \\tan\\alpha, \\cot\\alpha < 0$. Nên $\\sin\\alpha\\cdot\\cos\\alpha < 0$, các tích còn lại đều dương!"
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc tù $\\alpha$ có $\\sin\\alpha = \\frac{8}{17}$. Giá trị của $\\cos\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{15}{17}$",
+        "B. $-\\frac{15}{17}$",
+        "C. $-\\frac{8}{15}$",
+        "D. $-\\frac{8}{17}$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $\\alpha$ là góc tù nên $\\cos\\alpha < 0 \\Rightarrow \\cos\\alpha = -\\sqrt{1 - \\left(\\frac{8}{17}\\right)^2} = -\\frac{15}{17}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc $\\alpha \\in [0^\\circ; 180^\\circ]$ có $\\cos\\alpha = -\\frac{15}{17}$. Giá trị của $\\sin\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{8}{17}$",
+        "B. $-\\frac{8}{17}$",
+        "C. $\\frac{8}{15}$",
+        "D. $\\pm \\frac{8}{17}$"
+      ],
+      "answer": 0,
+      "explanation": "Với mọi $\\alpha \\in [0^\\circ; 180^\\circ]$ luôn có $\\sin\\alpha \\ge 0 \\Rightarrow \\sin\\alpha = \\frac{8}{17}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khẳng định nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\sin 64^\\circ = -\\sin 116^\\circ$",
+        "B. $\\cos 64^\\circ = \\cos 116^\\circ$",
+        "C. $\\cos 64^\\circ + \\cos 116^\\circ = 0$",
+        "D. $\\tan 64^\\circ = \\tan 116^\\circ$"
+      ],
+      "answer": 2,
+      "explanation": "Vì $64^\\circ + 116^\\circ = 180^\\circ$ (bù nhau) nên $\\cos 116^\\circ = -\\cos 64^\\circ \\Rightarrow \\cos 64^\\circ + \\cos 116^\\circ = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị của biểu thức $\\sin^2 33^\\circ + \\sin^2 57^\\circ$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $\\frac{1}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Vì $33^\\circ + 57^\\circ = 90^\\circ$ nên $\\sin 57^\\circ = \\cos 33^\\circ \\Rightarrow \\sin^2 33^\\circ + \\cos^2 33^\\circ = 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trong tam giác $ABC$, khẳng định nào sau đây luôn <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\sin(A + C) = \\sin B$",
+        "B. $\\cos(A + C) = \\cos B$",
+        "C. $\\tan(A + C) = \\tan B$",
+        "D. $\\sin\\frac{A + C}{2} = -\\cos\\frac{B}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$A + C = 180^\\circ - B$ nên $\\sin(A+C) = \\sin B$ (bù nhau)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\tan\\alpha = -2$. Giá trị của $\\cos^2\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{1}{5}$",
+        "B. $\\frac{4}{5}$",
+        "C. $\\frac{1}{3}$",
+        "D. $\\frac{1}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{1}{\\cos^2\\alpha} = 1 + \\tan^2\\alpha = 1 + 4 = 5 \\Rightarrow \\cos^2\\alpha = \\frac{1}{5}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho góc nhọn $\\alpha$ có $\\sin\\alpha = \\frac{15}{17}$. Giá trị của $\\tan\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{15}{8}$",
+        "B. $\\frac{8}{15}$",
+        "C. $-\\frac{15}{8}$",
+        "D. $\\frac{8}{17}$"
+      ],
+      "answer": 0,
+      "explanation": "Góc nhọn nên $\\cos\\alpha = \\frac{8}{17} \\Rightarrow \\tan\\alpha = \\frac{15}{8}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trên nửa đường tròn đơn vị, điểm $M\\left(-\\frac{15}{17}; \\frac{8}{17}\\right)$ ứng với góc $\\alpha = \\widehat{xOM}$. Giá trị của $\\cot\\alpha$ là:",
+      "options": [
+        "A. $-\\frac{15}{8}$",
+        "B. $-\\frac{8}{15}$",
+        "C. $\\frac{15}{8}$",
+        "D. $\\frac{8}{15}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cot\\alpha = \\frac{x_0}{y_0} = \\frac{-\\frac{15}{17}}{\\frac{8}{17}} = -\\frac{15}{8}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm góc $\\alpha \\in (0^\\circ; 180^\\circ)$ thỏa mãn $2\\cos\\alpha + 1 = 0$:",
+      "options": [
+        "A. $120^\\circ$",
+        "B. $60^\\circ$",
+        "C. $90^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "Giải ra $\\cos\\alpha$ và tra bảng góc đặc biệt trên $(0^\\circ; 180^\\circ)$ được $\\alpha = 120^\\circ$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho góc $\\alpha \\in (90^\\circ; 180^\\circ)$ thỏa mãn $\\sin\\alpha = \\frac{8}{17}$.",
+      "statements": [
+        {
+          "text": "a) $\\cos\\alpha = -\\frac{15}{17}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\tan\\alpha = -\\frac{8}{15}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\cot\\alpha = -\\frac{15}{8}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\cos(180^\\circ - \\alpha) = -\\frac{15}{17}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha = \\frac{15}{17}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các đẳng thức lượng giác sau với mọi góc $\\alpha \\in (0^\\circ; 90^\\circ)$:",
+      "statements": [
+        {
+          "text": "a) $\\sin(90^\\circ - \\alpha) = \\cos\\alpha$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\tan(90^\\circ - \\alpha) = \\cot\\alpha$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\sin(180^\\circ - \\alpha) = -\\sin\\alpha$.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\tan\\alpha \\cdot \\tan(90^\\circ - \\alpha) = 1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Sai vì hai góc bù nhau có $\\sin$ bằng nhau: $\\sin(180^\\circ - \\alpha) = +\\sin\\alpha$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho góc $\\alpha \\in (0^\\circ; 180^\\circ)$ thỏa mãn $\\tan\\alpha = -2$.",
+      "statements": [
+        {
+          "text": "a) $\\alpha$ là góc tù.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cot\\alpha = -\\frac{1}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\cos^2\\alpha = \\frac{1}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Biểu thức $P = \\frac{4\\sin\\alpha + 1\\cos\\alpha}{1\\sin\\alpha + 1\\cos\\alpha} = 7$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Chia tử và mẫu của $P$ cho $\\cos\\alpha$: $P = \\frac{4(-2) + (1)}{1(-2) + (1)} = 7$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tam giác $ABC$ bất kì (không có góc nào bằng $90^\\circ$). Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\sin(A + B) = \\sin C$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos(B + C) + \\cos A = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\tan(A + B) + \\tan C = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\sin\\frac{A + B}{2} = \\sin\\frac{C}{2}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $\\frac{A+B}{2} + \\frac{C}{2} = 90^\\circ$ (phụ nhau) nên $\\sin\\frac{A+B}{2} = \\cos\\frac{C}{2}$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính giá trị của biểu thức $A = \\sin^2 22^\\circ + \\sin^2 68^\\circ + \\cos 70^\\circ + \\cos 110^\\circ + 5\\sin 90^\\circ$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$\\sin^2 22^\\circ + \\sin^2 68^\\circ = 1$, $\\cos 70^\\circ + \\cos 110^\\circ = 0$, $5\\sin 90^\\circ = 5 \\Rightarrow A = 6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết $\\tan\\alpha = -2$. Tính giá trị biểu thức $P = \\frac{4\\sin\\alpha + 1\\cos\\alpha}{1\\sin\\alpha + 1\\cos\\alpha}$ (<em>nhập kết quả chính xác, không làm tròn</em>).",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Chia tử mẫu cho $\\cos\\alpha$: $P = \\frac{4(-2)+(1)}{1(-2)+(1)} = 7$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết $\\tan\\alpha = -2$. Tính giá trị biểu thức $Q = \\frac{3\\sin^2\\alpha + 4\\cos^2\\alpha}{\\sin^2\\alpha + 2\\cos^2\\alpha}$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "2.67"
+      ],
+      "explanation": "Chia tử mẫu cho $\\cos^2\\alpha$: $Q = \\frac{3\\tan^2\\alpha + 4}{\\tan^2\\alpha + 2} = \\frac{8}{3} \\approx 2.67$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\sin\\alpha + \\cos\\alpha = \\frac{4}{5}$. Tính giá trị của tích $\\sin\\alpha \\cdot \\cos\\alpha$ (<em>nhập kết quả chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "-0.18"
+      ],
+      "explanation": "Bình phương hai vế: $1 + 2\\sin\\alpha\\cos\\alpha = \\frac{16}{25} \\Rightarrow \\sin\\alpha\\cos\\alpha = -0.18$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Biết $\\cot\\alpha = 4$. Tính giá trị biểu thức $K = \\frac{3\\sin\\alpha + 2\\cos\\alpha}{1\\sin\\alpha + 2\\cos\\alpha}$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "1.22"
+      ],
+      "explanation": "Chia tử mẫu cho $\\sin\\alpha$: $K = \\frac{3 + (2)(4)}{1 + (2)(4)} = \\frac{11}{9} \\approx 1.22$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho góc $\\alpha \\in (0^\\circ; 180^\\circ)$ thỏa mãn $\\cos\\alpha = -\\frac{3}{4}$. Tính giá trị của $\\tan\\alpha$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "-0.9"
+      ],
+      "explanation": "$\\sin\\alpha = \\sqrt{1 - (-\\frac{3}{4})^2} \\approx 0.6614 \\Rightarrow \\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} \\approx -0.8819 \\approx -0.9$ (chú ý dấu âm!)."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 3: Hệ thức lượng trong tam giác",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Giá trị của biểu thức $\\sin 120^\\circ \\cdot \\cos 150^\\circ$ bằng:",
+      "options": [
+        "A. $-\\frac{3}{4}$",
+        "B. $\\frac{3}{4}$",
+        "C. $-\\frac{\\sqrt{3}}{4}$",
+        "D. $-\\frac{1}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin 120^\\circ = \\frac{\\sqrt{3}}{2}$, $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2} \\Rightarrow$ tích bằng $-\\frac{3}{4}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho góc tù $\\alpha$ thỏa mãn $\\sin\\alpha = \\frac{4}{5}$. Giá trị của $\\tan\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{4}{3}$",
+        "B. $-\\frac{4}{3}$",
+        "C. $-\\frac{3}{4}$",
+        "D. $-\\frac{3}{5}$"
+      ],
+      "answer": 1,
+      "explanation": "Góc tù nên $\\cos\\alpha = -\\frac{3}{5} \\Rightarrow \\tan\\alpha = -\\frac{4}{3}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 6, c = 10$ và $\\widehat{A} = 120^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $14$",
+        "B. $2\\sqrt{19}$",
+        "C. $12$",
+        "D. $2\\sqrt{34}$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 = 36 + 100 - 2\\cdot 6\\cdot 10\\cdot(-0{,}5) = 196 \\Rightarrow a = 14$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 10\\sqrt{2}$ và $\\widehat{A} = 45^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $10$",
+        "C. $20$",
+        "D. $10\\sqrt{2}$"
+      ],
+      "answer": 1,
+      "explanation": "$R = \\frac{10\\sqrt{2}}{2\\cdot \\frac{\\sqrt{2}}{2}} = 10$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 7, b = 24, c = 25$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $3$",
+        "C. $4$",
+        "D. $3{,}5$"
+      ],
+      "answer": 1,
+      "explanation": "Tam giác vuông ($7^2+24^2=25^2$): $S = 84$, $p = 28 \\Rightarrow r = \\frac{84}{28} = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a^2 + b^2 - c^2 = ab\\sqrt{2}$. Số đo góc $\\widehat{C}$ bằng:",
+      "options": [
+        "A. $30^\\circ$",
+        "B. $45^\\circ$",
+        "C. $60^\\circ$",
+        "D. $135^\\circ$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cos C = \\frac{a^2+b^2-c^2}{2ab} = \\frac{\\sqrt{2}}{2} \\Rightarrow \\widehat{C} = 45^\\circ$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có độ dài ba cạnh $a = 13, b = 14, c = 15$.",
+      "statements": [
+        {
+          "text": "a) Diện tích tam giác $S = 84$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bán kính đường tròn nội tiếp $r = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường cao kẻ từ đỉnh $A$ là $h_a = \\frac{168}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\triangle ABC$ là tam giác tù.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $13^2 + 14^2 = 365 > 15^2 = 225 \\Rightarrow$ tam giác nhọn (d sai)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho góc $\\alpha \\in (0^\\circ; 180^\\circ)$ thỏa mãn $\\tan\\alpha = -2$.",
+      "statements": [
+        {
+          "text": "a) $\\alpha$ là góc tù.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos^2\\alpha = \\frac{1}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\cos\\alpha = \\frac{1}{\\sqrt{5}}$.",
+          "answer": false
+        },
+        {
+          "text": "d) Giá trị biểu thức $P = \\frac{3\\sin\\alpha + 2\\cos\\alpha}{\\sin\\alpha - 2\\cos\\alpha} = 1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Góc tù nên $\\cos\\alpha = -\\frac{1}{\\sqrt{5}} < 0$. d) $P = \\frac{3(-2)+2}{-2-2} = \\frac{-4}{-4} = 1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tính giá trị của $M = \\sin^2 15^\\circ + \\sin^2 75^\\circ + \\cos 35^\\circ + \\cos 145^\\circ + 4\\tan 45^\\circ$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$1 + 0 + 4 = 5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 8, b = 10$ và $\\widehat{C} = 60^\\circ$. Tính độ dài cạnh $c$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "9.17"
+      ],
+      "explanation": "$c = \\sqrt{64 + 100 - 80} = \\sqrt{84} \\approx 9{,}165... \\approx 9{,}17$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Từ hai điểm $D, C$ cách nhau $25$ m thẳng hàng với chân tháp $B$, đặt giác kế cao $1{,}5$ m đo được góc nâng lên đỉnh tháp là $30^\\circ$ và $45^\\circ$. Tính chiều cao tháp theo mét (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "35.7"
+      ],
+      "explanation": "$h = 1{,}5 + 25\\frac{\\sin 30^\\circ\\sin 45^\\circ}{\\sin 15^\\circ} \\approx 35{,}65 \\approx 35{,}7$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 5, b = 12, c = 13$. Tính tổng $R + r$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "8.5"
+      ],
+      "explanation": "$R = 6{,}5$, $r = 2 \\Rightarrow R + r = 8{,}5$."
+    }
+  ]
+}

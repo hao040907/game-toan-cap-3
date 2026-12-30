@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Định lí sin & bán kính R",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong $\\triangle ABC$ có bán kính đường tròn ngoại tiếp $R$, đẳng thức nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\frac{a}{\\sin A} = R$",
+        "B. $\\frac{a}{\\sin A} = 2R$",
+        "C. $\\frac{a}{\\cos A} = 2R$",
+        "D. $a\\sin A = 2R$"
+      ],
+      "answer": 1,
+      "explanation": "Định lí sin: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6\\sqrt{3}$ và $\\widehat{A} = 60^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $6$",
+        "C. $12$",
+        "D. $3\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "$R = \\frac{a}{2\\sin A} = \\frac{6\\sqrt{3}}{2\\cdot \\frac{\\sqrt{3}}{2}} = 6$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $c = 8, \\widehat{A} = 45^\\circ, \\widehat{B} = 105^\\circ$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\widehat{C} = 30^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bán kính đường tròn ngoại tiếp $R = 8$.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ dài cạnh $a = 8\\sqrt{2}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\sin B = \\sin 75^\\circ$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$\\widehat{C} = 180^\\circ - 150^\\circ = 30^\\circ \\Rightarrow 2R = \\frac{8}{\\sin 30^\\circ} = 16 \\Rightarrow R = 8$. $a = 2R\\sin 45^\\circ = 8\\sqrt{2}$. $\\sin 105^\\circ = \\sin(180^\\circ-75^\\circ) = \\sin 75^\\circ$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $\\widehat{A} = 30^\\circ, \\widehat{B} = 45^\\circ$ và $a = 5\\sqrt{2}$. Tính độ dài cạnh $b$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$b = a\\frac{\\sin B}{\\sin A} = 5\\sqrt{2} \\cdot \\frac{\\sqrt{2}/2}{1/2} = 5\\sqrt{2} \\cdot \\sqrt{2} = 10$."
+    }
+  ]
+}

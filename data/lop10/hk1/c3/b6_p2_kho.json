@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 2: Kết hợp định lí Sin – Côsin",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 7, b = 5, c = 3$. Tính bình phương bán kính đường tròn ngoại tiếp $R^2$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "16.33"
+      ],
+      "explanation": "Từ bộ $(3; 5; 7)$ ta có $\\widehat{A} = 120^\\circ \\Rightarrow \\sin A = \\frac{\\sqrt{3}}{2}$. Vậy $R = \\frac{7}{\\sqrt{3}} \\Rightarrow R^2 = \\frac{49}{3} \\approx 16{,}333... \\approx 16{,}33$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $b = 4\\sqrt{2}$, $c = 4$ và $\\widehat{C} = 30^\\circ$. Biết góc $\\widehat{B}$ là góc <strong>tù</strong>, tìm số đo góc $\\widehat{B}$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "135"
+      ],
+      "explanation": "$\\sin B = \\frac{b\\sin C}{c} = \\frac{4\\sqrt{2}\\cdot 0{,}5}{4} = \\frac{\\sqrt{2}}{2}$. Vì $\\widehat{B}$ tù nên $\\widehat{B} = 180^\\circ - 45^\\circ = 135^\\circ$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ thỏa mãn $a\\cos B + b\\cos A = 2R\\sin^2 C$. Khi đó góc $\\widehat{C}$ bằng:",
+      "options": [
+        "A. $30^\\circ$",
+        "B. $45^\\circ$",
+        "C. $60^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 3,
+      "explanation": "Dùng $a\\cos B + b\\cos A = c = 2R\\sin C$ (chiếu hai cạnh lên cạnh $c$). Suy ra $2R\\sin C = 2R\\sin^2 C \\Rightarrow \\sin C = 1 \\Rightarrow \\widehat{C} = 90^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $\\widehat{A} = 150^\\circ$ và bán kính đường tròn ngoại tiếp $R = 7$. Tính độ dài cạnh $a$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$a = 2R\\sin 150^\\circ = 2\\cdot 7\\cdot \\frac{1}{2} = 7$."
+    }
+  ]
+}

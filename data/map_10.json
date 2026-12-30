@@ -709,7 +709,346 @@
             "type": "branch",
             "title": "Chương 3: Hệ thức lượng tam giác",
             "shortTitle": "Chương 3",
-            "children": []
+            "children": [
+              {
+                "id": "l10_hk1_c3_b5",
+                "type": "branch",
+                "title": "Bài 5: Giá trị lượng giác (0°–180°)",
+                "shortTitle": "Bài 5",
+                "tier": 1,
+                "children": [
+                  {
+                    "id": "l10_hk1_c3_b5_p1",
+                    "type": "branch",
+                    "title": "Phần 1: Nửa đường tròn đơn vị",
+                    "shortTitle": "Phần 1",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b5_p1_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b5_p1_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p1_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b5_p1_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p1_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p1_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b5_p1_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p1_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p1_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b5_p1_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p1_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_hk1_c3_b5_p2",
+                    "type": "branch",
+                    "title": "Phần 2: Quan hệ & hệ thức GTLG",
+                    "shortTitle": "Phần 2",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b5_p2_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b5_p2_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p2_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b5_p2_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p2_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p2_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b5_p2_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p2_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b5_p2_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b5_p2_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b5_p2_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_c3_b5_bt_cuoibai",
+                    "type": "review",
+                    "title": "Bài tập cuối Bài 5",
+                    "tier": 2,
+                    "requires": [
+                      "l10_c3_b5_p1_bt",
+                      "l10_c3_b5_p2_bt"
+                    ],
+                    "file": "data/lop10/hk1/c3/b5_bt_cuoibai.json"
+                  },
+                  {
+                    "id": "l10_c3_b5_ontap_them",
+                    "type": "exam_pack",
+                    "title": "Ôn tập thêm (5 đề)",
+                    "tier": 3,
+                    "afterNode": "l10_c3_b5_bt_cuoibai",
+                    "requires": [
+                      "l10_c3_b5_bt_cuoibai"
+                    ],
+                    "file": "data/lop10/hk1/c3/b5_ontap_them.json"
+                  }
+                ]
+              },
+              {
+                "id": "l10_hk1_c3_b6",
+                "type": "branch",
+                "title": "Bài 6: Hệ thức lượng tam giác",
+                "shortTitle": "Bài 6",
+                "tier": 1,
+                "children": [
+                  {
+                    "id": "l10_hk1_c3_b6_p1",
+                    "type": "branch",
+                    "title": "Phần 1: Định lí côsin & hệ quả",
+                    "shortTitle": "Phần 1",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b6_p1_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b6_p1_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p1_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b6_p1_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p1_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p1_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b6_p1_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p1_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p1_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b6_p1_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p1_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_hk1_c3_b6_p2",
+                    "type": "branch",
+                    "title": "Phần 2: Định lí sin & bán kính R",
+                    "shortTitle": "Phần 2",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b6_p2_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b6_p2_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p2_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b6_p2_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p2_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p2_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b6_p2_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p2_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p2_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b6_p2_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p2_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_hk1_c3_b6_p3",
+                    "type": "branch",
+                    "title": "Phần 3: Giải tam giác & thực tế",
+                    "shortTitle": "Phần 3",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b6_p3_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b6_p3_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p3_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b6_p3_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p3_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p3_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b6_p3_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p3_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p3_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b6_p3_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p3_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_hk1_c3_b6_p4",
+                    "type": "branch",
+                    "title": "Phần 4: 5 công thức diện tích",
+                    "shortTitle": "Phần 4",
+                    "tier": 1,
+                    "steps": [
+                      {
+                        "id": "l10_c3_b6_p4_lt",
+                        "type": "theory",
+                        "title": "Lý thuyết",
+                        "file": "data/lop10/hk1/c3/b6_p4_lythuyet.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p4_bt",
+                        "type": "exercise",
+                        "title": "Bài tập",
+                        "requires": [
+                          "l10_c3_b6_p4_lt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p4_bt.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p4_kho",
+                        "type": "hard",
+                        "title": "Bài khó",
+                        "requires": [
+                          "l10_c3_b6_p4_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p4_kho.json"
+                      },
+                      {
+                        "id": "l10_c3_b6_p4_tadao",
+                        "type": "tadao",
+                        "title": "Tà đạo",
+                        "requires": [
+                          "l10_c3_b6_p4_bt"
+                        ],
+                        "file": "data/lop10/hk1/c3/b6_p4_tadao.json"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "l10_c3_b6_bt_cuoibai",
+                    "type": "review",
+                    "title": "Bài tập cuối Bài 6",
+                    "tier": 2,
+                    "requires": [
+                      "l10_c3_b6_p1_bt",
+                      "l10_c3_b6_p2_bt",
+                      "l10_c3_b6_p3_bt",
+                      "l10_c3_b6_p4_bt"
+                    ],
+                    "file": "data/lop10/hk1/c3/b6_bt_cuoibai.json"
+                  },
+                  {
+                    "id": "l10_c3_b6_ontap_them",
+                    "type": "exam_pack",
+                    "title": "Ôn tập thêm (5 đề)",
+                    "tier": 3,
+                    "afterNode": "l10_c3_b6_bt_cuoibai",
+                    "requires": [
+                      "l10_c3_b6_bt_cuoibai"
+                    ],
+                    "file": "data/lop10/hk1/c3/b6_ontap_them.json"
+                  }
+                ]
+              },
+              {
+                "id": "l10_c3_bt_cuoichuong",
+                "type": "review_chapter",
+                "title": "Bài tập cuối Chương 3",
+                "tier": 2,
+                "requires": [
+                  "l10_c3_b5_bt_cuoibai",
+                  "l10_c3_b6_bt_cuoibai"
+                ],
+                "file": "data/lop10/hk1/c3/c3_bt_cuoichuong.json"
+              },
+              {
+                "id": "l10_c3_ontap_chuong",
+                "type": "exam_pack",
+                "title": "Ôn tập Chương 3 (10 đề)",
+                "tier": 3,
+                "afterNode": "l10_c3_bt_cuoichuong",
+                "requires": [
+                  "l10_c3_bt_cuoichuong"
+                ],
+                "file": "data/lop10/hk1/c3/c3_ontap_chuong.json"
+              }
+            ]
           },
           {
             "id": "l10_hk1_c4",

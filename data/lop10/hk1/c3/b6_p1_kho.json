@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Đường trung tuyến & Biện luận tam giác",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $b = 6, c = 8, a = 10$. Áp dụng công thức đường trung tuyến $m_a^2 = \\frac{2(b^2+c^2)-a^2}{4}$, tính độ dài trung tuyến $m_a$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$m_a^2 = \\frac{2(36+64) - 100}{4} = \\frac{100}{4} = 25 \\Rightarrow m_a = 5$ (cũng khớp tính chất tam giác vuông: trung tuyến bằng nửa cạnh huyền!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a^2 = b^2 + c^2 + bc$. Tính số đo góc $\\widehat{A}$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "120"
+      ],
+      "explanation": "$\\cos A = \\frac{b^2+c^2-a^2}{2bc} = \\frac{-bc}{2bc} = -\\frac{1}{2} \\Rightarrow \\widehat{A} = 120^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hình bình hành $ABCD$ có $AB = 3, AD = 5$ và $\\widehat{BAD} = 60^\\circ$. Tính độ dài đường chéo $AC$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Trong hình bình hành, $\\widehat{ADC} = 180^\\circ - 60^\\circ = 120^\\circ$. Xét $\\triangle ADC$: $AC^2 = 5^2 + 3^2 - 2\\cdot 5\\cdot 3\\cos 120^\\circ = 25 + 9 + 15 = 49 \\Rightarrow AC = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 4, b = 6, c = 8$. Tính $m_c^2$ (bình phương độ dài đường trung tuyến kẻ từ đỉnh $C$).",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$m_c^2 = \\frac{2(a^2+b^2) - c^2}{4} = \\frac{2(16+36) - 64}{4} = \\frac{104 - 64}{4} = 10$."
+    }
+  ]
+}

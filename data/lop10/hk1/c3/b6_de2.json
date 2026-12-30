@@ -1,0 +1,316 @@
+{
+  "id": "l10_c3_b6_de2",
+  "title": "Bài 6 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 3, c = 8$ và $\\widehat{A} = 60^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $9$",
+        "C. $6$",
+        "D. $\\sqrt{73}$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 = 3^2 + 8^2 - 2\\cdot 3\\cdot 8\\cos 60^\\circ = 49 \\Rightarrow a = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có độ dài ba cạnh $a = 13, b = 8, c = 7$. Số đo góc $\\widehat{A}$ bằng:",
+      "options": [
+        "A. $120^\\circ$",
+        "B. $60^\\circ$",
+        "C. $90^\\circ$",
+        "D. $45^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos A = \\frac{8^2 + 7^2 - 13^2}{2\\cdot 8\\cdot 7} = -1/2 \\Rightarrow \\widehat{A} = 120^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có cạnh $a = 12$ và góc $\\widehat{A} = 30^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $6$",
+        "B. $12$",
+        "C. $24$",
+        "D. $12\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "$R = \\frac{a}{2\\sin A} = \\frac{12}{2\\cdot 0{,}5} = 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 8$, $\\widehat{A} = 30^\\circ$ và $\\widehat{B} = 45^\\circ$. Độ dài cạnh $b$ bằng:",
+      "options": [
+        "A. $8\\sqrt{2}$",
+        "B. $8\\sqrt{3}$",
+        "C. $4\\sqrt{2}$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$b = a\\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = 8\\cdot \\frac{\\sqrt{2}/2}{1/2} = 8\\sqrt{2}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 6, c = 12$ và $\\widehat{A} = 150^\\circ$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $18$",
+        "B. $36$",
+        "C. $18\\sqrt{3}$",
+        "D. $9$"
+      ],
+      "answer": 0,
+      "explanation": "$S = \\frac{1}{2}\\cdot 6\\cdot 12\\cdot \\sin 150^\\circ = 18$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 10, b = 17, c = 21$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $84$",
+        "B. $90$",
+        "C. $78$",
+        "D. $168$"
+      ],
+      "answer": 0,
+      "explanation": "Nửa chu vi $p = 24 \\Rightarrow S = \\sqrt{24\\cdot 14\\cdot 7\\cdot 3} = 84$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 5, b = 12, c = 13$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $3$",
+        "C. $4$",
+        "D. $6.5$"
+      ],
+      "answer": 0,
+      "explanation": "Tam giác vuông tại $C$: $S = 30$, $p = 15 \\Rightarrow r = \\frac{S}{p} = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tam giác $ABC$ có độ dài ba cạnh là $5, 6, 7$ là tam giác loại nào?",
+      "options": [
+        "A. Tam giác nhọn",
+        "B. Tam giác vuông",
+        "C. Tam giác tù",
+        "D. Không tồn tại tam giác"
+      ],
+      "answer": 0,
+      "explanation": "So sánh tổng bình phương hai cạnh nhỏ với cạnh lớn nhất: $5^2 + 6^2 = 61$ > $7^2 = 49 \\Rightarrow$ tam giác nhọn."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6, b = 8, c = 10$. Bình phương độ dài đường trung tuyến $m_c^2$ kẻ từ đỉnh $C$ bằng:",
+      "options": [
+        "A. $25$",
+        "B. $29$",
+        "C. $50$",
+        "D. $23$"
+      ],
+      "answer": 0,
+      "explanation": "$m_c^2 = \\frac{2(6^2 + 8^2) - 10^2}{4} = 25$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hình bình hành $ABCD$ có $AB = 6, AD = 10$ và $\\widehat{BAD} = 30^\\circ$. Diện tích hình bình hành $ABCD$ bằng:",
+      "options": [
+        "A. $30$",
+        "B. $60$",
+        "C. $15$",
+        "D. $30\\sqrt{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$S_{ABCD} = AB \\cdot AD \\cdot \\sin 30^\\circ = 6\\cdot 10\\cdot 0{,}5 = 30$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có diện tích $S$, ba cạnh $a, b, c$ và bán kính đường tròn ngoại tiếp $R$. Công thức nào sau đây <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $R = \\frac{abc}{4S}$",
+        "B. $R = \\frac{abc}{2S}$",
+        "C. $R = \\frac{4S}{abc}$",
+        "D. $R = \\frac{abc}{S}$"
+      ],
+      "answer": 0,
+      "explanation": "Từ $S = \\frac{abc}{4R}$ rút ra $R = \\frac{abc}{4S}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hai tàu rời cảng $O$ cùng lúc theo hai hướng tạo với nhau góc $120^\\circ$, vận tốc lần lượt là $12$ km/h và $20$ km/h. Sau $1$ giờ, hai tàu cách nhau:",
+      "options": [
+        "A. $28$ km",
+        "B. $32$ km",
+        "C. $32$ km",
+        "D. $8$ km"
+      ],
+      "answer": 0,
+      "explanation": "Quãng đường sau $1$ giờ là $12$ km và $20$ km. Theo định lí côsin: $d = \\sqrt{12^2 + 20^2 - 2\\cdot 12\\cdot 20\\cos 120^\\circ} = 28$ km."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có độ dài ba cạnh $a = 10, b = 17, c = 21$.",
+      "statements": [
+        {
+          "text": "a) Nửa chu vi tam giác là $p = 24$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích tam giác $S = 84$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn nội tiếp $r = 3{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Chu vi của tam giác bằng $24$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $24$ là NỬA chu vi $p$, còn chu vi phải là $2p = 48$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 5, b = 12, c = 13$.",
+      "statements": [
+        {
+          "text": "a) $\\triangle ABC$ vuông tại đỉnh $C$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích $\\triangle ABC$ bằng $30$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn ngoại tiếp $R = 6{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường cao $h_c$ kẻ từ $C$ bằng $2$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Đường cao $h_c = \\frac{2S}{c} = \\frac{60}{13} \\approx 4.62 \\ne 2$ (nhầm với $r$)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $c = 12$, $\\widehat{A} = 45^\\circ$ và $\\widehat{B} = 105^\\circ$.",
+      "statements": [
+        {
+          "text": "a) Số đo góc $\\widehat{C} = 30^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bán kính đường tròn ngoại tiếp $R = 12$.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ dài cạnh $a = 12\\sqrt{2}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Độ dài cạnh $b$ ngắn hơn cạnh $a$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $\\widehat{B} = 105^\\circ > \\widehat{A} = 45^\\circ$ nên cạnh $b$ phải dài hơn cạnh $a$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ hai điểm $D, C$ cách nhau $40$ m thẳng hàng với chân tháp $B$, đo được góc nâng lên đỉnh tháp $A$ là $30^\\circ$ (tại $D$) và $60^\\circ$ (tại $C$), bỏ qua chiều cao giác kế.",
+      "statements": [
+        {
+          "text": "a) Góc $\\widehat{DAC} = 30^\\circ$ nên $\\triangle ACD$ cân tại $C$.",
+          "answer": true
+        },
+        {
+          "text": "b) Độ dài đoạn $CA = 40$ m.",
+          "answer": true
+        },
+        {
+          "text": "c) Chiều cao tháp $AB = 20\\sqrt{3}$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $C$ đến chân tháp $B$ bằng $20$ m.",
+          "answer": true
+        }
+      ],
+      "explanation": "Trong $\\triangle ABC$ vuông tại $B$: $AB = 40\\sin 60^\\circ = 20\\sqrt{3}$ m và $CB = 40\\cos 60^\\circ = 20$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6, b = 9$ và $\\widehat{C} = 60^\\circ$. Tính độ dài cạnh $c$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "7.94"
+      ],
+      "explanation": "$c = \\sqrt{6^2 + 9^2 - 2\\cdot 6\\cdot 9\\cos 60^\\circ} \\approx 7.9373 \\approx 7.94$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 6, b = 8, c = 11$. Tính diện tích $\\triangle ABC$ (<em>làm tròn kết quả đến hàng phần mười</em>).",
+      "answer": [
+        "23.4"
+      ],
+      "explanation": "Dùng công thức Heron với $p = 12.5$: $S \\approx 23.4187 \\approx 23.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 4, b = 13, c = 15$. Tính bán kính đường tròn <strong>nội tiếp</strong> $r$ (<em>nhập kết quả chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "1.5"
+      ],
+      "explanation": "$p = 16, S = 24 \\Rightarrow r = \\frac{S}{p} = 1.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Để đo chiều cao một tòa tháp, người ta đặt giác kế cao $1{,}6$ m tại hai điểm $D, C$ cách nhau $30$ m thẳng hàng với chân tháp, đo được góc nâng là $30^\\circ$ và $45^\\circ$. Tính chiều cao tòa tháp theo đơn vị mét (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "42.6"
+      ],
+      "explanation": "$h = 1{,}6 + 30\\cdot\\frac{\\sin 30^\\circ \\sin 45^\\circ}{\\sin 15^\\circ} \\approx 42.581 \\approx 42.6$ m (nhớ cộng giác kế!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hai điểm $A, B$ nằm dọc theo một bờ sông cách nhau $80$ m. Từ $A$ và $B$ ngắm sang cây $C$ bên kia sông đo được $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBA} = 45^\\circ$. Tính bề rộng khúc sông theo đơn vị mét (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "50.72"
+      ],
+      "explanation": "$h = 80\\cdot\\frac{\\sin 60^\\circ \\sin 45^\\circ}{\\sin 105^\\circ} \\approx 50.7180 \\approx 50.72$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 6, b = 7, c = 8$. Tính bán kính đường tròn ngoại tiếp $R$ của $\\triangle ABC$ (<em>làm tròn kết quả đến hàng phần trăm</em>).",
+      "answer": [
+        "4.13"
+      ],
+      "explanation": "Heron cho $S \\approx 20.3332 \\Rightarrow R = \\frac{6\\cdot 7\\cdot 8}{4S} \\approx 4.1312 \\approx 4.13$."
+    }
+  ]
+}

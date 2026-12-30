@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 2: Bẫy 2 nghiệm của sin B & Mẹo $R = a/(2\\sin A)$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy cực nguy hiểm khi dùng SHIFT sin trên Casio!",
+      "content": "Máy tính Casio bấm <code>SHIFT sin(k)</code> <strong>CHỈ BAO GIỜ RA GÓC NHỌN</strong> $\\alpha_1 \\in (0^\\circ; 90^\\circ)$! Trong tam giác, còn một góc tù nữa là $\\alpha_2 = 180^\\circ - \\alpha_1$ có cùng giá trị $\\sin$.<br/>• Luôn kiểm tra đề bài có nói góc tù không, hoặc tổng 2 góc có vượt quá $180^\\circ$ không!",
+      "note": "Nếu cạnh $b > c$ thì phải có $\\widehat{B} > \\widehat{C}$; đặc biệt nếu tính ra $b$ là cạnh lớn nhất thì góc $B$ rất dễ là góc tù!"
+    },
+    {
+      "heading": "⚡ Mẹo nhớ nhanh tỷ lệ cạnh – bán kính $R$",
+      "content": "• Góc $30^\\circ$ hoặc $150^\\circ \\Rightarrow a = R$.<br/>• Góc $45^\\circ$ hoặc $135^\\circ \\Rightarrow a = R\\sqrt{2}$.<br/>• Góc $60^\\circ$ hoặc $120^\\circ \\Rightarrow a = R\\sqrt{3}$.<br/>• Góc $90^\\circ \\Rightarrow a = 2R$ (cạnh huyền là đường kính!)."
+    }
+  ]
+}

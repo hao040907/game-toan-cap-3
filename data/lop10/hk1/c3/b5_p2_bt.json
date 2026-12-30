@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Quan hệ & hệ thức lượng giác",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Trong tam giác $ABC$, khẳng định nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\sin(B + C) = -\\sin A$",
+        "B. $\\cos(B + C) = \\cos A$",
+        "C. $\\cos(B + C) = -\\cos A$",
+        "D. $\\tan(B + C) = \\tan A$"
+      ],
+      "answer": 2,
+      "explanation": "$B + C = 180^\\circ - A$ là hai góc bù nhau nên $\\sin(B+C) = \\sin A$ và $\\cos(B+C) = -\\cos A$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho góc nhọn $\\alpha$ có $\\sin\\alpha = \\frac{3}{5}$. Giá trị của $\\cos\\alpha$ bằng:",
+      "options": [
+        "A. $\\frac{4}{5}$",
+        "B. $-\\frac{4}{5}$",
+        "C. $\\frac{2}{5}$",
+        "D. $\\frac{3}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $\\alpha$ nhọn nên $\\cos\\alpha > 0 \\Rightarrow \\cos\\alpha = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho góc tù $\\alpha$ thỏa mãn $\\sin\\alpha = \\frac{5}{13}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\cos\\alpha > 0$.",
+          "answer": false
+        },
+        {
+          "text": "b) $\\cos\\alpha = -\\frac{12}{13}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\tan\\alpha = -\\frac{5}{12}$.",
+          "answer": true
+        },
+        {
+          "text": "d) $\\sin(180^\\circ - \\alpha) = -\\frac{5}{13}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Góc tù nên $\\cos\\alpha = -\\sqrt{1 - \\frac{25}{169}} = -\\frac{12}{13}$; $\\tan\\alpha = -\\frac{5}{12}$; $\\sin(180^\\circ-\\alpha) = \\sin\\alpha = \\frac{5}{13}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính giá trị biểu thức $M = \\sin^2 25^\\circ + \\sin^2 65^\\circ + \\cos 40^\\circ + \\cos 140^\\circ$.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$\\sin 65^\\circ = \\cos 25^\\circ \\Rightarrow \\sin^2 25^\\circ + \\cos^2 25^\\circ = 1$; còn $\\cos 140^\\circ = -\\cos 40^\\circ$ nên tổng hai số sau bằng $0$. Vậy $M = 1$."
+    }
+  ]
+}

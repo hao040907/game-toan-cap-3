@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 4: Diện tích, đường cao & bán kính r, R",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 6, c = 8$ và $\\widehat{A} = 30^\\circ$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $12$",
+        "B. $24$",
+        "C. $12\\sqrt{3}$",
+        "D. $48$"
+      ],
+      "answer": 0,
+      "explanation": "$S = \\frac{1}{2}bc\\sin A = \\frac{1}{2}\\cdot 6\\cdot 8\\cdot \\frac{1}{2} = 12$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 5, b = 12, c = 13$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $2{,}5$",
+        "C. $3$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$p = 15$, $S = \\frac{1}{2}\\cdot 5\\cdot 12 = 30$ (tam giác vuông). Vậy $r = \\frac{S}{p} = \\frac{30}{15} = 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có ba cạnh $a = 13, b = 14, c = 15$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Nửa chu vi tam giác là $p = 21$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích tam giác là $S = 84$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn nội tiếp là $r = 4$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường cao $h_b$ kẻ từ đỉnh $B$ bằng $14$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $h_b = \\frac{2S}{b} = \\frac{168}{14} = 12 \\ne 14$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6, b = 8, c = 10$. Tính tổng $R + r$ (với $R, r$ lần lượt là bán kính đường tròn ngoại tiếp và nội tiếp tam giác).",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Tam giác vuông tại $C$: $S = 24, p = 12 \\Rightarrow r = \\frac{24}{12} = 2$ và $R = \\frac{10}{2} = 5$. Tổng $R + r = 7$."
+    }
+  ]
+}

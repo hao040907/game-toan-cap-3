@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 3: 2 công thức đo chiều cao & chiều rộng sông 1 dòng",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nhớ 2 công thức \"bấm 1 phát ăn ngay\" cho mọi bài thực tế",
+      "content": "1) <strong>Đo chiều cao tháp</strong> (2 góc nâng $\\alpha < \\beta$ nằm CÙNG phía chân tháp, cách nhau $d$):$$h = d \\cdot \\frac{\\sin\\alpha \\cdot \\sin\\beta}{\\sin(\\beta - \\alpha)} + h_{\\text{giác kế}}$$2) <strong>Đo bề rộng sông / chiều cao</strong> (2 góc $\\alpha, \\beta$ nằm HAI phía đối diện, đáy dài $d$):$$h = d \\cdot \\frac{\\sin\\alpha \\cdot \\sin\\beta}{\\sin(\\alpha + \\beta)}$$",
+      "note": "Quá dễ nhớ: <strong>Cùng phía thì dưới mẫu TRỪ $(\\beta - \\alpha)$</strong>, <strong>Hai phía thì dưới mẫu CỘNG $(\\alpha + \\beta)$</strong>!"
+    },
+    {
+      "heading": "⚡ Lưu ý làm tròn khi bấm Casio bài thực tế",
+      "content": "KHÔNG làm tròn số ở các bước trung gian! Hãy giữ nguyên biểu thức bấm 1 phép tính duy nhất trên máy tính rồi mới làm tròn ở bước cuối cùng."
+    }
+  ]
+}

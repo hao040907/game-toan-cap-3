@@ -1,0 +1,18 @@
+{
+  "title": "Phần 4: Các công thức tính diện tích tam giác",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Năm công thức tính diện tích $\\triangle ABC$",
+      "content": "Kí hiệu nửa chu vi $p = \\frac{a+b+c}{2}$, bán kính đường tròn ngoại tiếp $R$, bán kính đường tròn nội tiếp $r$, các đường cao $h_a, h_b, h_c$:$$1)\\; S = \\frac{1}{2}a h_a = \\frac{1}{2}b h_b = \\frac{1}{2}c h_c$$$$2)\\; S = \\frac{1}{2}ab\\sin C = \\frac{1}{2}bc\\sin A = \\frac{1}{2}ca\\sin B$$$$3)\\; S = \\frac{abc}{4R}, \\qquad 4)\\; S = pr$$$$5)\\; \\text{Heron: } S = \\sqrt{p(p-a)(p-b)(p-c)}$$",
+      "example": "Tam giác có $a = 13, b = 14, c = 15$: $p = \\frac{13+14+15}{2} = 21 \\Rightarrow S = \\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = \\sqrt{7056} = 84$."
+    },
+    {
+      "heading": "2. Chiến thuật phối hợp 5 công thức để tìm $h_a, R, r$",
+      "content": "Khi đã tính được diện tích $S$ (bằng Heron hoặc $\\frac{1}{2}bc\\sin A$), ta suy ngược ngay các yếu tố khác:<br/>• Đường cao: $h_a = \\frac{2S}{a}$.<br/>• Bán kính nội tiếp: $r = \\frac{S}{p}$.<br/>• Bán kính ngoại tiếp: $R = \\frac{abc}{4S}$.",
+      "example": "Với tam giác $(13; 14; 15)$ ở trên ($p = 21, S = 84$): $r = \\frac{84}{21} = 4$; $h_b = \\frac{2\\cdot 84}{14} = 12$; $R = \\frac{13\\cdot 14\\cdot 15}{4\\cdot 84} = \\frac{65}{8} = 8{,}125$."
+    }
+  ]
+}

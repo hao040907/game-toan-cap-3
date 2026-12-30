@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 6: Hệ thức lượng trong tam giác",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $b = 4, c = 6$ và $\\widehat{A} = 60^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "A. $2\\sqrt{7}$",
+        "B. $2\\sqrt{19}$",
+        "C. $2\\sqrt{13}$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 = 16 + 36 - 2\\cdot 4\\cdot 6\\cdot 0{,}5 = 28 \\Rightarrow a = 2\\sqrt{7}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 8$ và $\\widehat{A} = 30^\\circ$. Bán kính đường tròn ngoại tiếp $R$ bằng:",
+      "options": [
+        "A. $4$",
+        "B. $8$",
+        "C. $16$",
+        "D. $8\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "$R = \\frac{a}{2\\sin A} = \\frac{8}{2\\cdot 0{,}5} = 8$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 7, b = 8, c = 5$. Diện tích $\\triangle ABC$ bằng:",
+      "options": [
+        "A. $10\\sqrt{3}$",
+        "B. $20\\sqrt{3}$",
+        "C. $10$",
+        "D. $15\\sqrt{3}$"
+      ],
+      "answer": 0,
+      "explanation": "$p = 10 \\Rightarrow S = \\sqrt{10\\cdot 3\\cdot 2\\cdot 5} = 10\\sqrt{3}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 3, b = 5, c = 7$. Số đo góc $\\widehat{C}$ bằng:",
+      "options": [
+        "A. $60^\\circ$",
+        "B. $90^\\circ$",
+        "C. $120^\\circ$",
+        "D. $150^\\circ$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cos C = \\frac{9+25-49}{30} = -\\frac{1}{2} \\Rightarrow \\widehat{C} = 120^\\circ$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Cho $\\triangle ABC$ có $a = 8, b = 15, c = 17$. Bán kính đường tròn nội tiếp $r$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $3$",
+        "C. $4$",
+        "D. $5$"
+      ],
+      "answer": 1,
+      "explanation": "Tam giác vuông ($8^2+15^2=17^2$): $S = 60, p = 20 \\Rightarrow r = \\frac{60}{20} = 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $\\triangle ABC$ có $a = 5, b = 7, c = 8$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\cos B = \\frac{1}{2}$ nên $\\widehat{B} = 60^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) Diện tích tam giác $S = 10\\sqrt{3}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính đường tròn nội tiếp $r = \\sqrt{3}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Bán kính đường tròn ngoại tiếp $R = 7$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $R = \\frac{b}{2\\sin B} = \\frac{7}{\\sqrt{3}} \\approx 4{,}04 \\ne 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Từ hai điểm $D, C$ cách nhau $30$ m thẳng hàng với chân cột cờ $B$, đo được góc nâng lên đỉnh $A$ là $30^\\circ$ (tại $D$) và $60^\\circ$ (tại $C$), bỏ qua chiều cao giác kế.",
+      "statements": [
+        {
+          "text": "a) Tam giác $ACD$ cân tại $C$.",
+          "answer": true
+        },
+        {
+          "text": "b) $AC = 30$ m.",
+          "answer": true
+        },
+        {
+          "text": "c) Chiều cao cột cờ $AB = 15\\sqrt{3}$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $D$ tới chân cột cờ $B$ bằng $40$ m.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $CB = 30\\cos 60^\\circ = 15$ m $\\Rightarrow DB = 30 + 15 = 45$ m (không phải 40 m)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $b = 10, c = 12$ và $\\widehat{A} = 150^\\circ$. Tính diện tích $\\triangle ABC$.",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$S = \\frac{1}{2}\\cdot 10\\cdot 12\\cdot \\sin 150^\\circ = 60\\cdot \\frac{1}{2} = 30$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 10, b = 17, c = 21$. Tính diện tích $\\triangle ABC$.",
+      "answer": [
+        "84"
+      ],
+      "explanation": "$p = \\frac{10+17+21}{2} = 24 \\Rightarrow S = \\sqrt{24\\cdot 14\\cdot 7\\cdot 3} = \\sqrt{7056} = 84$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $a = 6, b = 8, \\widehat{C} = 120^\\circ$. Tính độ dài cạnh $c$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "12.17"
+      ],
+      "explanation": "$c = \\sqrt{36 + 64 + 48} = \\sqrt{148} \\approx 12{,}1655... \\approx 12{,}17$."
+    }
+  ]
+}

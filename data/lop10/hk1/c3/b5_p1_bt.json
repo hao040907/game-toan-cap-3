@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Giá trị lượng giác (0°–180°)",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Giá trị của $\\cos 120^\\circ$ bằng:",
+      "options": [
+        "A. $\\frac{1}{2}$",
+        "B. $-\\frac{1}{2}$",
+        "C. $\\frac{\\sqrt{3}}{2}$",
+        "D. $-\\frac{\\sqrt{3}}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cos 120^\\circ = -\\cos 60^\\circ = -\\frac{1}{2}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Với góc tù $\\alpha$ ($90^\\circ < \\alpha < 180^\\circ$), khẳng định nào sau đây là <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $\\sin\\alpha < 0$",
+        "B. $\\cos\\alpha > 0$",
+        "C. $\\tan\\alpha < 0$",
+        "D. $\\cot\\alpha > 0$"
+      ],
+      "answer": 2,
+      "explanation": "Với góc tù, chỉ $\\sin\\alpha > 0$, còn $\\cos\\alpha, \\tan\\alpha, \\cot\\alpha$ đều âm."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Trên nửa đường tròn đơn vị, cho điểm $M\\left(-\\frac{3}{5}; \\frac{4}{5}\\right)$ với $\\widehat{xOM} = \\alpha$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) $\\sin\\alpha = \\frac{4}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos\\alpha = -\\frac{3}{5}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $\\alpha$ là góc nhọn.",
+          "answer": false
+        },
+        {
+          "text": "d) $\\tan\\alpha = -\\frac{4}{3}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Vì $\\cos\\alpha = -\\frac{3}{5} < 0$ nên $\\alpha$ là góc tù (c sai). $\\tan\\alpha = \\frac{y_0}{x_0} = -\\frac{4}{3}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính giá trị của biểu thức $A = 2\\sin 30^\\circ + 4\\cos 120^\\circ + 3\\tan 135^\\circ$.",
+      "answer": [
+        "-4"
+      ],
+      "explanation": "$A = 2\\cdot\\frac{1}{2} + 4\\left(-\\frac{1}{2}\\right) + 3(-1) = 1 - 2 - 3 = -4$."
+    }
+  ]
+}

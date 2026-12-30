@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 1: Tọa độ trên nửa đường tròn & góc tù",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho điểm $M(x_0; y_0)$ nằm trên nửa đường tròn đơn vị sao cho $\\widehat{xOM} = 150^\\circ$. Tính giá trị của $2x_0^2 + 4y_0^2$.",
+      "answer": [
+        "2.5"
+      ],
+      "explanation": "$x_0 = \\cos 150^\\circ = -\\frac{\\sqrt{3}}{2} \\Rightarrow x_0^2 = \\frac{3}{4}$; $y_0 = \\sin 150^\\circ = \\frac{1}{2} \\Rightarrow y_0^2 = \\frac{1}{4}$. Vậy $2\\cdot\\frac{3}{4} + 4\\cdot\\frac{1}{4} = 1{,}5 + 1 = 2{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Trong các giá trị sau, giá trị nào <strong>KHÔNG</strong> tồn tại?",
+      "options": [
+        "A. $\\sin 90^\\circ$",
+        "B. $\\cos 180^\\circ$",
+        "C. $\\tan 90^\\circ$",
+        "D. $\\cot 90^\\circ$"
+      ],
+      "answer": 2,
+      "explanation": "Tại $90^\\circ$, $x_0 = \\cos 90^\\circ = 0$ nên $\\tan 90^\\circ = \\frac{y_0}{x_0}$ không xác định. (Còn $\\cot 90^\\circ = \\frac{0}{1} = 0$ vẫn xác định!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính giá trị biểu thức $B = \\sin^2 120^\\circ + \\cos^2 150^\\circ + \\tan 45^\\circ \\cdot \\cot 135^\\circ$.",
+      "answer": [
+        "0.5"
+      ],
+      "explanation": "$\\sin^2 120^\\circ = \\frac{3}{4}$; $\\cos^2 150^\\circ = \\frac{3}{4}$; $\\tan 45^\\circ \\cdot \\cot 135^\\circ = 1\\cdot(-1) = -1$. Tổng $= \\frac{3}{4} + \\frac{3}{4} - 1 = 0{,}5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Biết góc $\\alpha \\in (0^\\circ; 180^\\circ)$ thỏa mãn $2\\cos\\alpha + \\sqrt{3} = 0$. Tìm số đo góc $\\alpha$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "150"
+      ],
+      "explanation": "$\\cos\\alpha = -\\frac{\\sqrt{3}}{2} \\Rightarrow \\alpha = 150^\\circ$."
+    }
+  ]
+}

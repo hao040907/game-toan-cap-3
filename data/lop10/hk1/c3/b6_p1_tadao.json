@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 1: Các bộ 3 cạnh siêu đẹp góc 60° & 120°",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nhớ lòng bộ 3 cạnh vàng cho góc $60^\\circ$ và $120^\\circ$",
+      "content": "Đề thi cực hay dùng các bộ số nguyên đẹp này — nhìn thấy là khoanh ngay không cần tính:<br/>• <strong>Góc $120^\\circ$:</strong> $(3; 5; 7)$, $(5; 7; 8)$? Không! $(3; 5; 7)$ đối diện $7$ là $120^\\circ$; $(7; 8; 13)$ đối diện $13$ là $120^\\circ$; $(5; 16; 19)$ đối diện $19$ là $120^\\circ$.<br/>• <strong>Góc $60^\\circ$:</strong> $(5; 7; 8)$ đối diện $7$ là $60^\\circ$; $(3; 7; 8)$ đối diện $7$ là $60^\\circ$!",
+      "note": "Thử nhanh: với tam giác $(3; 5; 7)$ thì $7^2 = 3^2 + 5^2 + 3\\cdot 5$ (dấu $+$ $\\Rightarrow 120^\\circ$); với $(5; 7; 8)$ thì $7^2 = 5^2 + 8^2 - 5\\cdot 8$ (dấu $-$ $\\Rightarrow 60^\\circ$)."
+    },
+    {
+      "heading": "⚡ Công thức đường trung tuyến xuất phát từ định lí côsin",
+      "content": "Luôn ghi nhớ:$$m_a^2 = \\frac{2(b^2 + c^2) - a^2}{4}$$Cạnh đối diện đỉnh nào thì trừ bình phương cạnh đó!"
+    }
+  ]
+}

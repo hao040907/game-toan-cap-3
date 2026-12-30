@@ -1,0 +1,20 @@
+{
+  "title": "Phần 1: Định nghĩa trên nửa đường tròn đơn vị",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa 4 giá trị lượng giác của góc $\\alpha \\in [0^\\circ; 180^\\circ]$",
+      "content": "Trên mặt phẳng tọa độ $Oxy$, vẽ nửa đường tròn tâm $O$ bán kính $R = 1$ nằm phía trên trục hoành (gọi là <strong>nửa đường tròn đơn vị</strong>). Với mỗi góc $\\alpha$ ($0^\\circ \\le \\alpha \\le 180^\\circ$), có duy nhất một điểm $M(x_0; y_0)$ trên nửa đường tròn sao cho $\\widehat{xOM} = \\alpha$. Khi đó:$$\\sin\\alpha = y_0, \\quad \\cos\\alpha = x_0$$$$\\tan\\alpha = \\frac{y_0}{x_0} \\;(\\alpha \\ne 90^\\circ), \\quad \\cot\\alpha = \\frac{x_0}{y_0} \\;(\\alpha \\ne 0^\\circ, 180^\\circ)$$",
+      "diagram": "<svg viewBox=\"0 0 340 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"185\" fill=\"#ffffff\"/>\n  <!-- Origin O(170, 150), Radius R = 105 -->\n  <path d=\"M 65 150 A 105 105 0 0 1 275 150\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <!-- Axes -->\n  <line x1=\"30\" y1=\"150\" x2=\"312\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"312,146 320,150 312,154\" fill=\"#1e293b\"/>\n  <line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"166,20 170,12 174,20\" fill=\"#1e293b\"/>\n  <!-- Point M at 52 deg: cos52=0.6157, sin52=0.7880 => x=170+64.6=234.6, y=150-82.7=67.3 -->\n  <path d=\"M 196 150 A 26 26 0 0 0 186 129.5 L 170 150 Z\" fill=\"#93c5fd\" opacity=\"0.7\"/>\n  <line x1=\"170\" y1=\"150\" x2=\"235\" y2=\"67\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <!-- Dashed projections -->\n  <line x1=\"235\" y1=\"67\" x2=\"235\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"235\" y1=\"67\" x2=\"170\" y2=\"67\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"235\" cy=\"67\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"170\" cy=\"150\" r=\"3.5\" fill=\"#1e293b\"/>\n  <!-- Labels -->\n  <text x=\"154\" y=\"166\">O</text>\n  <text x=\"272\" y=\"166\">1</text>\n  <text x=\"54\" y=\"166\">-1</text>\n  <text x=\"156\" y=\"42\">1</text>\n  <text x=\"310\" y=\"143\">x</text>\n  <text x=\"177\" y=\"23\">y</text>\n  <text x=\"196\" y=\"138\" fill=\"#1d4ed8\">α</text>\n  <text x=\"242\" y=\"65\" fill=\"#dc2626\">M(x₀; y₀)</text>\n  <text x=\"228\" y=\"166\" fill=\"#2563eb\">x₀=cosα</text>\n  <text x=\"115\" y=\"71\" fill=\"#2563eb\">y₀=sinα</text>\n  <text x=\"186\" y=\"106\" fill=\"#d97706\">R=1</text>\n</svg>",
+      "diagramCaption": "Nửa đường tròn đơn vị: tung độ y₀ = sinα, hoành độ x₀ = cosα"
+    },
+    {
+      "heading": "2. Dấu của các giá trị lượng giác",
+      "content": "• Với góc nhọn ($0^\\circ < \\alpha < 90^\\circ$): cả $4$ giá trị $\\sin\\alpha, \\cos\\alpha, \\tan\\alpha, \\cot\\alpha$ đều <strong>dương</strong> ($> 0$).<br/>• Với góc tù ($90^\\circ < \\alpha < 180^\\circ$): chỉ có <strong>$\\sin\\alpha > 0$</strong>, còn $\\cos\\alpha < 0$, $\\tan\\alpha < 0$, $\\cot\\alpha < 0$.",
+      "table": "<table class='mini-table'><tr><th>Góc $\\alpha$</th><th>$0^\\circ$</th><th>$30^\\circ$</th><th>$45^\\circ$</th><th>$60^\\circ$</th><th>$90^\\circ$</th><th>$120^\\circ$</th><th>$135^\\circ$</th><th>$150^\\circ$</th><th>$180^\\circ$</th></tr><tr><td>$\\sin\\alpha$</td><td>$0$</td><td>$\\frac{1}{2}$</td><td>$\\frac{\\sqrt{2}}{2}$</td><td>$\\frac{\\sqrt{3}}{2}$</td><td>$1$</td><td>$\\frac{\\sqrt{3}}{2}$</td><td>$\\frac{\\sqrt{2}}{2}$</td><td>$\\frac{1}{2}$</td><td>$0$</td></tr><tr><td>$\\cos\\alpha$</td><td>$1$</td><td>$\\frac{\\sqrt{3}}{2}$</td><td>$\\frac{\\sqrt{2}}{2}$</td><td>$\\frac{1}{2}$</td><td>$0$</td><td>$-\\frac{1}{2}$</td><td>$-\\frac{\\sqrt{2}}{2}$</td><td>$-\\frac{\\sqrt{3}}{2}$</td><td>$-1$</td></tr></table>",
+      "note": "Trong phạm vi $[0^\\circ; 180^\\circ]$, luôn nhớ $0 \\le \\sin\\alpha \\le 1$ và $-1 \\le \\cos\\alpha \\le 1$."
+    }
+  ]
+}

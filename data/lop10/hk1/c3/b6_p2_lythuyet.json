@@ -1,0 +1,19 @@
+{
+  "title": "Phần 2: Định lí sin và bán kính đường tròn ngoại tiếp R",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Phát biểu Định lí sin",
+      "content": "Trong $\\triangle ABC$ có $BC = a$, $CA = b$, $AB = c$ và bán kính đường tròn ngoại tiếp là $R$, ta luôn có:$$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$$",
+      "diagram": "<svg viewBox=\"0 0 340 195\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:12px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"195\" fill=\"#ffffff\"/>\n  <!-- Center O(170, 98), R = 78 -->\n  <circle cx=\"170\" cy=\"98\" r=\"78\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/>\n  <!-- Vertices on circle: A(-70 deg -> 196.7, 24.7), B(148 deg -> 103.8, 139.3), C(22 deg -> 242.3, 127.2) -->\n  <polygon points=\"197,25 104,139 242,127\" fill=\"#dbeafe\" opacity=\"0.55\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"170\" y1=\"98\" x2=\"197\" y2=\"25\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"170\" cy=\"98\" r=\"3.5\" fill=\"#d97706\"/>\n  <circle cx=\"197\" cy=\"25\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"104\" cy=\"139\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"242\" cy=\"127\" r=\"4\" fill=\"#2563eb\"/>\n  <text x=\"195\" y=\"16\">A</text>\n  <text x=\"88\" y=\"150\">B</text>\n  <text x=\"249\" y=\"135\">C</text>\n  <text x=\"155\" y=\"106\" fill=\"#d97706\">O</text>\n  <text x=\"187\" y=\"68\" fill=\"#d97706\">R</text>\n  <text x=\"172\" y=\"151\" fill=\"#1d4ed8\">a</text>\n  <text x=\"228\" y=\"76\" fill=\"#1d4ed8\">b</text>\n  <text x=\"135\" y=\"76\" fill=\"#1d4ed8\">c</text>\n</svg>",
+      "diagramCaption": "Tam giác ABC nội tiếp đường tròn (O; R) với tỷ số cạnh / sin góc đối luôn bằng 2R"
+    },
+    {
+      "heading": "2. Các hệ quả hay dùng nhất",
+      "content": "• Tính nhanh bán kính đường tròn ngoại tiếp: $R = \\frac{a}{2\\sin A}$.<br/>• Chuyển đổi cạnh sang góc: $a = 2R\\sin A$, $b = 2R\\sin B$, $c = 2R\\sin C$.<br/>• Tính cạnh khi biết 1 cạnh và 2 góc: $b = a \\cdot \\frac{\\sin B}{\\sin A}$.",
+      "example": "Cho $\\triangle ABC$ có $a = 10, \\widehat{A} = 30^\\circ$. Bán kính đường tròn ngoại tiếp là $R = \\frac{10}{2\\sin 30^\\circ} = \\frac{10}{2\\cdot 0{,}5} = 10$."
+    }
+  ]
+}

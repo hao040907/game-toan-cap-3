@@ -1,0 +1,20 @@
+{
+  "title": "Phần 1: Định lí côsin và hệ quả",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định lí côsin trong tam giác $ABC$",
+      "content": "Trong $\\triangle ABC$ có $BC = a$, $CA = b$, $AB = c$, ta luôn có:$$a^2 = b^2 + c^2 - 2bc\\cos A$$$$b^2 = c^2 + a^2 - 2ca\\cos B$$$$c^2 = a^2 + b^2 - 2ab\\cos C$$",
+      "example": "Cho $\\triangle ABC$ có $b = 5, c = 8, \\widehat{A} = 60^\\circ$. Khi đó $a^2 = 5^2 + 8^2 - 2\\cdot 5\\cdot 8\\cdot\\cos 60^\\circ = 25 + 64 - 40 = 49 \\Rightarrow a = 7$.",
+      "note": "Định lí côsin chính là dạng tổng quát của định lí Pythagore (khi $\\widehat{A} = 90^\\circ$ thì $\\cos 90^\\circ = 0$)."
+    },
+    {
+      "heading": "2. Hệ quả tính góc khi biết 3 cạnh",
+      "content": "Từ định lí côsin, rút ra công thức tính $\\cos$ của từng góc:$$\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}, \\quad \\cos B = \\frac{c^2 + a^2 - b^2}{2ca}, \\quad \\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$$",
+      "example": "Tam giác có $a = 7, b = 5, c = 3$: $\\cos A = \\frac{25 + 9 - 49}{2\\cdot 5\\cdot 3} = \\frac{-15}{30} = -\\frac{1}{2} \\Rightarrow \\widehat{A} = 120^\\circ$.",
+      "note": "Mẹo phân loại nhanh góc $A$: nếu $b^2 + c^2 > a^2 \\Rightarrow A$ nhọn; nếu $b^2 + c^2 = a^2 \\Rightarrow A = 90^\\circ$; nếu $b^2 + c^2 < a^2 \\Rightarrow A$ tù!"
+    }
+  ]
+}

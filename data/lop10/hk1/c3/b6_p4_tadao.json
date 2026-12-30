@@ -1,0 +1,17 @@
+{
+  "title": "Tà đạo Phần 4: Bấm Casio Heron 3 giây & Bẫy Chu vi / Nửa chu vi",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm Heron trên Casio không bao giờ gõ nhầm",
+      "content": "Tính nửa chu vi $p$ rồi lưu vào phím <strong>Ans</strong> (hoặc biến nhớ <strong>A</strong>) để gõ công thức siêu ngắn:",
+      "casio": "Gõ (a+b+c)÷2 = → STO A → Gõ √(A(A-a)(A-b)(A-c)) = ⇒ Ra ngay diện tích S!"
+    },
+    {
+      "heading": "⚡ Cảnh báo 2 bẫy kinh điển ở Phần 4",
+      "content": "• Công thức $S = p\\cdot r$ dùng <strong>nửa chu vi $p$</strong>, nhưng đề bài rất hay hỏi <strong>chu vi ($2p$)</strong> — quên nhân 2 là mất điểm oan!<br/>• Đường cao $h_a = \\frac{2S}{a}$ ứng với cạnh <strong>nhỏ nhất</strong> sẽ là đường cao <strong>lớn nhất</strong> (và ngược lại)."
+    }
+  ]
+}

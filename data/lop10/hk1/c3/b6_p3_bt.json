@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Giải tam giác & đo đạc thực tế",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hai tàu thủy xuất phát cùng lúc từ bến $O$ theo hai hướng hợp với nhau góc $60^\\circ$, vận tốc lần lượt là $20$ km/h và $30$ km/h. Sau $1$ giờ, khoảng cách giữa hai tàu là:",
+      "options": [
+        "A. $10\\sqrt{7}$ km",
+        "B. $10\\sqrt{13}$ km",
+        "C. $10\\sqrt{19}$ km",
+        "D. $25$ km"
+      ],
+      "answer": 0,
+      "explanation": "$d^2 = 20^2 + 30^2 - 2\\cdot 20\\cdot 30\\cos 60^\\circ = 400 + 900 - 600 = 700 \\Rightarrow d = 10\\sqrt{7}$ km."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Để đo khoảng cách giữa hai điểm $A, B$ bị ngăn bởi hồ nước, người ta chọn điểm $C$ sao cho $CA = 50$ m, $CB = 80$ m và $\\widehat{ACB} = 60^\\circ$. Khoảng cách $AB$ bằng:",
+      "options": [
+        "A. $70$ m",
+        "B. $65$ m",
+        "C. $75$ m",
+        "D. $90$ m"
+      ],
+      "answer": 0,
+      "explanation": "$AB^2 = 50^2 + 80^2 - 2\\cdot 50\\cdot 80\\cdot 0{,}5 = 2500 + 6400 - 4000 = 4900 \\Rightarrow AB = 70$ m."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Từ hai điểm $D, C$ cách nhau $20$ m thẳng hàng với chân tháp $B$, người ta đo góc nâng tới đỉnh tháp $A$ là $\\widehat{ADB} = 30^\\circ$ và $\\widehat{ACB} = 60^\\circ$ (bỏ qua chiều cao giác kế).",
+      "statements": [
+        {
+          "text": "a) Trong $\\triangle ACD$, góc $\\widehat{DAC} = 30^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tam giác $ACD$ cân tại $C$ nên $CA = CD = 20$ m.",
+          "answer": true
+        },
+        {
+          "text": "c) Chiều cao tháp $AB = 20\\sin 60^\\circ = 10\\sqrt{3}$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $C$ đến chân tháp $B$ bằng $15$ m.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $CB = CA\\cos 60^\\circ = 20\\cdot 0{,}5 = 10$ m (không phải 15 m)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Hai điểm $A, B$ ở hai đầu một ngọn núi. Từ điểm $C$ đo được $CA = 30$ m, $CB = 50$ m và $\\widehat{ACB} = 120^\\circ$. Tính khoảng cách $AB$ (đơn vị mét).",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Bộ tỷ lệ $(3; 5; 7)$ nhân 10: $AB = 70$ m."
+    }
+  ]
+}
