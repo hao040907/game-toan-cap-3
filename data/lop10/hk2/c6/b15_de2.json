@@ -1,0 +1,316 @@
+{
+  "id": "l10_c6_b15_de2",
+  "title": "Bài 15 — Đề số 2 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{x + 1}{x - 3}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{3\\}$",
+        "B. $(3; +\\infty)$",
+        "C. $[3; +\\infty)$",
+        "D. $\\mathbb{R} \\setminus \\{-3\\}$"
+      ],
+      "answer": 0,
+      "explanation": "Mẫu khác $0 \\Leftrightarrow x \\ne 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\sqrt{x - 1}$ là:",
+      "options": [
+        "A. $[1; +\\infty)$",
+        "B. $(1; +\\infty)$",
+        "C. $(-\\infty; 1]$",
+        "D. $\\mathbb{R} \\setminus \\{1\\}$"
+      ],
+      "answer": 0,
+      "explanation": "$x - 1 \\ge 0 \\Leftrightarrow x \\ge 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{6 - x}}$ là:",
+      "options": [
+        "A. $(-\\infty; 6)$",
+        "B. $(-\\infty; 6]$",
+        "C. $(6; +\\infty)$",
+        "D. $[6; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Căn ở mẫu nên $6 - x > 0 \\Leftrightarrow x < 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{x^2 - 4}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{-2; 2\\}$",
+        "B. $\\mathbb{R} \\setminus \\{2\\}$",
+        "C. $(-2; 2)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$x^2 - 4 \\ne 0 \\Leftrightarrow x \\ne \\pm 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc đồ thị hàm số $y = 2x^2 - x + 2$?",
+      "options": [
+        "A. $(1; 3)$",
+        "B. $(1; 4)$",
+        "C. $(0; 3)$",
+        "D. $(-1; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1$: $y = 2 - 1 + 2 = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giao điểm của đồ thị hàm số $y = 3x - 6$ với trục $Ox$ là:",
+      "options": [
+        "A. $(2; 0)$",
+        "B. $(0; -6)$",
+        "C. $(-2; 0)$",
+        "D. $(0; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $y = 0 \\Rightarrow x = 2 \\Rightarrow (2; 0)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giao điểm của đồ thị hàm số $y = \\frac{x + 4}{x - 1}$ với trục $Oy$ là:",
+      "options": [
+        "A. $(0; -4)$",
+        "B. $(0; 4)$",
+        "C. $(-4; 0)$",
+        "D. $(1; 0)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $x = 0 \\Rightarrow y = -4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (m - 4)x + 5$ đồng biến trên $\\mathbb{R}$ khi và chỉ khi:",
+      "options": [
+        "A. $m > 4$",
+        "B. $m < 4$",
+        "C. $m \\ge 4$",
+        "D. $m \\ne 4$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số góc $m - 4 > 0 \\Leftrightarrow m > 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (5 - m)x - 2$ nghịch biến trên $\\mathbb{R}$ khi:",
+      "options": [
+        "A. $m > 5$",
+        "B. $m < 5$",
+        "C. $m \\ge 5$",
+        "D. $m = 5$"
+      ],
+      "answer": 0,
+      "explanation": "$5 - m < 0 \\Leftrightarrow m > 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập giá trị của hàm số $y = x^2 + 3$ là:",
+      "options": [
+        "A. $[3; +\\infty)$",
+        "B. $(3; +\\infty)$",
+        "C. $[0; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$x^2 \\ge 0 \\Rightarrow y \\ge 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường cong nào sau đây <strong>KHÔNG</strong> phải là đồ thị của một hàm số $y = f(x)$?",
+      "options": [
+        "A. Đường tròn $x^2 + y^2 = 4$",
+        "B. Đường thẳng $y = 2x + 1$",
+        "C. Parabol $y = x^2$",
+        "D. Đồ thị $y = \\sqrt{x}$"
+      ],
+      "answer": 0,
+      "explanation": "Đường thẳng đứng $x = 0$ cắt đường tròn tại $2$ điểm $(0; 2)$ và $(0; -2)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho hàm số $f(x) = \\begin{cases} 2x + 2 & \\text{khi } x \\ge 1 \\\\ x^2 - 1 & \\text{khi } x < 1 \\end{cases}$. Giá trị $f(2) + f(0)$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $6$",
+        "C. $7$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$f(2) = 4 + 2$; $f(0) = -1 \\Rightarrow$ tổng $= 5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = \\sqrt{x - 1} + \\frac{1}{x - 6}$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện xác định là $x \\ge 1$ và $x \\ne 6$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập xác định là $D = [1; +\\infty) \\setminus \\{6\\}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $x = 6$ thuộc tập xác định của hàm số.",
+          "answer": false
+        },
+        {
+          "text": "d) Tại $x = 1$, giá trị hàm số bằng $\\frac{1}{-5}$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Tại $x = 6$ mẫu bằng $0$ nên không thuộc $D$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = -2x + 8$ có đồ thị là đường thẳng $d$.",
+      "statements": [
+        {
+          "text": "a) Hàm số nghịch biến trên $\\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $d$ cắt trục $Ox$ tại $(4; 0)$ và $Oy$ tại $(0; 8)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích $\\triangle OAB$ tạo bởi $d$ và hai trục tọa độ bằng $16$.",
+          "answer": true
+        },
+        {
+          "text": "d) Trên đoạn $[0; 2]$, giá trị nhỏ nhất của hàm số là $8$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Hàm nghịch biến nên $\\min_{[0;2]} y = y(2) = 4$ (còn $8$ là GTLN!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = \\frac{3}{x - 2}$.",
+      "statements": [
+        {
+          "text": "a) Tập xác định $D = \\mathbb{R} \\setminus \\{2\\}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hàm số nghịch biến trên mỗi khoảng $(-\\infty; 2)$ và $(2; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số nghịch biến trên toàn bộ tập xác định $D$.",
+          "answer": false
+        },
+        {
+          "text": "d) Điểm $(3; 3)$ thuộc đồ thị hàm số.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Không nói nghịch biến trên tập bị ngắt bởi $x = 2$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét các khẳng định về khái niệm và đồ thị hàm số:",
+      "statements": [
+        {
+          "text": "a) Với mỗi $x \\in D$, có duy nhất một giá trị $y = f(x)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có thể tồn tại $x_1 \\ne x_2$ sao cho $f(x_1) = f(x_2)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số đồng biến trên $(a; b)$ nếu $x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị luôn trùng với tập xác định của hàm số.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) VD $y = x^2$ có TXĐ $\\mathbb{R}$ nhưng tập giá trị là $[0; +\\infty)$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y = \\sqrt{x - 1} + \\sqrt{6 - x}$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$1 \\le x \\le 6 \\Rightarrow 6 - (1) + 1 = 6$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>nhỏ nhất</strong> để hàm số $y = \\frac{1}{\\sqrt{x^2 - 4x + m}}$ có tập xác định là $\\mathbb{R}$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\Delta' = 4 - m < 0 \\Leftrightarrow m > 4 \\Rightarrow m_{\\min} = 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nhỏ nhất của hàm số $y = \\sqrt{x + 2} + 1$ trên đoạn $[1; 8]$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.73"
+      ],
+      "explanation": "Hàm đồng biến nên $\\min = \\sqrt{3} + 1 \\approx 2.73$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của hàm số $y = \\frac{6}{x + 1}$ trên đoạn $[1; 5]$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Hàm nghịch biến nên $\\max = y(1) = \\frac{6}{2} = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đồ thị hàm số $y = mx^2 - 3x + 2$ đi qua điểm $M(2; 8)$. Tìm $m$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$4m - 6 + 2 = 8 \\Rightarrow m = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ gốc tọa độ $O$ đến điểm $A(2; \\sqrt{4})$ trên đồ thị $y = \\sqrt{x + 2}$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "2.8"
+      ],
+      "explanation": "$OA = \\sqrt{8} \\approx 2.8$."
+    }
+  ]
+}

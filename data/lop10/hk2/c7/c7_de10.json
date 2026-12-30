@@ -1,0 +1,316 @@
+{
+  "id": "l10_c7_de10",
+  "title": "Chương 7 — Đề số 10 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $d: 12x - 11y + 3 = 0$ có một vectơ chỉ phương là:",
+      "options": [
+        "A. $(11; 12)$",
+        "B. $(12; -11)$",
+        "C. $(12; 11)$",
+        "D. $(-11; 12)$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi VTPT sang VTCP bằng cách đảo chỗ, đổi 1 dấu."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ $M(10; 1)$ đến đường thẳng $3x + 4y -24 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $10$",
+        "C. $4$",
+        "D. $1$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|3(10) + 4(1) + (-24)|}{5} = \\frac{10}{5} = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách giữa hai đường thẳng song song $3x + 4y -24 = 0$ và $3x + 4y -39 = 0$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $15$",
+        "C. $5$",
+        "D. $1{,}5$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{15}{5} = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $x + 2y - 10 = 0$ và $3x + y + 10 = 0$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $30^\\circ$",
+        "C. $60^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{5}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow 45^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 -20x +2y +76 = 0$ có tâm và bán kính là:",
+      "options": [
+        "A. $I(10; -1), R = 5$",
+        "B. $I(-10; 1), R = 5$",
+        "C. $I(10; -1), R = 25$",
+        "D. $I(20; -2), R = 5$"
+      ],
+      "answer": 0,
+      "explanation": "Chia hệ số $x, y$ cho $-2$ được $I(10; -1)$, $R = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tiếp tuyến của $(C): (x -10)^2 + (y +1)^2 = 25$ tại $M_0(13; 3)$ là:",
+      "options": [
+        "A. $3x + 4y -51 = 0$",
+        "B. $4x - 3y -51 = 0$",
+        "C. $3x + 4y +51 = 0$",
+        "D. $3x - 4y -51 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$\\overrightarrow{IM_0} = (3; 4) \\Rightarrow 3x + 4y -51 = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để đường thẳng $d_1: mx + 2y - 1 = 0$ vuông góc với $d_2: 2x - 12y + 3 = 0$:",
+      "options": [
+        "A. $m = 12$",
+        "B. $m = -12$",
+        "C. $m = 24$",
+        "D. $m = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$2m - 2(12) = 0 \\Leftrightarrow m = 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Elip $(E): \\frac{x^2}{625} + \\frac{y^2}{49} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $48$",
+        "B. $24$",
+        "C. $50$",
+        "D. $14$"
+      ],
+      "answer": 0,
+      "explanation": "$c = 24 \\Rightarrow 2c = 48$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hypebol $(H): \\frac{x^2}{49} - \\frac{y^2}{576} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $50$",
+        "B. $25$",
+        "C. $14$",
+        "D. $48$"
+      ],
+      "answer": 0,
+      "explanation": "$c = 25 \\Rightarrow 2c = 50$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol $(P): y^2 = 44x$ có tiêu điểm và đường chuẩn là:",
+      "options": [
+        "A. $F(11; 0),\\; x = -11$",
+        "B. $F(22; 0),\\; x = -22$",
+        "C. $F(11; 0),\\; x = 11$",
+        "D. $F(0; 11),\\; y = -11$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{44}{4} = 11$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(10; 12)$ tiếp xúc trục $Ox$ có bán kính bằng:",
+      "options": [
+        "A. $12$",
+        "B. $10$",
+        "C. $22$",
+        "D. $144$"
+      ],
+      "answer": 0,
+      "explanation": "$R = |y_I| = 12$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $(P): y^2 = 44x$ và điểm $M(14; y_0) \\in (P)$. Khoảng cách $MF$ bằng:",
+      "options": [
+        "A. $25$",
+        "B. $14$",
+        "C. $11$",
+        "D. $36$"
+      ],
+      "answer": 0,
+      "explanation": "$MF = x_0 + \\frac{p}{2} = 14 + 11 = 25$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): (x -10)^2 + (y +1)^2 = 25$ và tiếp tuyến $\\Delta: 3x + 4y -51 = 0$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I(10; -1)$ và bán kính $R = 5$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $M_0(13; 3)$ thuộc cả $(C)$ và $\\Delta$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khoảng cách từ $I$ đến $\\Delta$ bằng $5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường thẳng $\\Delta$ có VTCP là $(3; 4)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(3; 4)$ là VTPT, không phải VTCP!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{625} + \\frac{y^2}{49} = 1$.",
+      "statements": [
+        {
+          "text": "a) Độ dài trục lớn bằng $50$.",
+          "answer": true
+        },
+        {
+          "text": "b) Độ dài trục nhỏ bằng $14$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tiêu cự bằng $48$.",
+          "answer": true
+        },
+        {
+          "text": "d) Với $M \\in (E)$, ta có $MF_1 + MF_2 = 25$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng khoảng cách bằng $2a = 50$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho Hypebol $(H): \\frac{x^2}{49} - \\frac{y^2}{576} = 1$ và Parabol $(P): y^2 = 44x$.",
+      "statements": [
+        {
+          "text": "a) Hypebol $(H)$ có $c = 25$.",
+          "answer": true
+        },
+        {
+          "text": "b) Với $M \\in (H)$, ta có $|MF_1 - MF_2| = 14$.",
+          "answer": true
+        },
+        {
+          "text": "c) Parabol $(P)$ có tham số tiêu $p = 22$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường chuẩn của $(P)$ là $x = 11$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Đường chuẩn phải là $x = -11$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng song song $d_1: 3x + 4y -24 = 0$ và $d_2: 6x + 8y -78 = 0$.",
+      "statements": [
+        {
+          "text": "a) Hai đường thẳng có cùng phương nên góc giữa chúng bằng $0^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) Rút gọn $d_2$ chia $2$ được $3x + 4y -39 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khoảng cách giữa $d_1$ và $d_2$ bằng $3$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách giữa $d_1$ và $d_2$ bằng $6$.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $d = \\frac{|c_1 - c_2|}{5} = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ điểm $A(10; 2)$ đến đường thẳng $3x + 4y - 1 = 0$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "7.4"
+      ],
+      "explanation": "$d = \\frac{37}{5} = 7.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ điểm $Q(16; 9)$ kẻ tiếp tuyến $QT$ tới $(C): (x -10)^2 + (y +1)^2 = 25$. Tính độ dài $QT$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "10.54"
+      ],
+      "explanation": "$QT = \\sqrt{111} \\approx 10.54$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Elip có $a = 16, c = 13$. Tính độ dài trục nhỏ $2b$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "18.65"
+      ],
+      "explanation": "$2b = 2\\sqrt{87} \\approx 18.65$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ điểm $M(10; 1)$ đến đường thẳng $x + 2y - 25 = 0$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "5.8"
+      ],
+      "explanation": "$d = \\frac{13}{\\sqrt{5}} \\approx 5.8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ lớn nhất để $x^2 + y^2 - 22x + 4y + m = 0$ là phương trình đường tròn.",
+      "answer": [
+        "124"
+      ],
+      "explanation": "$m < 121 + 4 \\Rightarrow m_{\\max} = 124$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $(P): y^2 = 44x$ và điểm $M(x_0; y_0) \\in (P)$ có $MF = 26$. Tìm $x_0$.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "$x_0 + 11 = 26 \\Rightarrow x_0 = 15$."
+    }
+  ]
+}

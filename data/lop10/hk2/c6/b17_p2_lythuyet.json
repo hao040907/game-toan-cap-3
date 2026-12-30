@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Giải bất phương trình bậc hai một ẩn",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Quy trình 3 bước giải BPT bậc hai $ax^2 + bx + c > 0$ (hoặc $<, \\le, \\ge$)",
+      "content": "• <strong>Bước 1:</strong> Đưa tất cả về một vế dạng chuẩn $ax^2 + bx + c$ (so với $0$).<br/>• <strong>Bước 2:</strong> Tìm nghiệm của $ax^2 + bx + c = 0$ và xét dấu theo quy tắc <strong>\"Trong trái – Ngoài cùng\"</strong>.<br/>• <strong>Bước 3:</strong> Chọn khoảng đúng dấu yêu cầu (lấy ngoặc vuông ở nghiệm nếu có dấu $=$).",
+      "example": "Giải $x^2 - 3x - 4 \\le 0$: nghiệm $-1$ và $4$, $a = 1 > 0 \\Rightarrow$ lấy phần âm/bằng 0 ở giữa: $S = [-1; 4]$."
+    },
+    {
+      "heading": "2. Bấm máy tính Casio giải BPT bậc hai cực nhanh",
+      "content": "Trên Casio fx-580VN X có hẳn chức năng giải bất phương trình bậc 2, bậc 3, bậc 4 ra thẳng khoảng nghiệm!",
+      "casio": "MENU A ((-) màu đỏ) → 2 (Bậc 2) → Chọn 1 trong 4 chiều (>, <, ≥, ≤) → Nhập a, b, c → Bấm = ra ngay tập nghiệm!"
+    }
+  ]
+}

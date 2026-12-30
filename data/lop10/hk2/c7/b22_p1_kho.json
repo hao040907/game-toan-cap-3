@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Điểm thuộc Elip & Ứng dụng mái vòm",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{25} + \\frac{y^2}{9} = 1$ có hai tiêu điểm $F_1, F_2$. Điểm $M \\in (E)$ thỏa mãn $MF_1 = 3$. Tính $MF_2$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$MF_1 + MF_2 = 2a = 10 \\Rightarrow MF_2 = 10 - 3 = 7$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{16} + \\frac{y^2}{9} = 1$. Tính diện tích hình chữ nhật cơ sở (kích thước $2a \\times 2b$) ngoại tiếp Elip.",
+      "answer": [
+        "48"
+      ],
+      "explanation": "$2a = 8, 2b = 6 \\Rightarrow S = 8 \\cdot 6 = 48$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một mái vòm nửa hình Elip có bề rộng chân $20$ m và chiều cao ở chính giữa $8$ m. Tính chiều cao mái vòm tại điểm cách tâm $6$ m (đơn vị mét, <em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "6.4"
+      ],
+      "explanation": "Elip $\\frac{x^2}{100} + \\frac{y^2}{64} = 1$. Thay $x = 6$: $\\frac{36}{100} + \\frac{y^2}{64} = 1 \\Rightarrow y^2 = 64 \\cdot 0{,}64 \\Rightarrow y = 8 \\cdot 0{,}8 = 6{,}4$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Elip đi qua $M(4; 0)$ và có một tiêu điểm là $F_2(2; 0)$. Tính độ dài trục nhỏ của Elip (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "6.93"
+      ],
+      "explanation": "$a = 4, c = 2 \\Rightarrow b = \\sqrt{16 - 4} = 2\\sqrt{3} \\Rightarrow 2b = 4\\sqrt{3} \\approx 6{,}928... \\approx 6{,}93$."
+    }
+  ]
+}

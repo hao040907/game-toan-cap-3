@@ -1,0 +1,16 @@
+{
+  "title": "Tà đạo Phần 2: Công thức nhanh cổng Parabol & Max/Min trên đoạn $[p; q]$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức 1 dòng cho cổng Parabol rộng $W$, cao $H$",
+      "content": "Gắn gốc tọa độ tại trung điểm chân cổng (đỉnh $(0; H)$), phương trình parabol luôn là:$$y = H - \\frac{4H}{W^2} x^2$$Chỉ cần thay khoảng cách $x$ tính từ tâm cổng là ra ngay chiều cao $y$!"
+    },
+    {
+      "heading": "⚡ Mẹo tìm Max/Min trên đoạn $[p; q]$ không cần vẽ bảng",
+      "content": "Tính $x_I = -\\frac{b}{2a}$:<br/>• Nếu $x_I \\in [p; q]$: tính 3 số $y(p), y(q), y(x_I)$ rồi chọn lớn nhất / nhỏ nhất.<br/>• Nếu $x_I \\notin [p; q]$: chỉ cần tính 2 đầu mút $y(p), y(q)$!"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Đường Elip",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa và Phương trình chính tắc của Elip",
+      "content": "• <strong>Elip</strong> là tập hợp các điểm $M$ sao cho $MF_1 + MF_2 = 2a$ (với $F_1(-c; 0), F_2(c; 0)$ và $a > c > 0$).<br/>• <strong>Phương trình chính tắc của Elip:</strong>$$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\quad (a > b > 0, \\; c = \\sqrt{a^2 - b^2})$$",
+      "diagram": "<svg viewBox=\"0 0 340 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"120\" fill=\"#ffffff\"/>\n  <!-- 1. Elip -->\n  <g transform=\"translate(0,0)\">\n    <line x1=\"10\" y1=\"56\" x2=\"104\" y2=\"56\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <line x1=\"57\" y1=\"16\" x2=\"57\" y2=\"96\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <ellipse cx=\"57\" cy=\"56\" rx=\"40\" ry=\"24\" fill=\"#dbeafe\" opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <circle cx=\"33\" cy=\"56\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"81\" cy=\"56\" r=\"3\" fill=\"#dc2626\"/>\n    <text x=\"26\" y=\"49\" fill=\"#dc2626\">F₁</text><text x=\"77\" y=\"49\" fill=\"#dc2626\">F₂</text>\n    <text x=\"57\" y=\"112\" text-anchor=\"middle\" fill=\"#1d4ed8\">Elip (MF₁+MF₂=2a)</text>\n  </g>\n  <!-- 2. Hypebol -->\n  <g transform=\"translate(114,0)\">\n    <line x1=\"8\" y1=\"56\" x2=\"104\" y2=\"56\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <line x1=\"56\" y1=\"16\" x2=\"56\" y2=\"96\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <path d=\"M 18 22 Q 48 56 18 90\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.3\"/>\n    <path d=\"M 94 22 Q 64 56 94 90\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.3\"/>\n    <circle cx=\"23\" cy=\"56\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"89\" cy=\"56\" r=\"3\" fill=\"#dc2626\"/>\n    <text x=\"56\" y=\"112\" text-anchor=\"middle\" fill=\"#0f766e\">Hypebol (|MF₁-MF₂|=2a)</text>\n  </g>\n  <!-- 3. Parabol -->\n  <g transform=\"translate(230,0)\">\n    <line x1=\"10\" y1=\"56\" x2=\"100\" y2=\"56\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <line x1=\"36\" y1=\"16\" x2=\"36\" y2=\"96\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n    <line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"92\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"4 2\"/>\n    <path d=\"M 92 20 Q 10 56 92 92\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"2.3\"/>\n    <circle cx=\"52\" cy=\"56\" r=\"3\" fill=\"#dc2626\"/>\n    <text x=\"55\" y=\"51\" fill=\"#dc2626\">F</text>\n    <text x=\"55\" y=\"112\" text-anchor=\"middle\" fill=\"#6d28d9\">Parabol (y²=2px)</text>\n  </g>\n</svg>",
+      "diagramCaption": "Hình dáng đặc trưng của ba đường Conic: Elip, Hypebol và Parabol"
+    },
+    {
+      "heading": "2. Các yếu tố cơ bản của Elip",
+      "content": "• Hai tiêu điểm: $F_1(-c; 0), F_2(c; 0)$; <strong>tiêu cự</strong> $= 2c$.<br/>• Độ dài <strong>trục lớn</strong> $= 2a$, độ dài <strong>trục nhỏ</strong> $= 2b$.<br/>• Bốn đỉnh: $(\\pm a; 0)$ và $(0; \\pm b)$.",
+      "example": "Elip $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ có $a = 5, b = 3, c = \\sqrt{25 - 9} = 4 \\Rightarrow$ trục lớn $10$, trục nhỏ $6$, tiêu cự $8$."
+    }
+  ]
+}

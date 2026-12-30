@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 15: Hàm số",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{x + 1}{x^2 - 9}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{-3; 3\\}$",
+        "B. $\\mathbb{R} \\setminus \\{3\\}$",
+        "C. $(-3; 3)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$x^2 - 9 \\ne 0 \\Leftrightarrow x \\ne \\pm 3$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{3 - x}}$ là:",
+      "options": [
+        "A. $(-\\infty; 3)$",
+        "B. $(-\\infty; 3]$",
+        "C. $(3; +\\infty)$",
+        "D. $[3; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Căn ở mẫu nên $3 - x > 0 \\Leftrightarrow x < 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc đồ thị hàm số $y = \\frac{2x - 1}{x + 1}$?",
+      "options": [
+        "A. $(1; \\frac{1}{2})$",
+        "B. $(0; 1)$",
+        "C. $(-1; 0)$",
+        "D. $(2; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1$: $y = \\frac{1}{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (3 - 2m)x + 4$ đồng biến trên $\\mathbb{R}$ khi:",
+      "options": [
+        "A. $m < \\frac{3}{2}$",
+        "B. $m > \\frac{3}{2}$",
+        "C. $m \\le \\frac{3}{2}$",
+        "D. $m \\ne \\frac{3}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$3 - 2m > 0 \\Leftrightarrow m < \\frac{3}{2}$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Tập giá trị của hàm số $y = x^2 + 3$ là:",
+      "options": [
+        "A. $[3; +\\infty)$",
+        "B. $(3; +\\infty)$",
+        "C. $[0; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "Vì $x^2 \\ge 0$ nên $y = x^2 + 3 \\ge 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = \\sqrt{x - 2} + \\frac{1}{x - 4}$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện xác định là $x \\ge 2$ và $x \\ne 4$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập xác định $D = [2; +\\infty) \\setminus \\{4\\}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $f(3) = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(4; \\sqrt{2})$ thuộc đồ thị hàm số.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $f(3) = \\sqrt{1} + \\frac{1}{-1} = 0$ (Đ). d) $4 \\notin D$ (S)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = -2x + 6$ có đồ thị là đường thẳng $d$.",
+      "statements": [
+        {
+          "text": "a) Hàm số nghịch biến trên $\\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $d$ cắt trục $Ox$ tại $A(3; 0)$ và $Oy$ tại $B(0; 6)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Diện tích $\\triangle OAB$ bằng $9$.",
+          "answer": true
+        },
+        {
+          "text": "d) Trên đoạn $[1; 4]$, giá trị lớn nhất của hàm số là $-2$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Hàm nghịch biến nên $\\max_{[1; 4]} y = y(1) = 4$ (còn $-2$ là giá trị nhỏ nhất!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y = \\sqrt{x + 2} + \\sqrt{5 - x}$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$-2 \\le x \\le 5 \\Rightarrow 5 - (-2) + 1 = 8$ số nguyên."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để đồ thị hàm số $y = 2x^2 + mx - 1$ đi qua điểm $A(2; 11)$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$8 + 2m - 1 = 11 \\Leftrightarrow 2m = 4 \\Leftrightarrow m = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nguyên nhỏ nhất của $m$ để hàm số $y = \\frac{1}{\\sqrt{x^2 - 4x + m}}$ xác định trên toàn bộ $\\mathbb{R}$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\Delta' = 4 - m < 0 \\Leftrightarrow m > 4 \\Rightarrow m_{\\min} = 5$."
+    }
+  ]
+}

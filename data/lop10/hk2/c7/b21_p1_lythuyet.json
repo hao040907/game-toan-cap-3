@@ -1,0 +1,13 @@
+{
+  "title": "Phần 1: Phương trình đường tròn",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Hai dạng phương trình đường tròn",
+      "content": "• <strong>Dạng chuẩn (tâm $I(a; b)$, bán kính $R$):</strong>$$(x - a)^2 + (y - b)^2 = R^2$$• <strong>Dạng khai triển:</strong>$$x^2 + y^2 - 2ax - 2by + c = 0$$Điều kiện để đây là phương trình đường tròn là <strong>$a^2 + b^2 - c > 0$</strong>; khi đó tâm $I(a; b)$ (lấy hệ số $x, y$ <strong>chia cho $-2$</strong>) và bán kính $R = \\sqrt{a^2 + b^2 - c}$.",
+      "example": "$x^2 + y^2 - 4x + 6y - 3 = 0$ có $a = 2, b = -3, c = -3 \\Rightarrow I(2; -3)$ và $R = \\sqrt{4 + 9 - (-3)} = 4$."
+    }
+  ]
+}

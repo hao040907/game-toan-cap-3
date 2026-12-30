@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Đường Elip",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Elip $(E): \\frac{x^2}{25} + \\frac{y^2}{16} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $6$",
+        "B. $3$",
+        "C. $10$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{25 - 16} = 3 \\Rightarrow$ tiêu cự $2c = 6$ (bẫy khoanh nhầm $c = 3$!)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Phương trình chính tắc của Elip có độ dài trục lớn bằng $10$ và tiêu cự bằng $8$ là:",
+      "options": [
+        "A. $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$",
+        "B. $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$",
+        "C. $\\frac{x^2}{100} + \\frac{y^2}{64} = 1$",
+        "D. $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 5, c = 4 \\Rightarrow b^2 = 25 - 16 = 9$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$.",
+      "statements": [
+        {
+          "text": "a) Độ dài trục lớn bằng $26$.",
+          "answer": true
+        },
+        {
+          "text": "b) Độ dài trục nhỏ bằng $24$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hai tiêu điểm là $F_1(-5; 0)$ và $F_2(5; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Với mọi điểm $M \\in (E)$, ta có $MF_1 + MF_2 = 13$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng khoảng cách là $2a = 26$ (không phải $a = 13$!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho Elip $9x^2 + 25y^2 = 225$. Tính tiêu cự của Elip.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Chia 2 vế cho $225$: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1 \\Rightarrow c = 4 \\Rightarrow$ tiêu cự $2c = 8$."
+    }
+  ]
+}

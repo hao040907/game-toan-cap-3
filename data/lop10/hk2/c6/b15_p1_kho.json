@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Tập xác định chứa tham số & căn ở mẫu",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Hàm số $y = \\frac{\\sqrt{x + 3}}{x^2 - 4}$ có bao nhiêu giá trị <strong>nguyên âm</strong> thuộc tập xác định?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Điều kiện: $x \\ge -3$ và $x \\ne \\pm 2$. Các số nguyên âm thỏa là $-3, -1$ (loại $-2$, không tính $0$). Có $2$ giá trị!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>lớn nhất</strong> để hàm số $y = \\sqrt{x - m + 1}$ xác định trên khoảng $(2; +\\infty)$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "TXĐ là $[m - 1; +\\infty)$. Để $(2; +\\infty) \\subset [m - 1; +\\infty)$ cần $m - 1 \\le 2 \\Leftrightarrow m \\le 3$. Số nguyên lớn nhất là $m = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ <strong>nhỏ nhất</strong> để hàm số $y = \\frac{1}{\\sqrt{x^2 - 2x + m}}$ có tập xác định là $\\mathbb{R}$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Cần $x^2 - 2x + m > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = 1 - m < 0 \\Leftrightarrow m > 1 \\Rightarrow m_{\\min} = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho hàm số $y = \\sqrt{x - 1} + \\frac{1}{\\sqrt{5 - x}}$. Tính tổng tất cả các số nguyên thuộc tập xác định của hàm số.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$1 \\le x < 5 \\Rightarrow x \\in \\{1; 2; 3; 4\\}$. Tổng $= 1+2+3+4 = 10$."
+    }
+  ]
+}

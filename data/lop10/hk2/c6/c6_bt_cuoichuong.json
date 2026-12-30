@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 6: Hàm số, Đồ thị & Ứng dụng",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{x - 2}}$ là:",
+      "options": [
+        "A. $(2; +\\infty)$",
+        "B. $[2; +\\infty)$",
+        "C. $\\mathbb{R} \\setminus \\{2\\}$",
+        "D. $(-\\infty; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "$x - 2 > 0 \\Leftrightarrow x > 2$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh của parabol $y = 2x^2 - 8x + 5$ là:",
+      "options": [
+        "A. $(2; -3)$",
+        "B. $(-2; 29)$",
+        "C. $(2; 3)$",
+        "D. $(4; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = 2 \\Rightarrow y_I = 8 - 16 + 5 = -3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -x^2 + 6x - 5$ đồng biến trên khoảng nào?",
+      "options": [
+        "A. $(-\\infty; 3)$",
+        "B. $(3; +\\infty)$",
+        "C. $(-\\infty; 4)$",
+        "D. $(1; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0$, $x_I = 3 \\Rightarrow$ đồng biến trên $(-\\infty; 3)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 - 6x + 8 \\le 0$ là:",
+      "options": [
+        "A. $[2; 4]$",
+        "B. $(2; 4)$",
+        "C. $(-\\infty; 2] \\cup [4; +\\infty)$",
+        "D. $[-4; -2]$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $2, 4$, $a > 0 \\Rightarrow [2; 4]$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Phương trình $\\sqrt{2x^2 - 4x + 2} = x - 1$ có tập nghiệm là:",
+      "options": [
+        "A. $\\{1\\}$",
+        "B. $\\{1; 3\\}$",
+        "C. $\\mathbb{R}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "$2(x-1)^2 = (x-1)^2 \\Leftrightarrow (x-1)^2 = 0 \\Leftrightarrow x = 1$ (nhận)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tam thức $f(x) = x^2 - 2mx + 9$ luôn dương trên $\\mathbb{R}$ khi:",
+      "options": [
+        "A. $-3 < m < 3$",
+        "B. $-3 \\le m \\le 3$",
+        "C. $m > 3$",
+        "D. $m < -3$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 9 < 0 \\Leftrightarrow -3 < m < 3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho parabol $(P): y = -x^2 + 4x + 5$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh của $(P)$ là $I(2; 9)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $(P)$ cắt trục $Ox$ tại $(-1; 0)$ và $(5; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) $y > 0 \\Leftrightarrow x \\in (-1; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $[9; +\\infty)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $a < 0$ nên tập giá trị là $(-\\infty; 9]$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho phương trình $\\sqrt{2x^2 - 5x + 3} = x - 1$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện của vế phải là $x \\ge 1$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bình phương hai vế ta được $x^2 - 3x + 2 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương trình có hai nghiệm phân biệt $x = 1$ và $x = 2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng các nghiệm bằng $2$.",
+          "answer": false
+        }
+      ],
+      "explanation": "Cả $x = 1$ ($0=0$) và $x = 2$ ($1=1$) đều nhận nên tổng bằng $3$ (d sai)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $x$ thuộc tập xác định của hàm số $y = \\sqrt{-x^2 + 4x + 5}$?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$-1 \\le x \\le 5 \\Rightarrow 5 - (-1) + 1 = 7$ số nguyên."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Một cổng parabol rộng $12$ m, cao $9$ m. Tính chiều cao của cổng tại vị trí cách tâm cổng $4$ m (đơn vị mét).",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$y = 9 - \\frac{36}{144}\\cdot 4^2 = 9 - 4 = 5$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $m$ để $mx^2 - 2mx + 6 > 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$m = 0$ đúng ($6 > 0$); với $m > 0$: $m^2 - 6m < 0 \\Leftrightarrow 0 < m < 6$. Vậy $m \\in \\{0;1;2;3;4;5\\}$, có $6$ giá trị."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 2x + 3} = x + 2$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.41"
+      ],
+      "explanation": "$x^2 - 2x - 1 = 0 \\Rightarrow x = 1 + \\sqrt{2} \\approx 2{,}41$."
+    }
+  ]
+}

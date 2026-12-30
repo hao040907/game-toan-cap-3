@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Viết đường thẳng song song / vuông góc trong 3 giây!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo giữ nguyên & đảo dấu hệ số",
+      "content": "Cho $\\Delta: ax + by + c = 0$:<br/>• <strong>Song song $\\Delta$:</strong> giữ nguyên $ax + by + c' = 0$, thay điểm $M_0$ vào tìm $c'$.<br/>• <strong>Vuông góc $\\Delta$:</strong> đổi chỗ $a, b$ và đổi dấu $1$ số thành $bx - ay + c' = 0$, thay điểm $M_0$ tìm $c'$!"
+    }
+  ]
+}

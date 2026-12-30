@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Phương trình tổng quát đường thẳng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta: 2x - 5y + 3 = 0$ có một vectơ pháp tuyến là:",
+      "options": [
+        "A. $\\vec{n} = (2; -5)$",
+        "B. $\\vec{n} = (5; 2)$",
+        "C. $\\vec{n} = (2; 5)$",
+        "D. $\\vec{n} = (-5; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy đúng hệ số của $x$ và $y$: $\\vec{n} = (2; -5)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Phương trình tổng quát của đường thẳng qua $A(1; 2)$ nhận $\\vec{n} = (3; -1)$ làm VTPT là:",
+      "options": [
+        "A. $3x - y - 1 = 0$",
+        "B. $3x - y + 1 = 0$",
+        "C. $x + 3y - 7 = 0$",
+        "D. $3x + y - 5 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$3(x - 1) - 1(y - 2) = 0 \\Leftrightarrow 3x - y - 1 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $\\Delta$ đi qua $A(3; 0)$ và $B(0; -2)$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Phương trình đoạn chắn của $\\Delta$ là $\\frac{x}{3} + \\frac{y}{-2} = 1$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình tổng quát của $\\Delta$ là $2x - 3y - 6 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Một VTPT của $\\Delta$ là $\\vec{n} = (2; -3)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(6; 1)$ thuộc đường thẳng $\\Delta$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $M(6; 1)$: $12 - 3 - 6 = 3 \\ne 0$ (không thuộc $\\Delta$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Đường thẳng $\\Delta$ qua $M(2; -1)$ và có VTPT $\\vec{n} = (4; 3)$ viết dạng $4x + 3y + c = 0$. Tìm giá trị của $c$.",
+      "answer": [
+        "-5"
+      ],
+      "explanation": "$4(2) + 3(-1) + c = 0 \\Leftrightarrow 5 + c = 0 \\Leftrightarrow c = -5$."
+    }
+  ]
+}

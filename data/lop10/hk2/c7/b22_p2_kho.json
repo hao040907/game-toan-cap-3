@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Tỉ lệ Hypebol & Điểm thuộc Hypebol",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $16x^2 - 9y^2 = 144$. Tính tiêu cự của Hypebol.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Chia $144$: $\\frac{x^2}{9} - \\frac{y^2}{16} = 1 \\Rightarrow c = 5 \\Rightarrow 2c = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $(H): \\frac{x^2}{4} - \\frac{y^2}{5} = 1$. Tính tổng độ dài hai đoạn nối từ tiêu điểm $F_2$ đến hai đỉnh $A_1, A_2$ của $(H)$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$a = 2, c = 3$. $F_2 A_2 = c - a = 1$, $F_2 A_1 = c + a = 5$. Tổng $= 2c = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $(H)$ đi qua điểm $M(5; 3)$ và có $a = 4$. Tính bình phương độ dài nửa trục ảo $b^2$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$\\frac{25}{16} - \\frac{9}{b^2} = 1 \\Leftrightarrow \\frac{9}{b^2} = \\frac{9}{16} \\Leftrightarrow b^2 = 16$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tiêu cự của Hypebol $(H): \\frac{x^2}{10} - \\frac{y^2}{6} = 1$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$c = \\sqrt{10 + 6} = 4 \\Rightarrow 2c = 8$."
+    }
+  ]
+}

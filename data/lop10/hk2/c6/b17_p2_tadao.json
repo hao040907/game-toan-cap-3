@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo MENU A Casio & Phân biệt dấu ngặt/không ngặt",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm MENU A (Inequality) không bao giờ nhầm dấu $a < 0$!",
+      "content": "Nếu $a < 0$ (như $-x^2 + 2x + 8 \\ge 0$), nhiều bạn quên đảo chiều khi bấm tay. Dùng <code>MENU A → 2</code> trên Casio fx-580VN X và nhập thẳng $a = -1, b = 2, c = 8$ — máy tự xử lí chiều dấu chuẩn xác 100%!"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bẫy $a = 0$ & Đếm nghiệm nguyên bằng Casio",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy 10 người làm thì 7 người dính: Quên thử $a = 0$!",
+      "content": "Khi đề viết \"$f(x) = mx^2 - 2mx + 4 > 0, \\forall x \\in \\mathbb{R}$\" (KHÔNG gọi là tam thức bậc hai), bắt buộc thay thử $m = 0$ vào xem có ra bất đẳng thức đúng ($4 > 0$) không rồi mới xét $\\Delta$!"
+    }
+  ]
+}

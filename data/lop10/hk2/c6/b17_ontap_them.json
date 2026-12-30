@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 17 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c6_b17_de1",
+      "title": "Đề số 1 — Xét dấu tam thức bậc hai chuẩn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c6/b17_de1.json"
+    },
+    {
+      "id": "l10_c6_b17_de2",
+      "title": "Đề số 2 — Giải bất phương trình bậc hai",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c6/b17_de2.json"
+    },
+    {
+      "id": "l10_c6_b17_de3",
+      "title": "Đề số 3 — Tam thức không đổi dấu trên ℝ",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c6/b17_de3.json"
+    },
+    {
+      "id": "l10_c6_b17_de4",
+      "title": "Đề số 4 — Bẫy hệ số a chứa tham số m",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c6/b17_de4.json"
+    },
+    {
+      "id": "l10_c6_b17_de5",
+      "title": "Đề số 5 — Ứng dụng thực tế BPT bậc hai",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c6/b17_de5.json"
+    }
+  ]
+}

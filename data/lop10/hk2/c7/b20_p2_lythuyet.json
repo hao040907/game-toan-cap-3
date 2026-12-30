@@ -1,0 +1,13 @@
+{
+  "title": "Phần 2: Góc giữa hai đường thẳng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức tính góc giữa hai đường thẳng",
+      "content": "Góc $\\varphi = (\\Delta_1, \\Delta_2)$ giữa hai đường thẳng luôn nằm trong đoạn <strong>$[0^\\circ; 90^\\circ]$</strong> (không bao giờ tù!).<br/>Với hai VTPT $\\vec{n}_1 = (a_1; b_1)$ và $\\vec{n}_2 = (a_2; b_2)$:$$\\cos(\\Delta_1, \\Delta_2) = |\\cos(\\vec{n}_1, \\vec{n}_2)| = \\frac{|a_1 a_2 + b_1 b_2|}{\\sqrt{a_1^2 + b_1^2}\\cdot\\sqrt{a_2^2 + b_2^2}}$$",
+      "note": "Chú ý dấu <strong>giá trị tuyệt đối $|\\dots|$</strong> ở tử số — vì góc giữa 2 đường thẳng luôn $\\le 90^\\circ$ nên $\\cos(\\Delta_1, \\Delta_2) \\ge 0$ (khác với góc giữa 2 vectơ có thể âm!)."
+    }
+  ]
+}

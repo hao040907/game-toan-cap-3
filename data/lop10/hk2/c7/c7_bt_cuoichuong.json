@@ -1,0 +1,182 @@
+{
+  "title": "Bài tập cuối Chương 7: Phương pháp tọa độ trong mặt phẳng",
+  "mode": "quiz",
+  "rewardXp": 80,
+  "rewardCoin": 120,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Đường thẳng $3x - 5y + 2 = 0$ có một vectơ chỉ phương là:",
+      "options": [
+        "A. $(5; 3)$",
+        "B. $(3; -5)$",
+        "C. $(3; 5)$",
+        "D. $(-5; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $(3; -5) \\Rightarrow$ VTCP $(5; 3)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ điểm $M(1; 3)$ đến đường thẳng $3x + 4y - 5 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $1$",
+        "C. $4$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|3 + 12 - 5|}{5} = 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 - 8x + 6y = 0$ có tâm và bán kính là:",
+      "options": [
+        "A. $I(4; -3), R = 5$",
+        "B. $I(-4; 3), R = 5$",
+        "C. $I(4; -3), R = 25$",
+        "D. $I(8; -6), R = 10$"
+      ],
+      "answer": 0,
+      "explanation": "$I(4; -3), R = \\sqrt{16 + 9 - 0} = 5$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Tiếp tuyến của đường tròn $x^2 + y^2 = 13$ tại điểm $M(2; 3)$ là:",
+      "options": [
+        "A. $2x + 3y - 13 = 0$",
+        "B. $2x + 3y + 13 = 0$",
+        "C. $3x - 2y = 0$",
+        "D. $2x - 3y + 5 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$2x + 3y = 13 \\Leftrightarrow 2x + 3y - 13 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Elip $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $6$",
+        "B. $3$",
+        "C. $10$",
+        "D. $8$"
+      ],
+      "answer": 0,
+      "explanation": "$c = 3 \\Rightarrow 2c = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "mcq",
+      "prompt": "Parabol $y^2 = 16x$ có tiêu điểm và đường chuẩn là:",
+      "options": [
+        "A. $F(4; 0),\\; x = -4$",
+        "B. $F(8; 0),\\; x = -8$",
+        "C. $F(4; 0),\\; x = 4$",
+        "D. $F(0; 4),\\; y = -4$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{16}{4} = 4 \\Rightarrow F(4; 0)$ và $x = -4$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng $d_1: x + 2y - 5 = 0$ và $d_2: 3x + y - 5 = 0$.",
+      "statements": [
+        {
+          "text": "a) Hai đường thẳng cắt nhau tại điểm $(1; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Góc giữa $d_1$ và $d_2$ bằng $45^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khoảng cách từ gốc $O$ đến $d_1$ bằng $\\sqrt{5}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai đường thẳng vuông góc với nhau.",
+          "answer": false
+        }
+      ],
+      "explanation": "$\\cos\\varphi = \\frac{5}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow 45^\\circ$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): (x - 2)^2 + (y + 1)^2 = 25$ và đường thẳng $\\Delta: 3x + 4y - 27 = 0$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I(2; -1)$ và bán kính $R = 5$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng cách từ $I$ đến $\\Delta$ bằng $5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường thẳng $\\Delta$ tiếp xúc với đường tròn $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(5; 3)$ là tiếp điểm của $\\Delta$ và $(C)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$d(I, \\Delta) = \\frac{|6 - 4 - 27|}{5} = 5 = R$. Thay $(5; 3)$ thỏa cả $(C)$ và $\\Delta$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách giữa hai đường thẳng song song $3x + 4y - 1 = 0$ và $6x + 8y + 18 = 0$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Chia đt thứ 2 cho $2$: $3x + 4y + 9 = 0 \\Rightarrow d = \\frac{|-1 - 9|}{5} = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Từ điểm $M(7; 1)$ kẻ tiếp tuyến $MT$ tới $(C): (x - 2)^2 + (y - 1)^2 = 9$. Tính độ dài $MT$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$IM = 5, R = 3 \\Rightarrow MT = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $\\frac{x^2}{144} - \\frac{y^2}{25} = 1$. Tính tiêu cự của Hypebol.",
+      "answer": [
+        "26"
+      ],
+      "explanation": "$c = \\sqrt{144 + 25} = 13 \\Rightarrow 2c = 26$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 12,
+      "type": "short_answer",
+      "prompt": "Cho Parabol $(P): y^2 = 12x$ và điểm $M(x_0; y_0) \\in (P)$ có $MF = 10$. Tìm $x_0$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$\\frac{p}{2} = 3 \\Rightarrow x_0 + 3 = 10 \\Rightarrow x_0 = 7$."
+    }
+  ]
+}

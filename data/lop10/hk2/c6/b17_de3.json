@@ -1,0 +1,316 @@
+{
+  "id": "l10_c6_b17_de3",
+  "title": "Bài 17 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -3x -4 < 0$ là:",
+      "options": [
+        "A. $(-1; 4)$",
+        "B. $[-1; 4]$",
+        "C. $(-\\infty; -1) \\cup (4; +\\infty)$",
+        "D. $(-4; 1)$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $-1, 4$, $a = 1 > 0$, lấy phần âm ở giữa $\\Rightarrow (-1; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -3x -4 \\ge 0$ là:",
+      "options": [
+        "A. $(-\\infty; -1] \\cup [4; +\\infty)$",
+        "B. $[-1; 4]$",
+        "C. $(-\\infty; -1) \\cup (4; +\\infty)$",
+        "D. $(-1; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy ngoài khoảng nghiệm kèm dấu bằng."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $-x^2 +3x +10 \\ge 0$ là:",
+      "options": [
+        "A. $[-2; 5]$",
+        "B. $(-2; 5)$",
+        "C. $(-\\infty; -2] \\cup [5; +\\infty)$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0$ nên phần $\\ge 0$ nằm trong đoạn $[-2; 5]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tam thức nào sau đây luôn <strong>dương</strong> với mọi $x \\in \\mathbb{R}$?",
+      "options": [
+        "A. $x^2 - 6x + 11$",
+        "B. $x^2 - 6x + 9$",
+        "C. $-x^2 + 6x - 11$",
+        "D. $x^2 -3x -4$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 1 > 0$ và $\\Delta' = -2 < 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $(x - 4)^2 > 0$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{4\\}$",
+        "B. $\\mathbb{R}$",
+        "C. $\\varnothing$",
+        "D. $(4; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Bình phương $> 0 \\Leftrightarrow x \\ne 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $(x - 4)^2 \\le 0$ là:",
+      "options": [
+        "A. $\\{4\\}$",
+        "B. $\\varnothing$",
+        "C. $\\mathbb{R}$",
+        "D. $(-\\infty; 4]$"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ xảy ra dấu bằng tại $x = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để tam thức $x^2 - 2mx + 25$ luôn <strong>dương</strong> với mọi $x \\in \\mathbb{R}$:",
+      "options": [
+        "A. $-5 < m < 5$",
+        "B. $-5 \\le m \\le 5$",
+        "C. $m > 5$",
+        "D. $m < -5$ hoặc $m > 5$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 25 < 0 \\Leftrightarrow -5 < m < 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\sqrt{-x^2 +3x +10}$ là:",
+      "options": [
+        "A. $[-2; 5]$",
+        "B. $(-2; 5)$",
+        "C. $(-\\infty; -2] \\cup [5; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$-x^2 +3x +10 \\ge 0 \\Leftrightarrow x \\in [-2; 5]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nghiệm nguyên của bất phương trình $x^2 -3x -4 < 0$ là:",
+      "options": [
+        "A. $4$",
+        "B. $5$",
+        "C. $6$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Trong khoảng $(-1; 4)$ có $4$ số nguyên."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Biểu thức $f(x) = ax^2 + bx + c$ ($a \\ne 0$) luôn âm với mọi $x \\in \\mathbb{R}$ khi và chỉ khi:",
+      "options": [
+        "A. $a < 0$ và $\\Delta < 0$",
+        "B. $a < 0$ và $\\Delta \\le 0$",
+        "C. $a > 0$ và $\\Delta < 0$",
+        "D. $a < 0$ và $\\Delta > 0$"
+      ],
+      "answer": 0,
+      "explanation": "Luôn âm ngặt cần $a < 0$ và $\\Delta < 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Bất phương trình $x^2 + 2x + 6 \\le 0$ có tập nghiệm là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\mathbb{R}$",
+        "C. $\\{-1\\}$",
+        "D. $(-1; 6)$"
+      ],
+      "answer": 0,
+      "explanation": "$(x+1)^2 + 5 > 0, \\forall x$ nên BPT vô nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Quả bóng bay theo $h(t) = -5t^2 + 35t$ (m). Quả bóng đạt độ cao không thấp hơn $30$ m trong khoảng thời gian dài:",
+      "options": [
+        "A. $5$ giây",
+        "B. $6$ giây",
+        "C. $7$ giây",
+        "D. $4$ giây"
+      ],
+      "answer": 0,
+      "explanation": "$1 \\le t \\le 6 \\Rightarrow$ kéo dài $5$ giây."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho tam thức bậc hai $f(x) = -x^2 +3x +10$.",
+      "statements": [
+        {
+          "text": "a) $f(x) = 0$ có hai nghiệm $-2$ và $5$.",
+          "answer": true
+        },
+        {
+          "text": "b) $f(x) \\ge 0 \\Leftrightarrow x \\in [-2; 5]$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bất phương trình $f(x) \\ge 0$ có đúng $8$ nghiệm nguyên.",
+          "answer": true
+        },
+        {
+          "text": "d) $f(6) > 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $x = 6$ nằm ngoài khoảng nghiệm nên cùng dấu $a$ (âm!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho biểu thức $g(x) = mx^2 - 2mx + 6$ ($m \\in \\mathbb{R}$).",
+      "statements": [
+        {
+          "text": "a) Khi $m = 0$, $g(x) = 6 > 0$ đúng với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m > 0$, $\\Delta' = m^2 - 6m$.",
+          "answer": true
+        },
+        {
+          "text": "c) $g(x) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow 0 \\le m < 6$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $5$ giá trị nguyên của $m$ để $g(x) > 0, \\forall x \\in \\mathbb{R}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải tính cả $m = 0$: $\\{0; 1; \\dots; 5\\}$ gồm $6$ giá trị!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = \\sqrt{x^2 -3x -4}$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện xác định là $x^2 -3x -4 \\ge 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tập xác định là $(-\\infty; -1] \\cup [4; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $x = -1$ thuộc tập xác định.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị $x = 0$ thuộc tập xác định.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $0 \\in (-1; 4)$ làm biểu thức trong căn âm."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai của các điều kiện không đổi dấu trên $\\mathbb{R}$ ($a \\ne 0$):",
+      "statements": [
+        {
+          "text": "a) $ax^2 + bx + c > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow a > 0$ và $\\Delta < 0$.",
+          "answer": true
+        },
+        {
+          "text": "b) $ax^2 + bx + c \\ge 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow a > 0$ và $\\Delta \\le 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) $ax^2 + bx + c < 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow a < 0$ và $\\Delta < 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) $ax^2 + bx + c \\le 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow a < 0$ và $\\Delta > 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Phải là $\\Delta \\le 0$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m$ để $mx^2 - 2mx + 6 > 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$0 \\le m < 6 \\Rightarrow$ có $6$ giá trị nguyên (đừng quên $m = 0$!)."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị thực <strong>nhỏ nhất</strong> của $m$ để $x^2 - 7x + m \\ge 0$ với mọi $x \\in \\mathbb{R}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "12.25"
+      ],
+      "explanation": "$\\Delta = 49 - 4m \\le 0 \\Leftrightarrow m \\ge 12.25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tập nghiệm của bất phương trình $3x^2 -14x + 2 \\le 0$ là đoạn $[a; b]$. Tính độ dài $b - a$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.37"
+      ],
+      "explanation": "$b - a = \\frac{\\sqrt{172}}{3} \\approx 4.37$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m$ để $x^2 - 2mx + 25 \\ge 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "11"
+      ],
+      "explanation": "$-5 \\le m \\le 5 \\Rightarrow 11$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tập nghiệm của bất phương trình $3x^2 -14x + 2 \\le 0$ là $[a; b]$. Tính giá trị đầu mút lớn $b$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "4.5"
+      ],
+      "explanation": "$b = \\frac{14 + \\sqrt{172}}{6} \\approx 4.5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tổng tất cả các nghiệm nguyên của bất phương trình $-x^2 +3x +10 \\ge 0$.",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Các nghiệm nguyên từ $-2$ đến $5$ có tổng bằng $12$."
+    }
+  ]
+}

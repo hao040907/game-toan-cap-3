@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Xác định Parabol theo điều kiện",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Parabol $y = ax^2 + bx + 2$ có đỉnh $I(2; -2)$. Tính giá trị của $a + b$.",
+      "answer": [
+        "-3"
+      ],
+      "explanation": "Hệ: $-\\frac{b}{2a} = 2 \\Rightarrow b = -4a$; đi qua $(2; -2)$: $4a + 2b + 2 = -2 \\Rightarrow 4a - 8a = -4 \\Rightarrow a = 1, b = -4$. Tổng $a + b = -3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Parabol $y = x^2 + bx + c$ đi qua hai điểm $A(1; 0)$ và $B(3; 4)$. Tính $b + c$.",
+      "answer": [
+        "-1"
+      ],
+      "explanation": "Thay $A(1; 0)$ trực tiếp vào $y = x^2 + bx + c$: $1 + b + c = 0 \\Rightarrow b + c = -1$ (nhẩm 1 giây!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Parabol $y = ax^2 + bx + c$ đi qua $A(0; 3)$ và có đỉnh $I(1; 1)$. Tính giá trị của $2a + b + c$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$c = 3$; $b = -2a$; $a + b + 3 = 1 \\Rightarrow -a = -2 \\Rightarrow a = 2, b = -4, c = 3$. Vậy $2(2) - 4 + 3 = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm tổng tung độ và hoành độ đỉnh của parabol $y = 2x^2 - 5x + 4$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "2.125"
+      ],
+      "explanation": "$x_I = 1{,}25$; $y_I = 2(1{,}5625) - 6{,}25 + 4 = 0{,}875$. Tổng $1{,}25 + 0{,}875 = 2{,}125$."
+    }
+  ]
+}

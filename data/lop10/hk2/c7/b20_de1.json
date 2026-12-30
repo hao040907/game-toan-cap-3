@@ -1,0 +1,317 @@
+{
+  "id": "l10_c7_b20_de1",
+  "title": "Bài 20 — Đề số 1 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ $M(1; 2)$ đến đường thẳng $\\Delta: 3x +4y -2 = 0$ bằng:",
+      "options": [
+        "A. $1{,}8$",
+        "B. $3{,}6$",
+        "C. $9$",
+        "D. $2{,}8$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|3(1) + (4)(2) + (-2)|}{5} = 1{,}8$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách giữa hai đường thẳng song song $3x +4y -2 = 0$ và $3x +4y +8 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $10$",
+        "C. $1$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|-2 - (8)|}{5} = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hai đường thẳng $3x +4y -2 = 0$ và $6x +8y +16 = 0$ có vị trí tương đối là:",
+      "options": [
+        "A. Song song",
+        "B. Trùng nhau",
+        "C. Vuông góc",
+        "D. Cắt nhau không vuông góc"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số $a, b$ tỉ lệ $1/2$ nhưng hệ số tự do khác tỉ lệ ($c_1 \\ne c_2$)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hai đường thẳng $3x +4y -2 = 0$ và $-4x +3y + 5 = 0$ có vị trí tương đối là:",
+      "options": [
+        "A. Vuông góc",
+        "B. Song song",
+        "C. Trùng nhau",
+        "D. Cắt nhau góc $45^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$3(-4) + (4)(3) = 0 \\Rightarrow$ vuông góc."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $x + 2y -3 = 0$ và $3x + y -4 = 0$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $30^\\circ$",
+        "C. $60^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{|3 + 2|}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow 45^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ gốc $O(0; 0)$ đến đường thẳng $5x + 12y - 26 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $26$",
+        "C. $13$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{26}{13} = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $d_1: mx + 2y - 1 = 0$ vuông góc với $d_2: 4x - 4y + 3 = 0$:",
+      "options": [
+        "A. $m = 2$",
+        "B. $m = -2$",
+        "C. $m = 4$",
+        "D. $m = -4$"
+      ],
+      "answer": 0,
+      "explanation": "$4m - 8 = 0 \\Leftrightarrow m = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $d_1: 2x + my - 2 = 0$ và $d_2: mx + 2y + 2 = 0$ song song nhau:",
+      "options": [
+        "A. $m = 2$",
+        "B. $m = \\pm 2$",
+        "C. $m = -2$",
+        "D. $m = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Loại $m = -2$ vì hai đường trùng nhau! Chỉ nhận $m = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $\\Delta_1$ và $\\Delta_2$ luôn nằm trong đoạn nào sau đây?",
+      "options": [
+        "A. $[0^\\circ; 90^\\circ]$",
+        "B. $[0^\\circ; 180^\\circ]$",
+        "C. $(0^\\circ; 90^\\circ)$",
+        "D. $[90^\\circ; 180^\\circ]$"
+      ],
+      "answer": 0,
+      "explanation": "Góc giữa hai đường thẳng luôn không vượt quá $90^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giao điểm của hai đường thẳng $x + 2y -3 = 0$ và $3x + y -4 = 0$ là:",
+      "options": [
+        "A. $(1; 1)$",
+        "B. $(1; 1)$",
+        "C. $(2; 1)$",
+        "D. $(1; 2)$"
+      ],
+      "answer": 0,
+      "explanation": "Thay $x = 1, y = 1$ thỏa cả hai phương trình."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Góc giữa đường thẳng $d: \\sqrt{3}x - y + 1 = 0$ và trục hoành $Ox$ ($y = 0$) bằng:",
+      "options": [
+        "A. $60^\\circ$",
+        "B. $30^\\circ$",
+        "C. $45^\\circ$",
+        "D. $120^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{|-1|}{2\\cdot 1} = \\frac{1}{2} \\Rightarrow 60^\\circ$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ điểm $A(1; 2)$ đến đường thẳng $x - 4 = 0$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $2$",
+        "C. $4$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$d = |1 - 4| = 3$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng $d_1: 3x +4y -2 = 0$ và $d_2: 3x +4y +8 = 0$.",
+      "statements": [
+        {
+          "text": "a) Hai đường thẳng $d_1$ và $d_2$ song song với nhau.",
+          "answer": true
+        },
+        {
+          "text": "b) Góc giữa $d_1$ và $d_2$ bằng $0^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "c) Khoảng cách giữa $d_1$ và $d_2$ bằng $2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $M(1; 2)$ đến $d_1$ bằng $2{,}8$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $d(M, d_1) = 1{,}8$. "
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho $d_1: x + 2y -3 = 0$ và $d_2: 3x + y -4 = 0$.",
+      "statements": [
+        {
+          "text": "a) Tọa độ giao điểm của $d_1$ và $d_2$ là $(1; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos(d_1, d_2) = \\frac{\\sqrt{2}}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Góc giữa $d_1$ và $d_2$ bằng $45^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai đường thẳng $d_1$ và $d_2$ vuông góc nhau.",
+          "answer": false
+        }
+      ],
+      "explanation": "Góc giữa hai đường thẳng bằng $45^\\circ$, không vuông góc."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $\\Delta: 5x + 12y - 26 = 0$.",
+      "statements": [
+        {
+          "text": "a) Độ dài VTPT $\\vec{n} = (5; 12)$ bằng $13$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khoảng cách từ gốc $O$ đến $\\Delta$ bằng $2$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $(0; 0)$ nằm trên đường thẳng $\\Delta$.",
+          "answer": false
+        },
+        {
+          "text": "d) Đường thẳng song song $\\Delta$ đi qua $O$ là $5x + 12y = 0$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $d(O, \\Delta) = 2 > 0$ nên $O \\notin \\Delta$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai về vị trí tương đối và góc:",
+      "statements": [
+        {
+          "text": "a) Hai đường thẳng song song hoặc trùng nhau có góc giữa chúng bằng $0^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos(\\Delta_1, \\Delta_2)$ luôn lớn hơn hoặc bằng $0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu $a_1 a_2 + b_1 b_2 = 0$ thì $\\Delta_1 \\perp \\Delta_2$.",
+          "answer": true
+        },
+        {
+          "text": "d) Nếu $a_1 b_2 = a_2 b_1$ thì $\\Delta_1$ chắc chắn song song $\\Delta_2$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Có thể trùng nhau nếu hệ số tự do cũng cùng tỉ lệ!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách giữa hai đường thẳng song song $3x +4y -2 = 0$ và $6x +8y +16 = 0$ (<em>nhập chính xác</em>).",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Chia đt 2 cho $2$ rồi tính $\\frac{|-2 - (8)|}{5} = 2$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị dương của $m$ để khoảng cách từ gốc $O(0; 0)$ đến $3x + 4y + m = 0$ bằng $3$.",
+      "answer": [
+        "15"
+      ],
+      "explanation": "$\\frac{|m|}{5} = 3 \\Rightarrow m = 15$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính $\\cos(d_1, d_2)$ với $d_1: 3x +4y + 1 = 0$ và $d_2: 5x - 12y - 2 = 0$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.51"
+      ],
+      "explanation": "$\\cos\\varphi = \\frac{|-33|}{5\\cdot 13} \\approx 0.51$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính số đo góc giữa $d_1: 3x +4y + 1 = 0$ và $d_2: 5x - 12y - 2 = 0$ (đơn vị độ, <em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "59.5"
+      ],
+      "explanation": "$\\arccos(0.5077) \\approx 59.5^\\circ$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ $M(1; 2)$ đến đường thẳng $x + 2y - 5 = 0$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "0.00",
+        "0"
+      ],
+      "explanation": "$d = \\frac{|0|}{\\sqrt{5}} \\approx 0.00$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để ba đường thẳng $x + 2y -3 = 0$, $3x + y -4 = 0$ và $mx + 2y - 4 = 0$ đồng quy.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Giao điểm $(1; 1)$ thay vào đt 3: $1m + 2 = 4 \\Rightarrow m = 2$."
+    }
+  ]
+}

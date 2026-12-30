@@ -1,0 +1,19 @@
+{
+  "title": "Phần 2: Phương trình tiếp tuyến của đường tròn",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Tiếp tuyến của đường tròn $(C)$ tại điểm $M_0(x_0; y_0) \\in (C)$",
+      "content": "Cho đường tròn $(C): (x - a)^2 + (y - b)^2 = R^2$ tâm $I(a; b)$. Tiếp tuyến $\\Delta$ tại tiếp điểm $M_0(x_0; y_0) \\in (C)$ đi qua $M_0$ và nhận $\\overrightarrow{IM_0} = (x_0 - a;\\; y_0 - b)$ làm <strong>VTPT</strong>:$$(x_0 - a)(x - x_0) + (y_0 - b)(y - y_0) = 0$$",
+      "diagram": "<svg viewBox=\"0 0 340 165\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"165\" fill=\"#ffffff\"/>\n  <!-- Circle centered at I(140, 88), R = 58 -->\n  <circle cx=\"140\" cy=\"88\" r=\"58\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <!-- Contact point M0 at angle -35 deg: x = 140 + 58*0.819 = 187.5, y = 88 - 58*0.573 = 54.7 -->\n  <line x1=\"140\" y1=\"88\" x2=\"188\" y2=\"55\" stroke=\"#d97706\" stroke-width=\"2.4\"/>\n  <!-- Tangent line perpendicular to IM0: dir (0.573, 0.819) -->\n  <line x1=\"142\" y1=\"-10\" x2=\"245\" y2=\"136\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <circle cx=\"140\" cy=\"88\" r=\"4\" fill=\"#1e293b\"/>\n  <circle cx=\"188\" cy=\"55\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"115\" y=\"96\">I(a; b)</text>\n  <text x=\"155\" y=\"68\" fill=\"#d97706\">R</text>\n  <text x=\"196\" y=\"52\" fill=\"#dc2626\">M₀(x₀; y₀)</text>\n  <text x=\"236\" y=\"148\" fill=\"#dc2626\">Tiếp tuyến Δ (IM₀ ⊥ Δ)</text>\n</svg>",
+      "diagramCaption": "Tiếp tuyến Δ tại điểm M₀ thuộc đường tròn luôn vuông góc với bán kính IM₀"
+    },
+    {
+      "heading": "2. Điều kiện để đường thẳng $\\Delta$ tiếp xúc đường tròn $(C)$",
+      "content": "Đường thẳng $\\Delta$ tiếp xúc với đường tròn $(C)$ tâm $I$, bán kính $R$ khi và chỉ khi:$$d(I, \\Delta) = R$$",
+      "example": "Tiếp tuyến của $(x-1)^2 + (y-2)^2 = 5$ tại $M(3; 3)$: $\\overrightarrow{IM} = (2; 1) \\Rightarrow 2(x - 3) + 1(y - 3) = 0 \\Leftrightarrow 2x + y - 9 = 0$."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Tham số m cho song song, trùng & đồng quy",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để hai đường thẳng $d_1: 2x + my + 3 = 0$ và $d_2: mx + 2y - 3 = 0$ song song với nhau.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\frac{2}{m} = \\frac{m}{2} \\Leftrightarrow m = \\pm 2$. Thử $m = -2$: $\\frac{2}{-2} = \\frac{-2}{2} = \\frac{3}{-3} = -1$ (TRÙNG NHAU, loại!). Thử $m = 2$: $\\frac{2}{2} = \\frac{2}{2} \\ne \\frac{3}{-3}$ (song song, nhận $m = 2$!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để ba đường thẳng $x + y - 3 = 0$, $2x - y = 0$ và $mx + y - 5 = 0$ đồng quy tại một điểm.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Giao 2 đường đầu: $x = 1, y = 2$. Thay vào đường thứ 3: $m(1) + 2 - 5 = 0 \\Rightarrow m = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm tổng $x_0 + y_0$ của giao điểm $(x_0; y_0)$ giữa $d_1: \\begin{cases} x = 1 + t \\\\ y = 2 - t \\end{cases}$ và $d_2: 2x + y - 5 = 0$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Thay $x = 1+t, y = 2-t$ vào $d_2$: $2(1+t) + (2-t) - 5 = 0 \\Leftrightarrow t = 1 \\Rightarrow (2; 1) \\Rightarrow x_0 + y_0 = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để hai đường thẳng $d_1: (m - 1)x + 2y - 3 = 0$ và $d_2: 2x + (m + 1)y + 1 = 0$ vuông góc với nhau.",
+      "answer": [
+        "0"
+      ],
+      "explanation": "Vuông góc $\\Leftrightarrow 2(m - 1) + 2(m + 1) = 0 \\Leftrightarrow 4m = 0 \\Leftrightarrow m = 0$."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Phương trình tham số của đường thẳng (VTCP)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Vectơ chỉ phương (VTCP) & Phương trình tham số",
+      "content": "• Vectơ $\\vec{u} \\ne \\vec{0}$ có giá <strong>song song hoặc trùng</strong> với đường thẳng $\\Delta$ gọi là <strong>vectơ chỉ phương</strong> của $\\Delta$.<br/>• Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và nhận $\\vec{u} = (u_1; u_2)$ làm VTCP có phương trình tham số:$$\\begin{cases} x = x_0 + u_1 t \\\\ y = y_0 + u_2 t \\end{cases} \\quad (t \\in \\mathbb{R})$$",
+      "example": "Qua $A(1; -2)$ có VTCP $\\vec{u} = (3; 5)$: $\\begin{cases} x = 1 + 3t \\\\ y = -2 + 5t \\end{cases}$."
+    },
+    {
+      "heading": "2. Chuyển đổi qua lại giữa VTPT và VTCP",
+      "content": "Vì $\\vec{n} \\perp \\vec{u}$ nên ta đổi nhanh bằng cách <strong>đảo vị trí 2 tọa độ và đổi dấu 1 trong 2 số</strong>:$$\\vec{n} = (a; b) \\iff \\vec{u} = (-b; a) \\text{ hoặc } (b; -a)$$",
+      "note": "Một đường thẳng có <strong>vô số</strong> VTCP (tất cả $k\\vec{u}$ với $k \\ne 0$) và <strong>vô số</strong> VTPT ($k\\vec{n}$)."
+    }
+  ]
+}

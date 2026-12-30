@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bẫy Trùng nhau khi giải điều kiện Song song!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy cực kinh điển ở bài tìm $m$ để $d_1 \\parallel d_2$",
+      "content": "Sau khi giải $a_1 b_2 = a_2 b_1$ tìm ra 2 giá trị của $m$, <strong>LUÔN THAY LẠI</strong> kiểm tra tỉ số thứ ba $\\frac{c_1}{c_2}$ — gần như đề nào cũng gài 1 giá trị làm <strong>trùng nhau</strong> để bẫy học sinh!"
+    }
+  ]
+}

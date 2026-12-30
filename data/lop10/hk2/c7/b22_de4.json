@@ -1,0 +1,316 @@
+{
+  "id": "l10_c7_b22_de4",
+  "title": "Bài 22 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $10$",
+        "B. $5$",
+        "C. $26$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{169 - 144} = 5 \\Rightarrow 2c = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$ có độ dài trục lớn bằng:",
+      "options": [
+        "A. $26$",
+        "B. $13$",
+        "C. $24$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "Độ dài trục lớn là $2a = 26$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Elip có trục lớn bằng $26$ và tiêu cự bằng $10$ có phương trình chính tắc là:",
+      "options": [
+        "A. $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$",
+        "B. $\\frac{x^2}{169} + \\frac{y^2}{25} = 1$",
+        "C. $\\frac{x^2}{144} + \\frac{y^2}{169} = 1$",
+        "D. $\\frac{x^2}{169} - \\frac{y^2}{144} = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 13, c = 5 \\Rightarrow b^2 = 144$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hypebol $(H): \\frac{x^2}{144} - \\frac{y^2}{25} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $26$",
+        "B. $13$",
+        "C. $24$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{144 + 25} = 13 \\Rightarrow 2c = 26$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hypebol có $a = 12$ và một tiêu điểm $F_2(13; 0)$ có phương trình chính tắc là:",
+      "options": [
+        "A. $\\frac{x^2}{144} - \\frac{y^2}{25} = 1$",
+        "B. $\\frac{x^2}{144} - \\frac{y^2}{169} = 1$",
+        "C. $\\frac{x^2}{144} + \\frac{y^2}{25} = 1$",
+        "D. $\\frac{x^2}{25} - \\frac{y^2}{144} = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$b^2 = c^2 - a^2 = 25$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol $(P): y^2 = 20x$ có tọa độ tiêu điểm $F$ là:",
+      "options": [
+        "A. $(5; 0)$",
+        "B. $(10; 0)$",
+        "C. $(-5; 0)$",
+        "D. $(0; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{p}{2} = \\frac{20}{4} = 5 \\Rightarrow F(5; 0)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường chuẩn của parabol $(P): y^2 = 20x$ có phương trình là:",
+      "options": [
+        "A. $x = -5$",
+        "B. $x = 5$",
+        "C. $x = -10$",
+        "D. $y = -5$"
+      ],
+      "answer": 0,
+      "explanation": "Đường chuẩn $x = -\\frac{p}{2} = -5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với mọi điểm $M$ thuộc Elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$, tổng $MF_1 + MF_2$ bằng:",
+      "options": [
+        "A. $26$",
+        "B. $13$",
+        "C. $10$",
+        "D. $24$"
+      ],
+      "answer": 0,
+      "explanation": "Theo định nghĩa Elip: $MF_1 + MF_2 = 2a = 26$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Với mọi điểm $M$ thuộc Hypebol $(H): \\frac{x^2}{144} - \\frac{y^2}{25} = 1$, giá trị $|MF_1 - MF_2|$ bằng:",
+      "options": [
+        "A. $24$",
+        "B. $12$",
+        "C. $26$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "Theo định nghĩa Hypebol: $|MF_1 - MF_2| = 2a = 24$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol chính tắc $y^2 = 2px$ có tiêu điểm $F(7; 0)$. Tham số tiêu $p$ bằng:",
+      "options": [
+        "A. $14$",
+        "B. $7$",
+        "C. $28$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{p}{2} = 7 \\Rightarrow p = 14$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho Elip $144x^2 + 169y^2 = 24336$. Độ dài trục nhỏ bằng:",
+      "options": [
+        "A. $24$",
+        "B. $12$",
+        "C. $26$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "Chia hai vế cho $24336$ được $b = 12 \\Rightarrow 2b = 24$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho $(P): y^2 = 20x$. Điểm $M(8; y_0) \\in (P)$ cách tiêu điểm $F$ một khoảng bằng:",
+      "options": [
+        "A. $13$",
+        "B. $8$",
+        "C. $3$",
+        "D. $13$"
+      ],
+      "answer": 0,
+      "explanation": "$MF = x_0 + \\frac{p}{2} = 8 + 5 = 13$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$.",
+      "statements": [
+        {
+          "text": "a) Độ dài trục lớn $2a = 26$, trục nhỏ $2b = 24$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hai tiêu điểm $F_1(-5; 0), F_2(5; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu $M \\in (E)$ có $MF_1 = 11$ thì $MF_2 = 15$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $(0; 13)$ thuộc Elip $(E)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Đỉnh trên $Oy$ là $(0; \\pm 12)$, không phải $(0; 13)$!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho Hypebol $(H): \\frac{x^2}{144} - \\frac{y^2}{25} = 1$.",
+      "statements": [
+        {
+          "text": "a) $a = 12, b = 5, c = 13$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tiêu cự bằng $26$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hai đỉnh là $A_1(-12; 0)$ và $A_2(12; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hypebol $(H)$ cắt trục tung $Oy$ tại $(0; 5)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Hypebol không cắt trục tung $Oy$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho Parabol $(P): y^2 = 20x$.",
+      "statements": [
+        {
+          "text": "a) Tham số tiêu $p = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tiêu điểm $F(5; 0)$ và đường chuẩn $x = -5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $M(5; 10)$ thuộc parabol $(P)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $M(5; 10)$ đến $F$ bằng $5$.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $y^2 = 100 = 20\\cdot 5$ (Đ). d) $MF = 5 + 5 = 10$ (S)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "So sánh 3 đường Conic chính tắc:",
+      "statements": [
+        {
+          "text": "a) Với Elip: $a^2 = b^2 + c^2$ nên $a > c$.",
+          "answer": true
+        },
+        {
+          "text": "b) Với Hypebol: $c^2 = a^2 + b^2$ nên $c > a$.",
+          "answer": true
+        },
+        {
+          "text": "c) Với Parabol $y^2 = 2px$: khoảng cách từ tiêu điểm đến đường chuẩn bằng $p$.",
+          "answer": true
+        },
+        {
+          "text": "d) Với Hypebol, luôn bắt buộc $a > b$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Hypebol có thể có $a < b$ hoặc $a = b$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một mái vòm nửa Elip có chiều rộng chân $40$ m ($a = 20$) và chiều cao chính giữa $12$ m ($b = 12$). Tính chiều cao mái vòm tại điểm cách tâm $12$ m (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "9.6"
+      ],
+      "explanation": "$y = 12\\sqrt{1 - (3/5)^2} = 12\\cdot 0{,}8 = 9.6$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Elip có $a = 9, c = 6$. Tính độ dài trục nhỏ $2b$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "13.42"
+      ],
+      "explanation": "$2b = 2\\sqrt{9^2 - 6^2} \\approx 13.42$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hypebol có $a = 6, b = 7$. Tính tiêu cự $2c$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "18.4"
+      ],
+      "explanation": "$2c = 2\\sqrt{6^2 + 7^2} \\approx 18.4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho Parabol $(P): y^2 = 20x$ và điểm $M(x_0; y_0) \\in (P)$ thỏa $MF = 13$. Tìm $x_0$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$x_0 + 5 = 13 \\Rightarrow x_0 = 8$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Chóa đèn pha parabol $y^2 = 2px$ rộng miệng $24$ cm ($y = 12$) và sâu $6$ cm ($x = 6$). Bóng đèn đặt tại tiêu điểm $F$ cách đỉnh chóa bao nhiêu cm?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$(2k)^2 = 2p\\cdot k \\Rightarrow p = 2k \\Rightarrow OF = \\frac{p}{2} = k = 6$ cm!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho Elip $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$. Tính diện tích hình chữ nhật cơ sở kích thước $2a \\times 2b$.",
+      "answer": [
+        "624"
+      ],
+      "explanation": "$2a \\cdot 2b = 4\\cdot 13\\cdot 12 = 624$."
+    }
+  ]
+}

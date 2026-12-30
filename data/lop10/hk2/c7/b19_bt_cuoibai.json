@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 19: Phương trình của đường thẳng",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Vectơ pháp tuyến của đường thẳng $4x + 3y - 7 = 0$ là:",
+      "options": [
+        "A. $(4; 3)$",
+        "B. $(3; -4)$",
+        "C. $(-4; 3)$",
+        "D. $(4; -7)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy hệ số $x, y$: $(4; 3)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Vectơ chỉ phương của đường thẳng $x - 5y + 2 = 0$ là:",
+      "options": [
+        "A. $(5; 1)$",
+        "B. $(1; -5)$",
+        "C. $(5; -1)$",
+        "D. $(1; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $(1; -5) \\Rightarrow$ VTCP $(5; 1)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Phương trình tổng quát của đường thẳng đi qua $M(2; -1)$ và có VTCP $\\vec{u} = (3; 2)$ là:",
+      "options": [
+        "A. $2x - 3y - 7 = 0$",
+        "B. $3x + 2y - 4 = 0$",
+        "C. $2x - 3y + 7 = 0$",
+        "D. $2x + 3y - 1 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $\\vec{n} = (2; -3) \\Rightarrow 2(x-2) - 3(y+1) = 0 \\Leftrightarrow 2x - 3y - 7 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Phương trình đường thẳng đi qua $A(4; 0)$ và $B(0; 3)$ là:",
+      "options": [
+        "A. $3x + 4y - 12 = 0$",
+        "B. $4x + 3y - 12 = 0$",
+        "C. $3x + 4y + 12 = 0$",
+        "D. $3x - 4y - 12 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{x}{4} + \\frac{y}{3} = 1 \\Leftrightarrow 3x + 4y - 12 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Đường thẳng đi qua $M(1; 3)$ và song song với $d: 2x - y + 5 = 0$ có phương trình là:",
+      "options": [
+        "A. $2x - y + 1 = 0$",
+        "B. $2x - y - 1 = 0$",
+        "C. $x + 2y - 7 = 0$",
+        "D. $2x + y - 5 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$2(x - 1) - (y - 3) = 0 \\Leftrightarrow 2x - y + 1 = 0$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $\\Delta: \\begin{cases} x = 2 + 3t \\\\ y = -1 + t \\end{cases}$.",
+      "statements": [
+        {
+          "text": "a) $\\Delta$ đi qua điểm $A(2; -1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Một VTCP của $\\Delta$ là $\\vec{u} = (3; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Một VTPT của $\\Delta$ là $\\vec{n} = (1; -3)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương trình tổng quát của $\\Delta$ là $x - 3y + 5 = 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(x - 2) - 3(y + 1) = 0 \\Leftrightarrow x - 3y - 5 = 0$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho $A(2; 0)$, $B(6; 4)$.",
+      "statements": [
+        {
+          "text": "a) Trung điểm $I$ của $AB$ là $(4; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB} = (4; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường trung trực của $AB$ nhận $\\vec{n} = (1; 1)$ làm VTPT.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường trung trực của $AB$ có phương trình $x + y - 6 = 0$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Thay $I(4; 2)$ vào $x + y - 6 = 0$ thỏa mãn ($4 + 2 - 6 = 0$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Đường thẳng $d$ đi qua $A(1; 2)$ và vuông góc với $3x - 4y + 1 = 0$ có dạng $4x + 3y + c = 0$. Tìm $c$.",
+      "answer": [
+        "-10"
+      ],
+      "explanation": "$4(1) + 3(2) + c = 0 \\Rightarrow c = -10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $d: \\begin{cases} x = 1 + 2t \\\\ y = 4 - 3t \\end{cases}$. Tìm tung độ điểm $M$ thuộc $d$ biết hoành độ $x_M = 7$.",
+      "answer": [
+        "-5"
+      ],
+      "explanation": "$1 + 2t = 7 \\Rightarrow t = 3 \\Rightarrow y_M = 4 - 9 = -5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Đường thẳng qua $A(2; 1)$ và $B(5; 7)$ có hệ số góc bằng bao nhiêu?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$\\overrightarrow{AB} = (3; 6) \\Rightarrow k = \\frac{6}{3} = 2$."
+    }
+  ]
+}

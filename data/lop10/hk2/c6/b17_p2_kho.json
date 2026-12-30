@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Ứng dụng BPT bậc hai thực tế",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một viên đạn bắn thẳng đứng có độ cao $h(t) = -5t^2 + 30t$ (m, $t \\ge 0$ giây). Hỏi viên đạn ở độ cao <strong>không thấp hơn $40$ m</strong> trong khoảng thời gian dài bao nhiêu giây?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$-5t^2 + 30t \\ge 40 \\Leftrightarrow t^2 - 6t + 8 \\le 0 \\Leftrightarrow 2 \\le t \\le 4$. Khoảng thời gian: $4 - 2 = 2$ giây."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $x$ thuộc tập xác định của hàm số $y = \\sqrt{-x^2 + 5x + 6}$?",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$-x^2 + 5x + 6 \\ge 0 \\Leftrightarrow -1 \\le x \\le 6 \\Rightarrow 6 - (-1) + 1 = 8$ số nguyên."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm tổng tất cả các nghiệm nguyên của bất phương trình $x^2 - 5x < 0$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$0 < x < 5 \\Rightarrow x \\in \\{1; 2; 3; 4\\}$. Tổng $= 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một khung vườn hình chữ nhật có chu vi $40$ m. Để diện tích vườn ít nhất bằng $75\\text{ m}^2$ thì chiều rộng nhỏ nhất có thể là bao nhiêu mét?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Nửa chu vi $20 \\Rightarrow x(20 - x) \\ge 75 \\Leftrightarrow x^2 - 20x + 75 \\le 0 \\Leftrightarrow 5 \\le x \\le 15$. Chiều rộng nhỏ nhất là $5$ m."
+    }
+  ]
+}

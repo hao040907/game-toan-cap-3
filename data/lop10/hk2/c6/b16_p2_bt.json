@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Biến thiên Parabol & Ứng dụng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hàm số $y = x^2 - 4x + 5$ đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $(2; +\\infty)$",
+        "B. $(-\\infty; 2)$",
+        "C. $(-2; +\\infty)$",
+        "D. $(1; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 1 > 0$, $x_I = 2 \\Rightarrow$ đồng biến trên $(2; +\\infty)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -x^2 + 6x - 2$ đạt giá trị lớn nhất bằng:",
+      "options": [
+        "A. $7$",
+        "B. $3$",
+        "C. $11$",
+        "D. $-2$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0$, $x_I = 3 \\Rightarrow y_{\\max} = -9 + 18 - 2 = 7$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Một quả bóng được đá lên theo quỹ đạo $h(t) = -5t^2 + 15t + 1$ ($t$ tính bằng giây, $h$ tính bằng mét).",
+      "statements": [
+        {
+          "text": "a) Độ cao ban đầu (tại $t = 0$) là $1$ m.",
+          "answer": true
+        },
+        {
+          "text": "b) Quả bóng đạt độ cao lớn nhất sau $1{,}5$ giây.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ cao lớn nhất của quả bóng là $12{,}25$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Sau $2$ giây, quả bóng ở độ cao $10$ m.",
+          "answer": false
+        }
+      ],
+      "explanation": "c) $h(1{,}5) = -5(2{,}25) + 22{,}5 + 1 = 12{,}25$ m (Đ). d) $h(2) = -20 + 30 + 1 = 11$ m (S)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nhỏ nhất của hàm số $y = x^2 - 2x + 4$ trên đoạn $[0; 3]$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Đỉnh $x_I = 1 \\in [0; 3]$ và $a > 0 \\Rightarrow y_{\\min} = y(1) = 3$."
+    }
+  ]
+}

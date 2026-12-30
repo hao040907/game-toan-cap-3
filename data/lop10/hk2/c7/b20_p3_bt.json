@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Khoảng cách từ điểm đến đường thẳng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ điểm $M(1; -1)$ đến đường thẳng $\\Delta: 3x - 4y + 3 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $1$",
+        "C. $\\frac{10}{7}$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|3 + 4 + 3|}{\\sqrt{9 + 16}} = \\frac{10}{5} = 2$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Khoảng cách từ gốc tọa độ $O(0; 0)$ đến đường thẳng $5x + 12y - 26 = 0$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $26$",
+        "C. $1$",
+        "D. $13$"
+      ],
+      "answer": 0,
+      "explanation": "$d = \\frac{|-26|}{\\sqrt{25+144}} = \\frac{26}{13} = 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng song song $d_1: 3x + 4y - 2 = 0$ và $d_2: 3x + 4y + 8 = 0$.",
+      "statements": [
+        {
+          "text": "a) Khoảng cách giữa $d_1$ và $d_2$ bằng $2$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $O(0; 0)$ cách $d_1$ một khoảng bằng $0{,}4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $O(0; 0)$ cách $d_2$ một khoảng bằng $1{,}6$.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường thẳng $d_3: 6x + 8y + 1 = 0$ cách $d_1$ một khoảng bằng $0{,}6$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chia $d_3$ cho 2 được $3x+4y+0{,}5 = 0 \\Rightarrow d(d_1, d_3) = \\frac{|-2 - 0{,}5|}{5} = 0{,}5 \\ne 0{,}6$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính khoảng cách từ điểm $A(2; 3)$ đến đường thẳng $\\Delta: 6x + 8y - 1 = 0$ (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "3.5"
+      ],
+      "explanation": "$d = \\frac{|12 + 24 - 1|}{10} = \\frac{35}{10} = 3{,}5$."
+    }
+  ]
+}

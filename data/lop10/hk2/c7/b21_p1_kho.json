@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Đường tròn tiếp xúc đường thẳng & qua 3 điểm",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường tròn tâm $I(2; 1)$ tiếp xúc với đường thẳng $\\Delta: 3x + 4y - 20 = 0$ có bán kính $R$ bằng bao nhiêu?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Tiếp xúc nên $R = d(I, \\Delta) = \\frac{|6 + 4 - 20|}{5} = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường tròn đi qua $3$ điểm $O(0; 0)$, $A(6; 0)$, $B(0; 8)$ có bán kính $R$ bằng bao nhiêu?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$\\triangle OAB$ vuông tại $O$ có cạnh huyền $AB = 10$ là đường kính $\\Rightarrow R = 5$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường tròn tâm $I(3; -4)$ tiếp xúc với trục hoành $Ox$ có bán kính bằng bao nhiêu?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Tiếp xúc $Ox$ nên $R = |y_I| = |-4| = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $m$ để $x^2 + y^2 - 2mx + 4y + 2m^2 - 5 = 0$ là phương trình đường tròn?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$a^2+b^2-c > 0 \\Leftrightarrow m^2 + 4 - (2m^2 - 5) > 0 \\Leftrightarrow m^2 < 9 \\Leftrightarrow -3 < m < 3 \\Rightarrow m \\in \\{-2;-1;0;1;2\\}$, có $5$ giá trị."
+    }
+  ]
+}

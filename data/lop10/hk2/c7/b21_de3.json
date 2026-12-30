@@ -1,0 +1,317 @@
+{
+  "id": "l10_c7_b21_de3",
+  "title": "Bài 21 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $(x -1)^2 + (y -2)^2 = 100$ có tâm $I$ và bán kính $R$ là:",
+      "options": [
+        "A. $I(1; 2), R = 10$",
+        "B. $I(-1; -2), R = 10$",
+        "C. $I(1; 2), R = 100$",
+        "D. $I(2; 1), R = 10$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi dấu trong ngoặc được $I(1; 2)$, $R = \\sqrt{100} = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 -2x -4y -95 = 0$ có bán kính bằng:",
+      "options": [
+        "A. $10$",
+        "B. $100$",
+        "C. $95$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$I(1; 2) \\Rightarrow R = \\sqrt{1 + 4 - (-95)} = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình tiếp tuyến của đường tròn $(x -1)^2 + (y -2)^2 = 100$ tại điểm $M_0(7; 10)$ là:",
+      "options": [
+        "A. $3x +4y -61 = 0$",
+        "B. $3x +4y +61 = 0$",
+        "C. $-4x +3y -61 = 0$",
+        "D. $3x -4y -61 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $\\overrightarrow{IM_0} \\parallel (3; 4)$, thay $M_0$ được $c = -61$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(1; 2)$ tiếp xúc với trục $Ox$ có bán kính bằng:",
+      "options": [
+        "A. $2$",
+        "B. $1$",
+        "C. $3$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, Ox) = |y_I| = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(1; 2)$ tiếp xúc với trục $Oy$ có bán kính bằng:",
+      "options": [
+        "A. $1$",
+        "B. $2$",
+        "C. $5$",
+        "D. $2$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, Oy) = |x_I| = 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của $m$ để $x^2 + y^2 -2x -4y + m = 0$ là phương trình đường tròn:",
+      "options": [
+        "A. $m < 5$",
+        "B. $m \\le 5$",
+        "C. $m > 5$",
+        "D. $m < 3$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 + b^2 - m > 0 \\Leftrightarrow m < 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình tiếp tuyến của $x^2 + y^2 = 25$ tại điểm $A(3; 4)$ là:",
+      "options": [
+        "A. $3x +4y - 25 = 0$",
+        "B. $3x +4y + 25 = 0$",
+        "C. $-4x +3y = 0$",
+        "D. $3x -4y - 25 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Công thức tách đôi: $x_0 x + y_0 y = R^2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình nào sau đây <strong>KHÔNG</strong> phải phương trình đường tròn?",
+      "options": [
+        "A. $x^2 + y^2 - 2x + 2y + 5 = 0$",
+        "B. $x^2 + y^2 - 2x + 2y - 5 = 0$",
+        "C. $x^2 + y^2 = 9$",
+        "D. $(x + 1)^2 + (y - 3)^2 = 4$"
+      ],
+      "answer": 0,
+      "explanation": "A có $1 + 1 - 5 = -3 < 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta$ tiếp xúc với đường tròn tâm $I$, bán kính $R$ khi và chỉ khi:",
+      "options": [
+        "A. $d(I, \\Delta) = R$",
+        "B. $d(I, \\Delta) < R$",
+        "C. $d(I, \\Delta) > R$",
+        "D. $d(I, \\Delta) = 2R$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện tiếp xúc: khoảng cách từ tâm đến đường thẳng bằng bán kính."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn đi qua $3$ điểm $O(0; 0)$, $A(10; 0)$, $B(0; 10)$ có bán kính bằng:",
+      "options": [
+        "A. $5\\sqrt{2}$",
+        "B. $10$",
+        "C. $5$",
+        "D. $10\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Cạnh huyền $AB = 10\\sqrt{2} \\Rightarrow R = 5\\sqrt{2}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn đường kính $AB$ với $A(-2; -2)$ và $B(4; 6)$ có bán kính bằng:",
+      "options": [
+        "A. $5$",
+        "B. $10$",
+        "C. $25$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "Trung điểm là $I(a; b)$, $R = \\sqrt{3^2+4^2} = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(1; 2)$ tiếp xúc với đường thẳng $3x + 4y +39 = 0$ có bán kính bằng:",
+      "options": [
+        "A. $10$",
+        "B. $20$",
+        "C. $5$",
+        "D. $39$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, \\Delta) = \\frac{50}{5} = 10$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): x^2 + y^2 -2x -4y -95 = 0$ và điểm $M_0(7; 10)$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I(1; 2)$ và bán kính $R = 10$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $M_0(7; 10)$ thuộc đường tròn $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương trình tiếp tuyến của $(C)$ tại $M_0$ là $3x +4y -61 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ tâm $I$ đến tiếp tuyến này bằng $2R$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khoảng cách từ tâm đến tiếp tuyến luôn bằng $R = 10$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): (x -1)^2 + (y -2)^2 = 100$ và đường thẳng $d: 3x + 4y + c = 0$.",
+      "statements": [
+        {
+          "text": "a) $d$ tiếp xúc với $(C)$ khi $|11 + c| = 50$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có đúng $2$ giá trị của $c$ để $d$ tiếp xúc với $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị lớn hơn của $c$ là $39$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng hai giá trị của $c$ bằng $-18$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng đúng bằng $-22$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho phương trình $x^2 + y^2 - 2mx + 2y + 2m^2 - 24 = 0$.",
+      "statements": [
+        {
+          "text": "a) Nếu đây là đường tròn thì tâm có tọa độ $(m; -1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điều kiện để là phương trình đường tròn là $m^2 < 25$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tập các giá trị $m$ thỏa mãn là $(-5; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $11$ số nguyên $m$ thỏa mãn.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Trong $(-5; 5)$ có $9$ số nguyên."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ điểm $P(1; 15)$ nằm ngoài $(C): (x -1)^2 + (y -2)^2 = 100$, kẻ hai tiếp tuyến $PT_1, PT_2$.",
+      "statements": [
+        {
+          "text": "a) $IP^2 = 169$.",
+          "answer": true
+        },
+        {
+          "text": "b) $PT_1 = PT_2 = \\sqrt{IP^2 - R^2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $PT_1^2 = 69$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tam giác $IT_1 P$ vuông tại đỉnh $I$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tam giác $IT_1 P$ vuông tại tiếp điểm $T_1$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ lớn nhất để $x^2 + y^2 -2x -4y + m = 0$ là phương trình đường tròn.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$m < 5 \\Rightarrow m_{\\max} = 4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m$ để $x^2 + y^2 - 2mx + 2y + 2m^2 - 24 = 0$ là phương trình đường tròn?",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$-5 < m < 5 \\Rightarrow 9$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường tròn $(C): (x -1)^2 + (y -2)^2 = 100$ có hai tiếp tuyến song song với $3x + 4y = 0$ dạng $3x + 4y + c = 0$. Tìm giá trị $c$ lớn hơn.",
+      "answer": [
+        "39"
+      ],
+      "explanation": "$c = 39$ hoặc $c = -61$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ điểm $Q(12; 4)$ kẻ tiếp tuyến $QT$ tới $(C): (x -1)^2 + (y -2)^2 = 100$. Tính độ dài $QT$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.00",
+        "5"
+      ],
+      "explanation": "$QT = \\sqrt{25} \\approx 5.00$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tiếp tuyến của $(C): (x -1)^2 + (y -2)^2 = 100$ tại $M_0(7; 10)$ có dạng $3x +4y + c = 0$. Tìm $c$.",
+      "answer": [
+        "-61"
+      ],
+      "explanation": "$c = -61$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ $P(1; 15)$ kẻ tiếp tuyến $PT$ tới $(C): (x -1)^2 + (y -2)^2 = 100$. Tính độ dài $PT$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "8.3"
+      ],
+      "explanation": "$PT = \\sqrt{69} \\approx 8.3$."
+    }
+  ]
+}

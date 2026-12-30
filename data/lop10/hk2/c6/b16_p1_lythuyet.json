@@ -1,0 +1,18 @@
+{
+  "title": "Phần 1: Khái niệm hàm số bậc hai",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa hàm số bậc hai",
+      "content": "Hàm số bậc hai là hàm số được cho bằng công thức dạng:$$y = ax^2 + bx + c \\quad (a \\ne 0)$$với $a, b, c$ là các hằng số thực. Tập xác định của mọi hàm số bậc hai là $D = \\mathbb{R}$.",
+      "example": "$y = 2x^2 - 4x + 1$ ($a=2, b=-4, c=1$); $y = -x^2 + 3$ ($a=-1, b=0, c=3$). Còn $y = 3x - 1$ ($a=0$) KHÔNG phải hàm bậc hai."
+    },
+    {
+      "heading": "2. Dạng đỉnh (phương pháp tách bình phương)",
+      "content": "Mọi hàm bậc hai đều viết được dưới dạng $y = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a}$, từ đó xác định ngay:<br/>• Hoành độ đỉnh: $x_I = -\\frac{b}{2a}$.<br/>• Tung độ đỉnh: $y_I = f(x_I) = -\\frac{\\Delta}{4a}$ (với $\\Delta = b^2 - 4ac$).",
+      "example": "Với $y = x^2 - 4x + 7$: $x_I = 2$, $y_I = 2^2 - 4(2) + 7 = 3 \\Rightarrow$ đỉnh $I(2; 3)$."
+    }
+  ]
+}

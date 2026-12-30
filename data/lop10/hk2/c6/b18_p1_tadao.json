@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio thử nghiệm ngoại lai trong 2 giây!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Không cần giải điều kiện trong căn dài dòng — Bấm CALC kiểm chứng ngay!",
+      "content": "Sau khi bình phương ra $x_1, x_2$, chỉ cần nhập biểu thức <strong>đơn giản hơn</strong> (bên trong 1 trong 2 dấu căn) vào máy và bấm <code>CALC</code>:<br/>• Ra số $\\ge 0 \\Rightarrow$ <strong>NHẬN NGAY!</strong><br/>• Ra số $< 0 \\Rightarrow$ <strong>LOẠI NGAY!</strong>"
+    }
+  ]
+}

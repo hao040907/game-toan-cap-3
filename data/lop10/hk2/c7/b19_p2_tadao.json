@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo khử tham số $t$ & Hệ số góc $k = u_2 / u_1$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Chuyển tham số sang tổng quát trong 3 giây",
+      "content": "Từ $\\begin{cases} x = x_0 + u_1 t \\\\ y = y_0 + u_2 t \\end{cases}$, chỉ cần đổi VTCP $\\vec{u} = (u_1; u_2)$ thành VTPT $\\vec{n} = (u_2; -u_1)$ rồi viết ngay $u_2(x - x_0) - u_1(y - y_0) = 0$!"
+    }
+  ]
+}

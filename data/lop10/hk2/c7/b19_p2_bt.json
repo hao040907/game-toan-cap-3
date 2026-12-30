@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Phương trình tham số & Chuyển đổi",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\begin{cases} x = 2 - 3t \\\\ y = 1 + 4t \\end{cases}$ có một vectơ chỉ phương là:",
+      "options": [
+        "A. $\\vec{u} = (-3; 4)$",
+        "B. $\\vec{u} = (2; 1)$",
+        "C. $\\vec{u} = (4; 3)$",
+        "D. $\\vec{u} = (3; 4)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy hệ số đi với tham số $t$: $\\vec{u} = (-3; 4)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường thẳng $d: 3x - 2y + 5 = 0$ có một <strong>vectơ chỉ phương</strong> là:",
+      "options": [
+        "A. $(2; 3)$",
+        "B. $(3; -2)$",
+        "C. $(3; 2)$",
+        "D. $(-2; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $\\vec{n} = (3; -2) \\Rightarrow$ VTCP $\\vec{u} = (2; 3)$ (đảo chỗ, đổi dấu 1 số)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $d: \\begin{cases} x = 1 + 2t \\\\ y = 3 - t \\end{cases}$ ($t \\in \\mathbb{R}$).",
+      "statements": [
+        {
+          "text": "a) Điểm $M(1; 3)$ thuộc đường thẳng $d$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $N(5; 1)$ thuộc đường thẳng $d$.",
+          "answer": true
+        },
+        {
+          "text": "c) Một VTPT của $d$ là $\\vec{n} = (1; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương trình tổng quát của $d$ là $x + 2y + 7 = 0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "b) $t = 2$ cho $(5; 1)$ (Đ). d) $1(x - 1) + 2(y - 3) = 0 \\Leftrightarrow x + 2y - 7 = 0$ (sai dấu $-7$)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho đường thẳng $d$ đi qua hai điểm $A(1; 2)$ và $B(3; 8)$. Biết một VTPT của $d$ có dạng $\\vec{n} = (3; b)$. Tìm giá trị của $b$.",
+      "answer": [
+        "-1"
+      ],
+      "explanation": "VTCP $\\overrightarrow{AB} = (2; 6) = 2(1; 3) \\Rightarrow$ chọn $\\vec{u} = (1; 3) \\Rightarrow \\vec{n} = (3; -1) \\Rightarrow b = -1$."
+    }
+  ]
+}

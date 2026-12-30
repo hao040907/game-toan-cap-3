@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 3: Dùng Casio TABLE soi tăng/giảm trong 5 giây",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm MENU 8 (TABLE) nhìn cột f(x) tăng hay giảm ngay lập tức!",
+      "content": "Muốn biết hàm $f(x)$ đồng biến hay nghịch biến trên khoảng $(a; b)$, bấm bảng giá trị với $Start = a, End = b$:<br/>• Cột $f(x)$ <strong>tăng đều từ trên xuống</strong> $\\Rightarrow$ Đồng biến!<br/>• Cột $f(x)$ <strong>giảm đều từ trên xuống</strong> $\\Rightarrow$ Nghịch biến!",
+      "casio": "fx-580VN X: MENU 8 → Nhập f(x) → Start: a, End: b, Step: (b-a)/10 → Quét cột f(x) chốt đáp án!"
+    }
+  ]
+}

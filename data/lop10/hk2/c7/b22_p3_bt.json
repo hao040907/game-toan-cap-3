@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Đường Parabol chính tắc",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Parabol $(P): y^2 = 12x$ có tọa độ tiêu điểm $F$ là:",
+      "options": [
+        "A. $(3; 0)$",
+        "B. $(6; 0)$",
+        "C. $(-3; 0)$",
+        "D. $(0; 3)$"
+      ],
+      "answer": 0,
+      "explanation": "$2p = 12 \\Rightarrow \\frac{p}{2} = 3 \\Rightarrow F(3; 0)$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường chuẩn của parabol $(P): y^2 = 8x$ có phương trình là:",
+      "options": [
+        "A. $x = -2$",
+        "B. $x = 2$",
+        "C. $x = -4$",
+        "D. $y = -2$"
+      ],
+      "answer": 0,
+      "explanation": "$2p = 8 \\Rightarrow \\frac{p}{2} = 2 \\Rightarrow$ đường chuẩn $x = -2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho parabol $(P): y^2 = 16x$.",
+      "statements": [
+        {
+          "text": "a) Tham số tiêu của $(P)$ là $p = 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tiêu điểm là $F(4; 0)$ và đường chuẩn là $x = -4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Điểm $M(1; 4)$ thuộc parabol $(P)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ $M(1; 4)$ đến tiêu điểm $F$ bằng $4$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $MF = x_M + \\frac{p}{2} = 1 + 4 = 5 \\ne 4$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Parabol chính tắc $(P): y^2 = 2px$ có tiêu điểm $F(5; 0)$. Tìm tham số tiêu $p$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$\\frac{p}{2} = 5 \\Rightarrow p = 10$."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "l10_c6_b18_de3",
+  "title": "Bài 18 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nghiệm của phương trình $\\sqrt{x^2 -6x +7} = \\sqrt{x - 3}$ là:",
+      "options": [
+        "A. $1$",
+        "B. $2$",
+        "C. $0$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Bình phương ra $x = 5$ (nhận) và $x = 2$ (loại vì $x - 3 = -1 < 0$). Chỉ có $1$ nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của phương trình $\\sqrt{x^2 -6x +7} = \\sqrt{x - 3}$ là:",
+      "options": [
+        "A. $\\{5\\}$",
+        "B. $\\{2; 5\\}$",
+        "C. $\\{2\\}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "Loại nghiệm ngoại lai $x = 2$, chỉ nhận $x = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tổng các nghiệm của phương trình $\\sqrt{2x^2 -7x +11} = \\sqrt{x^2 + 1}$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $5$",
+        "C. $10$",
+        "D. $-7$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $2, 5$ đều nhận $\\Rightarrow$ tổng $= 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của phương trình $\\sqrt{2x^2 -13x +19} = x - 3$ là:",
+      "options": [
+        "A. $\\{5\\}$",
+        "B. $\\{2; 5\\}$",
+        "C. $\\{2\\}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện $x \\ge 3$ nên loại $x = 2$, chỉ nhận $x = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nghiệm của phương trình $\\sqrt{2x^2 -5x +11} = x + 1$ là:",
+      "options": [
+        "A. $2$",
+        "B. $1$",
+        "C. $0$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $x = 2$ và $x = 5$ đều thỏa $x + 1 > 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nghiệm của phương trình $\\sqrt{x^2 + 13} = x + 1$ là:",
+      "options": [
+        "A. $x = 6$",
+        "B. $x = -6$",
+        "C. $x = 7$",
+        "D. Vô nghiệm"
+      ],
+      "answer": 0,
+      "explanation": "$2x = 12 \\Leftrightarrow x = 6$ (nhận)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình $\\sqrt{x^2 + 8x + 14} = x - 1$ có bao nhiêu nghiệm?",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. Vô số"
+      ],
+      "answer": 0,
+      "explanation": "Bình phương cho nghiệm âm làm vế phải $x - 1 < 0$ (bị loại). Vô nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Khi giải phương trình $\\sqrt{A(x)} = B(x)$ bằng phép biến đổi tương đương, hệ thức nào <strong>ĐÚNG</strong>?",
+      "options": [
+        "A. $B(x) \\ge 0$ và $A(x) = [B(x)]^2$",
+        "B. $A(x) \\ge 0$ và $A(x) = [B(x)]^2$",
+        "C. $A(x) = [B(x)]^2$",
+        "D. $B(x) > 0$ và $A(x) = B(x)$"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ cần $B(x) \\ge 0$ và $A(x) = B^2(x)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tích các nghiệm của phương trình $\\sqrt{2x^2 -5x +11} = x + 1$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $7$",
+        "C. $5$",
+        "D. $-10$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $2, 5$ đều nhận $\\Rightarrow$ tích $= 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình $\\sqrt{x^2 - 3} = \\sqrt{-3 - 1}$ có tập nghiệm là:",
+      "options": [
+        "A. $\\varnothing$",
+        "B. $\\{3\\}$",
+        "C. $\\{-1; 1\\}$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "Biểu thức trong căn vế phải là $-4 < 0$ nên vô nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Nghiệm dương của phương trình $\\sqrt{3x^2 - 15x + 1} = \\sqrt{2x^2 - 10x + 1}$ là:",
+      "options": [
+        "A. $x = 5$",
+        "B. $x = 0$",
+        "C. $x = -5$",
+        "D. $x = 6$"
+      ],
+      "answer": 0,
+      "explanation": "$x^2 - 5x = 0 \\Leftrightarrow x = 0$ hoặc $x = 5$ (nhận)."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Cho phương trình $\\sqrt{x^2 - 2x + 1} = 5$. Tổng tất cả các nghiệm bằng:",
+      "options": [
+        "A. $2$",
+        "B. $6$",
+        "C. $0$",
+        "D. $10$"
+      ],
+      "answer": 0,
+      "explanation": "$|x - 1| = 5 \\Leftrightarrow x = 6$ hoặc $x = -4$. Tổng $= 2$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét phương trình $\\sqrt{2x^2 -13x +19} = x - 3$:",
+      "statements": [
+        {
+          "text": "a) Điều kiện để vế phải không âm là $x \\ge 3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bình phương hai vế ta được $x^2 - 7x + 10 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $x = 2$ là nghiệm của phương trình đã cho.",
+          "answer": false
+        },
+        {
+          "text": "d) Phương trình có duy nhất một nghiệm là $x = 5$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $x = 2 < 3$ làm vế phải âm nên bị loại!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét phương trình $\\sqrt{x^2 -6x +7} = \\sqrt{x - 3}$:",
+      "statements": [
+        {
+          "text": "a) Điều kiện xác định của vế phải là $x \\ge 3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình hệ quả có hai nghiệm $x = 2$ và $x = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) Thay $x = 2$ vào vế phải ra số âm nên bị loại.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập nghiệm của phương trình là $\\{2; 5\\}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chỉ nhận $x = 5$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét phương trình $\\sqrt{2x^2 -5x +11} = x + 1$:",
+      "statements": [
+        {
+          "text": "a) Điều kiện vế phải không âm là $x \\ge -1$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình hệ quả là $x^2 - 7x + 10 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Cả hai nghiệm $x = 2$ và $x = 5$ đều thỏa điều kiện $x \\ge -1$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng các nghiệm bằng $7$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Cả hai nghiệm dương đều thỏa điều kiện nên đều nhận."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Xét tính đúng/sai khi giải phương trình chứa căn:",
+      "statements": [
+        {
+          "text": "a) Bình phương hai vế phương trình $\\sqrt{A} = \\sqrt{B}$ có thể sinh ra nghiệm ngoại lai.",
+          "answer": true
+        },
+        {
+          "text": "b) Mọi nghiệm của $A = B^2$ đều là nghiệm của $\\sqrt{A} = B$.",
+          "answer": false
+        },
+        {
+          "text": "c) Luôn cần thử lại nghiệm vào phương trình gốc hoặc đặt điều kiện.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương trình $\\sqrt{x^2 + 1} = -2$ vô nghiệm.",
+          "answer": true
+        }
+      ],
+      "explanation": "b) Nghiệm làm $B < 0$ sẽ bị loại!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm duy nhất của phương trình $\\sqrt{2x^2 -13x +19} = x - 3$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Loại $x = 2$, nhận duy nhất $x = 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tổng tất cả các nghiệm của phương trình $\\sqrt{2x^2 -5x +11} = x + 1$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Hai nghiệm $2, 5$ đều nhận $\\Rightarrow$ tổng $= 7$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 4x + 2} = x + 5$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "8.66"
+      ],
+      "explanation": "$x = 3 + 4\\sqrt{2} \\approx 8.66$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm lớn hơn của phương trình $\\sqrt{2x^2 + 2x + 3} = \\sqrt{x^2 + 10x + 1}$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "7.7"
+      ],
+      "explanation": "$x = 4 + \\sqrt{14} \\approx 7.7$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tính tích các nghiệm của phương trình $\\sqrt{2x^2 -7x +11} = \\sqrt{x^2 + 1}$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Hai nghiệm $2, 5$ đều nhận $\\Rightarrow$ tích $= 10$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm của phương trình $\\sqrt{4x^2 + 4x + 17} = 2x + 3$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$8x = 8 \\Leftrightarrow x = 1$ (vế phải $\\ge 3 > 0$, nhận!)."
+    }
+  ]
+}

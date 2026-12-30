@@ -1,0 +1,13 @@
+{
+  "title": "Phần 1: Phương trình dạng √(ax²+bx+c) = √(dx²+ex+f)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Phương pháp giải (Bình phương & Thử lại)",
+      "content": "Để giải phương trình $\\sqrt{ax^2 + bx + c} = \\sqrt{dx^2 + ex + f}$:<br/>• <strong>Bước 1:</strong> Bình phương hai vế (dùng dấu suy ra $\\Rightarrow$) để khử căn: $ax^2 + bx + c = dx^2 + ex + f$.<br/>• <strong>Bước 2:</strong> Giải phương trình bậc nhất hoặc bậc hai thu được.<br/>• <strong>Bước 3 (BẮT BUỘC):</strong> Thay từng nghiệm vừa tìm vào <strong>phương trình gốc ban đầu</strong> để kiểm tra điều kiện trong căn $\\ge 0$ rồi mới kết luận nghiệm!",
+      "example": "Giải $\\sqrt{2x^2 - 3x + 1} = \\sqrt{x^2 - x + 1}$:<br/>Bình phương: $2x^2 - 3x + 1 = x^2 - x + 1 \\Leftrightarrow x^2 - 2x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.<br/>Thử lại: $x = 0$ (căn bằng $1$, nhận); $x = 2$ (căn bằng $\\sqrt{3}$, nhận)."
+    }
+  ]
+}

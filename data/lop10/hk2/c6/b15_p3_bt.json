@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 3: Sự đồng biến, nghịch biến",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hàm số nào sau đây <strong>đồng biến</strong> trên $\\mathbb{R}$?",
+      "options": [
+        "A. $y = 3x - 5$",
+        "B. $y = -2x + 7$",
+        "C. $y = 4 - x$",
+        "D. $y = x^2$"
+      ],
+      "answer": 0,
+      "explanation": "Hàm bậc nhất $y = ax + b$ đồng biến trên $\\mathbb{R}$ khi $a > 0$ (ở đây $a = 3 > 0$)."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (m - 2)x + 5$ nghịch biến trên $\\mathbb{R}$ khi và chỉ khi:",
+      "options": [
+        "A. $m < 2$",
+        "B. $m > 2$",
+        "C. $m \\le 2$",
+        "D. $m \\ne 2$"
+      ],
+      "answer": 0,
+      "explanation": "Cần hệ số góc $a = m - 2 < 0 \\Leftrightarrow m < 2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = x^2$ xác định trên $\\mathbb{R}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Hàm số đồng biến trên khoảng $(0; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hàm số nghịch biến trên khoảng $(-\\infty; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số đồng biến trên khoảng $(-1; 2)$.",
+          "answer": false
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $[0; +\\infty)$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Trên $(-1; 2)$ hàm số vừa giảm (trên $(-1;0)$) vừa tăng (trên $(0;2)$) nên không đồng biến."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên dương của $m$ để hàm số $y = (5 - m)x + 1$ đồng biến trên $\\mathbb{R}$?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$5 - m > 0 \\Leftrightarrow m < 5$. Vì $m$ nguyên dương nên $m \\in \\{1; 2; 3; 4\\}$, gồm $4$ giá trị."
+    }
+  ]
+}

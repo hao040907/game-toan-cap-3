@@ -1,0 +1,316 @@
+{
+  "id": "l10_c6_b16_de4",
+  "title": "Bài 16 — Đề số 4 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 60,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh $I$ của parabol $y = 1x^2 -2x -3$ là:",
+      "options": [
+        "A. $(1; -4)$",
+        "B. $(-1; -4)$",
+        "C. $(1; 4)$",
+        "D. $(2; -3)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = 1 \\Rightarrow y_I = -4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Trục đối xứng của parabol $y = -1x^2 +8x -7$ là đường thẳng:",
+      "options": [
+        "A. $x = 4$",
+        "B. $x = -4$",
+        "C. $y = 9$",
+        "D. $x = 8$"
+      ],
+      "answer": 0,
+      "explanation": "$x = -\\frac{8}{2(-1)} = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = 1x^2 -2x -3$ đồng biến trên khoảng nào?",
+      "options": [
+        "A. $(1; +\\infty)$",
+        "B. $(-\\infty; 1)$",
+        "C. $(-4; +\\infty)$",
+        "D. $(-\\infty; -3)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 1 > 0 \\Rightarrow$ đồng biến trên $(1; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -1x^2 +8x -7$ đồng biến trên khoảng nào?",
+      "options": [
+        "A. $(-\\infty; 4)$",
+        "B. $(4; +\\infty)$",
+        "C. $(-\\infty; 9)$",
+        "D. $(-7; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0 \\Rightarrow$ đồng biến trên $(-\\infty; 4)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập giá trị của hàm số $y = 1x^2 -2x -3$ là:",
+      "options": [
+        "A. $[-4; +\\infty)$",
+        "B. $(-\\infty; -4]$",
+        "C. $[1; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$a > 0$ nên đạt GTNN $y_I = -4$. Tập giá trị $[-4; +\\infty)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của hàm số $y = -1x^2 +8x -7$ trên $\\mathbb{R}$ bằng:",
+      "options": [
+        "A. $9$",
+        "B. $4$",
+        "C. $-7$",
+        "D. $11$"
+      ],
+      "answer": 0,
+      "explanation": "$a < 0 \\Rightarrow y_{\\max} = y_I = 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol $y = 1x^2 -2x -3$ cắt trục tung $Oy$ tại điểm nào?",
+      "options": [
+        "A. $(0; -3)$",
+        "B. $(-3; 0)$",
+        "C. $(0; 3)$",
+        "D. $(1; 0)$"
+      ],
+      "answer": 0,
+      "explanation": "Cho $x = 0 \\Rightarrow y = -3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số bậc hai $y = ax^2 + bx + c$ ($a \\ne 0$) có đồ thị quay bề lõm xuống dưới khi:",
+      "options": [
+        "A. $a < 0$",
+        "B. $a > 0$",
+        "C. $c < 0$",
+        "D. $\\Delta < 0$"
+      ],
+      "answer": 0,
+      "explanation": "Bề lõm parabol phụ thuộc dấu của hệ số $a$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Quả bóng bay theo quỹ đạo $h(t) = -5t^2 + 50t + 4$ (m). Độ cao lớn nhất của quả bóng là:",
+      "options": [
+        "A. $129$ m",
+        "B. $125$ m",
+        "C. $5$ m",
+        "D. $134$ m"
+      ],
+      "answer": 0,
+      "explanation": "Đạt cực đại tại $t = 5$ giây, $h_{\\max} = 129$ m."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Parabol $y = ax^2 + bx + 6$ có đỉnh $I(1; 4)$. Hệ số $a$ bằng:",
+      "options": [
+        "A. $2$",
+        "B. $-2$",
+        "C. $1$",
+        "D. $-1$"
+      ],
+      "answer": 0,
+      "explanation": "$c = 6$, $b = -2a$; $a - 2a + 6 = 4 \\Rightarrow a = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của $y = 1x^2 -2x -3$ trên đoạn $[0; 4]$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $-4$",
+        "C. $-3$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "Tính tại $0, 1, 4$ được giá trị lớn nhất là $5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Để hàm số $y = x^2 - 2mx + 4$ đồng biến trên khoảng $(6; +\\infty)$ thì:",
+      "options": [
+        "A. $m \\le 6$",
+        "B. $m \\ge 6$",
+        "C. $m < 6$",
+        "D. $m > 6$"
+      ],
+      "answer": 0,
+      "explanation": "Hàm đồng biến trên $(m; +\\infty) \\Rightarrow m \\le 6$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho parabol $(P): y = 1x^2 -2x -3$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh của $(P)$ là $I(1; -4)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hàm số nghịch biến trên $(-\\infty; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số đạt giá trị nhỏ nhất bằng $-4$.",
+          "answer": true
+        },
+        {
+          "text": "d) Bề lõm của $(P)$ hướng xuống dưới.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $a = 1 > 0$ nên bề lõm hướng lên trên."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hàm số $y = -1x^2 +8x -7$.",
+      "statements": [
+        {
+          "text": "a) Trục đối xứng là $x = 4$.",
+          "answer": true
+        },
+        {
+          "text": "b) Giá trị lớn nhất của hàm số là $9$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số nghịch biến trên $(4; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $[9; +\\infty)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $a < 0$ nên tập giá trị là $(-\\infty; 9]$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một cổng chào hình parabol rộng $16$ m, cao $8$ m (đỉnh ở $(0; 8)$, hai chân ở $(-8; 0)$ và $(8; 0)$).",
+      "statements": [
+        {
+          "text": "a) Phương trình parabol có dạng $y = ax^2 + 8$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hệ số $a = -\\frac{32}{256}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tại vị trí cách tâm cổng $4$ m, chiều cao cổng là $6$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Một xe tải rộng $8$ m, cao $7$ m có thể đi qua chính giữa cổng.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Chiều cao cổng tại biên xe là $6$ m $< 7$ m nên xe bị vướng!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Một quả bóng bay theo $h(t) = -5t^2 + 50t + 4$ ($t \\ge 0$ giây, $h$ mét).",
+      "statements": [
+        {
+          "text": "a) Tại $t = 0$, bóng ở độ cao $4$ m.",
+          "answer": true
+        },
+        {
+          "text": "b) Bóng đạt đỉnh sau đúng $5$ giây.",
+          "answer": true
+        },
+        {
+          "text": "c) Độ cao cực đại là $129$ m.",
+          "answer": true
+        },
+        {
+          "text": "d) Tại $t = 10$ giây, bóng ở độ cao $4$ m.",
+          "answer": true
+        }
+      ],
+      "explanation": "Do tính đối xứng qua trục $t = t_{\\max}$, $h(2t_{\\max}) = h(0)$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một cổng parabol rộng $16$ m, cao $8$ m. Tính chiều cao cổng tại điểm cách tâm cổng $4$ m (<em>nhập chính xác dạng số thập phân</em>).",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$y = 8 - \\frac{32}{256}\\cdot 4^2 = 6$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một khách sạn có $50$ phòng. Giá thuê $300$ nghìn/đêm thì kín phòng; cứ tăng thêm $10$ nghìn có thêm $1$ phòng trống. Giá thuê bao nhiêu <strong>nghìn đồng</strong> để doanh thu cao nhất?",
+      "answer": [
+        "400"
+      ],
+      "explanation": "$R(t) = (300+10t)(50-t)$ đạt đỉnh tại giá $\\frac{300 + 500}{2} = 400$ nghìn đồng."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm tung độ đỉnh $y_I$ của parabol $y = 3x^2 -13x + 4$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "-10.08"
+      ],
+      "explanation": "$y_I = \\frac{-121}{12} \\approx -10.08$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Parabol $y = ax^2 + bx + 7$ có đỉnh $I(2; 3)$. Tính giá trị của $a + b$.",
+      "answer": [
+        "-3"
+      ],
+      "explanation": "$b = -4a$; $4a - 8a + 7 = 3 \\Rightarrow a = 1, b = -4 \\Rightarrow a + b = -3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của hàm số $y = 1x^2 -2x -3$ trên đoạn $[0; 4]$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Kiểm tra hai đầu mút và đỉnh cho $\\max = 5$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm hoành độ đỉnh $x_I$ của parabol $y = 3x^2 -13x + 4$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "2.2"
+      ],
+      "explanation": "$x_I = \\frac{13}{6} \\approx 2.2$."
+    }
+  ]
+}

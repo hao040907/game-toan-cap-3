@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Nghiệm ngoại lai & Phương trình chứa căn nâng cao",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Phương trình $\\sqrt{x^2 - 3x - 4} = \\sqrt{2x - 10}$ có bao nhiêu nghiệm?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "$x^2 - 5x + 6 = 0 \\Leftrightarrow x = 2$ hoặc $x = 3$. Cả hai giá trị đều làm $2x - 10 < 0$ (bị loại hết!). Vậy có $0$ nghiệm!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tích các nghiệm của phương trình $\\sqrt{3x^2 - 4x + 5} = \\sqrt{2x^2 + 2x - 3}$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$x^2 - 6x + 8 = 0 \\Leftrightarrow x = 2$ (căn $= \\sqrt{9}$, nhận) hoặc $x = 4$ (căn $= \\sqrt{37}$, nhận). Tích $2 \\cdot 4 = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm duy nhất của phương trình $\\sqrt{2x^2 - x - 2} = \\sqrt{x^2 + 2x - 4}$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$x^2 - 3x + 2 = 0 \\Leftrightarrow x = 1$ (thay vào $x^2+2x-4 = -1 < 0$, loại!) hoặc $x = 2$ (căn $= 2$, nhận). Nghiệm duy nhất là $x = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm lớn hơn của phương trình $\\sqrt{2x^2 + x + 1} = \\sqrt{x^2 + 5x + 2}$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.24"
+      ],
+      "explanation": "$x^2 - 4x - 1 = 0 \\Leftrightarrow x = 2 \\pm \\sqrt{5}$. Nghiệm lớn $x = 2 + \\sqrt{5} \\approx 4{,}236... \\approx 4{,}24$ (trong căn dương, nhận)."
+    }
+  ]
+}

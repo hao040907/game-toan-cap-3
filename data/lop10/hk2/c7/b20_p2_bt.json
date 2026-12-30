@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Góc giữa hai đường thẳng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $\\Delta_1: x + 2y - 1 = 0$ và $\\Delta_2: 3x + y + 2 = 0$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $30^\\circ$",
+        "C. $60^\\circ$",
+        "D. $90^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{|3 + 2|}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{5}{5\\sqrt{2}} = \\frac{\\sqrt{2}}{2} \\Rightarrow \\varphi = 45^\\circ$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Góc giữa hai đường thẳng $x - 3 = 0$ và $x + y - 1 = 0$ bằng:",
+      "options": [
+        "A. $45^\\circ$",
+        "B. $135^\\circ$",
+        "C. $60^\\circ$",
+        "D. $30^\\circ$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos\\varphi = \\frac{|1|}{1\\cdot\\sqrt{2}} = \\frac{\\sqrt{2}}{2} \\Rightarrow 45^\\circ$ (không thể là $135^\\circ$!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng $d_1: x - \\sqrt{3}y + 1 = 0$ và $d_2: y - 2 = 0$.",
+      "statements": [
+        {
+          "text": "a) VTPT của $d_1$ là $(1; -\\sqrt{3})$, của $d_2$ là $(0; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\cos(d_1, d_2) = \\frac{\\sqrt{3}}{2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Góc giữa $d_1$ và $d_2$ bằng $30^\\circ$.",
+          "answer": true
+        },
+        {
+          "text": "d) Góc giữa $d_1$ và $d_2$ bằng $150^\\circ$.",
+          "answer": false
+        }
+      ],
+      "explanation": "$\\cos\\varphi = \\frac{|-\\sqrt{3}|}{2\\cdot 1} = \\frac{\\sqrt{3}}{2} \\Rightarrow 30^\\circ$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tính số đo góc giữa hai đường thẳng $d_1: 2x + y - 1 = 0$ và $d_2: x - 2y + 3 = 0$ (<em>chỉ nhập số độ</em>).",
+      "answer": [
+        "90"
+      ],
+      "explanation": "$2(1) + 1(-2) = 0 \\Rightarrow$ vuông góc ($90^\\circ$)."
+    }
+  ]
+}

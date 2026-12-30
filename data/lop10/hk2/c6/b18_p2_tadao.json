@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo Casio SHIFT SOLVE dò nghiệm trực tiếp!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm SHIFT SOLVE kiểm tra nghiệm mà không cần bình phương!",
+      "content": "Nhập thẳng vế trái trừ vế phải $\\sqrt{A} - B$ rồi bấm <code>SHIFT CALC (SOLVE)</code> với giá trị đoán $x = 10$ và $x = -10$ để dò cả hai nghiệm (nếu có):",
+      "casio": "Nhập √(2X²-6X+4) - (X-2) → Bấm SHIFT CALC → Nhập 10 → Bấm = = ⇒ Máy tự dò ra ngay nghiệm chuẩn X = 2 (tự loại luôn nghiệm ngoại lai)!"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Hệ số góc, Đường trung tuyến & Chuyển dạng",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường thẳng $d: \\begin{cases} x = 2 + 3t \\\\ y = -1 + 6t \\end{cases}$ có hệ số góc $k$ bằng bao nhiêu?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Với VTCP $\\vec{u} = (u_1; u_2)$ ($u_1 \\ne 0$), hệ số góc $k = \\frac{u_2}{u_1} = \\frac{6}{3} = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $\\triangle ABC$ có $A(1; 2), B(3; 5), C(7; 3)$. Đường trung tuyến $AM$ cắt trục $Ox$ tại điểm có hoành độ bằng bao nhiêu?",
+      "answer": [
+        "-3"
+      ],
+      "explanation": "Trung điểm $M$ của $BC$ là $M(5; 4)$. $\\overrightarrow{AM} = (4; 2) = 2(2; 1) \\Rightarrow$ VTPT $(1; -2)$. PTTQ của $AM$: $(x - 1) - 2(y - 2) = 0 \\Leftrightarrow x - 2y + 3 = 0$. Cho $y = 0 \\Rightarrow x = -3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho đường thẳng $\\Delta: \\begin{cases} x = 3 - t \\\\ y = 2 + 2t \\end{cases}$. Điểm $M(x_M; 6)$ thuộc $\\Delta$. Tìm $x_M$.",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$y = 6 \\Rightarrow 2 + 2t = 6 \\Rightarrow t = 2 \\Rightarrow x_M = 3 - 2 = 1$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường thẳng đi qua $A(1; 2)$ và $B(4; 5)$ cắt trục tung $Oy$ tại điểm có tung độ bằng bao nhiêu?",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$\\overrightarrow{AB} = (3; 3) \\Rightarrow$ PTTQ $x - y + 1 = 0$. Cho $x = 0 \\Rightarrow y = 1$."
+    }
+  ]
+}

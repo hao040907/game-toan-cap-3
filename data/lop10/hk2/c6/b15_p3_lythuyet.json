@@ -1,0 +1,18 @@
+{
+  "title": "Phần 3: Sự đồng biến, nghịch biến của hàm số",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa đồng biến và nghịch biến trên khoảng $(a; b)$",
+      "content": "Với mọi $x_1, x_2 \\in (a; b)$ và $x_1 < x_2$:<br/>• Hàm số <strong>đồng biến (tăng)</strong> trên $(a; b) \\Leftrightarrow f(x_1) < f(x_2)$ (trên đồ thị đi từ trái sang phải đường vẽ <strong>đi lên</strong>).<br/>• Hàm số <strong>nghịch biến (giảm)</strong> trên $(a; b) \\Leftrightarrow f(x_1) > f(x_2)$ (đi từ trái sang phải đường vẽ <strong>đi xuống</strong>).",
+      "example": "Hàm bậc nhất $y = ax + b$: đồng biến trên $\\mathbb{R}$ khi $a > 0$; nghịch biến trên $\\mathbb{R}$ khi $a < 0$."
+    },
+    {
+      "heading": "2. Kiểm tra nhanh bằng tỉ số biến thiên",
+      "content": "Với $x_1 \\ne x_2$ thuộc $(a; b)$, xét $T = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$:<br/>• $T > 0 \\Rightarrow$ hàm số đồng biến trên $(a; b)$.<br/>• $T < 0 \\Rightarrow$ hàm số nghịch biến trên $(a; b)$.",
+      "note": "Khi đọc khoảng đồng biến / nghịch biến từ đồ thị hoặc bảng biến thiên, LUÔN đọc theo <strong>trục hoành $x$</strong>, KHÔNG đọc theo giá trị $y$!"
+    }
+  ]
+}

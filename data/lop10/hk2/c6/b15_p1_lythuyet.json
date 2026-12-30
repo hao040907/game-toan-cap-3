@@ -1,0 +1,18 @@
+{
+  "title": "Phần 1: Khái niệm hàm số & tập xác định",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Khái niệm hàm số",
+      "content": "Cho tập hợp $D \\subset \\mathbb{R}$ ($D \\ne \\varnothing$). Nếu với <strong>mỗi</strong> giá trị $x \\in D$, có <strong>duy nhất một</strong> giá trị $y \\in \\mathbb{R}$ tương ứng thì ta có một <strong>hàm số</strong> xác định trên $D$, kí hiệu $y = f(x)$.<br/>• $x$ là biến số, $D$ là <strong>tập xác định</strong>, tập hợp tất cả các giá trị $y = f(x)$ với $x \\in D$ gọi là <strong>tập giá trị</strong>.",
+      "note": "Một giá trị $x$ chỉ được ứng với DUY NHẤT $1$ giá trị $y$ (nếu $1$ giá trị $x$ cho ra $2$ giá trị $y$ khác nhau thì KHÔNG phải hàm số!)."
+    },
+    {
+      "heading": "2. Quy tắc tìm tập xác định $D$ của hàm số cho bằng công thức",
+      "content": "Tập xác định $D$ là tập tất cả $x \\in \\mathbb{R}$ để biểu thức $f(x)$ có nghĩa. Ba điều kiện cốt lõi hay gặp nhất:<br/>• $\\frac{A(x)}{B(x)}$ có nghĩa $\\Leftrightarrow B(x) \\ne 0$.<br/>• $\\sqrt{A(x)}$ có nghĩa $\\Leftrightarrow A(x) \\ge 0$.<br/>• $\\frac{1}{\\sqrt{A(x)}}$ có nghĩa $\\Leftrightarrow A(x) > 0$.",
+      "example": "Tìm tập xác định của $y = \\frac{1}{x - 2} + \\sqrt{5 - x}$: cần $x - 2 \\ne 0$ và $5 - x \\ge 0 \\Leftrightarrow x \\le 5$ và $x \\ne 2 \\Rightarrow D = (-\\infty; 5] \\setminus \\{2\\}$."
+    }
+  ]
+}

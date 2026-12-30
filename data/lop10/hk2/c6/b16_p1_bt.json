@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Hàm số bậc hai & Tọa độ đỉnh",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hàm số nào sau đây là <strong>hàm số bậc hai</strong>?",
+      "options": [
+        "A. $y = 2x - 3$",
+        "B. $y = -3x^2 + 5x - 1$",
+        "C. $y = x^3 - 2x$",
+        "D. $y = \\frac{1}{x^2} + 1$"
+      ],
+      "answer": 1,
+      "explanation": "B có dạng $ax^2 + bx + c$ với $a = -3 \\ne 0$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh $I$ của parabol $y = x^2 - 6x + 5$ là:",
+      "options": [
+        "A. $(3; -4)$",
+        "B. $(-3; 32)$",
+        "C. $(3; 4)$",
+        "D. $(6; 5)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = \\frac{6}{2} = 3$; $y_I = 9 - 18 + 5 = -4 \\Rightarrow I(3; -4)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hàm số bậc hai $y = -2x^2 + 4x + 3$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Các hệ số là $a = -2, b = 4, c = 3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hoành độ đỉnh là $x_I = 1$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tung độ đỉnh là $y_I = 5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $[5; +\\infty)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vì $a = -2 < 0$ nên parabol úp xuống, tập giá trị là $(-\\infty; 5]$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm trục đối xứng $x = x_0$ của parabol $y = 2x^2 - 12x + 7$ (<em>chỉ nhập giá trị $x_0$</em>).",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$x_0 = -\\frac{b}{2a} = \\frac{12}{4} = 3$."
+    }
+  ]
+}

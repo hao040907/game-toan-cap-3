@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Vị trí tương đối của hai đường thẳng",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Vị trí tương đối của hai đường thẳng $\\Delta_1: 2x - 3y + 1 = 0$ và $\\Delta_2: 4x - 6y + 5 = 0$ là:",
+      "options": [
+        "A. Song song",
+        "B. Trùng nhau",
+        "C. Vuông góc",
+        "D. Cắt nhau nhưng không vuông góc"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{2}{4} = \\frac{-3}{-6} \\ne \\frac{1}{5} \\Rightarrow$ song song."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hai đường thẳng $d_1: 3x + 2y - 1 = 0$ và $d_2: 2x - 3y + 4 = 0$ có vị trí tương đối là:",
+      "options": [
+        "A. Vuông góc",
+        "B. Song song",
+        "C. Trùng nhau",
+        "D. Cắt nhau không vuông góc"
+      ],
+      "answer": 0,
+      "explanation": "$3(2) + 2(-3) = 0 \\Rightarrow d_1 \\perp d_2$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hai đường thẳng $d_1: x + 2y - 5 = 0$ và $d_2: 2x - y - 5 = 0$.",
+      "statements": [
+        {
+          "text": "a) Hai đường thẳng cắt nhau.",
+          "answer": true
+        },
+        {
+          "text": "b) Hai đường thẳng vuông góc với nhau.",
+          "answer": true
+        },
+        {
+          "text": "c) Tọa độ giao điểm của $d_1$ và $d_2$ là $(3; 1)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai đường thẳng song song với nhau.",
+          "answer": false
+        }
+      ],
+      "explanation": "$1(2) + 2(-1) = 0 \\Rightarrow$ vuông góc; giải hệ được $x = 3, y = 1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm $m$ để hai đường thẳng $d_1: mx + 3y - 1 = 0$ và $d_2: 2x - 6y + 5 = 0$ song song với nhau.",
+      "answer": [
+        "-1"
+      ],
+      "explanation": "$\\frac{m}{2} = \\frac{3}{-6} = -\\frac{1}{2} \\Rightarrow m = -1$ (thử $\\frac{-1}{5} \\ne -\\frac{1}{2}$, thỏa song song!)."
+    }
+  ]
+}

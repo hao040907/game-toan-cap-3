@@ -1,0 +1,19 @@
+{
+  "title": "Phần 1: Phương trình tổng quát của đường thẳng (VTPT)",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Vectơ pháp tuyến (VTPT) & Phương trình tổng quát",
+      "content": "• Vectơ $\\vec{n} \\ne \\vec{0}$ có giá <strong>vuông góc</strong> với đường thẳng $\\Delta$ gọi là <strong>vectơ pháp tuyến</strong> của $\\Delta$.<br/>• Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và nhận $\\vec{n} = (a; b)$ làm VTPT có phương trình tổng quát:$$a(x - x_0) + b(y - y_0) = 0 \\iff ax + by + c = 0$$",
+      "diagram": "<svg viewBox=\"0 0 340 155\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:11px;font-weight:700;fill:#0f172a}</style>\n  <defs>\n    <marker id=\"arN\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"arU\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0d9488\"/></marker>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"155\" fill=\"#ffffff\"/>\n  <!-- Line d from (35,125) to (305,40) -->\n  <line x1=\"35\" y1=\"125\" x2=\"305\" y2=\"40\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n  <!-- Point M0(150, 89) -->\n  <circle cx=\"150\" cy=\"89\" r=\"4.5\" fill=\"#1e293b\"/>\n  <text x=\"148\" y=\"109\">M₀(x₀; y₀)</text>\n  <!-- VTCP u parallel to d -->\n  <line x1=\"150\" y1=\"89\" x2=\"232\" y2=\"63\" stroke=\"#0d9488\" stroke-width=\"3\" marker-end=\"url(#arU)\"/>\n  <text x=\"200\" y=\"92\" fill=\"#0f766e\">u = (u₁; u₂) (VTCP)</text>\n  <!-- VTPT n perpendicular to d -->\n  <line x1=\"150\" y1=\"89\" x2=\"128\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#arN)\"/>\n  <!-- Right angle mark -->\n  <polyline points=\"161,85 157,74 146,78\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n  <text x=\"142\" y=\"34\" fill=\"#dc2626\">n = (a; b) (VTPT ⊥ Δ)</text>\n  <text x=\"285\" y=\"34\" fill=\"#1d4ed8\">Δ</text>\n  <text x=\"170\" y=\"146\" text-anchor=\"middle\" fill=\"#475569\">Chuyển đổi nhanh: n = (a; b) ⇔ u = (-b; a)</text>\n</svg>",
+      "diagramCaption": "Quan hệ vuông góc giữa VTPT n = (a; b) và VTCP u = (-b; a) của đường thẳng Δ"
+    },
+    {
+      "heading": "2. Phương trình đoạn chắn & Đọc nhanh VTPT",
+      "content": "• Từ $ax + by + c = 0$ đọc ngay VTPT là $\\vec{n} = (a; b)$ (chính là hệ số đi với $x$ và $y$).<br/>• Đường thẳng cắt $Ox$ tại $A(a; 0)$ và $Oy$ tại $B(0; b)$ ($a, b \\ne 0$) có phương trình đoạn chắn:$$\\frac{x}{a} + \\frac{y}{b} = 1$$",
+      "example": "Viết PTTQ đường thẳng qua $M(1; -2)$ có VTPT $\\vec{n} = (3; 4)$: $3(x - 1) + 4(y + 2) = 0 \\Leftrightarrow 3x + 4y + 5 = 0$."
+    }
+  ]
+}

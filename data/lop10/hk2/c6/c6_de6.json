@@ -1,0 +1,317 @@
+{
+  "id": "l10_c6_de6",
+  "title": "Chương 6 — Đề số 6 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{x + 2}{x - 7}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{7\\}$",
+        "B. $(7; +\\infty)$",
+        "C. $[7; +\\infty)$",
+        "D. $\\mathbb{R} \\setminus \\{-7\\}$"
+      ],
+      "answer": 0,
+      "explanation": "$x - 7 \\ne 0 \\Leftrightarrow x \\ne 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{10 - x}}$ là:",
+      "options": [
+        "A. $(-\\infty; 10)$",
+        "B. $(-\\infty; 10]$",
+        "C. $(10; +\\infty)$",
+        "D. $[10; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$10 - x > 0 \\Leftrightarrow x < 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (m - 9)x + 2$ đồng biến trên $\\mathbb{R}$ khi:",
+      "options": [
+        "A. $m > 9$",
+        "B. $m < 9$",
+        "C. $m \\ge 9$",
+        "D. $m \\ne 9$"
+      ],
+      "answer": 0,
+      "explanation": "$m - 9 > 0 \\Leftrightarrow m > 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh của parabol $y = x^2 -14x +43$ là:",
+      "options": [
+        "A. $(7; -6)$",
+        "B. $(-7; -6)$",
+        "C. $(7; 6)$",
+        "D. $(14; 43)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = 7, y_I = -6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -x^2 +12x -26$ đồng biến trên khoảng nào?",
+      "options": [
+        "A. $(-\\infty; 6)$",
+        "B. $(6; +\\infty)$",
+        "C. $(-\\infty; 10)$",
+        "D. $(10; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0 \\Rightarrow$ đồng biến trên $(-\\infty; 6)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của hàm số $y = -x^2 +12x -26$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $6$",
+        "C. $-26$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$y_{\\max} = y_I = 10$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -14x +45 \\le 0$ là:",
+      "options": [
+        "A. $[5; 9]$",
+        "B. $(5; 9)$",
+        "C. $(-\\infty; 5] \\cup [9; +\\infty)$",
+        "D. $[-9; -5]$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $5, 9$, $a > 0 \\Rightarrow [5; 9]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -14x +45 > 0$ là:",
+      "options": [
+        "A. $(-\\infty; 5) \\cup (9; +\\infty)$",
+        "B. $(5; 9)$",
+        "C. $(-\\infty; 5] \\cup [9; +\\infty)$",
+        "D. $[5; 9]$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy ngoài khoảng nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $x^2 - 2mx + 49 > 0$ với mọi $x \\in \\mathbb{R}$:",
+      "options": [
+        "A. $-7 < m < 7$",
+        "B. $-7 \\le m \\le 7$",
+        "C. $m > 7$",
+        "D. $m < -7$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 49 < 0 \\Leftrightarrow -7 < m < 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của phương trình $\\sqrt{2x^2 -29x +103} = x - 7$ là:",
+      "options": [
+        "A. $\\{9\\}$",
+        "B. $\\{6; 9\\}$",
+        "C. $\\{6\\}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "Loại $x = 6$ (vế phải âm), nhận $x = 9$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nghiệm của phương trình $\\sqrt{x^2 + 14x + 41} = x - 1$ là:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Bình phương cho nghiệm âm làm vế phải $x - 1 < 0$ (bị loại). Vậy có $0$ nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập giá trị của hàm số $y = x^2 -14x +43$ là:",
+      "options": [
+        "A. $[-6; +\\infty)$",
+        "B. $(-\\infty; -6]$",
+        "C. $[7; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$a > 0 \\Rightarrow [y_I; +\\infty) = [-6; +\\infty)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho parabol $(P): y = x^2 -14x +43$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh $I(7; -6)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trục đối xứng $x = 7$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số đồng biến trên $(7; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $(-\\infty; -6]$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $a > 0$ nên tập giá trị là $[-6; +\\infty)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho biểu thức $f(x) = mx^2 - 2mx + 10$.",
+      "statements": [
+        {
+          "text": "a) Khi $m = 0$, $f(x) > 0$ với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m > 0$, $\\Delta' = m^2 - 10m$.",
+          "answer": true
+        },
+        {
+          "text": "c) $f(x) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow 0 \\le m < 10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $9$ số nguyên $m$ để $f(x) > 0, \\forall x \\in \\mathbb{R}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tính cả $m = 0$ có $10$ số nguyên!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho phương trình $\\sqrt{2x^2 -29x +103} = x - 7$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện vế phải không âm là $x \\ge 7$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bình phương hai vế được $x^2 - 15x + 54 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $x = 6$ là nghiệm của phương trình.",
+          "answer": false
+        },
+        {
+          "text": "d) Nghiệm duy nhất của phương trình là $x = 9$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $x = 6 < 7$ bị loại!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $-x^2 +12x -26 \\ge 0$ (với $y_I = 10 > 0$).",
+      "statements": [
+        {
+          "text": "a) Đỉnh parabol nằm phía trên trục hoành $Ox$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình $-x^2 + bx + c = 0$ luôn có hai nghiệm phân biệt.",
+          "answer": true
+        },
+        {
+          "text": "c) Tập nghiệm của bất phương trình là một đoạn $[x_1; x_2]$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của vế trái bằng $6$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Giá trị lớn nhất là tung độ đỉnh $y_I = 10$, đạt tại $x = 6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y = \\sqrt{x - 4} + \\sqrt{10 - x}$?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$4 \\le x \\le 10 \\Rightarrow 7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $m$ để $mx^2 - 2mx + 10 > 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$0 \\le m < 10 \\Rightarrow 10$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị thực nhỏ nhất của $m$ để $x^2 - 13x + m \\ge 0$ với mọi $x \\in \\mathbb{R}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "42.25"
+      ],
+      "explanation": "$m \\ge 42.25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một cổng parabol rộng $18$ m, cao $10$ m. Tính chiều cao cổng tại điểm cách tâm cổng $7$ m (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.95"
+      ],
+      "explanation": "$y = 10 - \\frac{40}{324}\\cdot 7^2 \\approx 3.95$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 4x + 2} = x + 8$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "15.90",
+        "15.9"
+      ],
+      "explanation": "$x = 6 + 7\\sqrt{2} \\approx 15.90$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tập nghiệm của bất phương trình $2x^2 - 15x + 1 \\le 0$ là đoạn $[a; b]$. Tính độ dài $b - a$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "7.4"
+      ],
+      "explanation": "$b - a = \\frac{\\sqrt{217}}{2} \\approx 7.4$."
+    }
+  ]
+}

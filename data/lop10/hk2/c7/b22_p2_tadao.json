@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo $a$ trong Hypebol KHÔNG nhất thiết lớn hơn $b$!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy cực hay nhầm giữa Elip và Hypebol!",
+      "content": "• Trong <strong>Elip</strong>: $a^2$ luôn là mẫu số <strong>lớn hơn</strong> ($a > b$).<br/>• Trong <strong>Hypebol</strong>: $a^2$ luôn là mẫu số đứng dưới <strong>$x^2$ (mang dấu $+$)</strong>, hoàn toàn có thể nhỏ hơn $b^2$ (VD $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ có $a = 3 < b = 4$)!"
+    }
+  ]
+}

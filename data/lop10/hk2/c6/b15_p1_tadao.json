@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 1: Bấm CALC kiểm tra tập xác định trong 3 giây",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bẫy ngoặc tròn vs ngoặc vuông ở $\\sqrt{A}$ trên tử và dưới mẫu",
+      "content": "• $\\sqrt{A(x)}$ trên <strong>tử</strong>: $A(x) \\ge 0$ (ngoặc vuông).<br/>• $\\sqrt{A(x)}$ dưới <strong>mẫu</strong>: $A(x) > 0$ (ngoặc tròn — bỏ dấu bằng!).",
+      "casio": "Nhập nguyên công thức y vào Casio → Bấm CALC thử chính điểm biên (VD x = 2): nếu máy báo Math ERROR thì loại ngay đáp án có ngoặc vuông [2!"
+    }
+  ]
+}

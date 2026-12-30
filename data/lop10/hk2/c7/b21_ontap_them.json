@@ -1,0 +1,37 @@
+{
+  "title": "Ôn tập thêm Bài 21 (5 Đề Form 3–4–3)",
+  "mode": "exam_pack",
+  "scope": "lesson",
+  "exams": [
+    {
+      "id": "l10_c7_b21_de1",
+      "title": "Đề số 1 — Tâm, bán kính & Nhận diện đường tròn",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c7/b21_de1.json"
+    },
+    {
+      "id": "l10_c7_b21_de2",
+      "title": "Đề số 2 — Viết PT đường tròn qua tâm & tiếp xúc",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c7/b21_de2.json"
+    },
+    {
+      "id": "l10_c7_b21_de3",
+      "title": "Đề số 3 — Phương trình tiếp tuyến tại tiếp điểm",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c7/b21_de3.json"
+    },
+    {
+      "id": "l10_c7_b21_de4",
+      "title": "Đề số 4 — Tiếp tuyến song song & Độ dài tiếp tuyến",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c7/b21_de4.json"
+    },
+    {
+      "id": "l10_c7_b21_de5",
+      "title": "Đề số 5 — Tổng lực Bài 21 & Điều kiện tham số m",
+      "subtitle": "12 TN (3đ) • 4 Đ/S (4đ) • 6 TLN (3đ) • Tối đa 100 🪙",
+      "file": "data/lop10/hk2/c7/b21_de5.json"
+    }
+  ]
+}

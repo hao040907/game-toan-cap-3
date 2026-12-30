@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo kiểm tra 3 giây điểm thuộc đồ thị",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Nhớ giao trục $Ox$ thì cho $y = 0$, giao trục $Oy$ thì cho $x = 0$",
+      "content": "Nhiều bạn hay bị lẫn: cứ nhớ trên trục $Ox$ thì <strong>tung độ bằng $0$</strong>, trên trục $Oy$ thì <strong>hoành độ bằng $0$</strong>. Muốn tìm giao điểm hai đồ thị $y = f(x)$ và $y = g(x)$, giải phương trình hoành độ giao điểm $f(x) = g(x)$ rồi thế ngược $x$ vào hàm đơn giản hơn để tìm $y$!"
+    }
+  ]
+}

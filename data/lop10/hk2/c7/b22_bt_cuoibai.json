@@ -1,0 +1,158 @@
+{
+  "title": "Bài tập cuối Bài 22: Ba đường Conic",
+  "mode": "quiz",
+  "rewardXp": 50,
+  "rewardCoin": 60,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Elip $\\frac{x^2}{100} + \\frac{y^2}{36} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $16$",
+        "B. $8$",
+        "C. $20$",
+        "D. $12$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{100 - 36} = 8 \\Rightarrow 2c = 16$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Hypebol $\\frac{x^2}{36} - \\frac{y^2}{64} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $20$",
+        "B. $10$",
+        "C. $12$",
+        "D. $16$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{36 + 64} = 10 \\Rightarrow 2c = 20$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Parabol $y^2 = 20x$ có tiêu điểm $F$ và đường chuẩn $\\Delta$ là:",
+      "options": [
+        "A. $F(5; 0),\\; x = -5$",
+        "B. $F(10; 0),\\; x = -10$",
+        "C. $F(5; 0),\\; x = 5$",
+        "D. $F(0; 5),\\; y = -5$"
+      ],
+      "answer": 0,
+      "explanation": "$\\frac{20}{4} = 5 \\Rightarrow F(5; 0)$ và $\\Delta: x = -5$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Phương trình chính tắc của đường nào sau đây là phương trình của <strong>Hypebol</strong>?",
+      "options": [
+        "A. $\\frac{x^2}{4} - \\frac{y^2}{9} = 1$",
+        "B. $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$",
+        "C. $y^2 = 4x$",
+        "D. $x^2 + y^2 = 4$"
+      ],
+      "answer": 0,
+      "explanation": "Hypebol có dạng $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 4,
+      "type": "mcq",
+      "prompt": "Elip đi qua $A(5; 0)$ và $B(0; 4)$ có phương trình chính tắc là:",
+      "options": [
+        "A. $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$",
+        "B. $\\frac{x^2}{5} + \\frac{y^2}{4} = 1$",
+        "C. $\\frac{x^2}{16} + \\frac{y^2}{25} = 1$",
+        "D. $\\frac{x^2}{25} - \\frac{y^2}{16} = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 5, b = 4 \\Rightarrow \\frac{x^2}{25} + \\frac{y^2}{16} = 1$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho Elip $(E): \\frac{x^2}{25} + \\frac{y^2}{16} = 1$ và Hypebol $(H): \\frac{x^2}{9} - \\frac{y^2}{16} = 1$.",
+      "statements": [
+        {
+          "text": "a) Elip $(E)$ có tiêu cự bằng $6$.",
+          "answer": true
+        },
+        {
+          "text": "b) Hypebol $(H)$ có tiêu cự bằng $10$.",
+          "answer": true
+        },
+        {
+          "text": "c) Với $M \\in (E)$, ta có $MF_1 + MF_2 = 10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Hai đường $(E)$ và $(H)$ có cùng cặp tiêu điểm.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(E)$ có $c = 3$, còn $(H)$ có $c = 5$ nên khác tiêu điểm."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "true_false",
+      "prompt": "Cho Parabol $(P): y^2 = 6x$.",
+      "statements": [
+        {
+          "text": "a) Tham số tiêu $p = 3$.",
+          "answer": true
+        },
+        {
+          "text": "b) Tiêu điểm $F(1{,}5; 0)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường chuẩn $x = -1{,}5$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $M(6; 6)$ thuộc $(P)$ và cách $F$ một khoảng bằng $7{,}5$.",
+          "answer": true
+        }
+      ],
+      "explanation": "$6^2 = 36 = 6(6)$ (thuộc $(P)$); $MF = 6 + 1{,}5 = 7{,}5$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho Elip $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$. Tính tiêu cự của Elip.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "$c = \\sqrt{36 - 20} = 4 \\Rightarrow 2c = 8$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho $(P): y^2 = 10x$ và điểm $M(x_0; y_0) \\in (P)$ thỏa $MF = 8{,}5$. Tìm $x_0$.",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$\\frac{p}{2} = 2{,}5 \\Rightarrow x_0 + 2{,}5 = 8{,}5 \\Rightarrow x_0 = 6$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 8,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$. Điểm $M$ trên nhánh phải của $(H)$ có $MF_1 = 15$. Tính $MF_2$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$MF_1 - MF_2 = 2a = 8 \\Rightarrow MF_2 = 15 - 8 = 7$."
+    }
+  ]
+}

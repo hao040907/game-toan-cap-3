@@ -1,0 +1,18 @@
+{
+  "title": "Phần 3: Đường Parabol chính tắc",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Định nghĩa & Phương trình chính tắc của Parabol",
+      "content": "• <strong>Parabol</strong> là tập hợp các điểm $M$ cách đều tiêu điểm $F$ và đường chuẩn $\\Delta$ ($MF = d(M, \\Delta)$).<br/>• <strong>Phương trình chính tắc của Parabol:</strong>$$y^2 = 2px \\quad (p > 0)$$Trong đó $p$ là <strong>tham số tiêu</strong> (chính là khoảng cách từ tiêu điểm $F$ đến đường chuẩn $\\Delta$).",
+      "example": "Với $(P): y^2 = 8x$: $2p = 8 \\Rightarrow p = 4$. Tiêu điểm $F(2; 0)$, đường chuẩn $\\Delta: x = -2$."
+    },
+    {
+      "heading": "2. Công thức tiêu điểm, đường chuẩn & bán kính qua tiêu",
+      "content": "• Tiêu điểm: $F\\left(\\frac{p}{2};\\; 0\\right)$.<br/>• Đường chuẩn: $\\Delta: x = -\\frac{p}{2}$ (hay $x + \\frac{p}{2} = 0$).<br/>• Với mọi điểm $M(x_0; y_0) \\in (P)$: khoảng cách $MF = d(M, \\Delta) = x_0 + \\frac{p}{2}$.",
+      "note": "Hệ số trước $x$ là <strong>$2p$</strong> — chia cho $2$ ra $p$, chia cho <strong>$4$</strong> ra hoành độ tiêu điểm $\\frac{p}{2}$!"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Cổng Parabol & Bài toán tối ưu doanh thu",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một cổng chào hình parabol có chiều rộng chân cổng là $8$ m và chiều cao đỉnh cổng là $8$ m. Gắn trục tọa độ đỉnh ở $(0; 8)$, hai chân ở $(-4; 0)$ và $(4; 0)$. Tính độ cao của cổng tại điểm cách trục đối xứng $2$ m (đơn vị mét).",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Parabol $y = ax^2 + 8$ qua $(4; 0) \\Rightarrow 16a + 8 = 0 \\Rightarrow a = -0{,}5$. Tại $x = 2$: $y = -0{,}5(4) + 8 = 6$ m."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Một khách sạn có $50$ phòng. Nếu giá thuê là $400$ nghìn/đêm thì kín phòng. Cứ tăng giá thêm $20$ nghìn thì có thêm $1$ phòng trống. Giá thuê bao nhiêu <strong>nghìn đồng</strong> thì doanh thu lớn nhất?",
+      "answer": [
+        "700"
+      ],
+      "explanation": "Đặt tăng $x$ lần ($20x$ nghìn): $R(x) = (400 + 20x)(50 - x) = -20x^2 + 600x + 20000$. Đỉnh tại $x = \\frac{600}{40} = 15 \\Rightarrow$ giá $= 400 + 20(15) = 700$ nghìn đồng!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị lớn nhất của hàm số $y = x^2 - 4x + 5$ trên đoạn $[0; 5]$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Tính 3 giá trị: $y(0) = 5$, đỉnh $y(2) = 1$, $y(5) = 25 - 20 + 5 = 10 \\Rightarrow y_{\\max} = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị nguyên <strong>lớn nhất</strong> của $m$ để hàm số $y = x^2 - 2mx + 5$ đồng biến trên khoảng $(3; +\\infty)$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$a = 1 > 0$ nên hàm đồng biến trên $(m; +\\infty)$. Để đồng biến trên $(3; +\\infty)$ cần $m \\le 3 \\Rightarrow m_{\\max} = 3$."
+    }
+  ]
+}

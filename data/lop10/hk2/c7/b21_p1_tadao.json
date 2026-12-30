@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Bẫy nhận diện hệ số $x^2, y^2$ & Quên chia $-2$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ 3 bước quét nhanh xem có phải phương trình đường tròn không",
+      "content": "1) Hệ số của $x^2$ và $y^2$ phải <strong>BẰNG NHAU</strong> (nếu là $2x^2 + 2y^2 \\dots$ thì PHẢI chia cả 2 vế cho $2$ trước khi tìm tâm và $R$!), và <strong>KHÔNG</strong> được có tích $xy$.<br/>2) Chia hệ số của $x, y$ cho $-2$ ra tâm $I(a; b)$.<br/>3) Kiểm tra $a^2 + b^2 - c > 0$ (nếu $\\le 0$ thì KHÔNG phải đường tròn!)."
+    }
+  ]
+}

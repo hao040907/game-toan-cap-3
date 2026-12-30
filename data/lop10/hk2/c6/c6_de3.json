@@ -1,0 +1,316 @@
+{
+  "id": "l10_c6_de3",
+  "title": "Chương 6 — Đề số 3 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "chapter",
+  "maxCoin": 200,
+  "rewardXp": 85,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{x + 2}{x - 4}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{4\\}$",
+        "B. $(4; +\\infty)$",
+        "C. $[4; +\\infty)$",
+        "D. $\\mathbb{R} \\setminus \\{-4\\}$"
+      ],
+      "answer": 0,
+      "explanation": "$x - 4 \\ne 0 \\Leftrightarrow x \\ne 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{1}{\\sqrt{7 - x}}$ là:",
+      "options": [
+        "A. $(-\\infty; 7)$",
+        "B. $(-\\infty; 7]$",
+        "C. $(7; +\\infty)$",
+        "D. $[7; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$7 - x > 0 \\Leftrightarrow x < 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = (m - 6)x + 2$ đồng biến trên $\\mathbb{R}$ khi:",
+      "options": [
+        "A. $m > 6$",
+        "B. $m < 6$",
+        "C. $m \\ge 6$",
+        "D. $m \\ne 6$"
+      ],
+      "answer": 0,
+      "explanation": "$m - 6 > 0 \\Leftrightarrow m > 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tọa độ đỉnh của parabol $y = x^2 -8x +13$ là:",
+      "options": [
+        "A. $(4; -3)$",
+        "B. $(-4; -3)$",
+        "C. $(4; 3)$",
+        "D. $(8; 13)$"
+      ],
+      "answer": 0,
+      "explanation": "$x_I = 4, y_I = -3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hàm số $y = -x^2 +6x -2$ đồng biến trên khoảng nào?",
+      "options": [
+        "A. $(-\\infty; 3)$",
+        "B. $(3; +\\infty)$",
+        "C. $(-\\infty; 7)$",
+        "D. $(7; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "$a = -1 < 0 \\Rightarrow$ đồng biến trên $(-\\infty; 3)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Giá trị lớn nhất của hàm số $y = -x^2 +6x -2$ bằng:",
+      "options": [
+        "A. $7$",
+        "B. $3$",
+        "C. $-2$",
+        "D. $9$"
+      ],
+      "answer": 0,
+      "explanation": "$y_{\\max} = y_I = 7$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -8x +12 \\le 0$ là:",
+      "options": [
+        "A. $[2; 6]$",
+        "B. $(2; 6)$",
+        "C. $(-\\infty; 2] \\cup [6; +\\infty)$",
+        "D. $[-6; -2]$"
+      ],
+      "answer": 0,
+      "explanation": "Hai nghiệm $2, 6$, $a > 0 \\Rightarrow [2; 6]$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của bất phương trình $x^2 -8x +12 > 0$ là:",
+      "options": [
+        "A. $(-\\infty; 2) \\cup (6; +\\infty)$",
+        "B. $(2; 6)$",
+        "C. $(-\\infty; 2] \\cup [6; +\\infty)$",
+        "D. $[2; 6]$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy ngoài khoảng nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tìm $m$ để $x^2 - 2mx + 16 > 0$ với mọi $x \\in \\mathbb{R}$:",
+      "options": [
+        "A. $-4 < m < 4$",
+        "B. $-4 \\le m \\le 4$",
+        "C. $m > 4$",
+        "D. $m < -4$"
+      ],
+      "answer": 0,
+      "explanation": "$\\Delta' = m^2 - 16 < 0 \\Leftrightarrow -4 < m < 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập nghiệm của phương trình $\\sqrt{2x^2 -17x +34} = x - 4$ là:",
+      "options": [
+        "A. $\\{6\\}$",
+        "B. $\\{3; 6\\}$",
+        "C. $\\{3\\}$",
+        "D. $\\varnothing$"
+      ],
+      "answer": 0,
+      "explanation": "Loại $x = 3$ (vế phải âm), nhận $x = 6$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Số nghiệm của phương trình $\\sqrt{x^2 + 8x + 14} = x - 1$ là:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $3$"
+      ],
+      "answer": 0,
+      "explanation": "Bình phương cho nghiệm âm làm vế phải $x - 1 < 0$ (bị loại). Vậy có $0$ nghiệm."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Tập giá trị của hàm số $y = x^2 -8x +13$ là:",
+      "options": [
+        "A. $[-3; +\\infty)$",
+        "B. $(-\\infty; -3]$",
+        "C. $[4; +\\infty)$",
+        "D. $\\mathbb{R}$"
+      ],
+      "answer": 0,
+      "explanation": "$a > 0 \\Rightarrow [y_I; +\\infty) = [-3; +\\infty)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho parabol $(P): y = x^2 -8x +13$.",
+      "statements": [
+        {
+          "text": "a) Đỉnh $I(4; -3)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Trục đối xứng $x = 4$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hàm số đồng biến trên $(4; +\\infty)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tập giá trị của hàm số là $(-\\infty; -3]$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $a > 0$ nên tập giá trị là $[-3; +\\infty)$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho biểu thức $f(x) = mx^2 - 2mx + 7$.",
+      "statements": [
+        {
+          "text": "a) Khi $m = 0$, $f(x) > 0$ với mọi $x \\in \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) Khi $m > 0$, $\\Delta' = m^2 - 7m$.",
+          "answer": true
+        },
+        {
+          "text": "c) $f(x) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow 0 \\le m < 7$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $6$ số nguyên $m$ để $f(x) > 0, \\forall x \\in \\mathbb{R}$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tính cả $m = 0$ có $7$ số nguyên!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho phương trình $\\sqrt{2x^2 -17x +34} = x - 4$.",
+      "statements": [
+        {
+          "text": "a) Điều kiện vế phải không âm là $x \\ge 4$.",
+          "answer": true
+        },
+        {
+          "text": "b) Bình phương hai vế được $x^2 - 9x + 18 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị $x = 3$ là nghiệm của phương trình.",
+          "answer": false
+        },
+        {
+          "text": "d) Nghiệm duy nhất của phương trình là $x = 6$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) $x = 3 < 4$ bị loại!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho bất phương trình $-x^2 +6x -2 \\ge 0$ (với $y_I = 7 > 0$).",
+      "statements": [
+        {
+          "text": "a) Đỉnh parabol nằm phía trên trục hoành $Ox$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình $-x^2 + bx + c = 0$ luôn có hai nghiệm phân biệt.",
+          "answer": true
+        },
+        {
+          "text": "c) Tập nghiệm của bất phương trình là một đoạn $[x_1; x_2]$.",
+          "answer": true
+        },
+        {
+          "text": "d) Giá trị lớn nhất của vế trái bằng $3$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Giá trị lớn nhất là tung độ đỉnh $y_I = 7$, đạt tại $x = 3$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y = \\sqrt{x - 1} + \\sqrt{7 - x}$?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$1 \\le x \\le 7 \\Rightarrow 7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu giá trị nguyên của $m$ để $mx^2 - 2mx + 7 > 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$0 \\le m < 7 \\Rightarrow 7$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm giá trị thực nhỏ nhất của $m$ để $x^2 - 7x + m \\ge 0$ với mọi $x \\in \\mathbb{R}$ (<em>nhập chính xác dạng số thập phân, không làm tròn</em>).",
+      "answer": [
+        "12.25"
+      ],
+      "explanation": "$m \\ge 12.25$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Một cổng parabol rộng $12$ m, cao $7$ m. Tính chiều cao cổng tại điểm cách tâm cổng $4$ m (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "3.89"
+      ],
+      "explanation": "$y = 7 - \\frac{28}{144}\\cdot 4^2 \\approx 3.89$ m."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 4x + 2} = x + 5$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "8.66"
+      ],
+      "explanation": "$x = 3 + 4\\sqrt{2} \\approx 8.66$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tập nghiệm của bất phương trình $2x^2 - 9x + 1 \\le 0$ là đoạn $[a; b]$. Tính độ dài $b - a$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "4.3"
+      ],
+      "explanation": "$b - a = \\frac{\\sqrt{73}}{2} \\approx 4.3$."
+    }
+  ]
+}

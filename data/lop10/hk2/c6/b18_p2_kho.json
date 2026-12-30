@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Giải phương trình & Bài toán quãng đường",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tổng tất cả các nghiệm của phương trình $\\sqrt{2x^2 - 5x + 6} = x + 1$.",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$2x^2-5x+6 = x^2+2x+1 \\Leftrightarrow x^2 - 7x + 5 = 0$. Hai nghiệm $x = \\frac{7 \\pm \\sqrt{29}}{2}$ đều $> 0 > -1$ (nhận cả hai!). Theo Viète, tổng bằng $7$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Phương trình $\\sqrt{x^2 + 2x + 5} = x - 1$ có bao nhiêu nghiệm?",
+      "answer": [
+        "0"
+      ],
+      "explanation": "$x^2+2x+5 = x^2-2x+1 \\Leftrightarrow 4x = -4 \\Leftrightarrow x = -1$. Thay vào vế phải: $-1 - 1 = -2 < 0$ (LOẠI!). Vô nghiệm ($0$ nghiệm)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm nghiệm dương của phương trình $\\sqrt{2x^2 + 2x + 3} = x + 2$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "2.41"
+      ],
+      "explanation": "$2x^2+2x+3 = x^2+4x+4 \\Leftrightarrow x^2 - 2x - 1 = 0 \\Leftrightarrow x = 1 \\pm \\sqrt{2}$. Nghiệm dương $x = 1 + \\sqrt{2} \\approx 2{,}414... \\approx 2{,}41$ (nhận vì $x+2 > 0$)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tổng tất cả các nghiệm của phương trình $\\sqrt{2x^2 - 7x + 5} = x - 1$.",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$2x^2-7x+5 = x^2-2x+1 \\Leftrightarrow x^2-5x+4=0 \\Leftrightarrow x=1$ (vế phải $0 \\ge 0$, nhận) hoặc $x=4$ (vế phải $3 \\ge 0$, nhận). Tổng $1 + 4 = 5$."
+    }
+  ]
+}

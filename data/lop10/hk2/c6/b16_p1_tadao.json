@@ -1,0 +1,13 @@
+{
+  "title": "Tà đạo Phần 1: Bấm Casio tìm đỉnh Parabol trong 2 giây!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Casio fx-580VN X tự nhả luôn tọa độ đỉnh $(x_I; y_I)$!",
+      "content": "Vào chế độ giải phương trình bậc 2, bấm dấu <code>=</code> vượt qua $x_1, x_2$ là máy tự báo luôn <strong>Minimum / Maximum of y</strong> chính là $(x_I; y_I)$!",
+      "casio": "MENU 9 → 2 → 2 (PT bậc 2) → Nhập a, b, c → Bấm = qua x1, x2 → Bấm = tiếp hiện 'Min/Max x = ...' (chính là xI), bấm = tiếp hiện 'y = ...' (chính là yI)!"
+    }
+  ]
+}

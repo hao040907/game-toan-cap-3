@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 2: Đường Hypebol",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Hypebol $(H): \\frac{x^2}{16} - \\frac{y^2}{9} = 1$ có tiêu cự bằng:",
+      "options": [
+        "A. $10$",
+        "B. $5$",
+        "C. $8$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "$c = \\sqrt{16 + 9} = 5 \\Rightarrow$ tiêu cự $2c = 10$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Phương trình chính tắc của Hypebol có $a = 3$ và tiêu điểm $F_2(5; 0)$ là:",
+      "options": [
+        "A. $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$",
+        "B. $\\frac{x^2}{9} - \\frac{y^2}{25} = 1$",
+        "C. $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
+        "D. $\\frac{x^2}{9} + \\frac{y^2}{16} = 1$"
+      ],
+      "answer": 0,
+      "explanation": "$a = 3, c = 5 \\Rightarrow b^2 = c^2 - a^2 = 16$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho Hypebol $(H): \\frac{x^2}{25} - \\frac{y^2}{144} = 1$.",
+      "statements": [
+        {
+          "text": "a) $a = 5$ và $b = 12$.",
+          "answer": true
+        },
+        {
+          "text": "b) $c = 13$ nên tiêu cự bằng $26$.",
+          "answer": true
+        },
+        {
+          "text": "c) Với mọi $M \\in (H)$, ta có $|MF_1 - MF_2| = 10$.",
+          "answer": true
+        },
+        {
+          "text": "d) Điểm $A(0; 12)$ thuộc Hypebol $(H)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $(0; 12)$ vào được $-1 \\ne 1$; Hypebol không cắt trục tung $Oy$!"
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho Hypebol $(H): \\frac{x^2}{9} - \\frac{y^2}{7} = 1$. Điểm $M \\in (H)$ có $MF_1 = 10$ và $MF_1 > MF_2$. Tính $MF_2$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$|MF_1 - MF_2| = 2a = 6 \\Rightarrow 10 - MF_2 = 6 \\Rightarrow MF_2 = 4$."
+    }
+  ]
+}

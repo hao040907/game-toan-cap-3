@@ -1,0 +1,317 @@
+{
+  "id": "l10_c7_b19_de5",
+  "title": "Bài 19 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 70,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta: 3x +5y + 5 = 0$ có một vectơ pháp tuyến là:",
+      "options": [
+        "A. $(3; 5)$",
+        "B. $(-5; 3)$",
+        "C. $(5; 3)$",
+        "D. $(3; -5)$"
+      ],
+      "answer": 0,
+      "explanation": "Lấy hệ số đi với $x, y$: $(3; 5)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta: 3x +5y + 5 = 0$ có một <strong>vectơ chỉ phương</strong> là:",
+      "options": [
+        "A. $(-5; 3)$",
+        "B. $(3; 5)$",
+        "C. $(5; 3)$",
+        "D. $(-3; -5)$"
+      ],
+      "answer": 0,
+      "explanation": "Từ VTPT $(3; 5)$ đảo chỗ đổi 1 dấu thành $(-5; 3)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\begin{cases} x = 2 + 2t \\\\ y = -2 + 6t \\end{cases}$ có một VTCP là:",
+      "options": [
+        "A. $(2; 6)$",
+        "B. $(2; -2)$",
+        "C. $(6; -2)$",
+        "D. $(-2; 6)$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ số của tham số $t$ là VTCP."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình tổng quát đường thẳng qua $M(2; -2)$ có VTPT $\\vec{n} = (3; 5)$ là:",
+      "options": [
+        "A. $3x +5y +4 = 0$",
+        "B. $3x +5y -4 = 0$",
+        "C. $-5x +3y +16 = 0$",
+        "D. $3x -5y +4 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "$3(x - 2) +5(y - -2) = 0 \\Leftrightarrow 3x +5y +4 = 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình đoạn chắn của đường thẳng cắt $Ox$ tại $(6; 0)$ và $Oy$ tại $(0; 2)$ là:",
+      "options": [
+        "A. $\\frac{x}{6} + \\frac{y}{2} = 1$",
+        "B. $\\frac{x}{2} + \\frac{y}{6} = 1$",
+        "C. $\\frac{x}{6} - \\frac{y}{2} = 1$",
+        "D. $6x + 2y = 1$"
+      ],
+      "answer": 0,
+      "explanation": "Công thức phương trình đoạn chắn."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng qua $M(2; -2)$ và song song với $3x +5y + 7 = 0$ có phương trình là:",
+      "options": [
+        "A. $3x +5y +4 = 0$",
+        "B. $3x +5y -4 = 0$",
+        "C. $-5x +3y +16 = 0$",
+        "D. $3x +5y + 7 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Giữ nguyên VTPT $(3; 5)$ và thay $M(2; -2)$ được $c = 4$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng qua $M(2; -2)$ và vuông góc với $3x +5y - 1 = 0$ có phương trình là:",
+      "options": [
+        "A. $-5x +3y +16 = 0$",
+        "B. $3x +5y +4 = 0$",
+        "C. $-5x +3y -16 = 0$",
+        "D. $5x +3y +16 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi VTPT sang $(-5; 3)$ và thay $M$ được $c = 16$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điểm nào sau đây thuộc đường thẳng $\\begin{cases} x = 2 + 2t \\\\ y = -2 + 6t \\end{cases}$?",
+      "options": [
+        "A. $(8; 16)$",
+        "B. $(9; 16)$",
+        "C. $(8; 18)$",
+        "D. $(2; 6)$"
+      ],
+      "answer": 0,
+      "explanation": "Ứng với $t = 3$ cho điểm $(8; 16)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Hệ số góc của đường thẳng $\\begin{cases} x = 2 + 2t \\\\ y = -2 + 6t \\end{cases}$ bằng:",
+      "options": [
+        "A. $3$",
+        "B. $0{,}3333333333$",
+        "C. $-3$",
+        "D. $6$"
+      ],
+      "answer": 0,
+      "explanation": "$k = \\frac{u_2}{u_1} = \\frac{6}{2} = 3$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường trung trực của đoạn $AB$ với $A(1; 1), B(7; 5)$ có phương trình là:",
+      "options": [
+        "A. $3x +2y -18 = 0$",
+        "B. $3x +2y +18 = 0$",
+        "C. $-2x +3y -18 = 0$",
+        "D. $3x -2y -18 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Qua trung điểm $(4; 3)$ nhận VTPT $(3; 2)$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng đi qua hai điểm $P(1; 0)$ và $Q(1; 5)$ có phương trình là:",
+      "options": [
+        "A. $x - 1 = 0$",
+        "B. $y - 1 = 0$",
+        "C. $x + y - 1 = 0$",
+        "D. $x = 5$"
+      ],
+      "answer": 0,
+      "explanation": "Cả hai điểm đều có hoành độ bằng $1 \\Rightarrow x = 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Một đường thẳng có thể có tối đa bao nhiêu vectơ pháp tuyến?",
+      "options": [
+        "A. Vô số",
+        "B. $1$",
+        "C. $2$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "Nếu $\\vec{n}$ là VTPT thì mọi $k\\vec{n}$ ($k \\ne 0$) đều là VTPT."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $d: \\begin{cases} x = 2 + 2t \\\\ y = -2 + 6t \\end{cases}$.",
+      "statements": [
+        {
+          "text": "a) Điểm $M(2; -2)$ thuộc đường thẳng $d$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $N(8; 16)$ thuộc đường thẳng $d$.",
+          "answer": true
+        },
+        {
+          "text": "c) Một VTPT của $d$ là $(6; -2)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Một VTCP của $d$ là $(2; -2)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $(x_0; y_0)$ là tọa độ ĐIỂM ĐI QUA, không phải VTCP!"
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $\\Delta$ đi qua $P(6; 0)$ và $Q(0; 2)$.",
+      "statements": [
+        {
+          "text": "a) Phương trình đoạn chắn là $\\frac{x}{6} + \\frac{y}{2} = 1$.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình tổng quát là $2x + 6y - 12 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "c) Một VTPT của $\\Delta$ là $(2; 6)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Diện tích $\\triangle OPQ$ bằng $12$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) $S = \\frac{1}{2}\\cdot 6\\cdot 2 = 6$ (quên chia 2!)."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho hai điểm $A(1; 1)$ và $B(7; 5)$.",
+      "statements": [
+        {
+          "text": "a) Trung điểm $I$ của $AB$ là $(4; 3)$.",
+          "answer": true
+        },
+        {
+          "text": "b) $\\overrightarrow{AB} = (6; 4)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Đường trung trực của $AB$ có VTPT $\\vec{n} = (3; 2)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương trình trung trực của $AB$ là $3x +2y -18 = 0$.",
+          "answer": true
+        }
+      ],
+      "explanation": "Kiểm tra trực tiếp: trung điểm $I$ thỏa mãn và VTPT cùng phương $\\overrightarrow{AB}$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường thẳng $d: 3x +5y + 5 = 0$.",
+      "statements": [
+        {
+          "text": "a) VTPT của $d$ là $\\vec{n} = (3; 5)$.",
+          "answer": true
+        },
+        {
+          "text": "b) VTCP của $d$ là $\\vec{u} = (-5; 3)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Hai vectơ $\\vec{n}$ và $\\vec{u}$ vuông góc nhau.",
+          "answer": true
+        },
+        {
+          "text": "d) Đường thẳng $d$ đi qua gốc tọa độ $O(0; 0)$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Thay $(0; 0)$ được $5 \\ne 0$ nên không đi qua $O$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng qua $M(2; -2)$ và song song $3x +5y + 7 = 0$ viết dạng $3x +5y + c = 0$. Tìm $c$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$c = -(3(2) + (5)(-2)) = 4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng qua $M(2; -2)$ và vuông góc $3x +5y - 1 = 0$ viết dạng $-5x +3y + c = 0$. Tìm $c$.",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$c = 16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường thẳng $d$ qua $P(6; 0)$ và $Q(0; 2)$ tạo với hai trục tọa độ $\\triangle OPQ$. Tính diện tích $\\triangle OPQ$ (<em>nhập chính xác, không làm tròn</em>).",
+      "answer": [
+        "6"
+      ],
+      "explanation": "$S = \\frac{6\\cdot 2}{2} = 6$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Với $P(6; 0), Q(0; 2)$ ở trên, tính độ dài đoạn thẳng $PQ$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "6.32"
+      ],
+      "explanation": "$PQ = \\sqrt{6^2 + 2^2} \\approx 6.32$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Cho $d: \\begin{cases} x = 2 + 2t \\\\ y = -2 + 6t \\end{cases}$. Điểm $K(8; y_K)$ thuộc $d$. Tìm $y_K$.",
+      "answer": [
+        "16"
+      ],
+      "explanation": "$t = 3 \\Rightarrow y_K = 16$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Hệ số góc của đường thẳng đi qua $M(0; 0)$ và $N(3; 9)$ bằng bao nhiêu (<em>làm tròn đến hàng phần mười</em>)?",
+      "answer": [
+        "3.0",
+        "3"
+      ],
+      "explanation": "$k = \\frac{9}{3} \\approx 3.0$."
+    }
+  ]
+}

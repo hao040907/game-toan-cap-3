@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 1: Phân biệt cực rõ $a, b, c$ giữa Elip và Hypebol!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Mẹo nhớ hệ thức $c$ không bao giờ nhầm giữa Elip (+) và Hypebol (−)",
+      "content": "• <strong>Elip</strong> có dấu <strong>CỘNG</strong> ($\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$) $\\Rightarrow$ tính $c$ dùng dấu <strong>TRỪ</strong> ($c^2 = a^2 - b^2$, với $a$ lớn nhất).<br/>• <strong>Hypebol</strong> có dấu <strong>TRỪ</strong> ($\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$) $\\Rightarrow$ tính $c$ dùng dấu <strong>CỘNG</strong> ($c^2 = a^2 + b^2$, với $c$ lớn nhất)!"
+    }
+  ]
+}

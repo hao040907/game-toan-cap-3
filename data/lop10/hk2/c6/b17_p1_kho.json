@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 1: Tam thức chứa tham số ở hệ số $a$",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m \\in [-5; 5]$ để $f(x) = x^2 - 2mx + 9 \\ge 0$ với mọi $x \\in \\mathbb{R}$?",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$\\Delta' = m^2 - 9 \\le 0 \\Leftrightarrow -3 \\le m \\le 3 \\Rightarrow m \\in \\{-3;-2;-1;0;1;2;3\\}$, có $7$ giá trị."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ nhỏ nhất để $mx^2 - 2mx + 4 > 0$ đúng với mọi $x \\in \\mathbb{R}$.",
+      "answer": [
+        "0"
+      ],
+      "explanation": "Bẫy $m = 0$: thay $m = 0$ được $4 > 0$ (LUÔN ĐÚNG!). Với $m > 0$: $\\Delta' = m^2 - 4m < 0 \\Leftrightarrow 0 < m < 4$. Gộp lại $0 \\le m < 4 \\Rightarrow m_{\\min} = 0$!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ câu trên ($mx^2 - 2mx + 4 > 0, \\forall x \\in \\mathbb{R}$), có tất cả bao nhiêu giá trị nguyên của $m$ thỏa mãn?",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$0 \\le m < 4 \\Rightarrow m \\in \\{0; 1; 2; 3\\}$, gồm $4$ giá trị (bẫy quên số $0$!)."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ lớn nhất để $-x^2 + 2x + m < 0$ với mọi $x \\in \\mathbb{R}$.",
+      "answer": [
+        "-2"
+      ],
+      "explanation": "$a = -1 < 0$; $\\Delta' = 1 + m < 0 \\Leftrightarrow m < -1 \\Rightarrow m_{\\max} = -2$."
+    }
+  ]
+}

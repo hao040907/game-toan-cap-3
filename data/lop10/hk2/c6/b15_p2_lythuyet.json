@@ -1,0 +1,18 @@
+{
+  "title": "Phần 2: Đồ thị của hàm số",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Khái niệm đồ thị hàm số",
+      "content": "Đồ thị của hàm số $y = f(x)$ xác định trên tập $D$ là tập hợp tất cả các điểm $M(x; f(x))$ trên mặt phẳng tọa độ $Oxy$ với mọi $x \\in D$.<br/>• Điểm $M(x_0; y_0)$ <strong>thuộc đồ thị</strong> hàm số $y = f(x) \\Leftrightarrow x_0 \\in D$ và $y_0 = f(x_0)$.",
+      "example": "Điểm $A(2; 5)$ thuộc đồ thị $y = x^2 + 1$ vì $2^2 + 1 = 5$. Điểm $B(1; 3)$ không thuộc vì $1^2 + 1 = 2 \\ne 3$."
+    },
+    {
+      "heading": "2. Dấu hiệu nhận biết đồ thị hàm số (Quy tắc đường thẳng đứng)",
+      "content": "Một đường cong trên $Oxy$ là đồ thị của một hàm số $y = f(x)$ khi và chỉ khi <strong>mọi đường thẳng đứng song song với trục $Oy$ đều cắt đường cong tại TỐI ĐA $1$ điểm</strong>.",
+      "note": "Ví dụ: Đường tròn $x^2 + y^2 = 1$ KHÔNG phải đồ thị của một hàm số vì đường thẳng $x = 0$ cắt đường tròn tại $2$ điểm $(0; 1)$ và $(0; -1)$."
+    }
+  ]
+}

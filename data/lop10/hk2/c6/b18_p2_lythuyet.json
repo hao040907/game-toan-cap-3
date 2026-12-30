@@ -1,0 +1,13 @@
+{
+  "title": "Phần 2: Phương trình dạng √(ax²+bx+c) = dx + e",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Phương pháp giải (Đặc biệt chú ý điều kiện vế phải $\\ge 0$!)",
+      "content": "Để giải phương trình $\\sqrt{ax^2 + bx + c} = dx + e$:<br/>• <strong>Cách 1 (Biến đổi tương đương):</strong>$$\\sqrt{A} = B \\Leftrightarrow \\begin{cases} B \\ge 0 \\\\ A = B^2 \\end{cases}$$• <strong>Cách 2 (SGK KNTT):</strong> Bình phương hai vế giải $ax^2 + bx + c = (dx + e)^2$, sau đó <strong>THAY TRỰC TIẾP</strong> từng nghiệm vào phương trình gốc $\\sqrt{A} = B$ để loại nghiệm làm vế phải âm!",
+      "example": "Giải $\\sqrt{2x^2 - 6x + 4} = x - 2$:<br/>Bình phương: $2x^2 - 6x + 4 = x^2 - 4x + 4 \\Leftrightarrow x^2 - 2x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.<br/>Thử lại: $x = 0$ cho vế phải $-2 < 0$ (LOẠI!); $x = 2$ cho $0 = 0$ (NHẬN). Vậy nghiệm duy nhất $x = 2$."
+    }
+  ]
+}

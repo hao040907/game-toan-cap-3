@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo Casio Angle(VctA, VctB) cho góc đường thẳng",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm Angle ra góc tù $> 90^\\circ$? Lấy $180^\\circ$ trừ đi là xong!",
+      "content": "Nếu dùng Casio <code>MENU 5 → Angle(VctA, VctB)</code> mà máy ra góc tù (VD $135^\\circ$), chỉ cần lấy $180^\\circ - 135^\\circ = 45^\\circ$ vì góc giữa <strong>2 đường thẳng</strong> luôn $\\le 90^\\circ$!"
+    }
+  ]
+}

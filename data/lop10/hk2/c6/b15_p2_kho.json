@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Tương giao đồ thị & Hàm bậc nhất qua 2 điểm",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đồ thị hàm số $y = ax + b$ đi qua hai điểm $A(1; 3)$ và $B(3; 7)$. Tính giá trị của $a + b$.",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Hệ $\\begin{cases} a + b = 3 \\\\ 3a + b = 7 \\end{cases} \\Rightarrow a = 2, b = 1 \\Rightarrow a + b = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tính tổng tung độ tất cả các giao điểm của đồ thị $y = x^2 - 2x$ và đường thẳng $y = x + 4$.",
+      "answer": [
+        "11"
+      ],
+      "explanation": "PT hoành độ giao điểm: $x^2 - 3x - 4 = 0 \\Leftrightarrow x = -1$ ($y = 3$) hoặc $x = 4$ ($y = 8$). Tổng tung độ $3 + 8 = 11$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm hoành độ giao điểm của hai đường thẳng $y = 2x - 1$ và $y = -x + 5$.",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$2x - 1 = -x + 5 \\Leftrightarrow 3x = 6 \\Leftrightarrow x = 2$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đồ thị hàm số $y = \\sqrt{x^2 + 3x + 4}$ cắt trục $Oy$ tại điểm có tung độ bằng bao nhiêu?",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Cho $x = 0 \\Rightarrow y = \\sqrt{4} = 2$."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Phương trình đường tròn",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường tròn $(x - 2)^2 + (y + 3)^2 = 16$ có tâm $I$ và bán kính $R$ là:",
+      "options": [
+        "A. $I(2; -3), R = 4$",
+        "B. $I(-2; 3), R = 4$",
+        "C. $I(2; -3), R = 16$",
+        "D. $I(2; 3), R = 4$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi dấu trong ngoặc được $I(2; -3)$, lấy căn vế phải được $R = \\sqrt{16} = 4$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 - 6x + 4y - 12 = 0$ có tâm $I$ và bán kính $R$ là:",
+      "options": [
+        "A. $I(3; -2), R = 5$",
+        "B. $I(-3; 2), R = 5$",
+        "C. $I(3; -2), R = 25$",
+        "D. $I(6; -4), R = 5$"
+      ],
+      "answer": 0,
+      "explanation": "Chia hệ số $x, y$ cho $-2$ được $I(3; -2)$; $R = \\sqrt{9 + 4 + 12} = 5$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C)$ có đường kính $AB$ với $A(1; 2)$ và $B(5; -4)$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I$ của $(C)$ là trung điểm $AB$, có tọa độ $(3; -1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Độ dài đường kính $AB = \\sqrt{52} = 2\\sqrt{13}$.",
+          "answer": true
+        },
+        {
+          "text": "c) Bán kính $R = \\sqrt{13}$.",
+          "answer": true
+        },
+        {
+          "text": "d) Phương trình của $(C)$ là $(x - 3)^2 + (y + 1)^2 = 52$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Vế phải là $R^2 = 13$ (không phải $AB^2 = 52$!)."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ lớn nhất để phương trình $x^2 + y^2 - 4x + 2y + m = 0$ là phương trình của một đường tròn.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$a = 2, b = -1 \\Rightarrow 4 + 1 - m > 0 \\Leftrightarrow m < 5$. Số nguyên lớn nhất là $m = 4$."
+    }
+  ]
+}

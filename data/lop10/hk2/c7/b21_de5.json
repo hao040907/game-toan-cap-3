@@ -1,0 +1,316 @@
+{
+  "id": "l10_c7_b21_de5",
+  "title": "Bài 21 — Đề số 5 (Form 3–4–3)",
+  "mode": "exam_343",
+  "scope": "lesson",
+  "maxCoin": 100,
+  "rewardXp": 70,
+  "questions": [
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $(x +2)^2 + (y -1)^2 = 169$ có tâm $I$ và bán kính $R$ là:",
+      "options": [
+        "A. $I(-2; 1), R = 13$",
+        "B. $I(2; -1), R = 13$",
+        "C. $I(-2; 1), R = 169$",
+        "D. $I(1; -2), R = 13$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi dấu trong ngoặc được $I(-2; 1)$, $R = \\sqrt{169} = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn $x^2 + y^2 +4x -2y -164 = 0$ có bán kính bằng:",
+      "options": [
+        "A. $13$",
+        "B. $169$",
+        "C. $164$",
+        "D. $15$"
+      ],
+      "answer": 0,
+      "explanation": "$I(-2; 1) \\Rightarrow R = \\sqrt{4 + 1 - (-164)} = 13$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình tiếp tuyến của đường tròn $(x +2)^2 + (y -1)^2 = 169$ tại điểm $M_0(3; 13)$ là:",
+      "options": [
+        "A. $5x +12y -171 = 0$",
+        "B. $5x +12y +171 = 0$",
+        "C. $-12x +5y -171 = 0$",
+        "D. $5x -12y -171 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "VTPT $\\overrightarrow{IM_0} \\parallel (5; 12)$, thay $M_0$ được $c = -171$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(-2; 1)$ tiếp xúc với trục $Ox$ có bán kính bằng:",
+      "options": [
+        "A. $1$",
+        "B. $2$",
+        "C. $3$",
+        "D. $5$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, Ox) = |y_I| = 1$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(-2; 1)$ tiếp xúc với trục $Oy$ có bán kính bằng:",
+      "options": [
+        "A. $2$",
+        "B. $1$",
+        "C. $5$",
+        "D. $4$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, Oy) = |x_I| = 2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Điều kiện của $m$ để $x^2 + y^2 +4x -2y + m = 0$ là phương trình đường tròn:",
+      "options": [
+        "A. $m < 5$",
+        "B. $m \\le 5$",
+        "C. $m > 5$",
+        "D. $m < 3$"
+      ],
+      "answer": 0,
+      "explanation": "$a^2 + b^2 - m > 0 \\Leftrightarrow m < 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình tiếp tuyến của $x^2 + y^2 = 169$ tại điểm $A(5; 12)$ là:",
+      "options": [
+        "A. $5x +12y - 169 = 0$",
+        "B. $5x +12y + 169 = 0$",
+        "C. $-12x +5y = 0$",
+        "D. $5x -12y - 169 = 0$"
+      ],
+      "answer": 0,
+      "explanation": "Công thức tách đôi: $x_0 x + y_0 y = R^2$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Phương trình nào sau đây <strong>KHÔNG</strong> phải phương trình đường tròn?",
+      "options": [
+        "A. $x^2 + y^2 - 2x + 2y + 5 = 0$",
+        "B. $x^2 + y^2 - 2x + 2y - 5 = 0$",
+        "C. $x^2 + y^2 = 9$",
+        "D. $(x + 1)^2 + (y - 3)^2 = 4$"
+      ],
+      "answer": 0,
+      "explanation": "A có $1 + 1 - 5 = -3 < 0$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường thẳng $\\Delta$ tiếp xúc với đường tròn tâm $I$, bán kính $R$ khi và chỉ khi:",
+      "options": [
+        "A. $d(I, \\Delta) = R$",
+        "B. $d(I, \\Delta) < R$",
+        "C. $d(I, \\Delta) > R$",
+        "D. $d(I, \\Delta) = 2R$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện tiếp xúc: khoảng cách từ tâm đến đường thẳng bằng bán kính."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn đi qua $3$ điểm $O(0; 0)$, $A(14; 0)$, $B(0; 14)$ có bán kính bằng:",
+      "options": [
+        "A. $7\\sqrt{2}$",
+        "B. $14$",
+        "C. $7$",
+        "D. $14\\sqrt{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Cạnh huyền $AB = 14\\sqrt{2} \\Rightarrow R = 7\\sqrt{2}$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn đường kính $AB$ với $A(-5; -3)$ và $B(1; 5)$ có bán kính bằng:",
+      "options": [
+        "A. $5$",
+        "B. $10$",
+        "C. $25$",
+        "D. $7$"
+      ],
+      "answer": 0,
+      "explanation": "Trung điểm là $I(a; b)$, $R = \\sqrt{3^2+4^2} = 5$."
+    },
+    {
+      "part": 1,
+      "type": "mcq",
+      "prompt": "Đường tròn tâm $I(-2; 1)$ tiếp xúc với đường thẳng $5x + 12y +167 = 0$ có bán kính bằng:",
+      "options": [
+        "A. $13$",
+        "B. $26$",
+        "C. $13$",
+        "D. $167$"
+      ],
+      "answer": 0,
+      "explanation": "$R = d(I, \\Delta) = \\frac{169}{13} = 13$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): x^2 + y^2 +4x -2y -164 = 0$ và điểm $M_0(3; 13)$.",
+      "statements": [
+        {
+          "text": "a) Tâm $I(-2; 1)$ và bán kính $R = 13$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điểm $M_0(3; 13)$ thuộc đường tròn $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Phương trình tiếp tuyến của $(C)$ tại $M_0$ là $5x +12y -171 = 0$.",
+          "answer": true
+        },
+        {
+          "text": "d) Khoảng cách từ tâm $I$ đến tiếp tuyến này bằng $2R$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Khoảng cách từ tâm đến tiếp tuyến luôn bằng $R = 13$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho đường tròn $(C): (x +2)^2 + (y -1)^2 = 169$ và đường thẳng $d: 5x + 12y + c = 0$.",
+      "statements": [
+        {
+          "text": "a) $d$ tiếp xúc với $(C)$ khi $|2 + c| = 169$.",
+          "answer": true
+        },
+        {
+          "text": "b) Có đúng $2$ giá trị của $c$ để $d$ tiếp xúc với $(C)$.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị lớn hơn của $c$ là $167$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tổng hai giá trị của $c$ bằng $0$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tổng đúng bằng $-4$."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Cho phương trình $x^2 + y^2 - 2mx + 2y + 2m^2 - 48 = 0$.",
+      "statements": [
+        {
+          "text": "a) Nếu đây là đường tròn thì tâm có tọa độ $(m; -1)$.",
+          "answer": true
+        },
+        {
+          "text": "b) Điều kiện để là phương trình đường tròn là $m^2 < 49$.",
+          "answer": true
+        },
+        {
+          "text": "c) Tập các giá trị $m$ thỏa mãn là $(-7; 7)$.",
+          "answer": true
+        },
+        {
+          "text": "d) Có đúng $15$ số nguyên $m$ thỏa mãn.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Trong $(-7; 7)$ có $13$ số nguyên."
+    },
+    {
+      "part": 2,
+      "type": "true_false",
+      "prompt": "Từ điểm $P(-2; 16)$ nằm ngoài $(C): (x +2)^2 + (y -1)^2 = 169$, kẻ hai tiếp tuyến $PT_1, PT_2$.",
+      "statements": [
+        {
+          "text": "a) $IP^2 = 225$.",
+          "answer": true
+        },
+        {
+          "text": "b) $PT_1 = PT_2 = \\sqrt{IP^2 - R^2}$.",
+          "answer": true
+        },
+        {
+          "text": "c) $PT_1^2 = 56$.",
+          "answer": true
+        },
+        {
+          "text": "d) Tam giác $IT_1 P$ vuông tại đỉnh $I$.",
+          "answer": false
+        }
+      ],
+      "explanation": "d) Tam giác $IT_1 P$ vuông tại tiếp điểm $T_1$!"
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ lớn nhất để $x^2 + y^2 +4x -2y + m = 0$ là phương trình đường tròn.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$m < 5 \\Rightarrow m_{\\max} = 4$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Có bao nhiêu số nguyên $m$ để $x^2 + y^2 - 2mx + 2y + 2m^2 - 48 = 0$ là phương trình đường tròn?",
+      "answer": [
+        "13"
+      ],
+      "explanation": "$-7 < m < 7 \\Rightarrow 13$ số nguyên."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Đường tròn $(C): (x +2)^2 + (y -1)^2 = 169$ có hai tiếp tuyến song song với $5x + 12y = 0$ dạng $5x + 12y + c = 0$. Tìm giá trị $c$ lớn hơn.",
+      "answer": [
+        "167"
+      ],
+      "explanation": "$c = 167$ hoặc $c = -171$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ điểm $Q(12; 3)$ kẻ tiếp tuyến $QT$ tới $(C): (x +2)^2 + (y -1)^2 = 169$. Tính độ dài $QT$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "5.57"
+      ],
+      "explanation": "$QT = \\sqrt{31} \\approx 5.57$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Tiếp tuyến của $(C): (x +2)^2 + (y -1)^2 = 169$ tại $M_0(3; 13)$ có dạng $5x +12y + c = 0$. Tìm $c$.",
+      "answer": [
+        "-171"
+      ],
+      "explanation": "$c = -171$."
+    },
+    {
+      "part": 3,
+      "type": "short_answer",
+      "prompt": "Từ $P(-2; 16)$ kẻ tiếp tuyến $PT$ tới $(C): (x +2)^2 + (y -1)^2 = 169$. Tính độ dài $PT$ (<em>làm tròn đến hàng phần mười</em>).",
+      "answer": [
+        "7.5"
+      ],
+      "explanation": "$PT = \\sqrt{56} \\approx 7.5$."
+    }
+  ]
+}

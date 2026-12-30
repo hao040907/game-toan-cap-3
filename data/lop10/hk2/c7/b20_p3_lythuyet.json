@@ -1,0 +1,14 @@
+{
+  "title": "Phần 3: Khoảng cách từ một điểm đến một đường thẳng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Công thức khoảng cách từ $M(x_0; y_0)$ đến $\\Delta: ax + by + c = 0$",
+      "content": "$$d(M, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$$",
+      "example": "Tính khoảng cách từ $M(1; 2)$ đến $\\Delta: 3x + 4y - 1 = 0$: $d(M, \\Delta) = \\frac{|3(1) + 4(2) - 1|}{\\sqrt{3^2 + 4^2}} = \\frac{10}{5} = 2$.",
+      "note": "<strong>Khoảng cách giữa 2 đường thẳng song song</strong> $ax + by + c_1 = 0$ và $ax + by + c_2 = 0$ (cùng hệ số $a, b$) tính siêu nhanh bằng: $d(\\Delta_1, \\Delta_2) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$!"
+    }
+  ]
+}

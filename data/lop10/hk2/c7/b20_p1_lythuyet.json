@@ -1,0 +1,13 @@
+{
+  "title": "Phần 1: Vị trí tương đối của hai đường thẳng",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Xét vị trí tương đối qua hệ phương trình & tỉ số hệ số",
+      "content": "Cho $\\Delta_1: a_1 x + b_1 y + c_1 = 0$ và $\\Delta_2: a_2 x + b_2 y + c_2 = 0$ (giả sử $a_2, b_2, c_2 \\ne 0$):<br/>• <strong>Cắt nhau:</strong> $\\frac{a_1}{a_2} \\ne \\frac{b_1}{b_2}$ (tức $a_1 b_2 - a_2 b_1 \\ne 0$). Đặc biệt <strong>vuông góc</strong> khi $a_1 a_2 + b_1 b_2 = 0$.<br/>• <strong>Song song:</strong> $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$.<br/>• <strong>Trùng nhau:</strong> $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$.",
+      "example": "$2x + y - 3 = 0$ và $4x + 2y + 1 = 0$ có $\\frac{2}{4} = \\frac{1}{2} \\ne \\frac{-3}{1}$ nên song song nhau."
+    }
+  ]
+}

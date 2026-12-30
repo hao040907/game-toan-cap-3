@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 2: Mẹo tách đôi viết tiếp tuyến tại $M_0$ trong 2 giây!",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Công thức tách đôi (Polarization) cho tiếp tuyến tại $M_0(x_0; y_0) \\in (C)$",
+      "content": "Từ phương trình $(x - a)^2 + (y - b)^2 = R^2$, chỉ cần thay <strong>1 cái $x$ bằng $x_0$</strong> và <strong>1 cái $y$ bằng $y_0$</strong>:$$(x_0 - a)(x - a) + (y_0 - b)(y - b) = R^2$$Đặc biệt với $x^2 + y^2 = R^2$: tiếp tuyến tại $(x_0; y_0)$ là ngay lập tức <strong>$x_0 x + y_0 y = R^2$</strong>!"
+    }
+  ]
+}

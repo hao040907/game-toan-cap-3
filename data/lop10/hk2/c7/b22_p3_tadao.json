@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 3: Chia 4 ra Tiêu điểm & Công thức $MF = x_0 + p/2$",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Bấm 1 giây từ $y^2 = kx$ ra đủ mọi yếu tố của Parabol",
+      "content": "Thấy $y^2 = kx$:<br/>• Tham số tiêu $p = \\frac{k}{2}$.<br/>• Tiêu điểm $F\\left(\\frac{k}{4}; 0\\right)$ (lấy hệ số chia <strong>4</strong>!).<br/>• Khoảng cách $MF = x_0 + \\frac{k}{4}$ (KHÔNG cần dùng công thức căn khoảng cách 2 điểm dài dòng!)."
+    }
+  ]
+}

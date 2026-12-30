@@ -1,0 +1,71 @@
+{
+  "title": "Bài tập Phần 1: Khái niệm hàm số & tập xác định",
+  "mode": "quiz",
+  "rewardXp": 30,
+  "rewardCoin": 20,
+  "questions": [
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\frac{2x + 1}{x - 3}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{3\\}$",
+        "B. $(3; +\\infty)$",
+        "C. $\\mathbb{R} \\setminus \\{-3\\}$",
+        "D. $[3; +\\infty)$"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện mẫu khác $0$: $x - 3 \\ne 0 \\Leftrightarrow x \\ne 3 \\Rightarrow D = \\mathbb{R} \\setminus \\{3\\}$."
+    },
+    {
+      "difficulty": "easy",
+      "coin": 5,
+      "type": "mcq",
+      "prompt": "Tập xác định của hàm số $y = \\sqrt{2x - 4}$ là:",
+      "options": [
+        "A. $(2; +\\infty)$",
+        "B. $[2; +\\infty)$",
+        "C. $(-\\infty; 2]$",
+        "D. $\\mathbb{R} \\setminus \\{2\\}$"
+      ],
+      "answer": 1,
+      "explanation": "$2x - 4 \\ge 0 \\Leftrightarrow x \\ge 2 \\Rightarrow D = [2; +\\infty)$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "true_false",
+      "prompt": "Cho hàm số $f(x) = \\begin{cases} 2x + 1 & \\text{khi } x \\ge 0 \\\\ x^2 - 3 & \\text{khi } x < 0 \\end{cases}$. Xét tính đúng/sai:",
+      "statements": [
+        {
+          "text": "a) Tập xác định của hàm số là $D = \\mathbb{R}$.",
+          "answer": true
+        },
+        {
+          "text": "b) $f(2) = 5$.",
+          "answer": true
+        },
+        {
+          "text": "c) $f(-2) = -3$.",
+          "answer": false
+        },
+        {
+          "text": "d) $f(0) = 1$.",
+          "answer": true
+        }
+      ],
+      "explanation": "c) Với $x = -2 < 0$, dùng nhánh dưới: $f(-2) = (-2)^2 - 3 = 4 - 3 = 1 \\ne -3$."
+    },
+    {
+      "difficulty": "medium",
+      "coin": 5,
+      "type": "short_answer",
+      "prompt": "Cho hàm số $y = \\sqrt{6 - x} + \\sqrt{x - 1}$. Có bao nhiêu số nguyên $x$ thuộc tập xác định của hàm số?",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Điều kiện: $1 \\le x \\le 6 \\Rightarrow x \\in \\{1; 2; 3; 4; 5; 6\\}$, có $6$ số nguyên."
+    }
+  ]
+}

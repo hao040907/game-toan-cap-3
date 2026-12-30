@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 2: Tiếp tuyến song song / vuông góc & Độ dài tiếp tuyến",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Đường tròn $(C): (x - 1)^2 + (y - 2)^2 = 9$ có hai tiếp tuyến song song với $d: 3x + 4y - 1 = 0$ dạng $3x + 4y + c = 0$. Tìm giá trị $c$ lớn hơn.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$d(I, \\Delta) = 3 \\Leftrightarrow \\frac{|3 + 8 + c|}{5} = 3 \\Leftrightarrow |c + 11| = 15 \\Leftrightarrow c = 4$ hoặc $c = -26$. Giá trị lớn hơn là $4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ điểm $M(6; 2)$ nằm ngoài đường tròn $(C): (x - 1)^2 + (y - 2)^2 = 9$, kẻ tiếp tuyến $MT$ tới $(C)$ ($T$ là tiếp điểm). Tính độ dài đoạn tiếp tuyến $MT$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$IM = 5$, $R = 3 \\Rightarrow MT = \\sqrt{IM^2 - R^2} = \\sqrt{25 - 9} = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm tổng hai giá trị của $m$ để đường thẳng $3x + 4y + m = 0$ tiếp xúc với đường tròn $x^2 + y^2 - 2x + 4y - 4 = 0$.",
+      "answer": [
+        "10"
+      ],
+      "explanation": "$I(1; -2), R = 3$. $\\frac{|3 - 8 + m|}{5} = 3 \\Leftrightarrow |m - 5| = 15 \\Leftrightarrow m = 20$ hoặc $m = -10$. Tổng $20 + (-10) = 10$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Từ điểm $A(5; 4)$ kẻ tiếp tuyến $AT$ đến đường tròn $(x - 1)^2 + (y - 1)^2 = 4$. Tính độ dài $AT$ (<em>làm tròn đến hàng phần trăm</em>).",
+      "answer": [
+        "4.58"
+      ],
+      "explanation": "$IA = \\sqrt{4^2+3^2} = 5, R = 2 \\Rightarrow AT = \\sqrt{25 - 4} = \\sqrt{21} \\approx 4{,}5825... \\approx 4{,}58$."
+    }
+  ]
+}

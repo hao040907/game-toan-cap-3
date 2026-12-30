@@ -1,0 +1,12 @@
+{
+  "title": "Tà đạo Phần 3: Bẫy đồng nhất hệ số $(a; b)$ khi tính khoảng cách 2 đt song song",
+  "mode": "tadao",
+  "rewardXp": 25,
+  "rewardCoin": 0,
+  "sections": [
+    {
+      "heading": "⚡ Phải cân bằng $(a; b)$ giống hệt nhau trước khi bấm $\\frac{|c_1 - c_2|}{\\sqrt{a^2+b^2}}$!",
+      "content": "Gặp $3x - 4y + 2 = 0$ và $6x - 8y - 16 = 0$, PHẢI chia phương trình sau cho $2$ thành $3x - 4y - 8 = 0$ rồi mới lấy $\\frac{|2 - (-8)|}{5} = 2$!"
+    }
+  ]
+}

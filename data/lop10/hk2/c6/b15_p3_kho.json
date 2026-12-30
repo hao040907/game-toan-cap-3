@@ -1,0 +1,52 @@
+{
+  "title": "Bài khó Phần 3: Tính đơn điệu của hàm phân thức & căn thức",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "mcq",
+      "prompt": "Hàm số $y = \\frac{2}{x - 1}$ có tính chất đơn điệu nào sau đây?",
+      "options": [
+        "A. Nghịch biến trên mỗi khoảng $(-\\infty; 1)$ và $(1; +\\infty)$.",
+        "B. Nghịch biến trên $\\mathbb{R} \\setminus \\{1\\}$.",
+        "C. Đồng biến trên $(1; +\\infty)$.",
+        "D. Đồng biến trên $(-\\infty; 1)$."
+      ],
+      "answer": 0,
+      "explanation": "Lưu ý không nói nghịch biến trên tập hợp có dấu hợp $\\mathbb{R}\\setminus\\{1\\}$ (thử $x_1=0 < x_2=2$ có $f(0)=-2 < f(2)=2$!). Phải nói trên MỖI khoảng!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Tìm số nguyên $m$ nhỏ nhất để hàm số $y = (m^2 - 4)x + 3$ đồng biến trên $\\mathbb{R}$ (biết $m > 0$).",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$m^2 - 4 > 0$ và $m > 0 \\Leftrightarrow m > 2 \\Rightarrow m_{\\min} = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Hàm số $y = \\sqrt{x - 3} + 2$ đạt giá trị nhỏ nhất trên đoạn $[4; 12]$ bằng bao nhiêu?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Hàm số đồng biến trên $[3; +\\infty)$ nên $\\min_{[4; 12]} y = y(4) = \\sqrt{1} + 2 = 3$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Hàm số $y = \\frac{6}{x + 1}$ đạt giá trị lớn nhất trên đoạn $[1; 5]$ bằng bao nhiêu?",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Hàm nghịch biến trên $(-1; +\\infty)$ nên $\\max_{[1; 5]} y = y(1) = \\frac{6}{2} = 3$."
+    }
+  ]
+}

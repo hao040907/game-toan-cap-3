@@ -1,0 +1,48 @@
+{
+  "title": "Bài khó Phần 3: Bán kính qua tiêu & Đèn pha Parabol",
+  "mode": "quiz",
+  "rewardXp": 45,
+  "rewardCoin": 40,
+  "questions": [
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho parabol $(P): y^2 = 12x$ và điểm $M(x_0; y_0) \\in (P)$ thỏa mãn khoảng cách $MF = 7$. Tìm $x_0$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$\\frac{p}{2} = 3$. $MF = x_0 + 3 = 7 \\Rightarrow x_0 = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Parabol chính tắc $(P): y^2 = 2px$ đi qua điểm $A(2; 4)$. Tính tham số tiêu $p$.",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Thay $(2; 4)$: $16 = 4p \\Rightarrow p = 4$."
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Chóa đèn pha có mặt cắt dạng parabol $y^2 = 2px$, rộng miệng $20$ cm ($y \\in [-10; 10]$) và sâu $5$ cm ($x = 5$). Để ánh sáng chiếu song song, bóng đèn đặt đúng tại tiêu điểm $F$ cách đỉnh chóa đèn bao nhiêu cm?",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Parabol đi qua $(5; 10) \\Rightarrow 100 = 2p(5) \\Rightarrow p = 10 \\Rightarrow$ khoảng cách tiêu điểm $OF = \\frac{p}{2} = 5$ cm!"
+    },
+    {
+      "difficulty": "hard",
+      "coin": 10,
+      "type": "short_answer",
+      "prompt": "Cho $(P): y^2 = 8x$. Đường thẳng $x = 2$ cắt $(P)$ tại hai điểm $A, B$. Tính độ dài dây cung $AB$.",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Thay $x = 2 \\Rightarrow y^2 = 16 \\Rightarrow y = \\pm 4 \\Rightarrow A(2; 4), B(2; -4) \\Rightarrow AB = 8$."
+    }
+  ]
+}

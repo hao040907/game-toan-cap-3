@@ -1,0 +1,19 @@
+{
+  "title": "Phần 2: Đồ thị Parabol, biến thiên & ứng dụng thực tế",
+  "mode": "theory",
+  "rewardXp": 20,
+  "rewardCoin": 20,
+  "sections": [
+    {
+      "heading": "1. Chiều biến thiên & Tập giá trị của $y = ax^2 + bx + c$",
+      "content": "• <strong>Khi $a > 0$ (bề lõm hướng lên):</strong><br/>– Nghịch biến trên $(-\\infty; -\\frac{b}{2a})$, đồng biến trên $(-\\frac{b}{2a}; +\\infty)$.<br/>– Đạt <strong>GTNN</strong> $y_{\\min} = y_I$ tại $x = x_I$; tập giá trị $[y_I; +\\infty)$.<br/>• <strong>Khi $a < 0$ (bề lõm hướng xuống):</strong><br/>– Đồng biến trên $(-\\infty; -\\frac{b}{2a})$, nghịch biến trên $(-\\frac{b}{2a}; +\\infty)$.<br/>– Đạt <strong>GTLN</strong> $y_{\\max} = y_I$ tại $x = x_I$; tập giá trị $(-\\infty; y_I]$.",
+      "diagram": "<svg viewBox=\"0 0 340 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <style>text{font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#0f172a}</style>\n  <rect x=\"0\" y=\"0\" width=\"340\" height=\"185\" fill=\"#ffffff\"/>\n  <!-- Left: a > 0 (U-shape), Vertex I(85, 138) -->\n  <text x=\"85\" y=\"16\" text-anchor=\"middle\" fill=\"#1d4ed8\">a &gt; 0 (Bề lõm lên trên)</text>\n  <line x1=\"15\" y1=\"120\" x2=\"155\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n  <line x1=\"85\" y1=\"26\" x2=\"85\" y2=\"162\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <path d=\"M 30 34 Q 85 242 140 34\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n  <circle cx=\"85\" cy=\"138\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"85\" y=\"154\" text-anchor=\"middle\" fill=\"#dc2626\">I(-b/2a; -Δ/4a)</text>\n  <text x=\"122\" y=\"42\" fill=\"#d97706\">x = -b/2a</text>\n  <text x=\"85\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\">Đạt GTNN tại đỉnh I</text>\n  <line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <!-- Right: a < 0 (inverted U), Vertex I(255, 48) -->\n  <text x=\"255\" y=\"16\" text-anchor=\"middle\" fill=\"#0f766e\">a &lt; 0 (Bề lõm xuống dưới)</text>\n  <line x1=\"185\" y1=\"120\" x2=\"325\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n  <line x1=\"255\" y1=\"26\" x2=\"255\" y2=\"162\" stroke=\"#f59e0b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <path d=\"M 200 152 Q 255 -56 310 152\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.8\"/>\n  <circle cx=\"255\" cy=\"48\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"255\" y=\"38\" text-anchor=\"middle\" fill=\"#dc2626\">I(-b/2a; -Δ/4a)</text>\n  <text x=\"255\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\">Đạt GTLN tại đỉnh I</text>\n</svg>",
+      "diagramCaption": "Đồ thị Parabol ứng với a > 0 (đạt Min tại đỉnh) và a < 0 (đạt Max tại đỉnh)"
+    },
+    {
+      "heading": "2. Ứng dụng thực tế (Cổng parabol, Quỹ đạo ném bóng, Tối ưu doanh thu)",
+      "content": "Các bài toán tìm chiều cao lớn nhất của quả bóng ném lên ($h(t) = -at^2 + bt + c$) hay tìm giá bán để doanh thu/lợi nhuận cao nhất đều đưa về tìm <strong>tung độ đỉnh $y_I$</strong> của hàm bậc hai có $a < 0$!",
+      "example": "Quả bóng bay theo quỹ đạo $h(t) = -5t^2 + 20t + 1$ (m). Đỉnh tại $t = 2$ giây, độ cao lớn nhất $h_{\\max} = -5(4) + 40 + 1 = 21$ m."
+    }
+  ]
+}
